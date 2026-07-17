@@ -31,6 +31,9 @@ const year = 2026;
 // no beacon rendered. (You can also enable it with zero code via the
 // Cloudflare Pages dashboard → your project → Web Analytics.)
 const cfBeaconToken = '';
+
+// Google Analytics 4 measurement ID (gtag.js). Blank = not rendered.
+const gaId = 'G-KHSYWLH397';
 ---
 
 <!doctype html>
@@ -66,6 +69,14 @@ const cfBeaconToken = '';
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    {/* Google Analytics (gtag.js) */}
+    {gaId && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} />
+        <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`} />
+      </>
+    )}
 
     <!-- Type system: Roboto (matches linkedinpinpointanswer.today) + system mono for data. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
