@@ -25,6 +25,12 @@ const site = Astro.site ?? new URL('https://hintoday.com');
 const canonical = new URL(canonicalPath, site).href;
 const ogImageUrl = new URL(ogImage, site).href;
 const year = 2026;
+
+// Cloudflare Web Analytics: paste your beacon token here (CF dashboard →
+// Web Analytics → your site → JS snippet → the "token" value). Left blank =
+// no beacon rendered. (You can also enable it with zero code via the
+// Cloudflare Pages dashboard → your project → Web Analytics.)
+const cfBeaconToken = '';
 ---
 
 <!doctype html>
@@ -59,6 +65,7 @@ const year = 2026;
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     <!-- Type system: Roboto (matches linkedinpinpointanswer.today) + system mono for data. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -105,6 +112,17 @@ const year = 2026;
         </p>
       </div>
     </footer>
+
+    {
+      cfBeaconToken && (
+        <script
+          is:inline
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: cfBeaconToken })}
+        />
+      )
+    }
 
     <style is:global>
       /* ── Design tokens · Apple/Google clean premium ───────────────────
