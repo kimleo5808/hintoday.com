@@ -1,0 +1,17 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1396,
+  "date": "2026-07-15",
+  "answer": "crocodile",
+  "lemma": "crocodile",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large predatory animal — cold-blooded, lurks in water, and is famous for its powerful jaws.",
+    "letters": 9,
+    "firstLetter": "C",
+    "nudge": "A close relative of the alligator, found in tropical rivers and swamps."
+  },
+  "stats": { "letters": 9, "partOfSpeech": "noun" },
+  "relatedWords": ["reptile", "alligator", "predator", "jaws"],
+  "updatedAt": "2026-07-15T04:05:00Z"
+}

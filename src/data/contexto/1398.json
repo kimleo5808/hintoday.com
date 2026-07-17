@@ -1,0 +1,17 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1398,
+  "date": "2026-07-17",
+  "answer": "icon",
+  "lemma": "icon",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small picture or symbol you tap on a screen — and, more broadly, a person or thing regarded as a representative emblem.",
+    "letters": 4,
+    "firstLetter": "I",
+    "nudge": "Your phone's home screen is covered in these; the word can also describe a celebrated, emblematic figure."
+  },
+  "stats": { "letters": 4, "partOfSpeech": "noun" },
+  "relatedWords": ["symbol", "logo", "image", "emblem"],
+  "updatedAt": "2026-07-17T04:05:00Z"
+}

@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'Contact — HintToday';
+const description = 'Get in touch with HintToday.';
+// TODO: replace with the real inbox before launch.
+const email = 'contact@hintoday.com';
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/contact">
+  <h1>Contact</h1>
+  <p>
+    Spotted a wrong answer, or have a suggestion for a game to cover? We'd like to hear from you.
+  </p>
+  <p>
+    Email: <a href={`mailto:${email}`}>{email}</a>
+  </p>
+  <p>
+    For details on how we handle data, see our <a href="/privacy">Privacy Policy</a>.
+  </p>
+</BaseLayout>

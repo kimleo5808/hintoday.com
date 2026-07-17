@@ -1,0 +1,99 @@
+---
+// /contexto/ — game hub. Guide/brand intent (how to play, FAQ) + link枢纽. Not the answer page.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getToday, allPuzzles, formatLongDate } from '../../lib/contexto';
+
+const today = getToday();
+const todayDate = formatLongDate(today.date);
+const recent = allPuzzles().slice(0, 7);
+
+const path = '/contexto/';
+const title = 'Contexto — Daily Answer, Hints & How to Play';
+const description =
+  'What Contexto is, how to play, and where to find today’s answer and hints. Daily updated.';
+
+const faq = [
+  {
+    q: 'What time does Contexto reset?',
+    a: 'A new Contexto puzzle is released once per day. When it rolls over, the previous day’s answer moves to our archive.',
+  },
+  {
+    q: 'Can I play more than one Contexto per day?',
+    a: 'The official daily puzzle is one per day. Many players revisit past puzzles from the archive to keep playing.',
+  },
+  {
+    q: 'How do the hints work?',
+    a: 'Our hints open one step at a time — category, then length, then first letter — so you can nudge yourself toward the answer without spoiling it. The full answer is only shown if you reveal it.',
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+
+  <h1>Contexto — Daily Answer, Hints &amp; How to Play</h1>
+
+  <div class="today-card">
+    <div>
+      <strong>Today's puzzle:</strong> Contexto #{today.puzzleNumber} &middot; {todayDate}
+    </div>
+    <a class="cta" href="/contexto-answer-today">See hints &amp; answer &rarr;</a>
+  </div>
+
+  <h2>What is Contexto?</h2>
+  <p>
+    Contexto is a daily word game where you try to find a single hidden word. Instead of matching
+    letters, every guess is ranked by how <em>semantically close</em> it is to the answer — rank 1 is
+    the word itself, and higher numbers mean your guess is further away in meaning.
+  </p>
+
+  <h2>How to play</h2>
+  <ol>
+    <li>Type any word and submit it.</li>
+    <li>Read its rank — the lower the number, the closer in meaning you are.</li>
+    <li>Use the ranks to steer your next guess toward related concepts.</li>
+    <li>Keep going until you hit rank 1. Stuck? Grab a hint above.</li>
+  </ol>
+
+  <h2>Recent answers</h2>
+  <ul class="recent">
+    {recent.map((p) => (
+      <li><a href={`/contexto/${p.puzzleNumber}`}>#{p.puzzleNumber} — {formatLongDate(p.date)}</a></li>
+    ))}
+  </ul>
+  <p><a href="/contexto/archive">Browse the full archive &rarr;</a></p>
+
+  <h2>FAQ</h2>
+  {faq.map((f) => (
+    <details class="faq">
+      <summary>{f.q}</summary>
+      <div class="faq-body">{f.a}</div>
+    </details>
+  ))}
+
+  <style>
+    .today-card {
+      display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; justify-content: space-between;
+      padding: 1rem 1.2rem; border: 1px solid var(--brand); border-radius: var(--radius);
+      background: var(--card); margin: 1rem 0 1.6rem;
+    }
+    .cta { font-weight: 700; }
+    ol { padding-left: 1.2rem; }
+    ol li { margin: 0.35rem 0; }
+    .recent { list-style: none; padding: 0; display: grid; gap: 0.4rem; }
+    .recent a { color: var(--brand); }
+    details.faq { border: 1px solid var(--line); border-radius: var(--radius); margin: 0.5rem 0; background: var(--card); }
+    details.faq summary { cursor: pointer; padding: 0.8rem 1rem; font-weight: 700; }
+    .faq-body { padding: 0 1rem 1rem; color: var(--fg); }
+  </style>
+</BaseLayout>

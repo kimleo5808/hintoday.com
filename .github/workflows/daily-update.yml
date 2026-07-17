@@ -1,0 +1,49 @@
+name: Daily Contexto update
+
+on:
+  schedule:
+    # 04:00 UTC daily — before US morning traffic. Contexto answers are available
+    # in advance, so exact timing is not critical (docs/data-source-contexto.md §3-4).
+    - cron: '0 4 * * *'
+  workflow_dispatch: {} # allow manual "Run workflow"
+
+# Let the job commit the generated data back to the repo.
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch today's Contexto data
+        # Also pre-fetch a few days ahead as a buffer against API hiccups.
+        run: node scripts/fetch-daily.mjs --days 3
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "hintoday-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/contexto
+          if git diff --cached --quiet; then
+            echo "No data changes — nothing to commit."
+          else
+            git commit -m "chore(data): daily Contexto update [skip ci]"
+            git push
+            echo "Pushed — Cloudflare Pages will redeploy automatically."
+          fi
+
+      # Failure alerting: GitHub emails the repo owner when a scheduled workflow
+      # fails (zero-config). For push/Telegram alerts, add a step here guarded by
+      # `if: failure()` using repo secrets — see docs/launch-checklist §2.

@@ -1,0 +1,45 @@
+---
+// Archive index: /contexto/archive — central entry linking every past puzzle (crawl hub).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { allPuzzles, formatLongDate } from '../../lib/contexto';
+
+const puzzles = allPuzzles(); // newest first
+const path = '/contexto/archive';
+const title = 'Contexto Answer Archive — All Past Puzzles';
+const description = 'Browse every past Contexto answer and its hints, newest first.';
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  <h1>Contexto Answer Archive</h1>
+  <p class="intro">
+    Every past <strong>Contexto</strong> puzzle, newest first. Open any day for its hints and answer.
+  </p>
+
+  <ul class="archive-list">
+    {
+      puzzles.map((p) => (
+        <li>
+          <a href={`/contexto/${p.puzzleNumber}`}>
+            <span class="num">#{p.puzzleNumber}</span>
+            <span class="date">{formatLongDate(p.date)}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  <p><a href="/contexto-answer-today">&larr; Today's Contexto answer</a></p>
+
+  <style>
+    .intro { font-size: 1.05rem; }
+    .archive-list { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.5rem; }
+    .archive-list a {
+      display: flex; justify-content: space-between; gap: 1rem; align-items: baseline;
+      padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: var(--radius);
+      background: var(--card); color: var(--fg);
+    }
+    .archive-list a:hover { border-color: var(--brand); text-decoration: none; }
+    .num { font-weight: 800; }
+    .date { color: var(--muted); font-size: 0.92rem; }
+  </style>
+</BaseLayout>

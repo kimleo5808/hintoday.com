@@ -1,0 +1,80 @@
+---
+// /contexto-yesterday — always points at (today - 1). Answer revealed by default (past puzzle).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HintLadder from '../components/HintLadder.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getYesterday, formatLongDate } from '../lib/contexto';
+
+const puzzle = getYesterday();
+const path = '/contexto-yesterday';
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+
+const title = puzzle
+  ? `Yesterday's Contexto Answer — #${puzzle.puzzleNumber} (${longDate})`
+  : "Yesterday's Contexto Answer";
+const description = puzzle
+  ? `Yesterday's Contexto answer and hints — puzzle #${puzzle.puzzleNumber} from ${longDate}.`
+  : "Yesterday's Contexto answer and hints.";
+
+const jsonLd = puzzle && {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: new URL(path, Astro.site ?? 'https://hintoday.com').href,
+  publisher: { '@type': 'Organization', name: 'HintToday' },
+};
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  {jsonLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />}
+
+  <article>
+    <header class="page-head">
+      <p class="eyebrow">Contexto</p>
+      <h1>
+        Yesterday's Contexto Answer{puzzle && <> &mdash; #{puzzle.puzzleNumber}</>}
+      </h1>
+      {puzzle && <p class="dateline"><time datetime={puzzle.date}>{longDate}</time></p>}
+    </header>
+
+    {
+      puzzle ? (
+        <>
+          <p class="intro">
+            Missed yesterday? Here's the answer and hints for <strong>Contexto #{puzzle.puzzleNumber}</strong> ({longDate}).
+          </p>
+
+          <AdSlot label="top" />
+
+          <HintLadder puzzle={puzzle} answerOpen={true} />
+
+          <nav class="more" aria-label="More Contexto">
+            <ul>
+              <li><a href="/contexto-answer-today">Today's Contexto answer &rarr;</a></li>
+              <li><a href={`/contexto/${puzzle.puzzleNumber}`}>Puzzle #{puzzle.puzzleNumber} archive page</a></li>
+              <li><a href="/contexto/archive">Browse the full archive</a></li>
+            </ul>
+          </nav>
+        </>
+      ) : (
+        <p class="intro">
+          Yesterday's puzzle isn't available yet. See <a href="/contexto-answer-today">today's Contexto answer</a> or the <a href="/contexto/archive">archive</a>.
+        </p>
+      )
+    }
+  </article>
+
+  <style>
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; font-weight: 700;
+      color: var(--brand); margin: 1.4rem 0 0.3rem;
+    }
+    .dateline { color: var(--muted); font-size: 0.92rem; margin: 0.2rem 0 0.8rem; }
+    .intro { font-size: 1.05rem; }
+    .more ul { padding-left: 1.1rem; }
+    .more li { margin: 0.35rem 0; }
+  </style>
+</BaseLayout>

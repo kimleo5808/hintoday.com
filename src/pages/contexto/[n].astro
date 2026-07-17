@@ -1,0 +1,91 @@
+---
+// Per-puzzle archive page: /contexto/{N}. One page per puzzle (long-tail engine).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HintLadder from '../../components/HintLadder.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import {
+  allPuzzles,
+  getPuzzle,
+  getCurrentNumber,
+  formatLongDate,
+  type Puzzle,
+} from '../../lib/contexto';
+
+export function getStaticPaths() {
+  return allPuzzles().map((p) => ({
+    params: { n: String(p.puzzleNumber) },
+    props: { puzzle: p },
+  }));
+}
+
+interface Props {
+  puzzle: Puzzle;
+}
+const { puzzle } = Astro.props as Props;
+
+const longDate = formatLongDate(puzzle.date);
+const isToday = puzzle.puzzleNumber === getCurrentNumber();
+const prev = getPuzzle(puzzle.puzzleNumber - 1);
+const next = getPuzzle(puzzle.puzzleNumber + 1);
+
+const path = `/contexto/${puzzle.puzzleNumber}`;
+const title = `Contexto #${puzzle.puzzleNumber} — Answer & Hints (${longDate})`;
+const description = `Answer and hints for Contexto puzzle #${puzzle.puzzleNumber} from ${longDate}.`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: new URL(path, Astro.site ?? 'https://hintoday.com').href,
+  publisher: { '@type': 'Organization', name: 'HintToday' },
+};
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+
+  <article>
+    <header class="page-head">
+      <p class="eyebrow">Contexto archive</p>
+      <h1>Contexto #{puzzle.puzzleNumber} — Answer &amp; Hints</h1>
+      <p class="dateline"><time datetime={puzzle.date}>{longDate}</time></p>
+    </header>
+
+    <p class="intro">
+      Hints and the answer for <strong>Contexto #{puzzle.puzzleNumber}</strong> ({longDate}).
+      {isToday && <> This is today's puzzle — the answer stays hidden until you reveal it.</>}
+    </p>
+
+    <AdSlot label="top" />
+
+    <HintLadder puzzle={puzzle} answerOpen={!isToday} />
+
+    <nav class="pager" aria-label="Adjacent puzzles">
+      {prev ? <a href={`/contexto/${prev.puzzleNumber}`}>&larr; #{prev.puzzleNumber}</a> : <span />}
+      <a href="/contexto/archive">All puzzles</a>
+      {next ? <a href={`/contexto/${next.puzzleNumber}`}>#{next.puzzleNumber} &rarr;</a> : <span />}
+    </nav>
+
+    <nav class="more" aria-label="More Contexto">
+      <ul>
+        <li><a href="/contexto-answer-today">Today's Contexto answer</a></li>
+        <li><a href="/contexto/">What is Contexto &amp; how to play</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; font-weight: 700;
+      color: var(--brand); margin: 1.4rem 0 0.3rem;
+    }
+    .dateline { color: var(--muted); font-size: 0.92rem; margin: 0.2rem 0 0.8rem; }
+    .intro { font-size: 1.05rem; }
+    .pager { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: 1.6rem 0; font-weight: 700; }
+    .more ul { padding-left: 1.1rem; }
+    .more li { margin: 0.35rem 0; }
+  </style>
+</BaseLayout>

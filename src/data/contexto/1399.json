@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1399,
+  "date": "2026-07-18",
+  "answer": "supper",
+  "lemma": "supper",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Food consumed before going to bed.",
+    "letters": 6,
+    "firstLetter": "S",
+    "nudge": "Any meal eaten in the evening; dinner eaten in the evening, rather than at noon."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "dinner",
+    "evening meal"
+  ],
+  "updatedAt": "2026-07-17T00:41:02.994Z"
+}

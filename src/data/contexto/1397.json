@@ -1,0 +1,17 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1397,
+  "date": "2026-07-16",
+  "answer": "badge",
+  "lemma": "badge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something you wear or display to show identity, rank, or membership — think uniforms, officials, and access.",
+    "letters": 5,
+    "firstLetter": "B",
+    "nudge": "It often has a pin or clip on the back and may carry a name, number, or logo."
+  },
+  "stats": { "letters": 5, "partOfSpeech": "noun" },
+  "relatedWords": ["emblem", "insignia", "pin", "id"],
+  "updatedAt": "2026-07-16T04:05:00Z"
+}

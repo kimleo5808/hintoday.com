@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'About — HintToday';
+const description = 'What HintToday is and who makes it.';
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/about">
+  <h1>About HintToday</h1>
+  <p>
+    HintToday publishes daily <strong>hints and answers</strong> for popular online word puzzles. Our
+    goal is simple: help you get un-stuck without spoiling the fun. Every puzzle page opens the hints
+    one step at a time — category, length, first letter — and only shows the full answer if you choose
+    to reveal it.
+  </p>
+  <p>
+    Content is updated every day and past puzzles are kept in each game's archive so you can look up
+    older answers any time.
+  </p>
+  <h2>Independence</h2>
+  <p>
+    HintToday is an independent site and is not affiliated with, endorsed by, or sponsored by any game
+    publisher. Game names are used descriptively to refer to the puzzles we cover.
+  </p>
+  <h2>Contact</h2>
+  <p>Questions or corrections? See our <a href="/contact">contact page</a>.</p>
+</BaseLayout>

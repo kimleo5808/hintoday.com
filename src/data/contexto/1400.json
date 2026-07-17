@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1400,
+  "date": "2026-07-19",
+  "answer": "mess",
+  "lemma": "mess",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A disagreeable mixture or confusion of things; hence, a situation resulting from blundering or from misunderstanding; disorder.",
+    "letters": 4,
+    "firstLetter": "M",
+    "nudge": "A large quantity or number."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-07-17T00:41:03.394Z"
+}

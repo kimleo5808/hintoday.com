@@ -1,0 +1,109 @@
+---
+// Contexto every-day MAIN page (Phase 1 first deliverable).
+// One strong page for the whole cluster: contexto hint(s) + contexto answer today.
+// Hints on top, answer below. Stable URL; content refreshes daily.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HintLadder from '../components/HintLadder.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getToday, getYesterday, formatLongDate, formatShortDate } from '../lib/contexto';
+
+const puzzle = getToday();
+const yesterday = getYesterday();
+const longDate = formatLongDate(puzzle.date);
+const updated = formatShortDate(puzzle.updatedAt);
+
+const path = '/contexto-answer-today';
+// Hints is the biggest term in the cluster -> lead the title with it.
+const title = `Contexto Hints Today & Answer — #${puzzle.puzzleNumber} (${longDate})`;
+const description = `Today's Contexto hints and answer for puzzle #${puzzle.puzzleNumber} (${longDate}). Progressive clues first, then the full solution.`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: new URL(path, Astro.site ?? 'https://hintoday.com').href,
+  publisher: { '@type': 'Organization', name: 'HintToday' },
+};
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+
+  <article>
+    <header class="page-head">
+      <p class="eyebrow">Contexto &middot; #{puzzle.puzzleNumber}</p>
+      <h1>Contexto Hints Today &amp; Answer &mdash; #{puzzle.puzzleNumber}</h1>
+      <p class="dateline">
+        <time datetime={puzzle.date}>{longDate}</time> &middot; updated {updated}
+      </p>
+      <nav class="jump" aria-label="On this page">
+        Jump to: <a href="#hints">Hints</a> &middot; <a href="#answer">Answer</a>
+        {yesterday && <> &middot; <a href="/contexto-yesterday">Yesterday</a></>}
+      </nav>
+    </header>
+
+    <p class="intro">
+      Stuck on today's <strong>Contexto</strong> puzzle? Below are progressive
+      <strong>hints</strong> for game <strong>#{puzzle.puzzleNumber}</strong> ({longDate}) — start
+      with the category and reveal only as much as you need. The full
+      <strong>answer</strong> is at the bottom whenever you're ready.
+    </p>
+
+    <AdSlot label="top" />
+
+    <HintLadder puzzle={puzzle} />
+
+    <AdSlot label="mid" />
+
+    <section aria-label="How to play">
+      <h2>How Contexto works</h2>
+      <p>
+        Contexto is a daily word game where you guess a hidden word. After each guess you're told how
+        <em>semantically close</em> your word is to the answer — rank 1 means you nailed it, higher
+        ranks mean you're further away. There are no letters or positions to work from, only meaning,
+        which is why a nudge about the word's <em>category</em> is often all you need.
+      </p>
+      <p>
+        A new puzzle is released every day, so today's answer above (#{puzzle.puzzleNumber}) is only
+        good for {longDate}. Come back tomorrow for the next one.
+      </p>
+    </section>
+
+    <nav class="more" aria-label="More Contexto">
+      <h2>More Contexto answers</h2>
+      <ul>
+        {
+          yesterday && (
+            <li>
+              <a href="/contexto-yesterday">
+                Yesterday's Contexto answer (#{yesterday.puzzleNumber})
+              </a>
+            </li>
+          )
+        }
+        <li><a href="/contexto/archive">Browse the full answer archive</a></li>
+        <li><a href="/contexto/">What is Contexto &amp; how to play</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .page-head { margin-bottom: 0.4rem; }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--brand);
+      margin: 1.4rem 0 0.3rem;
+    }
+    .dateline { color: var(--muted); font-size: 0.92rem; margin: 0.2rem 0 0.8rem; }
+    .jump { font-size: 0.92rem; color: var(--muted); }
+    .intro { font-size: 1.05rem; }
+    .more ul { padding-left: 1.1rem; }
+    .more li { margin: 0.35rem 0; }
+  </style>
+</BaseLayout>

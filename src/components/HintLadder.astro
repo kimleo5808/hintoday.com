@@ -1,0 +1,139 @@
+---
+// Progressive hint reveal + gated answer.
+// Uses native <details>: content is in the HTML source (crawlable) and only
+// visually collapsed via the browser — NO JS fetch of the answer (see spec §4).
+import type { Puzzle } from '../lib/contexto';
+
+export interface Props {
+  puzzle: Puzzle;
+  /** Past puzzles (yesterday/archive) reveal the answer open by default. */
+  answerOpen?: boolean;
+}
+
+const { puzzle, answerOpen = false } = Astro.props;
+const { hints, answer, relatedWords } = puzzle;
+const posLabel = hints.partOfSpeech ? `It's a ${hints.partOfSpeech}. ` : '';
+---
+
+<section class="ladder" id="hints" aria-label="Hints">
+  <p class="ladder-lead">
+    Work through the hints one at a time — each opens the next step without spoiling the word.
+  </p>
+
+  <details class="hint">
+    <summary>Hint 1 &mdash; Category</summary>
+    <div class="hint-body">{posLabel}{hints.theme}</div>
+  </details>
+
+  <details class="hint">
+    <summary>Hint 2 &mdash; Length</summary>
+    <div class="hint-body">Today's Contexto word has <strong>{hints.letters} letters</strong>.</div>
+  </details>
+
+  <details class="hint">
+    <summary>Hint 3 &mdash; First letter</summary>
+    <div class="hint-body">It starts with <strong>{hints.firstLetter}</strong>.</div>
+  </details>
+
+  {
+    hints.nudge && (
+      <details class="hint">
+        <summary>Hint 4 &mdash; Getting closer</summary>
+        <div class="hint-body">{hints.nudge}</div>
+      </details>
+    )
+  }
+
+  <details class="answer" id="answer" open={answerOpen}>
+    <summary>Reveal today's answer</summary>
+    <div class="answer-body">
+      <p class="answer-word" data-answer={answer}>{answer}</p>
+      <button type="button" class="copy-answer" data-answer={answer}>Copy answer</button>
+      {
+        relatedWords && relatedWords.length > 0 && (
+          <p class="related">
+            Semantically close words: {relatedWords.join(', ')}.
+          </p>
+        )
+      }
+    </div>
+  </details>
+</section>
+
+<script>
+  // Only enhancement: copy-to-clipboard. Expand/collapse is native <details>.
+  document.querySelectorAll<HTMLButtonElement>('.copy-answer').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const word = btn.dataset.answer ?? '';
+      try {
+        await navigator.clipboard.writeText(word);
+        const original = btn.textContent;
+        btn.textContent = 'Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = original;
+          btn.classList.remove('copied');
+        }, 1500);
+      } catch {
+        /* clipboard blocked — no-op */
+      }
+    });
+  });
+</script>
+
+<style>
+  .ladder { margin: 1.2rem 0 0; }
+  .ladder-lead { color: var(--muted); font-size: 0.95rem; margin: 0 0 0.9rem; }
+
+  details.hint,
+  details.answer {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    margin: 0.6rem 0;
+    background: var(--card);
+  }
+  summary {
+    cursor: pointer;
+    padding: 0.85rem 1rem;
+    font-weight: 700;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: '＋';
+    color: var(--muted);
+    font-weight: 700;
+    margin-left: 1rem;
+  }
+  details[open] > summary::after { content: '－'; }
+  summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: var(--radius); }
+
+  .hint-body,
+  .answer-body { padding: 0 1rem 1rem; }
+
+  details.answer { border-color: var(--brand); }
+  details.answer > summary { color: var(--brand); }
+  .answer-word {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    text-transform: lowercase;
+    margin: 0.3rem 0 0.8rem;
+  }
+  .copy-answer {
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--brand-ink);
+    background: var(--brand);
+    border: 0;
+    border-radius: 999px;
+    padding: 0.45rem 1rem;
+    cursor: pointer;
+  }
+  .copy-answer.copied { opacity: 0.75; }
+  .related { color: var(--muted); font-size: 0.9rem; margin-top: 0.9rem; }
+</style>
