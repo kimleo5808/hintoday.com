@@ -1,80 +1,227 @@
 ---
-// /contexto-yesterday — always points at (today - 1). Answer revealed by default (past puzzle).
+// /contexto-yesterday — restructured: CORE first (answer panel), supporting
+// cards, long-form guide sunk below a divider. Targets "contexto yesterday".
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
 import HintLadder from '../components/HintLadder.astro';
 import AdSlot from '../components/AdSlot.astro';
-import { getYesterday, formatLongDate } from '../lib/contexto';
+import FigDifficulty from '../components/FigDifficulty.astro';
+import { getYesterday, getToday, allPuzzles, formatLongDate, formatShortDate, difficulty } from '../lib/contexto';
 
 const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 12);
 const path = '/contexto-yesterday';
 const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const diff = puzzle ? difficulty(puzzle) : null;
+const related = puzzle?.relatedWords ?? [];
+const yN = puzzle?.puzzleNumber;
+const posWord = puzzle?.hints.partOfSpeech ?? 'word';
 
-const title = puzzle
-  ? `Yesterday's Contexto Answer — #${puzzle.puzzleNumber} (${longDate})`
-  : "Yesterday's Contexto Answer";
-const description = puzzle
-  ? `Yesterday's Contexto answer and hints — puzzle #${puzzle.puzzleNumber} from ${longDate}.`
-  : "Yesterday's Contexto answer and hints.";
+const title = puzzle ? `Yesterday's Contexto Answer — #${yN} (${longDate}) | HinToday` : "Yesterday's Contexto Answer | HinToday";
+const description = puzzle ? `Yesterday's Contexto answer and hints — puzzle #${yN} from ${longDate}, its difficulty, closest words, and how it played out.` : "Yesterday's Contexto answer and hints.";
 
-const jsonLd = puzzle && {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: title,
-  datePublished: `${puzzle.date}T00:00:00Z`,
-  dateModified: puzzle.updatedAt,
-  description,
-  mainEntityOfPage: new URL(path, Astro.site ?? 'https://hintoday.com').href,
-  publisher: { '@type': 'Organization', name: 'HintToday' },
-};
+const faq = puzzle ? [
+  { q: `What was yesterday's Contexto answer (#${yN})?`, a: `Yesterday's Contexto was puzzle #${yN} from ${longDate}. It was a ${puzzle.hints.letters}-letter ${posWord} starting with ${puzzle.hints.firstLetter}. The answer is revealed in the box above.` },
+  { q: 'Can I still play yesterday\'s Contexto?', a: 'Yes. The official game shows today\'s puzzle, but you can replay past puzzles from the archive to keep a streak going or practise your strategy.' },
+  { q: 'Where is today\'s Contexto answer?', a: 'Today\'s answer, hints, difficulty, and a live countdown are on our today\'s Contexto answer page, updated every day.' },
+  { q: 'How do the hints work?', a: 'The hint ladder opens one clue at a time — category, length, then first letter — so you can test yourself without spoiling the word. The answer only shows when you reveal it.' },
+  { q: `How hard was yesterday's Contexto?`, a: `Puzzle #${yN} rated ${diff.score}/10 (${diff.label}) on our scale, which weighs the word's length, part of speech, and how many close meaning-neighbours it had.` },
+  { q: 'What were the closest words yesterday?', a: related.length ? `The words that ranked closest in meaning to #${yN} included ${related.slice(0, 4).join(', ')}. Comparing them to your own guesses shows where your solve drifted off.` : 'The closest words by meaning are listed in the answer panel above.' },
+] : [];
+const site = 'https://hintoday.com';
+const articleLd = puzzle && { '@context': 'https://schema.org', '@type': 'Article', headline: `Yesterday's Contexto Answer — #${yN} (${longDate})`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = puzzle && { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Contexto', item: `${site}/contexto/` }, { '@type': 'ListItem', position: 3, name: 'Yesterday', item: `${site}${path}` } ] };
 ---
 
 <BaseLayout title={title} description={description} canonicalPath={path}>
-  {jsonLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />}
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  {faqLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/contexto/">Contexto</a> <span>›</span> <span class="here">Yesterday</span></nav>
 
   <article>
-    <header class="page-head">
-      <p class="eyebrow">Contexto</p>
-      <h1>
-        Yesterday's Contexto Answer{puzzle && <> &mdash; #{puzzle.puzzleNumber}</>}
-      </h1>
-      {puzzle && <p class="dateline"><time datetime={puzzle.date}>{longDate}</time></p>}
+    <header class="hero">
+      <p class="hero-eyebrow">Contexto · Yesterday{puzzle && <> · {longDate}</>}</p>
+      <h1 class="hero-title">Yesterday's Contexto Answer{puzzle && <> <span class="np">#{yN}</span></>}</h1>
+      {puzzle && <p class="hero-date">{longDate}</p>}
+      <p class="hero-sub">{puzzle ? `The answer and hints for Contexto #${yN}, plus how hard it was and the words that ranked closest.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href={puzzle ? '#answer' : '/contexto-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the answer' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/contexto/archive">Archive</a>
+      </div>
     </header>
 
-    {
-      puzzle ? (
-        <>
-          <p class="intro">
-            Missed yesterday? Here's the answer and hints for <strong>Contexto #{puzzle.puzzleNumber}</strong> ({longDate}).
-          </p>
+    {puzzle && diff ? (
+      <>
+        <div class="facts" aria-label="Facts">
+          <div class="fact"><span class="fact-k">Category</span><span class="fact-v">{puzzle.hints.partOfSpeech ?? '—'}</span></div>
+          <div class="fact"><span class="fact-k">Letters</span><span class="fact-v">{puzzle.hints.letters}</span></div>
+          <div class="fact"><span class="fact-k">Starts with</span><span class="fact-v">{puzzle.hints.firstLetter}</span></div>
+          <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+        </div>
 
-          <AdSlot label="top" />
-
+        <section class="answer-panel" aria-label="Yesterday's hints and answer">
+          <div class="ap-head"><h2>Yesterday's Answer &amp; Hints</h2><span class="ap-badge">#{yN}</span></div>
+          <p class="ap-lead">The answer is shown by default — but the hint ladder is here if you'd rather test yourself on an old one.</p>
           <HintLadder puzzle={puzzle} answerOpen={true} />
+          {related.length > 0 && (<div class="closest"><span class="closest-k">Closest words:</span><ul class="chips">{related.map((w) => <li class="chip">{w}</li>)}</ul></div>)}
+        </section>
 
-          <nav class="more" aria-label="More Contexto">
-            <ul>
-              <li><a href="/contexto-answer-today">Today's Contexto answer &rarr;</a></li>
-              <li><a href={`/contexto/${puzzle.puzzleNumber}`}>Puzzle #{puzzle.puzzleNumber} archive page</a></li>
-              <li><a href="/contexto/archive">Browse the full archive</a></li>
-            </ul>
-          </nav>
-        </>
-      ) : (
-        <p class="intro">
-          Yesterday's puzzle isn't available yet. See <a href="/contexto-answer-today">today's Contexto answer</a> or the <a href="/contexto/archive">archive</a>.
-        </p>
-      )
-    }
+        <div class="inforow">
+          <div class="info-card card">
+            <h3><Icon name="target" size={17} /> How hard was it?</h3>
+            <p class="info-p">#{yN} rated <strong>{diff.label.toLowerCase()}</strong> — based on length, part of speech, and how many close meaning-neighbours it had.</p>
+            <FigDifficulty score={diff.score} label={diff.label} />
+          </div>
+          <a class="info-card card" href="/contexto-answer-today">
+            <h3><Icon name="unlock" size={17} /> Today's puzzle</h3>
+            <p class="info-p">Ready for a fresh one? See today's Contexto answer, hints, difficulty, and a live countdown →</p>
+          </a>
+        </div>
+
+        <div class="inforow">
+          <div class="info-card card">
+            <h3><Icon name="book" size={17} /> Recent answers</h3>
+            <ul class="rgrid">{recent.slice(0, 8).map((p) => (<li><a class="rchip" href={p.puzzleNumber === today.puzzleNumber ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>#{p.puzzleNumber}</a></li>))}</ul>
+            <a class="info-link" href="/contexto/archive">Full archive →</a>
+          </div>
+          <a class="info-card card" href={`/contexto/${yN}`}>
+            <h3><Icon name="clock" size={17} /> Puzzle #{yN} page</h3>
+            <p class="info-p">See the dedicated archive page for #{yN} with its own hints and details →</p>
+          </a>
+        </div>
+
+        <AdSlot label="top" />
+
+        <div class="divider" role="presentation"><span>Contexto guide</span></div>
+
+        <section class="guide" aria-label="How it played out">
+          <h2>How Contexto #{yN} Played Out</h2>
+          <p>Every day's puzzle has its own personality. #{yN} landed at <strong>{diff.score}/10</strong> — a {diff.label.toLowerCase()} word for most solvers, sitting around a {posWord}. The players who cracked it quickly usually tested a broad category word early and followed the ranks toward it.</p>
+          <p>If you got stuck, look back at where your guesses stalled. Often the culprit is a guess that <em>felt</em> related but was used in a different context than the answer — a classic Contexto trap. Comparing your path to the closest words above is the fastest way to spot it.</p>
+        </section>
+
+        <section class="guide" aria-label="Refresher">
+          <h2>A Quick Contexto Refresher</h2>
+          <h3>What the ranks mean</h3>
+          <p>Every guess gets a rank based on how close it is in meaning to the hidden word. Rank 1 is the answer; the low hundreds means you're warm; the thousands means you're off. Green is close, orange is warmer, red is far.</p>
+          <h3>Why meaning beats spelling</h3>
+          <p>Because the game scores meaning, not letters, the word's length and spelling are irrelevant until the very end. That's why our hints point at a category or theme — a nudge about <em>what kind of thing</em> the answer is does far more than any single letter.</p>
+        </section>
+
+        <section class="guide" aria-label="Starting words">
+          <h2>Best Words to Restart With</h2>
+          <p>Whether you're replaying #{yN} or moving to a fresh puzzle, strong openers are common, broad words that touch many categories at once, because their rank tells you which direction to explore:</p>
+          <ul class="start-words"><li>thing</li><li>person</li><li>place</li><li>time</li><li>water</li><li>money</li><li>world</li><li>food</li><li>work</li><li>music</li></ul>
+          <p>You don't need a clever opener — you need a <em>consistent</em> one. Reusing the same starters daily means an unusual rank jumps out immediately and points you at the theme.</p>
+        </section>
+
+        <section class="guide" aria-label="Why tricky">
+          <h2>Why Contexto Trips People Up</h2>
+          <p>The most common reason a puzzle like #{yN} feels impossible is that our brains want to match spelling or surface similarity, while Contexto only cares about <em>usage</em>. Two words can look like obvious cousins yet rank far apart because they appear in very different sentences.</p>
+          <p>The fix is to think in scenes rather than synonyms. Instead of "what's another word for this?", picture where the answer would be used — a kitchen, an office, a pitch — and guess the words that share that scene. That lines up with how the ranking model was trained, which is exactly why it works.</p>
+        </section>
+
+        <section class="guide" aria-label="Streak">
+          <h2>Keeping Your Contexto Streak Alive</h2>
+          <p>Half the appeal of a daily game is the streak, and missing a day stings. That's why this page exists: if #{yN} beat you, you can still see how it worked, learn from it, and come back sharper today rather than giving up on the run.</p>
+          <p>On the days a word won't click, take a single category hint instead of losing the streak entirely. One nudge keeps the achievement intact and the fun of the final guess untouched. And if you're truly stuck, come back with fresh eyes — these puzzles often look impossible at night and obvious the next morning.</p>
+        </section>
+
+        <section class="guide" aria-label="vs Wordle">
+          <h2>Contexto vs Wordle in One Minute</h2>
+          <p>If Contexto is your second daily game after Wordle, the switch takes a moment. Wordle is about spelling inside a five-letter grid with six guesses and coloured tiles. Contexto throws all of that out: any word length, unlimited guesses, and a single meaning-based rank instead of letter clues.</p>
+          <p>So #{yN} rewarded association, not deduction. Where Wordle asks "which letters fit?", Contexto asks "which ideas are near?". That's why our hints point at a category or theme — the kind of nudge that actually moves you in a meaning game.</p>
+        </section>
+
+        <section class="guide" aria-label="How difficulty is rated">
+          <h2>How We Rate Contexto Difficulty</h2>
+          <p>Our difficulty score is a quick, consistent estimate rather than an official number. It weighs how long the word is, its part of speech, and how many close meaning-neighbours it has to lean on. Short, concrete nouns with lots of obvious relatives tend to score easy; long or abstract words with few stepping-stones score hard. For #{yN} that worked out to <strong>{diff.score}/10</strong>.</p>
+          <p>A higher score rarely means the word is obscure — more often it's abstract, or there are simply fewer obvious stepping-stone words nearby. On an easier day the theme jumps out within a few guesses; on a harder one you may work through several unrelated ideas before the ranks start to drop.</p>
+        </section>
+
+        <section class="guide" aria-label="When stuck">
+          <h2>What to Do When You're Completely Stuck</h2>
+          <p>Some days a puzzle like #{yN} just won't budge. When that happens, resist the urge to guess faster — that only fills the board with noise. Instead, change your approach entirely: if you've been guessing objects, switch to actions or feelings, and see whether the ranks jump.</p>
+          <p>If a fresh angle still doesn't help, that's what the hint ladder is for. Take the category hint first; knowing whether you're hunting a place, an object, or an idea is usually enough to get moving again. And if you're truly out of time, reveal the answer above — seeing the word often teaches you more about how the game thinks than another twenty guesses would.</p>
+        </section>
+
+        <section class="guide" aria-label="Learn from closest words">
+          <h2>Learn From Yesterday's Closest Words</h2>
+          <p>The closest-words list for #{yN} is more than trivia — it's a map of the answer's meaning-neighbourhood. Compare those words to the guesses you made, and you'll often see exactly where your path drifted off. Maybe you were circling the right scene but kept picking words used in slightly different contexts. Spotting that gap is the single fastest way to improve, because tomorrow's puzzle rewards the same instinct.</p>
+          <p>Next time you play, keep a mental note of the two or three closest words. They often share a hidden thread — a place, a material, a feeling — and naming that thread out loud is frequently the exact nudge that would have cracked the puzzle. Over a week of doing this, you'll start seeing those threads earlier and earlier in each solve.</p>
+        </section>
+
+        <section class="guide faq" aria-label="FAQ">
+          <h2>Yesterday's Contexto FAQ</h2>
+          <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+        </section>
+
+        <nav class="more" aria-label="More Contexto"><ul>
+          <li><a href="/contexto-answer-today">Today's Contexto answer &amp; hints</a></li>
+          <li><a href="/contexto/archive">Browse the full archive</a></li>
+          <li><a href="/contexto/">What is Contexto &amp; how to play</a></li>
+        </ul></nav>
+      </>
+    ) : (
+      <p class="lead"><a href="/contexto-answer-today">Today's Contexto answer</a> · <a href="/contexto/archive">Archive</a></p>
+    )}
   </article>
 
   <style>
-    .eyebrow {
-      text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; font-weight: 700;
-      color: var(--brand); margin: 1.4rem 0 0.3rem;
-    }
-    .dateline { color: var(--muted); font-size: 0.92rem; margin: 0.2rem 0 0.8rem; }
-    .intro { font-size: 1.05rem; }
-    .more ul { padding-left: 1.1rem; }
-    .more li { margin: 0.35rem 0; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.4rem; padding: clamp(1.6rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, var(--hero-1), var(--hero-2)); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.16), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.9; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; } .hero-title .np { color: #ffe08a; }
+    .hero-date { font-family: var(--font-mono); font-size: 0.86rem; opacity: 0.85; margin: 0 0 1rem; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.95; margin: 0 0 1.4rem; max-width: 54ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: var(--hero-2); box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; }
+    .answer-panel { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: var(--shadow-sm); margin: 0 0 1.4rem; }
+    .ap-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; } .ap-head h2 { margin: 0; }
+    .ap-badge { font-family: var(--font-mono); font-weight: 700; font-size: 0.85rem; color: var(--brand); background: var(--brand-soft); padding: 0.25rem 0.6rem; border-radius: 8px; }
+    .ap-lead { color: var(--muted); font-size: 0.96rem; margin: 0.4rem 0 0; }
+    .closest { margin-top: 1.2rem; display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+    .closest-k { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
+    .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; margin: 0; }
+    .chip { font-size: 0.88rem; font-weight: 600; color: var(--brand); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 0.28rem 0.75rem; }
+    .inforow { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0 0 1.4rem; }
+    .info-card { padding: 1.2rem 1.3rem; color: var(--fg); }
+    .info-card h3 { margin: 0 0 0.5rem; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; }
+    .info-card h3 :global(svg) { color: var(--brand); }
+    .info-p { margin: 0; font-size: 0.96rem; line-height: 1.6; color: var(--muted); }
+    a.info-card { transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    a.info-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); }
+    .rgrid { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; margin: 0.2rem 0 0.8rem; }
+    .rchip { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; color: var(--brand); background: var(--bg-soft); border: 1px solid var(--line); border-radius: 8px; padding: 0.25rem 0.5rem; }
+    .rchip:hover { text-decoration: none; border-color: var(--brand); }
+    .info-link { font-weight: 700; font-size: 0.9rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); } .guide h3 { margin: 1.2rem 0 0.3rem; } .guide p { font-size: 1rem; line-height: 1.65; }
+    .start-words { list-style: none; display: flex; flex-wrap: wrap; gap: 0.45rem; padding: 0; margin: 0.6rem 0; }
+    .start-words li { font-size: 0.9rem; font-weight: 600; background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 0.3rem 0.8rem; }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; } .lead { font-size: 1.05rem; }
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } .inforow { grid-template-columns: 1fr; } }
   </style>
 </BaseLayout>

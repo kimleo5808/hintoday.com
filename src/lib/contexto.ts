@@ -105,3 +105,23 @@ export function formatShortDate(iso: string): string {
     timeZone: 'UTC',
   }).format(d);
 }
+
+/**
+ * Deterministic, rule-based difficulty estimate (no external data).
+ * Longer / more abstract words with fewer semantic handholds read as harder.
+ * Returns a 2–9 score plus a human label.
+ */
+export function difficulty(p: Puzzle): { score: number; label: 'Easy' | 'Medium' | 'Hard' } {
+  const len = p.hints.letters;
+  const pos = (p.hints.partOfSpeech ?? '').toLowerCase();
+  let s = 5;
+  if (len >= 9) s += 2;
+  else if (len >= 7) s += 1;
+  else if (len <= 4) s -= 1;
+  if (/adjective|adverb|verb/.test(pos)) s += 1;
+  if (!p.hints.nudge) s += 1; // one fewer hint tier available
+  if (p.relatedWords && p.relatedWords.length >= 4) s -= 1; // more meaning-neighbours to lean on
+  s = Math.max(2, Math.min(9, s));
+  const label = s <= 3 ? 'Easy' : s <= 6 ? 'Medium' : 'Hard';
+  return { score: s, label };
+}

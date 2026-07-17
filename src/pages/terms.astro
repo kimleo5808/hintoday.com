@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'Terms of Use — HinToday';
+const description = 'The terms that govern your use of HinToday, our daily puzzle answers and hints site.';
+const lastUpdated = 'July 17, 2026';
+const email = 'contact@hintoday.com';
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/terms">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">Terms</span></nav>
+
+  <div class="doc-head">
+    <h1>Terms of Use</h1>
+    <p class="doc-updated">Last updated: {lastUpdated}</p>
+  </div>
+
+  <div class="doc">
+    <p>
+      Welcome to HinToday. By accessing or using this site (“the site”), you agree to these Terms of
+      Use. If you do not agree, please do not use the site.
+    </p>
+
+    <h2>Using the site</h2>
+    <p>
+      HinToday is free to use for your own personal, non-commercial enjoyment of daily puzzle games. You
+      agree not to misuse the site — for example by attempting to disrupt it, scrape it at scale, or use
+      it in any way that breaks applicable law.
+    </p>
+
+    <h2>Content and accuracy</h2>
+    <p>
+      We work hard to publish correct, up-to-date answers and hints, and we update them automatically as
+      each new puzzle goes live. Even so, the site is provided on an “as is” basis: we cannot guarantee
+      that every answer, hint, or difficulty rating is complete or error-free. If you spot a mistake,
+      please <a href="/contact">let us know</a> and we'll correct it.
+    </p>
+
+    <h2>Intellectual property</h2>
+    <p>
+      The original text, layout, graphics, and code on HinToday are our property and may not be copied or
+      republished without permission. The names of the games we cover, along with their logos and
+      trademarks, belong to their respective owners; we use those names descriptively only, and HinToday
+      is not affiliated with or endorsed by any game publisher.
+    </p>
+
+    <h2>Third-party links and advertising</h2>
+    <p>
+      The site contains links to third-party websites and displays third-party advertising. We do not
+      control that external content and are not responsible for it. Your dealings with any third party,
+      including advertisers, are solely between you and that party. See our
+      <a href="/privacy">Privacy Policy</a> for how advertising cookies work.
+    </p>
+
+    <h2>Disclaimer of warranties</h2>
+    <p>
+      The site and its content are provided without warranties of any kind, whether express or implied,
+      including fitness for a particular purpose. Using hints or answers is entirely at your own
+      discretion — half the fun of a daily puzzle is solving it yourself.
+    </p>
+
+    <h2>Limitation of liability</h2>
+    <p>
+      To the fullest extent permitted by law, HinToday and its team will not be liable for any indirect,
+      incidental, or consequential damages arising from your use of, or inability to use, the site.
+    </p>
+
+    <h2>Changes to these terms</h2>
+    <p>
+      We may update these Terms of Use from time to time. Changes take effect when posted on this page
+      with a revised “last updated” date, so please check back occasionally.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about these terms? Email us at <a href={`mailto:${email}`}>{email}</a>.
+    </p>
+  </div>
+</BaseLayout>

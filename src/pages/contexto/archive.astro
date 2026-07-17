@@ -1,45 +1,321 @@
 ---
-// Archive index: /contexto/archive — central entry linking every past puzzle (crawl hub).
+// /contexto/archive — the full past-answers hub. Month-grouped grid + archive-
+// specific evergreen content (how to use it, why it matters). Targets
+// "contexto archive", "past contexto answers", "contexto answer history".
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { allPuzzles, formatLongDate } from '../../lib/contexto';
+import PageHero from '../../components/PageHero.astro';
+import Icon from '../../components/Icon.astro';
+import { allPuzzles, formatShortDate } from '../../lib/contexto';
 
 const puzzles = allPuzzles(); // newest first
+const total = puzzles.length;
+const newest = puzzles[0];
+const oldest = puzzles[puzzles.length - 1];
+
+// group by "Month Year" (UTC)
+const monthFmt = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const groups: { key: string; items: typeof puzzles }[] = [];
+for (const p of puzzles) {
+  const key = monthFmt.format(new Date(`${p.date}T00:00:00Z`));
+  const g = groups.find((x) => x.key === key);
+  if (g) g.items.push(p);
+  else groups.push({ key, items: [p] });
+}
+
 const path = '/contexto/archive';
-const title = 'Contexto Answer Archive — All Past Puzzles';
-const description = 'Browse every past Contexto answer and its hints, newest first.';
+const title = 'Contexto Answer Archive — Every Past Answer | HinToday';
+const description = 'The full Contexto answer archive: every past puzzle by date, grouped by month. Look up any previous Contexto answer, hints, and difficulty.';
+
+const faq = [
+  { q: 'How far back does the Contexto archive go?', a: `Our archive currently lists ${total} ${total === 1 ? 'puzzle' : 'puzzles'} and grows by one every day as each new answer is published. Older puzzles are added as we backfill them.` },
+  { q: 'How do I find a specific Contexto answer?', a: 'Answers are grouped by month with the newest first. Find the month you want, then click the puzzle number to open that day\'s full answer, hints, and difficulty.' },
+  { q: 'Can I replay old Contexto puzzles?', a: 'The official game only shows today\'s puzzle, but the archive lets you look up past answers and study old solves to sharpen your association skills.' },
+];
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Contexto', item: `${site}/contexto/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}${path}` } ] };
 ---
 
 <BaseLayout title={title} description={description} canonicalPath={path}>
-  <h1>Contexto Answer Archive</h1>
-  <p class="intro">
-    Every past <strong>Contexto</strong> puzzle, newest first. Open any day for its hints and answer.
-  </p>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
 
-  <ul class="archive-list">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/contexto/">Contexto</a> <span>›</span> <span class="here">Archive</span></nav>
+
+  <PageHero>
+    <p class="hero-eyebrow">Contexto · Archive</p>
+    <h1>Contexto Answer <span class="np">Archive</span></h1>
+    <p class="hero-date">{total} {total === 1 ? 'answer' : 'answers'} · updated daily</p>
+    <p class="hero-sub">
+      Every past Contexto answer, grouped by month with the newest first. Open any day for its full
+      hints, difficulty, and answer.
+    </p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/contexto-answer-today"><Icon name="unlock" size={18} /> Today's answer →</a>
+      <a class="btn-hero-ghost" href="/contexto/">How to play</a>
+    </div>
+  </PageHero>
+
+  {
+    groups.map((g) => (
+      <section class="month" aria-label={g.key}>
+        <h2>{g.key}</h2>
+        <ul class="agrid">
+          {g.items.map((p) => {
+            const isToday = p.puzzleNumber === newest.puzzleNumber;
+            return (
+              <li>
+                <a class="acard card" href={isToday ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>
+                  <div class="acard-top">
+                    <span class="anum">{p.puzzleNumber}</span>
+                    <span class="acard-h">Contexto #{p.puzzleNumber}</span>
+                    {isToday && <span class="atag today">Today</span>}
+                  </div>
+                  <p class="acard-meta">{p.hints.partOfSpeech ?? 'word'} · {p.hints.letters} letters · starts {p.hints.firstLetter}</p>
+                  <p class="acard-clue">{p.hints.theme}</p>
+                  <div class="acard-answer">
+                    <span class="al">Answer</span>
+                    {isToday ? <span class="av gated">Tap to reveal →</span> : <span class="av">{p.answer}</span>}
+                  </div>
+                  <div class="acard-foot">
+                    <span class="adate">{formatShortDate(p.updatedAt)}</span>
+                    <span class="aview">{isToday ? 'Hints & answer →' : 'View →'}</span>
+                  </div>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))
+  }
+
+  <div class="divider" role="presentation"><span>About the archive</span></div>
+
+  <section aria-label="About the archive">
+    <h2>Every Past Contexto Answer in One Place</h2>
+    <p>
+      This is the complete <strong>Contexto answer archive</strong>. Every day a new puzzle is
+      published, its answer and hints are added here so nothing is ever lost. Whether you're settling a
+      debate about last week's word, catching up on a day you missed, or studying old solves to get
+      faster, the full history is right above.
+    </p>
     {
-      puzzles.map((p) => (
-        <li>
-          <a href={`/contexto/${p.puzzleNumber}`}>
-            <span class="num">#{p.puzzleNumber}</span>
-            <span class="date">{formatLongDate(p.date)}</span>
-          </a>
-        </li>
-      ))
+      newest && oldest && (
+        <p>
+          The archive currently spans <strong>#{oldest.puzzleNumber}</strong> to
+          {' '}<strong>#{newest.puzzleNumber}</strong> and grows by one puzzle every single day. Each
+          entry links to a dedicated page with that day's laddered hints, a difficulty rating, and the
+          closest words by meaning.
+        </p>
+      )
     }
-  </ul>
+    <h3>How to use the archive</h3>
+    <p>
+      Answers are grouped by month, newest first, so you can scan to the period you need. Click any
+      puzzle number to open its full page. If you're new to the game, start with our
+      {' '}<a href="/contexto/">how-to-play guide</a>; if you just want the latest, jump to
+      {' '}<a href="/contexto-answer-today">today's Contexto answer</a>.
+    </p>
+  </section>
 
-  <p><a href="/contexto-answer-today">&larr; Today's Contexto answer</a></p>
+  <section aria-label="Why an archive matters">
+    <h2>Why Keep a Contexto Archive?</h2>
+    <p>
+      A daily game is fleeting by design — the official site shows only today's puzzle, and yesterday's
+      word vanishes the moment the clock ticks over. An archive fixes that. It turns a stream of
+      one-off puzzles into something you can browse, search, and learn from.
+    </p>
+    <p>
+      It's also the best way to improve. Reviewing past answers trains your instinct for how Contexto
+      groups meaning, so you start recognising themes faster. Over time you'll notice patterns in the
+      kinds of words that appear, and your average number of guesses to reach rank 1 will quietly fall.
+    </p>
+  </section>
+
+  <section aria-label="A short history of Contexto">
+    <h2>A Short History of Contexto</h2>
+    <p>
+      Contexto was created by Brazilian developer Pedro Vilela and launched in 2022, riding the wave of
+      daily one-word games that followed Wordle's breakout success. Instead of copying the letter-grid
+      formula, Vilela built something different: a game powered by a language model that ranks guesses
+      by meaning. The idea clicked, and Contexto quickly grew a devoted daily audience.
+    </p>
+    <p>
+      A new puzzle has appeared every day since, each with its own number. Because the numbering is
+      continuous, the puzzle number doubles as a rough date stamp — higher numbers are more recent.
+      That's part of why an archive is so useful: it turns a long, unbroken run of daily puzzles into
+      something you can actually navigate.
+    </p>
+  </section>
+
+  <section aria-label="What each page includes">
+    <h2>What You'll Find on Each Answer Page</h2>
+    <p>Open any puzzle from the archive and you'll get the full picture for that day, not just the word:</p>
+    <ul class="tips">
+      <li><strong>Progressive hints</strong> — a ladder from category to first letter, so you can test yourself on an old puzzle.</li>
+      <li><strong>The answer</strong> — revealed by default on past puzzles, behind a tap on today's.</li>
+      <li><strong>A difficulty rating</strong> — our estimate of how tough that day's word was.</li>
+      <li><strong>The closest words</strong> — the meanings that ranked nearest, so you can see how the solve should have flowed.</li>
+    </ul>
+  </section>
+
+  <section aria-label="Get better with the archive">
+    <h2>Get Better by Studying Past Answers</h2>
+    <p>
+      The archive isn't just a lookup tool — it's a training ground. Because Contexto rewards a feel for
+      how words relate, the fastest way to improve is to review how previous answers grouped their
+      closest words. Do it a few times and you start to internalise the model's sense of "closeness".
+    </p>
+    <p>
+      Try this: pick a past puzzle, cover the answer, and work the hint ladder as if it were live. Then
+      compare your path to the closest words we list. Over a week or two of this, you'll notice your
+      opening guesses landing warmer and your average number of tries to reach rank 1 dropping — the
+      same skill that makes today's puzzle easier.
+    </p>
+  </section>
+
+  <section aria-label="How often it updates">
+    <h2>How Often Does the Archive Update?</h2>
+    <p>
+      Once a day, every day. The moment a new Contexto puzzle goes live, its answer, hints, and
+      difficulty are published and the previous day drops into this archive automatically. There's no
+      manual step and no gap — the newest entry at the top of the list is always the current puzzle,
+      and everything below it is a permanent record you can return to whenever you like.
+    </p>
+  </section>
+
+  <section aria-label="What makes a word hard">
+    <h2>What Makes a Contexto Word Hard?</h2>
+    <p>
+      Browse enough of the archive and patterns start to emerge in which words are tough. Abstract
+      nouns — ideas, feelings, qualities — are usually harder than concrete objects, because their
+      meaning-neighbours are fuzzier and there are fewer obvious stepping stones. Very common words can
+      be sneaky too: they're used in so many contexts that lots of unrelated guesses rank moderately
+      well, which muddies the trail.
+    </p>
+    <p>
+      Longer words aren't automatically harder. What matters is how tightly the word sits inside a
+      clear theme. A long word with a strong category around it can fall quickly, while a short,
+      everyday word with a diffuse meaning can resist for dozens of guesses.
+    </p>
+  </section>
+
+  <section aria-label="Other modes and languages">
+    <h2>Contexto Unlimited &amp; Other Languages</h2>
+    <p>
+      Beyond the daily puzzle, Contexto also offers a practice mode that lets you play past or random
+      puzzles back to back — perfect if one word a day isn't enough. Our archive pairs neatly with
+      that: pick any day here, cover the answer, and treat it as your own practice round.
+    </p>
+    <p>
+      The game is available in several languages, including Spanish and Portuguese, each with its own
+      daily word and numbering. Our archive focuses on the English puzzle, which is the one most players
+      searching for a "Contexto answer" are trying to solve.
+    </p>
+  </section>
+
+  <section aria-label="Reading puzzle numbers">
+    <h2>Reading the Puzzle Numbers</h2>
+    <p>
+      Every Contexto puzzle has a sequential number, counting up from the very first one in 2022. That
+      makes the number a handy shortcut: a higher number is always a more recent day, and the gap
+      between two numbers is exactly the number of days between them. If you remember roughly when you
+      played a puzzle, you can estimate its number and jump close to it in the list.
+    </p>
+    <p>
+      It also means the archive doubles as a timeline of the game itself. Scrolling from the newest
+      entry down to the oldest walks you back through every day Contexto has run, one puzzle at a time.
+    </p>
+  </section>
+
+  <section aria-label="Answer statistics">
+    <h2>What Past Answers Tell You</h2>
+    <p>
+      Looking across many past answers is quietly instructive. You'll see that solutions skew toward
+      ordinary, everyday words rather than obscure ones — nouns you'd use in normal conversation appear
+      far more often than technical jargon. That's reassuring when you're stuck: the answer is almost
+      always a word you already know, not something you'd need a dictionary for.
+    </p>
+    <p>
+      You'll also notice a healthy mix of concrete and abstract words, which is why testing both types
+      early is such a reliable opening move. The more of the archive you review, the better your gut
+      feel for what a plausible answer looks like — and that intuition is exactly what shaves guesses
+      off your daily solve.
+    </p>
+  </section>
+
+  <section aria-label="Tips for browsing">
+    <h2>Tips for Browsing This Archive</h2>
+    <ul class="tips">
+      <li><strong>Use the month headings.</strong> Answers are grouped newest-first, so scan to the period you need rather than scrolling the whole list.</li>
+      <li><strong>Follow the puzzle numbers.</strong> Because numbering is continuous, a higher number is always a more recent day.</li>
+      <li><strong>Open a full page for context.</strong> Each entry links to that day's hints, difficulty, and closest words — not just the bare word.</li>
+      <li><strong>Practise, don't just peek.</strong> Cover the answer and work the hint ladder to sharpen your instincts.</li>
+    </ul>
+  </section>
+
+  <section aria-label="Daily puzzle boom">
+    <h2>Contexto and the Daily Puzzle Boom</h2>
+    <p>
+      Contexto arrived at the height of the daily-puzzle boom, when millions of people were building a
+      quick brain game into their morning routine. What set it apart was its refusal to copy the
+      letter-grid formula — by scoring meaning instead of spelling, it carved out its own niche and kept
+      players coming back long after the initial craze cooled.
+    </p>
+    <p>
+      That staying power is why an archive matters. A game people play every single day generates a huge
+      trail of puzzles, and having them organised and searchable turns a fleeting daily habit into a
+      resource you can learn from. Every entry below is one day in that ongoing streak, preserved so you
+      can revisit it any time.
+    </p>
+    <p>
+      As the archive grows, it also becomes a small piece of internet history — a day-by-day record of
+      which words a hugely popular game chose, and how solvers around the world puzzled them out. We add
+      to it automatically every day, so it only ever gets more complete.
+    </p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Archive FAQ</h2>
+    <div class="faq-list">
+      {faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}
+    </div>
+  </section>
 
   <style>
-    .intro { font-size: 1.05rem; }
-    .archive-list { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.5rem; }
-    .archive-list a {
-      display: flex; justify-content: space-between; gap: 1rem; align-items: baseline;
-      padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: var(--radius);
-      background: var(--card); color: var(--fg);
-    }
-    .archive-list a:hover { border-color: var(--brand); text-decoration: none; }
-    .num { font-weight: 800; }
-    .date { color: var(--muted); font-size: 0.92rem; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    section { margin: 2.4rem 0; }
+    p { font-size: 1.03rem; line-height: 1.7; }
+    h3 { margin: 1.4rem 0 0.3rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.8rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .month h2 { padding-bottom: 0.4rem; border-bottom: 1px solid var(--line); }
+    .agrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+    .acard { display: flex; flex-direction: column; gap: 0.65rem; padding: 1.2rem 1.3rem; color: var(--fg); transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease; }
+    .acard:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); }
+    .acard-top { display: flex; align-items: center; gap: 0.5rem; }
+    .anum { font-family: var(--font-mono); font-weight: 700; font-size: 0.82rem; background: var(--brand); color: #fff; padding: 0.25rem 0.55rem; border-radius: 8px; }
+    .acard-h { font-weight: 700; font-size: 1.02rem; letter-spacing: -0.01em; }
+    .atag { font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--reveal); background: var(--reveal-soft); padding: 0.2rem 0.5rem; border-radius: 6px; margin-left: auto; }
+    .atag.today { color: #fff; background: var(--brand); }
+    .acard-meta { margin: 0; font-size: 0.74rem; color: var(--muted); font-family: var(--font-mono); }
+    .acard-clue { margin: 0; font-size: 0.92rem; color: var(--fg); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .acard-answer { display: flex; align-items: baseline; gap: 0.5rem; background: var(--bg-soft); border-radius: 10px; padding: 0.55rem 0.8rem; }
+    .al { font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .av { font-weight: 700; font-size: 1.02rem; color: var(--fg); text-transform: lowercase; }
+    .av.gated { color: var(--brand); text-transform: none; }
+    .acard-foot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; }
+    .adate { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); }
+    .aview { color: var(--brand); font-weight: 700; font-size: 0.86rem; }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
   </style>
 </BaseLayout>

@@ -1,8 +1,10 @@
 ---
-// Progressive hint reveal + gated answer.
+// Progressive hint reveal + gated answer — Apple/Google-style clean redesign.
 // Uses native <details>: content is in the HTML source (crawlable) and only
 // visually collapsed via the browser — NO JS fetch of the answer (see spec §4).
+// Numbered steps, soft depth, a green "unlock" reveal box with a subtle pop.
 import type { Puzzle } from '../lib/contexto';
+import Icon from './Icon.astro';
 
 export interface Props {
   puzzle: Puzzle;
@@ -13,47 +15,60 @@ export interface Props {
 const { puzzle, answerOpen = false } = Astro.props;
 const { hints, answer, relatedWords } = puzzle;
 const posLabel = hints.partOfSpeech ? `It's a ${hints.partOfSpeech}. ` : '';
+
+const steps = [
+  { n: 1, label: 'Category', body: `${posLabel}${hints.theme}` },
+  { n: 2, label: 'Length', bodyHtml: `Today's Contexto word has <strong>${hints.letters} letters</strong>.` },
+  { n: 3, label: 'First letter', bodyHtml: `It starts with <strong>${hints.firstLetter}</strong>.` },
+  ...(hints.nudge ? [{ n: 4, label: 'Getting closer', body: hints.nudge }] : []),
+];
 ---
 
 <section class="ladder" id="hints" aria-label="Hints">
   <p class="ladder-lead">
-    Work through the hints one at a time — each opens the next step without spoiling the word.
+    Open the hints one at a time — each step nudges you closer without spoiling the word.
   </p>
 
-  <details class="hint">
-    <summary>Hint 1 &mdash; Category</summary>
-    <div class="hint-body">{posLabel}{hints.theme}</div>
-  </details>
-
-  <details class="hint">
-    <summary>Hint 2 &mdash; Length</summary>
-    <div class="hint-body">Today's Contexto word has <strong>{hints.letters} letters</strong>.</div>
-  </details>
-
-  <details class="hint">
-    <summary>Hint 3 &mdash; First letter</summary>
-    <div class="hint-body">It starts with <strong>{hints.firstLetter}</strong>.</div>
-  </details>
-
-  {
-    hints.nudge && (
-      <details class="hint">
-        <summary>Hint 4 &mdash; Getting closer</summary>
-        <div class="hint-body">{hints.nudge}</div>
-      </details>
-    )
-  }
+  <ol class="steps">
+    {
+      steps.map((s) => (
+        <li>
+          <details class="hint">
+            <summary>
+              <span class="step-num" aria-hidden="true">{s.n}</span>
+              <span class="step-label">
+                <span class="step-kicker">Hint {s.n}</span>
+                {s.label}
+              </span>
+            </summary>
+            <div class="hint-body">
+              {s.bodyHtml ? <Fragment set:html={s.bodyHtml} /> : s.body}
+            </div>
+          </details>
+        </li>
+      ))
+    }
+  </ol>
 
   <details class="answer" id="answer" open={answerOpen}>
-    <summary>Reveal today's answer</summary>
+    <summary>
+      <Icon name="unlock" size={20} class="answer-icon" />
+      <span class="answer-summary-text">Reveal today's answer</span>
+    </summary>
     <div class="answer-body">
+      <p class="answer-kicker">Contexto #{puzzle.puzzleNumber} answer</p>
       <p class="answer-word" data-answer={answer}>{answer}</p>
       <button type="button" class="copy-answer" data-answer={answer}>Copy answer</button>
       {
         relatedWords && relatedWords.length > 0 && (
-          <p class="related">
-            Semantically close words: {relatedWords.join(', ')}.
-          </p>
+          <div class="related">
+            <span class="related-lead">Semantically close:</span>
+            <ul class="chips">
+              {relatedWords.map((w) => (
+                <li class="chip">{w}</li>
+              ))}
+            </ul>
+          </div>
         )
       }
     </div>
@@ -82,58 +97,128 @@ const posLabel = hints.partOfSpeech ? `It's a ${hints.partOfSpeech}. ` : '';
 </script>
 
 <style>
-  .ladder { margin: 1.2rem 0 0; }
-  .ladder-lead { color: var(--muted); font-size: 0.95rem; margin: 0 0 0.9rem; }
+  .ladder { margin: 1.6rem 0 0; }
+  .ladder-lead { color: var(--muted); font-size: 0.98rem; margin: 0 0 1.1rem; }
+
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
 
   details.hint,
   details.answer {
     border: 1px solid var(--line);
-    border-radius: var(--radius);
-    margin: 0.6rem 0;
+    border-radius: var(--radius-sm);
     background: var(--card);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.18s ease, transform 0.18s ease;
   }
+  details.hint[open] { box-shadow: var(--shadow-md); }
+
   summary {
     cursor: pointer;
-    padding: 0.85rem 1rem;
+    padding: 0.9rem 1.1rem;
     font-weight: 700;
     list-style: none;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    gap: 0.9rem;
   }
   summary::-webkit-details-marker { display: none; }
+
+  .step-num {
+    flex: 0 0 auto;
+    width: 36px; height: 36px;
+    display: grid; place-items: center;
+    border-radius: 50%;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-weight: 800; font-size: 0.98rem;
+  }
+  .step-label { display: flex; flex-direction: column; line-height: 1.2; }
+  .step-kicker {
+    font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em;
+    color: var(--muted);
+  }
   summary::after {
     content: '＋';
-    color: var(--muted);
-    font-weight: 700;
-    margin-left: 1rem;
+    margin-left: auto; color: var(--muted); font-weight: 700;
+    transition: transform 0.18s ease;
   }
   details[open] > summary::after { content: '－'; }
-  summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: var(--radius); }
+  summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: var(--radius-sm); }
 
-  .hint-body,
-  .answer-body { padding: 0 1rem 1rem; }
+  .hint-body { padding: 0 1.1rem 1.1rem 4.1rem; color: var(--fg); }
 
-  details.answer { border-color: var(--brand); }
-  details.answer > summary { color: var(--brand); }
+  /* ── brand motif: steps as Contexto proximity rows (far → close) ── */
+  details.hint { border-left: 5px solid var(--line); }
+  .steps li:nth-child(1) details.hint { border-left-color: #ef6a52; }
+  .steps li:nth-child(2) details.hint { border-left-color: #f2934a; }
+  .steps li:nth-child(3) details.hint { border-left-color: #3fb59b; }
+  .steps li:nth-child(4) details.hint { border-left-color: #17c964; }
+  .steps li:nth-child(1) .step-num { background: #fdeae6; color: #d6462b; }
+  .steps li:nth-child(2) .step-num { background: #fdf1e2; color: #cf7d1c; }
+  .steps li:nth-child(3) .step-num { background: #e2f4f0; color: #158a75; }
+  .steps li:nth-child(4) .step-num { background: #e2f7ea; color: #12a150; }
+  @media (prefers-color-scheme: dark) {
+    .steps li:nth-child(1) .step-num { background: #3a201c; color: #ff8a6f; }
+    .steps li:nth-child(2) .step-num { background: #38281a; color: #f0a24a; }
+    .steps li:nth-child(3) .step-num { background: #163029; color: #4fd0b4; }
+    .steps li:nth-child(4) .step-num { background: #14301f; color: #35d778; }
+  }
+
+  /* ── green answer-reveal box ──────────────────────────────────── */
+  details.answer {
+    margin-top: 1.2rem;
+    border-color: color-mix(in srgb, var(--reveal) 40%, var(--line));
+    border-left: 5px solid var(--rank-close);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+  }
+  details.answer > summary {
+    color: var(--reveal-ink);
+    background: var(--reveal);
+    padding: 1.05rem 1.2rem;
+    font-size: 1.08rem;
+  }
+  details.answer > summary::after { color: var(--reveal-ink); opacity: 0.9; }
+  .answer-icon { font-size: 1.1rem; }
+
+  .answer-body { padding: 0.5rem 1.2rem 1.3rem; }
+  .answer-kicker {
+    font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); margin: 0.7rem 0 0.1rem;
+  }
   .answer-word {
-    font-size: 2rem;
-    font-weight: 800;
-    letter-spacing: 0.01em;
-    text-transform: lowercase;
-    margin: 0.3rem 0 0.8rem;
+    font-size: clamp(2.4rem, 8vw, 3rem);
+    line-height: 1.02; font-weight: 800; letter-spacing: -0.03em;
+    text-transform: lowercase; color: var(--fg);
+    margin: 0.1rem 0 1rem;
   }
+  details.answer[open] .answer-word { animation: pop 0.34s cubic-bezier(0.2, 0.8, 0.2, 1.15); }
+  @keyframes pop {
+    0% { opacity: 0; transform: scale(0.72); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
   .copy-answer {
-    font: inherit;
-    font-size: 0.9rem;
-    font-weight: 700;
-    color: var(--brand-ink);
-    background: var(--brand);
-    border: 0;
-    border-radius: 999px;
-    padding: 0.45rem 1rem;
-    cursor: pointer;
+    font: inherit; font-weight: 700; font-size: 0.92rem;
+    color: var(--brand-ink); background: var(--brand);
+    border: 0; border-radius: var(--radius-pill);
+    padding: 0.55rem 1.2rem; cursor: pointer;
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--brand) 28%, transparent);
+    transition: transform 0.12s ease, background 0.2s ease;
   }
-  .copy-answer.copied { opacity: 0.75; }
-  .related { color: var(--muted); font-size: 0.9rem; margin-top: 0.9rem; }
+  .copy-answer:hover { transform: translateY(-1px); }
+  .copy-answer.copied { background: var(--reveal); box-shadow: none; }
+
+  .related { margin-top: 1.2rem; }
+  .related-lead { color: var(--muted); font-size: 0.86rem; font-weight: 600; }
+  .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 0.45rem; padding: 0; margin: 0.5rem 0 0; }
+  .chip {
+    font-size: 0.88rem; font-weight: 600; color: var(--fg);
+    background: var(--bg-soft); border: 1px solid var(--line);
+    border-radius: var(--radius-pill); padding: 0.28rem 0.75rem;
+  }
+
+  @media (max-width: 480px) {
+    .hint-body { padding-left: 1.1rem; }
+  }
 </style>

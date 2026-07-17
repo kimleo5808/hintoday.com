@@ -1,0 +1,27 @@
+---
+// Spoiler-safe fact strip: Category · Letters · First letter · Reveal CTA.
+import type { Puzzle } from '../lib/contexto';
+interface Props { puzzle: Puzzle; revealHref?: string }
+const { puzzle, revealHref = '#answer' } = Astro.props;
+const { letters, firstLetter, partOfSpeech } = puzzle.hints;
+---
+<section class="facts" aria-label="Spoiler-free facts">
+  <div class="fact"><span class="fact-k">Category</span><span class="fact-v">{partOfSpeech ?? '—'}</span></div>
+  <div class="fact"><span class="fact-k">Letters</span><span class="fact-v">{letters}</span></div>
+  <div class="fact"><span class="fact-k">Starts with</span><span class="fact-v">{firstLetter}</span></div>
+  <div class="fact fact-cta"><span class="fact-k">Full answer</span><a class="fact-link" href={revealHref}>Reveal →</a></div>
+</section>
+
+<style>
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; margin: 0 0 2rem; }
+  .fact {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+    padding: 0.9rem 1rem; text-align: center; box-shadow: var(--shadow-sm);
+    display: flex; flex-direction: column; gap: 0.3rem; align-items: center; justify-content: center;
+  }
+  .fact-k { font-size: 0.66rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .fact-v { font-size: 1.4rem; font-weight: 700; letter-spacing: -0.02em; }
+  .fact-cta { background: var(--brand-soft); border-color: transparent; }
+  .fact-link { font-weight: 800; font-size: 1.05rem; }
+  @media (max-width: 620px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+</style>

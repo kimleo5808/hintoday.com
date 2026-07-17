@@ -1,0 +1,39 @@
+---
+// SVG figure: Contexto's proximity colour scale (green = close, red = far).
+// Explains the game mechanic visually for the "How to play" section.
+---
+<figure class="fig">
+  <svg viewBox="0 0 340 78" role="img" aria-label="Contexto ranking colour scale from green (close) to red (far)">
+    <defs>
+      <linearGradient id="rankscale" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#17c964" />
+        <stop offset="0.45" stop-color="#f2c33c" />
+        <stop offset="0.75" stop-color="#f59151" />
+        <stop offset="1" stop-color="#ef6a52" />
+      </linearGradient>
+    </defs>
+    <rect x="10" y="18" width="320" height="18" rx="9" fill="url(#rankscale)" />
+    <circle cx="19" cy="27" r="5" fill="#0b8a43" />
+    <text x="19" y="12" text-anchor="middle" font-size="9" fill="currentColor" font-weight="700">#1</text>
+    <g font-size="10" fill="currentColor" opacity="0.75">
+      <text x="10" y="54">Closest</text>
+      <text x="170" y="54" text-anchor="middle">Getting warmer</text>
+      <text x="330" y="54" text-anchor="end">Far away</text>
+    </g>
+    <g font-family="ui-monospace, monospace" font-size="9" fill="currentColor" opacity="0.55">
+      <text x="10" y="70">rank 1</text>
+      <text x="170" y="70" text-anchor="middle">~300</text>
+      <text x="330" y="70" text-anchor="end">5000+</text>
+    </g>
+  </svg>
+  <figcaption>
+    Contexto scores every guess by <strong>meaning</strong>, not spelling. A lower rank means you're
+    closer — green is nearly there, red is far off, and rank&nbsp;1 is the answer.
+  </figcaption>
+</figure>
+
+<style>
+  .fig { margin: 1.1rem 0 0; color: var(--fg); }
+  .fig svg { width: 100%; max-width: 420px; height: auto; display: block; }
+  .fig figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 0.5rem; max-width: 52ch; }
+</style>

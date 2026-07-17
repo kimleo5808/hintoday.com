@@ -1,59 +1,479 @@
 ---
-// Homepage = multi-game hub (NOT a Contexto page). Structure is ready for more games.
+// Homepage = multi-game BRAND HUB (not the Contexto answer page).
+// Targets brand + broad terms; funnels to the money pages. 1500+ words of
+// genuine hub content. Games grid is data-driven from src/lib/games.ts.
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getToday, formatLongDate } from '../lib/contexto';
+import Icon from '../components/Icon.astro';
+import GameGlyph from '../components/GameGlyph.astro';
+import Countdown from '../components/Countdown.astro';
+import { getToday } from '../lib/contexto';
+import { games, gameCategories } from '../lib/games';
 
 const contexto = getToday();
-const contextoDate = formatLongDate(contexto.date);
+const soonNames = games.filter((g) => g.status === 'soon').map((g) => g.name);
 
-const title = 'HintToday — Daily Puzzle Answers & Hints';
+const title = 'HinToday — Daily Puzzle Answers & Hints';
 const description =
-  'Daily hints and answers for popular word puzzles, updated every day. Progressive clues first, full solutions when you need them.';
+  'Free daily answers and hints for the web\'s most popular daily puzzle games. Progressive clues first, full solutions when you need them — updated every day.';
+
+const faq = [
+  {
+    q: 'What is HinToday?',
+    a: 'HinToday is a free hub for daily puzzle answers and hints. For each game we publish progressive clues first — so you can nudge yourself toward the solution — and the full answer only when you choose to reveal it. Everything is updated automatically, every day.',
+  },
+  {
+    q: 'Which games does HinToday cover?',
+    a: 'Contexto is live now, with ' + soonNames.slice(0, 5).join(', ') + ' and more rolling out. We focus on daily games where a quick hint or the confirmed answer genuinely helps — word games, geography games, and daily trivia.',
+  },
+  {
+    q: 'Is HinToday free?',
+    a: 'Yes — completely free, with no account, no paywall, and no signup. Open the page for any game and grab the hint or the answer you need.',
+  },
+  {
+    q: 'How often are the answers updated?',
+    a: 'Every day. Each game has its own daily reset, and we refresh its answer and hints automatically as soon as the new puzzle is available, so today\'s page always shows today\'s puzzle.',
+  },
+  {
+    q: 'Are the hints spoiler-free?',
+    a: 'They are. Hints open one step at a time — usually the category, then a structural clue, then a closer nudge — so you decide exactly how much help you want. The answer itself stays hidden until you reveal it.',
+  },
+  {
+    q: 'How accurate are the answers?',
+    a: 'We read each game\'s official daily puzzle and publish the confirmed answer, not a guess. Where a game offers extra data (like Contexto\'s closest words), we include it so you can learn from the solve.',
+  },
+  {
+    q: 'Can I look up past puzzles?',
+    a: 'Yes. Every answer we publish stays online in that game\'s archive, so you can revisit an earlier day, settle a debate, or catch up on a puzzle you missed. Each game page links to its full archive.',
+  },
+  {
+    q: 'Is HinToday affiliated with these games?',
+    a: 'No. HinToday is an independent site and is not affiliated with, endorsed by, or sponsored by any game publisher. Game names are used descriptively to help you find the right daily answer.',
+  },
+];
+
+const orgLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'HinToday',
+  url: 'https://hintoday.com',
+  logo: 'https://hintoday.com/favicon.svg',
+  description: 'Free daily answers and hints for popular daily puzzle games.',
+};
+const siteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'HinToday',
+  url: 'https://hintoday.com',
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
 ---
 
 <BaseLayout title={title} description={description} canonicalPath="/">
-  <h1>Daily puzzle answers &amp; hints</h1>
-  <p class="intro">
-    Stuck on today's puzzle? HintToday gives you <strong>progressive hints</strong> first, then the
-    full <strong>answer</strong> — updated every day.
-  </p>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(orgLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(siteLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
 
-  <h2>Today's answers</h2>
-  <ul class="game-grid">
-    <li class="game-card">
-      <a href="/contexto-answer-today">
-        <span class="game-name">Contexto</span>
-        <span class="game-meta">#{contexto.puzzleNumber} &middot; {contextoDate}</span>
-        <span class="game-cta">Hints &amp; answer &rarr;</span>
-      </a>
-    </li>
-    <!-- More games (Costcodle, Timeguessr, ...) slot in here in Phase 4. -->
+  <!-- ══ Hero (brand-level) ═══════════════════════════════════════ -->
+  <section class="hero" aria-label="HinToday">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">Daily puzzle answers &amp; hints</p>
+      <h1 class="hero-title">Stuck on today's puzzle? <span class="np">Get the hint.</span></h1>
+      <p class="hero-sub">
+        HinToday gives you <strong>progressive clues</strong> first — then the full answer only when
+        you want it — for the web's favourite daily games. Free, no signup, updated every day.
+      </p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="/contexto-answer-today"><Icon name="unlock" size={18} /> Today's Contexto answer</a>
+        <a class="btn-hero-ghost" href="#games">Browse all games ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="board">
+        <div class="board-top"><span class="dot"></span> Contexto · guess by meaning</div>
+        <div class="brow r1"><span>solution</span><em>1</em></div>
+        <div class="brow r2"><span>concept</span><em>18</em></div>
+        <div class="brow r3"><span>notion</span><em>140</em></div>
+        <div class="brow r4"><span>idea</span><em>602</em></div>
+        <div class="brow r5"><span>random</span><em>3140</em></div>
+        <div class="board-input">type a guess…</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ Trust bar ════════════════════════════════════════════════ -->
+  <ul class="trust" aria-label="Why HinToday">
+    <li><strong>Daily</strong><span>Updated</span></li>
+    <li><strong>100%</strong><span>Free</span></li>
+    <li><strong>No</strong><span>Signup</span></li>
+    <li><strong>Spoiler-safe</strong><span>Hints</span></li>
   </ul>
 
-  <h2>How it works</h2>
-  <p>
-    Each game gets one page a day. Open the hints one step at a time — category, length, first
-    letter — and reveal the answer only if you're still stuck. Past days stay online in each game's
-    archive.
-  </p>
+  <Countdown nextN={contexto.puzzleNumber + 1} />
+
+  <!-- ══ Games grid (data-driven) ════════════════════════════════ -->
+  <section class="games bleed" id="games">
+    <div class="container">
+      <div class="intro-block">
+        <p class="eyebrow">All games</p>
+        <h2>Solve every daily puzzle in one place</h2>
+        <p class="intro-sub">
+          Jump straight to today's answer and hints for Contexto — with {soonNames.slice(0, 4).join(', ')} and
+          more rolling out.
+        </p>
+      </div>
+
+      <ul class="ggrid">
+        {
+          games.map((g) =>
+            g.status === 'live' && g.href ? (
+              <li>
+                <a class="gcard card" href={g.href} style={`--acc:${g.accent}`}>
+                  <span class="gbadge">Live</span>
+                  <span class="gicon"><GameGlyph slug={g.slug} size={40} /></span>
+                  <span class="gname">{g.name}</span>
+                  <span class="gdesc">{g.descriptor}</span>
+                  <span class="gcta">Hints &amp; answer →</span>
+                </a>
+              </li>
+            ) : (
+              <li>
+                <div class="gcard card is-soon" style={`--acc:${g.accent}`}>
+                  <span class="gicon"><GameGlyph slug={g.slug} size={40} /></span>
+                  <span class="gname">{g.name}</span>
+                  <span class="gdesc">{g.descriptor}</span>
+                  <span class="gsoon">Coming soon</span>
+                </div>
+              </li>
+            ),
+          )
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- ══ What is HinToday ═════════════════════════════════════════ -->
+  <section class="prose" aria-label="About HinToday">
+    <div class="intro-block">
+      <p class="eyebrow">About</p>
+      <h2>What is HinToday?</h2>
+      <p class="intro-sub">Your daily shortcut when a puzzle just won't crack.</p>
+    </div>
+    <div class="measure">
+      <p>
+        <strong>HinToday is a free hub for daily puzzle answers and hints.</strong> Thousands of people
+        play a daily game like Contexto, Globle or Wordle over their morning coffee, hit a wall, and
+        just want a small nudge — or the confirmed answer — without wading through pop-ups and
+        pointless intros. That's the entire reason HinToday exists.
+      </p>
+      <p>
+        For every game we cover, the page is built the same way: a stack of <strong>progressive
+        hints</strong> at the top, and the full <strong>answer</strong> tucked behind a single tap at
+        the bottom. You stay in control of how much you see. Want to keep your streak honest? Take one
+        hint and go. Out of time? Reveal the answer and move on.
+      </p>
+      <p>
+        Nothing here is locked, gated, or hidden behind an account. Every answer is refreshed
+        automatically the moment a new puzzle goes live, so the page you land on always matches the
+        puzzle you're actually playing today — not yesterday's. And because each game keeps a full
+        archive, you can always go back to an earlier day whenever you want to.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ Games we cover (categorised — content depth) ════════════ -->
+  <section class="prose bleed cover" aria-label="Daily games we cover">
+    <div class="container">
+      <div class="intro-block">
+        <p class="eyebrow">Coverage</p>
+        <h2>Daily games we cover</h2>
+        <p class="intro-sub">Word games, geography games, and daily trivia — with more added regularly.</p>
+      </div>
+      <div class="measure">
+        {
+          gameCategories.map((cat) => {
+            const inCat = games.filter((g) => g.category === cat);
+            return (
+              <>
+                <h3>{cat}</h3>
+                <p>
+                  {inCat.map((g, i) => (
+                    <>
+                      {i > 0 && ' '}
+                      <strong>{g.name}</strong> — {g.descriptor}.
+                    </>
+                  ))}{' '}
+                  {cat === 'Word games' && (
+                    <>These reward vocabulary and lateral thinking, and they're where a single category or first-letter hint often unlocks the whole puzzle. Contexto in particular is unusual — you're guessing by <em>meaning</em> rather than spelling, so a nudge about the answer's theme is frequently all it takes to go from stuck to solved.</>
+                  )}
+                  {cat === 'Geography games' && (
+                    <>These test your feel for the map — country shapes, distances, exports and photo locations — where a single directional or region hint saves a long string of wild guesses. They're also a genuinely painless way to sharpen your world geography a few seconds at a time.</>
+                  )}
+                  {cat === 'Trivia & movies' && (
+                    <>These lean on recall and pattern-spotting, so our hints point you at the era, genre or ballpark before ever naming the answer. Perfect for the days when a title is right on the tip of your tongue but refuses to surface.</>
+                  )}
+                </p>
+              </>
+            );
+          })
+        }
+        <p class="cover-note">
+          We deliberately focus on daily games where a hint or the confirmed answer genuinely helps,
+          and we add new ones as we build out reliable daily data for each. If there's a daily puzzle
+          you'd like us to cover, it's probably already on our list.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ How our hints work ══════════════════════════════════════ -->
+  <section class="prose" aria-label="How our hints work">
+    <div class="intro-block">
+      <p class="eyebrow">The idea</p>
+      <h2>How our hints work</h2>
+      <p class="intro-sub">A ladder, not a spoiler.</p>
+    </div>
+    <div class="measure">
+      <p>
+        Most answer sites dump the solution at the top of the page. HinToday doesn't. Each game opens
+        with a <strong>hint ladder</strong>: the first rung gives you the gentlest possible clue —
+        usually the category or theme — and each rung after it gets a little more specific. You climb
+        only as far as you need.
+      </p>
+      <p>
+        That means you can keep the satisfaction of solving it yourself while still getting unstuck.
+        And when you genuinely just want to know, the answer is always one tap away at the bottom, in
+        plain sight, no scavenger hunt required.
+      </p>
+      <p>
+        We also keep the reading light. There's no 900-word life story before the hints, no
+        auto-playing video, and no wall of ads between you and the clue you came for. The page loads
+        fast, works on your phone, and gets straight to the point — because when you're mid-puzzle,
+        every extra second of friction is a second you'd rather spend guessing.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ The daily puzzle habit ══════════════════════════════════ -->
+  <section class="prose" aria-label="Why play daily puzzles">
+    <div class="intro-block">
+      <p class="eyebrow">The habit</p>
+      <h2>Why a daily puzzle is worth two minutes</h2>
+      <p class="intro-sub">Small game, real payoff.</p>
+    </div>
+    <div class="measure">
+      <p>
+        Daily games are popular for a reason. A single Contexto or Wordle takes only a couple of
+        minutes, but that tiny ritual gives your brain a focused warm-up that isn't doom-scrolling.
+        It's a contained challenge with a clear finish line — you either crack it or you don't, and
+        either way it's over in minutes.
+      </p>
+      <p>
+        The streak is half the fun, which is exactly why a well-placed hint matters. It lets you keep
+        a run alive on the mornings your brain simply won't cooperate, without handing you the answer
+        outright. A nudge preserves the achievement; a spoiler erases it — so we default to the nudge.
+      </p>
+      <p>
+        Playing across several games keeps things fresh, too. A word game, a geography game and a
+        movie game each flex a different kind of thinking, so rotating between them is a surprisingly
+        good low-effort mental habit. Having every answer in one place means you never have to hunt
+        across a dozen cluttered sites just to stay on track.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ How to use HinToday ═════════════════════════════════════ -->
+  <section class="prose bleed cover" aria-label="How to use HinToday">
+    <div class="container">
+      <div class="intro-block">
+        <p class="eyebrow">Getting started</p>
+        <h2>How to use HinToday</h2>
+        <p class="intro-sub">Three steps, no learning curve.</p>
+      </div>
+      <div class="measure">
+        <ol class="steps-list">
+          <li><strong>Pick your game</strong> from the grid above. Contexto is live now, with more daily games arriving as we build reliable data for each.</li>
+          <li><strong>Open the hints one rung at a time.</strong> Start with the category or theme, then reveal a little more only if you need it. Stop the moment it clicks.</li>
+          <li><strong>Still stuck, or short on time?</strong> Tap reveal to see the confirmed answer, plus any bonus data the game offers — like Contexto's closest related words.</li>
+        </ol>
+        <p>
+          That's the whole flow. There's nothing to install, no account to create, and no limit on
+          how often you check back. Bookmark the game you play most and you'll land on today's puzzle
+          every single time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ Why HinToday (feature grid) ═════════════════════════════ -->
+  <section class="why" aria-label="Why HinToday">
+    <div class="intro-block">
+      <p class="eyebrow">Why HinToday</p>
+      <h2>Everything you need to beat today's puzzle</h2>
+      <p class="intro-sub">Hints when you want a nudge, the answer when you don't — always free.</p>
+    </div>
+    <div class="fgrid">
+      <div class="fcard card"><span class="fico"><Icon name="unlock" size={22} /></span><h3>Instant answer</h3><p>One tap reveals today's solution — no scrolling through fluff.</p></div>
+      <div class="fcard card"><span class="fico"><Icon name="ladder" size={22} /></span><h3>Progressive hints</h3><p>Nudge yourself step by step and keep your streak honest.</p></div>
+      <div class="fcard card"><span class="fico"><Icon name="book" size={22} /></span><h3>Full archive</h3><p>Missed a day? Every past answer stays online, forever.</p></div>
+      <div class="fcard card"><span class="fico"><Icon name="refresh" size={22} /></span><h3>Updated daily</h3><p>Fresh answers the moment each new puzzle drops.</p></div>
+      <div class="fcard card"><span class="fico"><Icon name="tag" size={22} /></span><h3>Free, no signup</h3><p>No account, no paywall, no email — just the answer.</p></div>
+      <div class="fcard card"><span class="fico"><Icon name="eyeoff" size={22} /></span><h3>Spoiler-safe</h3><p>The answer stays hidden until you choose to reveal it.</p></div>
+    </div>
+  </section>
+
+  <!-- ══ FAQ ═════════════════════════════════════════════════════ -->
+  <section class="faq bleed" aria-label="FAQ">
+    <div class="container">
+      <div class="intro-block">
+        <p class="eyebrow">FAQ</p>
+        <h2>Common questions</h2>
+        <p class="intro-sub">Everything about HinToday and how it stays free and fresh.</p>
+      </div>
+      <div class="faq-list">
+        {
+          faq.map((f) => (
+            <details class="faq-item">
+              <summary>{f.q}</summary>
+              <div class="faq-body">{f.a}</div>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
 
   <style>
-    .intro { font-size: 1.05rem; }
-    .game-grid { list-style: none; padding: 0; margin: 0.6rem 0; display: grid; gap: 0.8rem; }
-    .game-card a {
-      display: flex;
-      flex-direction: column;
-      gap: 0.25rem;
-      padding: 1.1rem 1.2rem;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--card);
-      color: var(--fg);
-      text-decoration: none;
+    /* ══ Entrance choreography ═══════════════════════════════════ */
+    .hero-eyebrow, .hero-title, .hero-date, .hero-sub, .hero-cta, .hero-art {
+      animation: ht-fade-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
     }
-    .game-card a:hover { border-color: var(--brand); }
-    .game-name { font-weight: 800; font-size: 1.15rem; }
-    .game-meta { color: var(--muted); font-size: 0.9rem; }
-    .game-cta { color: var(--brand); font-weight: 700; font-size: 0.95rem; margin-top: 0.3rem; }
+    .hero-eyebrow { animation-delay: 0.05s; }
+    .hero-title { animation-delay: 0.13s; }
+    .hero-sub { animation-delay: 0.24s; }
+    .hero-cta { animation-delay: 0.32s; }
+    .hero-art { animation-delay: 0.28s; }
+    .board-top { animation: ht-fade-up 0.5s both; animation-delay: 0.4s; }
+    .brow { animation: ht-bar-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; transform-origin: left; }
+    .brow.r1 { animation-delay: 0.46s; }
+    .brow.r2 { animation-delay: 0.54s; }
+    .brow.r3 { animation-delay: 0.62s; }
+    .brow.r4 { animation-delay: 0.7s; }
+    .brow.r5 { animation-delay: 0.78s; }
+    .board-input { animation: ht-fade-up 0.5s both; animation-delay: 0.86s; }
+
+    /* ══ Hero ════════════════════════════════════════════════════ */
+    .hero {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(1.5rem, 4vw, 3rem);
+      align-items: center; margin: clamp(1.5rem, 4vw, 2.6rem) 0 1.6rem;
+      padding: clamp(1.8rem, 4vw, 3rem); border-radius: 26px; color: #fff;
+      background: linear-gradient(135deg, var(--hero-1), var(--hero-2));
+      box-shadow: var(--shadow-lg); position: relative; overflow: hidden;
+    }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none;
+      background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.18), transparent 55%); }
+    .hero-copy { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em;
+      font-size: 0.74rem; font-weight: 700; opacity: 0.9; margin: 0 0 0.7rem; }
+    .hero-title { color: #fff; margin: 0 0 0.9rem; font-size: clamp(2rem, 5vw, 3rem); }
+    .hero-title .np { color: #ffe08a; }
+    .hero-sub { font-size: 1.06rem; line-height: 1.55; opacity: 0.95; margin: 0 0 1.6rem; max-width: 42ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: var(--hero-2); box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem;
+      color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+
+    .hero-art { position: relative; z-index: 1; }
+    .board { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25); border-radius: 16px;
+      padding: 0.9rem; backdrop-filter: blur(6px); box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+    .board-top { font-family: var(--font-mono); font-size: 0.72rem; opacity: 0.85; display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.6rem; }
+    .board-top .dot { width: 8px; height: 8px; border-radius: 50%; background: #46e39b; }
+    .brow { display: flex; align-items: center; justify-content: space-between; font-size: 0.9rem; font-weight: 700; color: #fff; padding: 0.5rem 0.7rem; border-radius: 9px; margin: 0.35rem 0; }
+    .brow em { font-style: normal; font-family: var(--font-mono); font-size: 0.8rem; opacity: 0.9; }
+    .brow.r1 { background: linear-gradient(90deg, #17c964, #17c96400); }
+    .brow.r2 { background: linear-gradient(90deg, #46b7e3, #46b7e300); width: 92%; }
+    .brow.r3 { background: linear-gradient(90deg, #f5c451, #f5c45100); width: 78%; }
+    .brow.r4 { background: linear-gradient(90deg, #f59151, #f5915100); width: 64%; }
+    .brow.r5 { background: linear-gradient(90deg, #f0616a, #f0616a00); width: 52%; }
+    .board-input { font-family: var(--font-mono); font-size: 0.78rem; opacity: 0.6; margin-top: 0.6rem; padding: 0.5rem 0.7rem; border: 1px dashed rgba(255,255,255,0.35); border-radius: 9px; }
+
+    /* ══ Trust bar ═══════════════════════════════════════════════ */
+    .trust { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(1.4rem, 5vw, 3.4rem);
+      padding: 0; margin: 0 0 1rem; }
+    .trust li { text-align: center; }
+    .trust strong { display: block; color: var(--brand); font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
+    .trust span { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+
+    /* ══ centered section intro ══════════════════════════════════ */
+    .intro-block { text-align: center; max-width: 680px; margin: 0 auto 1.9rem; }
+    .intro-block h2 { margin: 0.1rem 0 0; }
+    .intro-block .eyebrow { display: block; }
+    .intro-block .eyebrow::after { margin-left: auto; margin-right: auto; }
+    .intro-sub { color: var(--muted); font-size: 1.06rem; margin: 0.55rem auto 0; max-width: 56ch; }
+
+    /* ══ Games grid (reference-style cards) ══════════════════════ */
+    .games { background: var(--bg-soft); padding: clamp(2.4rem, 6vw, 3.6rem) 0; margin: 2.2rem 0; }
+    .ggrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+    .gcard {
+      position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.4rem;
+      padding: 1.9rem 1.1rem 1.5rem; color: var(--fg); height: 100%;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+    a.gcard:hover { text-decoration: none; transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--acc) 45%, var(--line)); }
+    /* uniform neutral icon tile — lets each colourful glyph pop cleanly */
+    .gicon { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 17px;
+      background: var(--bg-soft); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fg) 5%, transparent);
+      margin-bottom: 0.6rem; }
+    .gname { font-weight: 700; font-size: 1.1rem; letter-spacing: -0.01em; }
+    .gdesc { color: var(--muted); font-size: 0.85rem; line-height: 1.42; }
+    .gcta { color: var(--brand); font-weight: 700; font-size: 0.9rem; margin-top: 0.45rem; }
+    .gsoon { font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-top: 0.45rem;
+      display: inline-flex; align-items: center; gap: 0.4rem; }
+    .gsoon::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--close); }
+    .gbadge { position: absolute; top: 0.75rem; right: 0.75rem; font-size: 0.62rem; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--reveal); background: var(--reveal-soft); padding: 0.15rem 0.5rem; border-radius: 6px; }
+
+    /* ══ prose sections ══════════════════════════════════════════ */
+    .prose { margin: 2.4rem 0; }
+    .prose.cover { background: var(--bg-soft); padding: clamp(2.4rem, 6vw, 3.6rem) 0; }
+    .prose .measure { max-width: var(--read); margin: 0 auto; }
+    .prose p { font-size: 1.04rem; line-height: 1.7; color: var(--fg); }
+    .prose h3 { margin: 1.6rem 0 0.3rem; color: var(--brand); }
+    .cover-note { color: var(--muted); }
+    .steps-list { max-width: var(--read); margin: 0 auto; padding-left: 1.3rem; }
+    .steps-list li { margin: 0.6rem 0; font-size: 1.04rem; line-height: 1.6; }
+
+    /* ══ Why grid ════════════════════════════════════════════════ */
+    .why { margin: 2.4rem 0; }
+    .fgrid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .fcard { padding: 1.5rem; }
+    .fico { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 13px; background: var(--brand-soft); color: var(--brand); margin-bottom: 0.85rem; }
+    .fcard h3 { margin: 0 0 0.3rem; }
+    .fcard p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+
+    /* ══ FAQ ═════════════════════════════════════════════════════ */
+    .faq { background: var(--bg-soft); padding: clamp(2.4rem, 6vw, 3.6rem) 0; margin-top: 2.4rem; }
+    .faq-list { margin: 1.4rem auto 0; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-art { order: -1; }
+    }
   </style>
 </BaseLayout>

@@ -1,26 +1,67 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const title = 'About — HintToday';
-const description = 'What HintToday is and who makes it.';
+const title = 'About HinToday — Daily Puzzle Answers & Hints';
+const description = 'What HinToday is, how we source daily puzzle answers, and why the site is independent and free.';
 ---
 
 <BaseLayout title={title} description={description} canonicalPath="/about">
-  <h1>About HintToday</h1>
-  <p>
-    HintToday publishes daily <strong>hints and answers</strong> for popular online word puzzles. Our
-    goal is simple: help you get un-stuck without spoiling the fun. Every puzzle page opens the hints
-    one step at a time — category, length, first letter — and only shows the full answer if you choose
-    to reveal it.
-  </p>
-  <p>
-    Content is updated every day and past puzzles are kept in each game's archive so you can look up
-    older answers any time.
-  </p>
-  <h2>Independence</h2>
-  <p>
-    HintToday is an independent site and is not affiliated with, endorsed by, or sponsored by any game
-    publisher. Game names are used descriptively to refer to the puzzles we cover.
-  </p>
-  <h2>Contact</h2>
-  <p>Questions or corrections? See our <a href="/contact">contact page</a>.</p>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">About</span></nav>
+
+  <div class="doc-head">
+    <h1>About HinToday</h1>
+    <p class="doc-updated">Free · updated daily · independent</p>
+  </div>
+
+  <div class="doc">
+    <p>
+      HinToday publishes daily <strong>hints and answers</strong> for popular online puzzle games. The
+      idea is simple: help you get un-stuck without spoiling the fun. Every puzzle page opens its hints
+      one step at a time — category, length, first letter — and only shows the full answer if you
+      choose to reveal it.
+    </p>
+    <p>
+      We started with <a href="/contexto/">Contexto</a> and are steadily adding more daily games. The
+      site is completely free, needs no account, and is designed to be fast and lightweight so you can
+      grab a hint in seconds and get back to the puzzle.
+    </p>
+
+    <h2>How we source our answers</h2>
+    <p>
+      Accuracy matters most on an answer site, so we don't guess. For each game, our system reads the
+      official daily puzzle and publishes the confirmed answer, then builds the progressive hints from
+      the word itself and a dictionary source. Everything updates automatically the moment a new puzzle
+      goes live, so the page you land on always matches the puzzle you're actually playing today.
+    </p>
+    <p>
+      Where a game exposes extra data — like Contexto's closest words by meaning — we include it so you
+      can learn from the solve, not just copy the answer. Our difficulty ratings are our own quick,
+      consistent estimate based on the word's length, part of speech, and how many close
+      meaning-neighbours it has.
+    </p>
+
+    <h2>Spoiler-safe by design</h2>
+    <p>
+      Plenty of answer sites dump the solution at the top of the page. We don't. The answer always sits
+      behind a tap you control, and the hints are laddered from vague to specific, so a quick look for a
+      nudge won't ruin the puzzle. It's the way we'd want to be helped ourselves.
+    </p>
+
+    <h2>Independence</h2>
+    <p>
+      HinToday is an independent site run by a small team of daily-puzzle enthusiasts. We are not
+      affiliated with, endorsed by, or sponsored by any game publisher. Game names are used
+      descriptively, only to refer to the puzzles we cover, and remain the trademarks of their
+      respective owners.
+    </p>
+    <p>
+      The site is supported by unobtrusive display advertising, which keeps every answer free for
+      everyone. See our <a href="/privacy">Privacy Policy</a> for how that works.
+    </p>
+
+    <h2>Get in touch</h2>
+    <p>
+      Spotted a wrong answer or want us to cover a game? We genuinely want to hear it — head to our
+      <a href="/contact">contact page</a>.
+    </p>
+  </div>
 </BaseLayout>

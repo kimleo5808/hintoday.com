@@ -1,99 +1,281 @@
 ---
-// /contexto/ — game hub. Guide/brand intent (how to play, FAQ) + link枢纽. Not the answer page.
+// /contexto/ — game hub & deep how-to-play GUIDE (owns "how to play contexto",
+// "what is contexto", "contexto game"). Recent moved up + countdown. 1500+ words.
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getToday, allPuzzles, formatLongDate } from '../../lib/contexto';
+import PageHero from '../../components/PageHero.astro';
+import Countdown from '../../components/Countdown.astro';
+import FigRankScale from '../../components/FigRankScale.astro';
+import Icon from '../../components/Icon.astro';
+import { getToday, allPuzzles, formatShortDate } from '../../lib/contexto';
 
 const today = getToday();
-const todayDate = formatLongDate(today.date);
-const recent = allPuzzles().slice(0, 7);
+const recent = allPuzzles().slice(0, 10);
+const n = today.puzzleNumber;
 
 const path = '/contexto/';
-const title = 'Contexto — Daily Answer, Hints & How to Play';
+const title = 'How to Play Contexto — Guide, Strategy & Daily Answers | HinToday';
 const description =
-  'What Contexto is, how to play, and where to find today’s answer and hints. Daily updated.';
+  'What Contexto is, how to play, and a full strategy guide: ranking colours, best starting words, and tips — plus today\'s answer, hints, and a daily archive.';
 
 const faq = [
-  {
-    q: 'What time does Contexto reset?',
-    a: 'A new Contexto puzzle is released once per day. When it rolls over, the previous day’s answer moves to our archive.',
-  },
-  {
-    q: 'Can I play more than one Contexto per day?',
-    a: 'The official daily puzzle is one per day. Many players revisit past puzzles from the archive to keep playing.',
-  },
-  {
-    q: 'How do the hints work?',
-    a: 'Our hints open one step at a time — category, then length, then first letter — so you can nudge yourself toward the answer without spoiling it. The full answer is only shown if you reveal it.',
-  },
+  { q: 'What is Contexto?', a: 'Contexto is a daily word game where you guess a hidden word. Every guess is ranked by how close it is in meaning to the answer, not by its spelling — so it rewards association and vocabulary rather than letter-juggling.' },
+  { q: 'How many guesses do you get in Contexto?', a: 'Unlimited. There is no cap on guesses, so the challenge is efficiency: reaching rank 1 in as few tries as possible. That is also why a single hint can dramatically improve your score on a tough day.' },
+  { q: 'What do the colours mean in Contexto?', a: 'Each guess is coloured by proximity: green means you are very close in meaning, orange means you are getting warmer, and red means you are far away. The lower the rank number, the closer you are.' },
+  { q: 'What time does Contexto reset?', a: 'A new Contexto puzzle is released once per day at local midnight. When it rolls over, the previous day\'s answer moves to our archive and today\'s page updates automatically.' },
+  { q: 'Where can I find past Contexto answers?', a: 'Every past answer stays online in our archive. You can revisit any earlier puzzle, catch up on a day you missed, or study old solves to sharpen your strategy.' },
 ];
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faq.map((f) => ({
-    '@type': 'Question',
-    name: f.q,
-    acceptedAnswer: { '@type': 'Answer', text: f.a },
-  })),
-};
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Contexto', item: `${site}/contexto/` } ] };
 ---
 
 <BaseLayout title={title} description={description} canonicalPath={path}>
-  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
 
-  <h1>Contexto — Daily Answer, Hints &amp; How to Play</h1>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">Contexto</span></nav>
 
-  <div class="today-card">
-    <div>
-      <strong>Today's puzzle:</strong> Contexto #{today.puzzleNumber} &middot; {todayDate}
+  <PageHero>
+    <p class="hero-eyebrow">Contexto · Guide</p>
+    <h1>How to Play Contexto <span class="np">— Full Guide</span></h1>
+    <p class="hero-date">Today: Contexto #{n}</p>
+    <p class="hero-sub">
+      Everything about Contexto in one place: what it is, how the ranking works, the best starting
+      words, a solving strategy — and where to grab today's hints and answer.
+    </p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/contexto-answer-today"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
+      <a class="btn-hero-ghost" href="/contexto/archive">Archive</a>
     </div>
-    <a class="cta" href="/contexto-answer-today">See hints &amp; answer &rarr;</a>
-  </div>
+  </PageHero>
 
-  <h2>What is Contexto?</h2>
-  <p>
-    Contexto is a daily word game where you try to find a single hidden word. Instead of matching
-    letters, every guess is ranked by how <em>semantically close</em> it is to the answer — rank 1 is
-    the word itself, and higher numbers mean your guess is further away in meaning.
-  </p>
+  <section aria-label="Next puzzle">
+    <h2>Next Contexto Countdown</h2>
+    <Countdown nextN={n + 1} />
+  </section>
 
-  <h2>How to play</h2>
-  <ol>
-    <li>Type any word and submit it.</li>
-    <li>Read its rank — the lower the number, the closer in meaning you are.</li>
-    <li>Use the ranks to steer your next guess toward related concepts.</li>
-    <li>Keep going until you hit rank 1. Stuck? Grab a hint above.</li>
-  </ol>
+  <!-- Recent moved up -->
+  <section class="recent" aria-label="Recent answers">
+    <div class="sec-head">
+      <h2>Recent Contexto Answers</h2>
+      <a class="sec-link" href="/contexto/archive">Full archive →</a>
+    </div>
+    <ul class="rgrid">
+      {recent.map((p, i) => (
+        <li>
+          <a class="rcard card" href={i === 0 ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>
+            <span class="rnum">#{p.puzzleNumber}</span>
+            <span class="rdate">{formatShortDate(p.updatedAt)}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
 
-  <h2>Recent answers</h2>
-  <ul class="recent">
-    {recent.map((p) => (
-      <li><a href={`/contexto/${p.puzzleNumber}`}>#{p.puzzleNumber} — {formatLongDate(p.date)}</a></li>
-    ))}
-  </ul>
-  <p><a href="/contexto/archive">Browse the full archive &rarr;</a></p>
+  <section aria-label="What is Contexto">
+    <h2>What Is Contexto?</h2>
+    <p>
+      Contexto is a free daily word game created by Pedro Vilela. Each day there is one hidden word,
+      and your job is to find it. The twist is the feedback: instead of telling you which letters are
+      right, Contexto tells you how <em>semantically close</em> your guess is to the answer. Guess a
+      word and you get a rank — rank 1 is the solution, and larger numbers mean your word is further
+      away in meaning.
+    </p>
+    <p>
+      That single idea changes everything. There are no letter tiles, no fixed word length, and no
+      limit on guesses. A five-letter word and a twelve-letter word are equally likely to be the
+      answer. Success comes from thinking about <strong>meaning and association</strong> rather than
+      spelling, which is why Contexto feels so different from letter games like Wordle.
+    </p>
+  </section>
 
-  <h2>FAQ</h2>
-  {faq.map((f) => (
-    <details class="faq">
-      <summary>{f.q}</summary>
-      <div class="faq-body">{f.a}</div>
-    </details>
-  ))}
+  <section aria-label="How the ranking works">
+    <h2>How the Contexto Ranking Works</h2>
+    <p>
+      Behind the scenes, Contexto uses a language model to measure how related your guess is to the
+      hidden word. The closer two words are in meaning, the lower the rank.
+    </p>
+    <FigRankScale />
+    <h3>Reading the colours</h3>
+    <p>
+      Every guess is colour-coded so you can read your progress at a glance. <strong>Green</strong>
+      means you are very close and circling the right idea. <strong>Orange</strong> means you are
+      warm — in the right general area but not there yet. <strong>Red</strong> means you are in the
+      wrong neighbourhood entirely and should change direction.
+    </p>
+    <h3>Reading the ranks</h3>
+    <p>
+      The number matters as much as the colour. A rank in the low tens means you are almost on top of
+      the answer; a rank in the low hundreds is promising; anything in the thousands tells you the
+      concept is off. Use the ranks as a compass: keep the words that score low, discard the ones that
+      score high, and steer toward the theme they reveal.
+    </p>
+  </section>
+
+  <section aria-label="How to play step by step">
+    <h2>How to Play Contexto, Step by Step</h2>
+    <ol class="how-steps">
+      <li><strong>Open with a broad word.</strong> Something common and general like “thing” or “water” to probe the board.</li>
+      <li><strong>Read the rank and colour.</strong> They tell you whether the answer is near that idea.</li>
+      <li><strong>Follow the warmth.</strong> Guess words related to your best result so far, keeping whatever ranks lower.</li>
+      <li><strong>Tighten the spiral.</strong> As ranks drop, zoom in on the specific theme the numbers point to.</li>
+      <li><strong>Take a hint if you stall.</strong> One category nudge beats forty blind guesses and keeps the puzzle fun.</li>
+    </ol>
+  </section>
+
+  <section aria-label="Best starting words">
+    <h2>Best Contexto Starting Words</h2>
+    <h3>Reliable openers</h3>
+    <p>
+      A strong opener is a common, broad word that touches many categories at once, so its rank
+      immediately tells you which direction to explore. Good all-round starters include:
+    </p>
+    <ul class="start-words">
+      <li>thing</li><li>person</li><li>place</li><li>time</li><li>water</li>
+      <li>money</li><li>world</li><li>life</li><li>food</li><li>work</li>
+    </ul>
+    <h3>Why the same openers every day</h3>
+    <p>
+      Reusing a fixed set of starters builds intuition. Once you know roughly where “water” or “money”
+      usually lands, an unusually good or bad rank stands out immediately and points you toward the
+      day's theme. Two or three well-chosen probes will usually box in the category within a handful of
+      guesses, and from there it is a matter of narrowing down.
+    </p>
+  </section>
+
+  <section aria-label="Strategy and tips">
+    <h2>Contexto Strategy &amp; Tips</h2>
+    <ul class="tips">
+      <li><strong>Trust the numbers over instinct.</strong> The rank is objective; your hunch is not. Let the feedback pick your direction.</li>
+      <li><strong>Move one idea at a time.</strong> Small semantic steps make the rank changes easy to interpret.</li>
+      <li><strong>Explore word forms.</strong> If a noun ranks well, try its verb and adjective forms — relatives often rank even better.</li>
+      <li><strong>Test opposites.</strong> If “hot” ranks poorly, “cold” might be far better and reveal the axis you are on.</li>
+      <li><strong>Do not fear a bad guess.</strong> A word that ranks 5,000 still rules out a whole region of meaning.</li>
+      <li><strong>Use hints strategically.</strong> A single category hint can save a streak without spoiling the satisfaction of the final guess.</li>
+    </ul>
+  </section>
+
+  <section aria-label="How Contexto is scored">
+    <h2>How Contexto Scores Your Guesses</h2>
+    <p>
+      Contexto's ranking isn't random or based on a thesaurus. It's built from a language model that
+      has read enormous amounts of text and learned which words tend to appear in similar contexts.
+      Words used in similar ways end up "close" in the model's map of meaning, and that distance is
+      what becomes your rank.
+    </p>
+    <p>
+      This is why intuitive leaps work so well. If the answer is a kitchen item, then “spoon”, “fork”,
+      and “plate” will all rank highly even though they share no letters — they simply live in the same
+      corner of meaning. It's also why a word can rank surprisingly badly: two words that look related
+      to you may be used very differently in real writing.
+    </p>
+    <h3>Concrete vs abstract</h3>
+    <p>
+      One of the fastest ways to orient yourself is to test a concrete word and an abstract word early.
+      If “stone” crushes “freedom”, the answer is probably a physical, tangible thing; if the reverse
+      is true, you're hunting an idea or emotion. That single comparison often cuts the search space in
+      half before you've spent five guesses.
+    </p>
+  </section>
+
+  <section aria-label="Common mistakes">
+    <h2>Common Contexto Mistakes to Avoid</h2>
+    <ul class="tips">
+      <li><strong>Chasing spelling, not meaning.</strong> Contexto ignores letters entirely — anagrams and rhymes tell you nothing.</li>
+      <li><strong>Jumping too far between guesses.</strong> Big leaps make the rank feedback hard to read. Move in small, related steps.</li>
+      <li><strong>Ignoring a promising rank.</strong> If a word suddenly ranks in the low hundreds, mine that idea before wandering off.</li>
+      <li><strong>Burning dozens of blind guesses.</strong> Once you're stuck, a single hint is worth more than twenty hopeful tries.</li>
+      <li><strong>Forgetting word forms.</strong> Plurals, tenses, and related parts of speech often rank very differently — test them.</li>
+    </ul>
+  </section>
+
+  <section aria-label="Contexto vs Wordle">
+    <h2>Contexto vs Wordle: What's the Difference?</h2>
+    <p>
+      Both are daily one-word games, but they test opposite skills. Wordle is a game of spelling and
+      deduction inside a fixed five-letter grid, with a hard six-guess limit and green/yellow/grey
+      letter feedback. Contexto has no grid, no letter clues, no length limit, and no guess cap — the
+      only feedback is a meaning-based rank.
+    </p>
+    <p>
+      In practice that makes Wordle a logic puzzle and Contexto a word-association puzzle. If you enjoy
+      thinking about how ideas relate, Contexto tends to be the more addictive of the two, and it is
+      the reason a good Contexto hint always points at a <em>concept</em> rather than a letter.
+    </p>
+  </section>
+
+  <section aria-label="Free, modes and languages">
+    <h2>Is Contexto Free? Modes &amp; Languages</h2>
+    <p>
+      Yes — the daily Contexto puzzle is completely free to play, with no account required. There's one
+      official word per day, and it's the same for everyone, which is half the fun: you can compare how
+      many guesses it took you against friends.
+    </p>
+    <p>
+      If a single puzzle a day isn't enough, Contexto also has a practice mode for playing past and
+      random puzzles back to back. The game is offered in several languages too, including Spanish and
+      Portuguese, each with its own daily word. Our hints and answers here focus on the English puzzle,
+      the one most players are searching for — and every past answer stays in our
+      {' '}<a href="/contexto/archive">archive</a> so you can practise any day you like.
+    </p>
+  </section>
+
+  <section aria-label="On mobile">
+    <h2>Playing Contexto on Mobile</h2>
+    <p>
+      Contexto runs in any web browser, so there's nothing to install — most players tap through it on
+      a phone during a spare minute. The single-word format is perfect for small screens: you type a
+      guess, read the rank, and repeat, with no fiddly grid to manage.
+    </p>
+    <p>
+      Our hints are built the same way. Each clue taps open on its own, so you can peek at just the
+      category without accidentally seeing the length or the answer. Whether you're on a laptop or a
+      phone, the idea is the same: help that fits in your pocket and never spoils the puzzle before you
+      ask it to.
+    </p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Contexto FAQ</h2>
+    <div class="faq-list">
+      {faq.map((f) => (
+        <details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>
+      ))}
+    </div>
+  </section>
+
+  <nav class="more" aria-label="More Contexto">
+    <h2>Keep Playing</h2>
+    <ul>
+      <li><a href="/contexto-answer-today">Today's Contexto answer &amp; hints</a></li>
+      <li><a href="/contexto-yesterday">Yesterday's Contexto answer</a></li>
+      <li><a href="/contexto/archive">Full Contexto answer archive</a></li>
+    </ul>
+  </nav>
 
   <style>
-    .today-card {
-      display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; justify-content: space-between;
-      padding: 1rem 1.2rem; border: 1px solid var(--brand); border-radius: var(--radius);
-      background: var(--card); margin: 1rem 0 1.6rem;
-    }
-    .cta { font-weight: 700; }
-    ol { padding-left: 1.2rem; }
-    ol li { margin: 0.35rem 0; }
-    .recent { list-style: none; padding: 0; display: grid; gap: 0.4rem; }
-    .recent a { color: var(--brand); }
-    details.faq { border: 1px solid var(--line); border-radius: var(--radius); margin: 0.5rem 0; background: var(--card); }
-    details.faq summary { cursor: pointer; padding: 0.8rem 1rem; font-weight: 700; }
-    .faq-body { padding: 0 1rem 1rem; color: var(--fg); }
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    section { margin: 2.4rem 0; }
+    p { font-size: 1.03rem; line-height: 1.7; }
+    h3 { margin: 1.4rem 0 0.3rem; }
+    .how-steps, .tips { padding-left: 1.2rem; } .how-steps li, .tips li { margin: 0.5rem 0; font-size: 1.02rem; line-height: 1.6; }
+    .start-words { list-style: none; display: flex; flex-wrap: wrap; gap: 0.45rem; padding: 0; margin: 0.6rem 0; }
+    .start-words li { font-size: 0.9rem; font-weight: 600; background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 0.3rem 0.8rem; }
+    .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .sec-head h2 { margin: 0; } .sec-link { font-weight: 700; font-size: 0.94rem; white-space: nowrap; }
+    .recent .rgrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+    .rcard { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; padding: 0.8rem 0.9rem; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .rcard:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); }
+    .rnum { font-family: var(--font-mono); font-weight: 700; font-size: 0.9rem; color: var(--brand); }
+    .rdate { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
   </style>
 </BaseLayout>

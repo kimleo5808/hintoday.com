@@ -1,0 +1,42 @@
+---
+// SVG figure: a 10-segment difficulty meter. Fills to `score`, coloured
+// green (easy) → amber → red (hard). Deterministic input from lib difficulty().
+interface Props { score: number; label: string }
+const { score, label } = Astro.props;
+const cells = Array.from({ length: 10 }, (_, i) => i + 1);
+const colorFor = (i: number) => {
+  if (i <= 3) return '#17c964';
+  if (i <= 6) return '#f2c33c';
+  if (i <= 8) return '#f59151';
+  return '#ef6a52';
+};
+---
+<figure class="fig-diff">
+  <svg viewBox="0 0 232 34" role="img" aria-label={`Difficulty ${score} out of 10 (${label})`}>
+    {
+      cells.map((i) => (
+        <rect
+          x={(i - 1) * 23 + 2}
+          y="2"
+          width="20"
+          height="20"
+          rx="4"
+          fill={i <= score ? colorFor(i) : 'transparent'}
+          stroke={i <= score ? colorFor(i) : 'currentColor'}
+          stroke-opacity={i <= score ? '1' : '0.22'}
+          stroke-width="1.5"
+        />
+      ))
+    }
+    <text x="2" y="32" font-size="10" fill="currentColor" opacity="0.7">Easy</text>
+    <text x="230" y="32" font-size="10" fill="currentColor" opacity="0.7" text-anchor="end">Hard</text>
+  </svg>
+  <p class="diff-read"><strong>{score}/10</strong> · {label}</p>
+</figure>
+
+<style>
+  .fig-diff { margin: 0.9rem 0 0; color: var(--fg); }
+  .fig-diff svg { width: 100%; max-width: 300px; height: auto; display: block; }
+  .diff-read { margin: 0.5rem 0 0; font-size: 0.95rem; color: var(--muted); }
+  .diff-read strong { color: var(--fg); font-size: 1.05rem; }
+</style>

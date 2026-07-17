@@ -1,20 +1,42 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const title = 'Contact — HintToday';
-const description = 'Get in touch with HintToday.';
-// TODO: replace with the real inbox before launch.
+const title = 'Contact HinToday';
+const description = 'Get in touch with HinToday — report a wrong answer, suggest a game, or ask about privacy and advertising.';
 const email = 'contact@hintoday.com';
 ---
 
 <BaseLayout title={title} description={description} canonicalPath="/contact">
-  <h1>Contact</h1>
-  <p>
-    Spotted a wrong answer, or have a suggestion for a game to cover? We'd like to hear from you.
-  </p>
-  <p>
-    Email: <a href={`mailto:${email}`}>{email}</a>
-  </p>
-  <p>
-    For details on how we handle data, see our <a href="/privacy">Privacy Policy</a>.
-  </p>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">Contact</span></nav>
+
+  <div class="doc-head">
+    <h1>Contact Us</h1>
+    <p class="doc-updated">We read every message</p>
+  </div>
+
+  <div class="doc">
+    <p>
+      Questions, corrections, or ideas? We'd like to hear from you. The best way to reach HinToday is
+      by email:
+    </p>
+    <p><a href={`mailto:${email}`}><strong>{email}</strong></a></p>
+
+    <h2>What to get in touch about</h2>
+    <ul>
+      <li><strong>A wrong or missing answer.</strong> Tell us the game and the puzzle number and we'll fix it fast.</li>
+      <li><strong>A game to cover.</strong> Suggest a daily puzzle you'd like to see added to the site.</li>
+      <li><strong>Privacy questions.</strong> Anything about how we handle data or advertising — see also our <a href="/privacy">Privacy Policy</a>.</li>
+      <li><strong>Advertising or business.</strong> Partnership and ad enquiries are welcome at the same address.</li>
+    </ul>
+
+    <h2>Response times</h2>
+    <p>
+      We're a small team, so please allow a couple of days for a reply. Corrections to a live answer are
+      our top priority and are usually handled the same day. When you email, including the game name and
+      puzzle number helps us sort things out much faster.
+    </p>
+
+    <p>
+      Prefer to read more about who we are first? See our <a href="/about">About page</a>.
+    </p>
+  </div>
 </BaseLayout>

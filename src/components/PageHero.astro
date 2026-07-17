@@ -1,0 +1,49 @@
+---
+// Reusable coloured hero card (matches the homepage / money-page hero).
+// Consumers fill it via slot: .hero-eyebrow, <h1> (+ <span class="np">), .hero-date,
+// .hero-sub, .hero-cta (with .btn-primary / .btn-hero-ghost).
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+<header class:list={['phero', { compact }]}>
+  <slot />
+</header>
+
+<style>
+  .phero {
+    margin: clamp(1.4rem, 4vw, 2.4rem) 0 1.8rem;
+    padding: clamp(1.7rem, 4vw, 2.6rem);
+    border-radius: 26px;
+    color: #fff;
+    background: linear-gradient(135deg, var(--hero-1), var(--hero-2));
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    overflow: hidden;
+  }
+  .phero.compact { padding: clamp(1.3rem, 3.5vw, 2rem); }
+  .phero { animation: ht-fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .phero::after {
+    content: '';
+    position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(120% 90% at 100% 0%, rgba(255, 255, 255, 0.16), transparent 55%);
+  }
+  .phero > :global(*) { position: relative; z-index: 1; }
+
+  .phero :global(.hero-eyebrow) {
+    font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em;
+    font-size: 0.74rem; font-weight: 700; opacity: 0.9; margin: 0 0 0.7rem;
+  }
+  .phero :global(h1) { color: #fff; margin: 0 0 0.4rem; }
+  .phero :global(.np) { color: #ffe08a; }
+  .phero :global(.hero-date) { font-family: var(--font-mono); font-size: 0.88rem; opacity: 0.85; margin: 0 0 1rem; }
+  .phero :global(.hero-sub) { font-size: 1.05rem; opacity: 0.95; margin: 0 0 1.4rem; max-width: 58ch; }
+  .phero :global(.hero-cta) { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+  .phero :global(.btn-primary) { background: #fff; color: var(--hero-1); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18); }
+  .phero :global(.btn-primary:hover) { filter: none; transform: translateY(-2px); }
+  .phero :global(.btn-hero-ghost) {
+    display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem;
+    color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill);
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
+  }
+  .phero :global(.btn-hero-ghost:hover) { text-decoration: none; background: rgba(255, 255, 255, 0.14); }
+</style>

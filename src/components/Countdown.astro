@@ -1,0 +1,44 @@
+---
+// Reusable "next puzzle unlocks in HH:MM:SS" countdown (to local midnight).
+// Safe to place multiple times per page — the script updates every instance.
+import Icon from './Icon.astro';
+interface Props { nextN?: number; game?: string }
+const { nextN, game = 'Contexto' } = Astro.props;
+---
+<section class="countdown" aria-label="Next puzzle countdown">
+  <p class="cd-lead">
+    <Icon name="clock" size={17} /> Next {game}{nextN && <> <strong>#{nextN}</strong></>} unlocks in
+  </p>
+  <div class="cd-cells">
+    <div class="cd-cell"><span class="cd-n" data-cd-h>--</span><span class="cd-u">Hours</span></div>
+    <div class="cd-cell"><span class="cd-n" data-cd-m>--</span><span class="cd-u">Minutes</span></div>
+    <div class="cd-cell"><span class="cd-n" data-cd-s>--</span><span class="cd-u">Seconds</span></div>
+  </div>
+</section>
+
+<script is:inline>
+  (function () {
+    function p(n) { return String(n).padStart(2, '0'); }
+    function tick() {
+      var now = new Date(), mid = new Date(now);
+      mid.setHours(24, 0, 0, 0);
+      var d = Math.max(0, mid - now);
+      var h = p(Math.floor(d / 3600000)), m = p(Math.floor((d % 3600000) / 60000)), s = p(Math.floor((d % 60000) / 1000));
+      document.querySelectorAll('[data-cd-h]').forEach(function (e) { e.textContent = h; });
+      document.querySelectorAll('[data-cd-m]').forEach(function (e) { e.textContent = m; });
+      document.querySelectorAll('[data-cd-s]').forEach(function (e) { e.textContent = s; });
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
+</script>
+
+<style>
+  .countdown { text-align: center; margin: 2rem 0; }
+  .cd-lead { color: var(--muted); font-size: 1rem; margin: 0 0 0.9rem; display: inline-flex; align-items: center; gap: 0.4rem; }
+  .cd-lead strong { color: var(--fg); }
+  .cd-cells { display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; }
+  .cd-cell { min-width: 96px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.9rem 1rem; box-shadow: var(--shadow-sm); }
+  .cd-n { display: block; font-family: var(--font-mono); font-size: 2.1rem; font-weight: 700; color: var(--brand); line-height: 1; letter-spacing: -0.02em; }
+  .cd-u { display: block; margin-top: 0.35rem; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+</style>
