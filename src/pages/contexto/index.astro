@@ -61,14 +61,29 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <a class="sec-link" href="/contexto/archive">Full archive →</a>
     </div>
     <ul class="rgrid">
-      {recent.map((p, i) => (
-        <li>
-          <a class="rcard card" href={i === 0 ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>
-            <span class="rnum">#{p.puzzleNumber}</span>
-            <span class="rdate">{formatShortDate(p.updatedAt)}</span>
-          </a>
-        </li>
-      ))}
+      {recent.slice(0, 6).map((p) => {
+        const isToday = p.puzzleNumber === today.puzzleNumber;
+        return (
+          <li>
+            <a class="rcard card" href={isToday ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>
+              <div class="rcard-top">
+                <span class="rnum">{p.puzzleNumber}</span>
+                <span class="rname">Contexto #{p.puzzleNumber}</span>
+                {isToday && <span class="rtag">Today</span>}
+              </div>
+              <p class="rclue">{p.hints.theme}</p>
+              <div class="ranswer">
+                <span class="ral">Answer</span>
+                {isToday ? <span class="rav gated">Tap to reveal →</span> : <span class="rav">{p.answer}</span>}
+              </div>
+              <div class="rfoot">
+                <span class="rdate">{formatShortDate(p.updatedAt)}</span>
+                <span class="rview">{isToday ? 'Hints & answer →' : 'View →'}</span>
+              </div>
+            </a>
+          </li>
+        );
+      })}
     </ul>
   </section>
 
@@ -272,11 +287,21 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     .start-words li { font-size: 0.9rem; font-weight: 600; background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 0.3rem 0.8rem; }
     .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
     .sec-head h2 { margin: 0; } .sec-link { font-weight: 700; font-size: 0.94rem; white-space: nowrap; }
-    .recent .rgrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
-    .rcard { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; padding: 0.8rem 0.9rem; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
-    .rcard:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); }
-    .rnum { font-family: var(--font-mono); font-weight: 700; font-size: 0.9rem; color: var(--brand); }
-    .rdate { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); }
+    .recent .rgrid { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+    .rcard { display: flex; flex-direction: column; gap: 0.65rem; padding: 1.2rem 1.3rem; color: var(--fg); transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease; }
+    .rcard:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); }
+    .rcard-top { display: flex; align-items: center; gap: 0.5rem; }
+    .rnum { font-family: var(--font-mono); font-weight: 700; font-size: 0.82rem; background: var(--brand); color: #fff; padding: 0.25rem 0.55rem; border-radius: 8px; }
+    .rname { font-weight: 700; font-size: 1.02rem; letter-spacing: -0.01em; }
+    .rtag { font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #fff; background: var(--brand); padding: 0.2rem 0.5rem; border-radius: 6px; margin-left: auto; }
+    .rclue { margin: 0; font-size: 0.92rem; color: var(--fg); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .ranswer { display: flex; align-items: baseline; gap: 0.5rem; background: var(--bg-soft); border-radius: 10px; padding: 0.55rem 0.8rem; }
+    .ral { font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .rav { font-weight: 700; font-size: 1.02rem; color: var(--fg); text-transform: lowercase; }
+    .rav.gated { color: var(--brand); text-transform: none; }
+    .rfoot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; }
+    .rdate { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); }
+    .rview { color: var(--brand); font-weight: 700; font-size: 0.86rem; }
     .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
     .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
     .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
