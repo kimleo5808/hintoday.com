@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1401,
+  "date": "2026-07-20",
+  "answer": "celery",
+  "lemma": "celery",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A European herb (Apium graveolens) of the carrot family.",
+    "letters": 6,
+    "firstLetter": "C",
+    "nudge": "The stalks of this herb eaten as a vegetable."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-07-18T05:59:27.665Z"
+}
