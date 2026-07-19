@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1402,
+  "date": "2026-07-21",
+  "answer": "actor",
+  "lemma": "actor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who performs, plays a part in a theatrical play or film.",
+    "letters": 5,
+    "firstLetter": "A",
+    "nudge": "One who acts; a doer."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "complainant",
+    "plaintiff",
+    "role",
+    "doer"
+  ],
+  "updatedAt": "2026-07-19T06:25:09.082Z"
+}
