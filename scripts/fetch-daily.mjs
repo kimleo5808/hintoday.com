@@ -205,9 +205,26 @@ async function main() {
     }
   }
 
+  // Refresh today's `updatedAt` to now. Answers are prefetched days ahead, so the
+  // file's timestamp would otherwise still read the prefetch day — making the page's
+  // "Updated ..." label and the Article schema `dateModified` stale on the very day
+  // the puzzle goes live. Rewriting it also guarantees a daily diff → commit → deploy,
+  // even when the answer was already prefetched (no new file that day).
+  await touchUpdatedAt(todayN);
+
   // Point the site at today.
   await writeFile(path.join(DATA_DIR, '_today.json'), JSON.stringify({ current: todayN }) + '\n', 'utf8');
   console.log(`_today.json → { current: ${todayN} }`);
+}
+
+/** Set puzzle #n's `updatedAt` to now (keeps freshness signals honest on go-live day). */
+async function touchUpdatedAt(n) {
+  const file = path.join(DATA_DIR, `${n}.json`);
+  if (!existsSync(file)) return; // today's generate() failed upstream — nothing to touch
+  const puzzle = JSON.parse(await readFile(file, 'utf8'));
+  puzzle.updatedAt = new Date().toISOString();
+  await writeFile(file, JSON.stringify(puzzle, null, 2) + '\n', 'utf8');
+  console.log(`  #${n}: refreshed updatedAt → ${puzzle.updatedAt}`);
 }
 
 main().catch((err) => {
