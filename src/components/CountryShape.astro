@@ -1,0 +1,40 @@
+---
+// Worldle's signature: the answer country's REAL outline as an inline SVG,
+// rendered from projected GeoJSON at build time. This is what every Worldle
+// competitor gets wrong (placeholder / wrong / generic images).
+import type { CountryOutline } from '../lib/worldle';
+
+export interface Props {
+  country: string;
+  outline: CountryOutline | null;
+  /** Optional one-line "how to recognise it" caption. */
+  caption?: string;
+}
+const { country, outline, caption } = Astro.props;
+---
+
+{outline ? (
+  <figure class="shape">
+    <svg viewBox={outline.viewBox} class="shape-svg" role="img" aria-label={`Outline of ${country}`} preserveAspectRatio="xMidYMid meet">
+      <path d={outline.path} />
+    </svg>
+    {caption && <figcaption class="shape-cap">{caption}</figcaption>}
+  </figure>
+) : (
+  <p class="shape-none">The outline for {country} isn't available, but the hints and country file above still pin it down.</p>
+)}
+
+<style>
+  .shape { margin: 0; padding: 1.6rem; background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius); display: flex; flex-direction: column; align-items: center; gap: 0.9rem; }
+  .shape-svg { width: 100%; max-width: 440px; max-height: 320px; height: auto; display: block; }
+  .shape-svg path {
+    fill: color-mix(in srgb, #7c3aed 16%, var(--card));
+    stroke: #7c3aed; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+    animation: shape-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .shape-cap { margin: 0; font-size: 0.9rem; color: var(--muted); text-align: center; max-width: 46ch; }
+  .shape-none { font-size: 0.96rem; color: var(--muted); }
+  @keyframes shape-in { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .shape-svg path { animation: none; } }
+</style>

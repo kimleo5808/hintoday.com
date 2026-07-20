@@ -1,0 +1,138 @@
+---
+// /worldle-yesterday — yesterday's country revealed, with its outline + country
+// file. Targets "worldle yesterday" / "yesterday's worldle answer".
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import WorldleHints from '../components/WorldleHints.astro';
+import CountryShape from '../components/CountryShape.astro';
+import CountryFile from '../components/CountryFile.astro';
+import PuzzleCard from '../components/PuzzleCard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, regionLabel } from '../lib/worldle';
+
+const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 8);
+const path = '/worldle-yesterday';
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const diff = puzzle ? difficulty(puzzle) : null;
+
+const title = puzzle ? `Yesterday's Worldle Answer — ${longDate} | HinToday` : "Yesterday's Worldle Answer | HinToday";
+const description = puzzle ? `Yesterday's Worldle answer for ${longDate}: the country, its real outline, a full country file, and hints.` : "Yesterday's Worldle answer and hints.";
+
+const faq = puzzle ? [
+  { q: "What was yesterday's Worldle answer?", a: `Yesterday's Worldle (${longDate}) was ${puzzle.answer}, in ${regionLabel(puzzle)}. Its outline and country file are shown above.` },
+  { q: "Can I still play yesterday's Worldle?", a: 'The official game locks its archive behind a paid tier, but you can revisit past countries and their outlines here for free.' },
+  { q: "Where is today's Worldle answer?", a: 'Today\'s country, outline, hints, and a live reset countdown are on our today\'s Worldle answer page, updated daily.' },
+] : [];
+const site = 'https://hintoday.com';
+const articleLd = puzzle && { '@context': 'https://schema.org', '@type': 'Article', headline: `Yesterday's Worldle Answer — ${longDate}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = puzzle && { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Worldle', item: `${site}/worldle/` }, { '@type': 'ListItem', position: 3, name: 'Yesterday', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  {faqLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/worldle/">Worldle</a> <span>›</span> <span class="here">Yesterday</span></nav>
+
+  <article>
+    <header class="hero">
+      <p class="hero-eyebrow">Worldle · Yesterday{puzzle && <> · {longDate}</>}</p>
+      <h1 class="hero-title">Yesterday's Worldle Answer</h1>
+      <p class="hero-sub">{puzzle ? `The country and its outline for ${longDate}, plus a full country file.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href={puzzle ? '#answer' : '/worldle-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the country' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/worldle/archive">Archive</a>
+      </div>
+    </header>
+
+    {puzzle && diff ? (
+      <>
+        <div class="facts" aria-label="Facts">
+          <div class="fact"><span class="fact-k">Continent</span><span class="fact-v">{puzzle.hints.continent ?? '—'}</span></div>
+          <div class="fact"><span class="fact-k">Starts with</span><span class="fact-v">{puzzle.hints.firstLetter}</span></div>
+          <div class="fact"><span class="fact-k">Capital</span><span class="fact-v fact-cap">{puzzle.hints.capital ?? '—'}</span></div>
+          <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+        </div>
+
+        <section class="answer-panel" aria-label="Yesterday's answer">
+          <div class="ap-head"><h2>Yesterday's Country &amp; Hints</h2></div>
+          <p class="ap-lead">The country is shown by default — the hint ladder is here if you'd rather test yourself.</p>
+          <WorldleHints puzzle={puzzle} answerOpen={true} />
+        </section>
+
+        <section class="shape-wrap" aria-label="Outline"><h2>Country Outline</h2><CountryShape country={puzzle.answer} outline={puzzle.outline} caption={`${puzzle.answer}'s real outline, in ${regionLabel(puzzle)}.`} /></section>
+
+        <section aria-label="Country file"><h2>Country File</h2><CountryFile country={puzzle.answer} flag={puzzle.flag} file={puzzle.countryFile} /></section>
+
+        <AdSlot label="top" />
+
+        <a class="info-card card today-cta" href="/worldle-answer-today"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Worldle country, outline, hints, and a live countdown →</p></a>
+
+        <section class="recent" aria-label="Recent Worldle answers">
+          <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Worldle answers</h3></div>
+          <ul class="pgrid">
+            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.flag} eyebrow="Worldle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/worldle-answer-today' : `/worldle/${p.puzzleNumber}`} isToday={isToday} accent="#7c3aed" /></li>); })}
+          </ul>
+          <div class="recent-more"><a class="btn-viewall" href="/worldle/archive">View all Worldle answers →</a></div>
+        </section>
+
+        <section class="guide faq" aria-label="FAQ"><h2>Yesterday's Worldle FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>
+
+        <nav class="more" aria-label="More Worldle"><ul>
+          <li><a href="/worldle-answer-today">Today's Worldle answer &amp; hints</a></li>
+          <li><a href="/worldle/archive">Browse the full archive</a></li>
+          <li><a href="/worldle/">What is Worldle &amp; how to play</a></li>
+        </ul></nav>
+      </>
+    ) : (
+      <p class="lead"><a href="/worldle-answer-today">Today's Worldle answer</a> · <a href="/worldle/archive">Archive</a></p>
+    )}
+  </article>
+
+  <style>
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.4rem; padding: clamp(1.6rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #7c3aed, #6d28d9); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 56ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #6d28d9; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; } .fact-cap { font-size: 1.05rem; }
+    .answer-panel { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: var(--shadow-sm); margin: 0 0 1.4rem; }
+    .ap-head h2 { margin: 0; } .ap-lead { color: var(--muted); font-size: 0.96rem; margin: 0.4rem 0 0; }
+    .shape-wrap { margin: 1.4rem 0; } .shape-wrap h2, section > h2 { margin: 0 0 0.6rem; }
+    section { margin: 1.4rem 0; }
+    .today-cta { display: block; margin: 1.4rem 0; padding: 1.2rem 1.3rem; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .today-cta:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #7c3aed 35%, var(--line)); }
+    .today-cta h3 { margin: 0 0 0.5rem; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .today-cta h3 :global(svg) { color: #7c3aed; }
+    .info-p { margin: 0; font-size: 0.96rem; line-height: 1.6; color: var(--muted); }
+    .recent-head { margin-bottom: 0.8rem; }
+    .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .recent-head h3 :global(svg) { color: #7c3aed; }
+    .pgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); } .pgrid li { display: flex; }
+    .recent-more { text-align: center; margin-top: 1.5rem; }
+    .btn-viewall { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.95rem; color: #7c3aed; padding: 0.7rem 1.5rem; border: 1px solid color-mix(in srgb, #7c3aed 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); }
+    .btn-viewall:hover { text-decoration: none; background: color-mix(in srgb, #7c3aed 8%, var(--card)); transform: translateY(-2px); }
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; } .lead { font-size: 1.05rem; }
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</BaseLayout>

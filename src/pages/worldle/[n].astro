@@ -1,0 +1,126 @@
+---
+// Per-day archive page /worldle/{N} — country, hints, outline, country file.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../../components/Icon.astro';
+import WorldleHints from '../../components/WorldleHints.astro';
+import CountryShape from '../../components/CountryShape.astro';
+import CountryFile from '../../components/CountryFile.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { allPuzzles, getPuzzle, getCurrentNumber, formatLongDate, difficulty, regionLabel, type WorldlePuzzle } from '../../lib/worldle';
+
+export function getStaticPaths() {
+  return allPuzzles().map((p) => ({ params: { n: String(p.puzzleNumber) }, props: { puzzle: p } }));
+}
+interface Props { puzzle: WorldlePuzzle }
+const { puzzle } = Astro.props as Props;
+
+const longDate = formatLongDate(puzzle.date);
+const isToday = puzzle.puzzleNumber === getCurrentNumber();
+const prev = getPuzzle(puzzle.puzzleNumber - 1);
+const next = getPuzzle(puzzle.puzzleNumber + 1);
+const diff = difficulty(puzzle);
+const n = puzzle.puzzleNumber;
+
+const p2 = `/worldle/${n}`;
+const title = `Worldle Answer for ${longDate} — ${puzzle.answer} | HinToday`;
+const description = `Worldle answer, outline, and country file for ${longDate}: the country is ${isToday ? 'revealed above' : puzzle.answer}, in ${regionLabel(puzzle)}.`;
+
+const faq = [
+  { q: `What was the Worldle answer on ${longDate}?`, a: `The Worldle country for ${longDate} is ${isToday ? 'revealed in the box above' : puzzle.answer} — in ${regionLabel(puzzle)}, starting with ${puzzle.hints.firstLetter}.` },
+  { q: 'How hard was this Worldle?', a: `We rated it ${diff.score}/10 (${diff.label}) — isolated islands and tiny countries have the least recognisable outlines and the weakest distance handholds.` },
+];
+const site = 'https://hintoday.com';
+const articleLd = { '@context': 'https://schema.org', '@type': 'Article', headline: `Worldle Answer for ${longDate} — ${puzzle.answer}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(p2, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Worldle', item: `${site}/worldle/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/worldle/archive` }, { '@type': 'ListItem', position: 4, name: longDate, item: `${site}${p2}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={p2}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/worldle/">Worldle</a> <span>›</span> <a href="/worldle/archive">Archive</a> <span>›</span> <span class="here">{longDate}</span></nav>
+
+  <article>
+    <header class="hero">
+      <p class="hero-eyebrow">Worldle · Archive · {longDate}</p>
+      <h1 class="hero-title">Worldle Answer — {longDate}</h1>
+      <p class="hero-sub">Hints, difficulty, outline, and the country for this Worldle.{isToday && <> This is today's puzzle, so the answer stays hidden until you reveal it.</>}</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#answer"><Icon name="unlock" size={18} /> See the country</a>
+        <a class="btn-hero-ghost" href="/worldle/archive">Archive</a>
+      </div>
+    </header>
+
+    <div class="facts" aria-label="Facts">
+      <div class="fact"><span class="fact-k">Continent</span><span class="fact-v">{puzzle.hints.continent ?? '—'}</span></div>
+      <div class="fact"><span class="fact-k">Starts with</span><span class="fact-v">{puzzle.hints.firstLetter}</span></div>
+      <div class="fact"><span class="fact-k">Capital</span><span class="fact-v fact-cap">{puzzle.hints.capital ?? '—'}</span></div>
+      <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+    </div>
+
+    <section class="answer-panel" aria-label="Hints and answer">
+      <div class="ap-head"><h2>Hints &amp; Country</h2></div>
+      <p class="ap-lead">Take a hint for a nudge, or reveal the country straight away.</p>
+      <WorldleHints puzzle={puzzle} answerOpen={!isToday} />
+    </section>
+
+    <section class="shape-wrap" aria-label="Outline"><h2>Country Outline</h2><CountryShape country={puzzle.answer} outline={puzzle.outline} caption={`${puzzle.answer}'s real outline, in ${regionLabel(puzzle)}.`} /></section>
+    <section aria-label="Country file"><h2>Country File</h2><CountryFile country={puzzle.answer} flag={puzzle.flag} file={puzzle.countryFile} /></section>
+
+    <nav class="pager" aria-label="Adjacent puzzles">
+      {prev ? <a class="pager-btn" href={`/worldle/${prev.puzzleNumber}`}>← {prev.answer}</a> : <span />}
+      <a class="pager-mid" href="/worldle/archive">All answers</a>
+      {next ? <a class="pager-btn" href={`/worldle/${next.puzzleNumber}`}>{next.answer} →</a> : <span />}
+    </nav>
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>Worldle guide</span></div>
+    <section class="guide" aria-label="How to play">
+      <h2>How Worldle Works</h2>
+      <p>Worldle shows you a country's outline and gives you six guesses. Each wrong guess returns the distance in kilometres, an arrow toward the answer, and a proximity percentage — so you close in by chasing the shrinking distance. New to it? Our <a href="/worldle/">how-to-play guide</a> covers the full strategy, or grab <a href="/worldle-answer-today">today's Worldle answer</a>.</p>
+    </section>
+
+    <section class="guide faq" aria-label="FAQ"><h2>FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>
+  </article>
+
+  <style>
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.4rem; padding: clamp(1.6rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #7c3aed, #6d28d9); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 56ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #6d28d9; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; } .fact-cap { font-size: 1.05rem; }
+    .answer-panel { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: var(--shadow-sm); margin: 0 0 1.4rem; }
+    .ap-head h2 { margin: 0; } .ap-lead { color: var(--muted); font-size: 0.96rem; margin: 0.4rem 0 0; }
+    section { margin: 1.4rem 0; } .shape-wrap h2, section > h2 { margin: 0 0 0.6rem; }
+    .pager { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: 0 0 1.4rem; }
+    .pager-btn { font-weight: 700; padding: 0.6rem 1.1rem; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--card); box-shadow: var(--shadow-sm); max-width: 42%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .pager-btn:hover { text-decoration: none; border-color: #7c3aed; }
+    .pager-mid { font-weight: 700; color: var(--muted); }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #ddd6fe, #a78bfa, #7c3aed, #6d28d9); opacity: 0.6; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); } .guide p { font-size: 1rem; line-height: 1.65; max-width: var(--read); }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</BaseLayout>

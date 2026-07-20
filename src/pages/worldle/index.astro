@@ -1,0 +1,123 @@
+---
+// /worldle/ — game hub & how-to-play guide. Owns "how to play worldle", "what is
+// worldle", "worldle game". Guide intent.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Countdown from '../../components/Countdown.astro';
+import Icon from '../../components/Icon.astro';
+import PuzzleCard from '../../components/PuzzleCard.astro';
+import { getToday, allPuzzles } from '../../lib/worldle';
+
+const today = getToday();
+const recent = allPuzzles().slice(0, 6);
+
+const path = '/worldle/';
+const title = 'How to Play Worldle — Guide, Strategy & Daily Answers | HinToday';
+const description = 'What Worldle is, how to play, and a full strategy guide: reading the outline, distance and direction, best starting countries — plus today\'s answer and archive.';
+
+const faq = [
+  { q: 'What is Worldle?', a: 'Worldle is a daily geography game where you guess a mystery country from its outline. After each guess you get the distance, a direction arrow, and a proximity percentage. It is not Wordle, the word game.' },
+  { q: 'Is Worldle the same as Wordle?', a: 'No. Worldle (with an L) is the country-outline game; Wordle is the five-letter word game. They just have similar names.' },
+  { q: 'How many guesses do you get in Worldle?', a: 'Six. The challenge is using the distance and direction clues efficiently to reach the country before you run out.' },
+  { q: 'Is Worldle the same for everyone?', a: 'Yes. Every player worldwide gets the same country each day; it resets at your local midnight.' },
+  { q: 'Where can I find past Worldle answers?', a: 'Every past country stays in our free archive with its outline and country file — the official archive is paywalled.' },
+];
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Worldle', item: `${site}/worldle/` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path} keywords="how to play worldle, what is worldle, worldle game, worldle guide, worldle strategy, worldle country outline game">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">Worldle</span></nav>
+
+  <header class="hero">
+    <p class="hero-eyebrow">Worldle · Guide</p>
+    <h1 class="hero-title">How to Play Worldle <span class="np">— Full Guide</span></h1>
+    <p class="hero-sub">Everything about Worldle in one place: what it is, how to read the outline and the distance/direction clues, the best starting countries — plus where to grab today's answer.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/worldle-answer-today"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
+      <a class="btn-hero-ghost" href="/worldle/archive">Archive</a>
+    </div>
+  </header>
+
+  <section class="cd-wrap" aria-label="Next puzzle"><h2>Next Worldle Countdown</h2><Countdown game="Worldle" /></section>
+
+  <section class="recent" aria-label="Recent answers">
+    <div class="recent-head"><h2>Recent Worldle Answers</h2><a class="recent-link" href="/worldle/archive">Full archive →</a></div>
+    <ul class="pgrid">
+      {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.flag} eyebrow="Worldle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/worldle-answer-today' : `/worldle/${p.puzzleNumber}`} isToday={isToday} accent="#7c3aed" /></li>); })}
+    </ul>
+  </section>
+
+  <div class="divider" role="presentation"><span>The guide</span></div>
+
+  <section aria-label="What is Worldle">
+    <h2>What Is Worldle?</h2>
+    <p>Worldle is a daily browser game where you guess a mystery country from its <strong>outline</strong> alone. There's no map label and no letters — just the silhouette and, after each guess, a distance in kilometres, an arrow pointing toward the answer, and a proximity percentage. It was made by teuteuf and rides the daily-guessing habit of Wordle, but rewards a feel for shapes and geography instead of spelling. Despite the near-identical name, Worldle (country outlines) is not Wordle (five-letter words).</p>
+  </section>
+
+  <section aria-label="How to play">
+    <h2>How to Play, Step by Step</h2>
+    <h3>Read the outline</h3>
+    <p>Look at the shape first. Long and thin, blocky, an island cluster? Many countries are recognisable from the silhouette alone — Italy's boot, Chile's ribbon, Japan's arc.</p>
+    <h3>Guess and read the clues</h3>
+    <p>You get six guesses. Each wrong one returns the distance to the answer, a direction arrow, and a proximity percentage (🟩 ≈ 20%, 🟨 ≈ 10%). Play toward the arrow and watch the distance shrink.</p>
+    <h3>Close it out</h3>
+    <p>Two or three guesses usually bracket the answer. Once you're within a few hundred kilometres, the neighbouring countries are your shortlist.</p>
+  </section>
+
+  <section aria-label="Strategy">
+    <h2>Worldle Strategy &amp; Best Starting Countries</h2>
+    <p>Because Worldle scores distance, strong openers are large, central countries whose direction arrow rules out a whole hemisphere in one guess — Kazakhstan, DR Congo, Brazil, or Germany. Play one, read the arrow, and step toward it. The real skill, though, is learning outlines: a dozen signature shapes (Italy, Chile, Norway, Japan, Australia) solve a huge share of days on sight. Pair shape recognition with the direction clue and most puzzles fall in three or four guesses.</p>
+  </section>
+
+  <section aria-label="Why it is different">
+    <h2>What Makes Worldle Different</h2>
+    <p>Most daily games test spelling or trivia. Worldle tests whether you can recognise a country from its shape and reason about where it sits. That's why our daily page shows the real outline, a full country file, and the neighbouring countries behind every answer — turning each puzzle into a quick geography lesson.</p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Worldle FAQ</h2>
+    <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+  </section>
+
+  <nav class="more" aria-label="More Worldle"><ul>
+    <li><a href="/worldle-answer-today">Today's Worldle answer &amp; hints</a></li>
+    <li><a href="/worldle/archive">Browse the full archive</a></li>
+    <li><a href="/worldle-yesterday">Yesterday's Worldle answer</a></li>
+  </ul></nav>
+
+  <style>
+    section { margin: 2.2rem 0; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.8rem; padding: clamp(1.7rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #7c3aed, #6d28d9); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; } .hero-title .np { color: #ddd6fe; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 58ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #6d28d9; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .cd-wrap h2 { margin-bottom: 0.4rem; }
+    .recent-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .recent-link { font-weight: 700; font-size: 0.9rem; }
+    .pgrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); } .pgrid li { display: flex; }
+    p { font-size: 1.03rem; line-height: 1.7; } h3 { margin: 1.3rem 0 0.3rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #ddd6fe, #a78bfa, #7c3aed, #6d28d9); opacity: 0.6; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
+  </style>
+</BaseLayout>

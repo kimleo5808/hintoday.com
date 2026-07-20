@@ -33,12 +33,13 @@ jobs:
           node scripts/fetch-daily.mjs --days 3
           node scripts/fetch-tradle.mjs --days 3
           node scripts/fetch-globle.mjs --days 3
+          node scripts/fetch-worldle.mjs --days 3
 
       - name: Commit & push if changed
         run: |
           git config user.name "hintoday-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/contexto src/data/tradle src/data/globle
+          git add src/data/contexto src/data/tradle src/data/globle src/data/worldle
           if git diff --cached --quiet; then
             echo "No data changes — nothing to commit."
           else

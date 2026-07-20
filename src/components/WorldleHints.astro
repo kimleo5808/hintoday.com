@@ -1,0 +1,59 @@
+---
+// Worldle progressive hints (3 tiers: region -> capital -> first letter) + gated
+// country reveal. Violet ramp (Worldle's motif). Answer in HTML, only visually
+// collapsed. Past puzzles pass answerOpen.
+import Icon from './Icon.astro';
+import { regionLabel, type WorldlePuzzle } from '../lib/worldle';
+
+export interface Props {
+  puzzle: WorldlePuzzle;
+  answerOpen?: boolean;
+}
+const { puzzle, answerOpen = false } = Astro.props;
+const { firstLetter, capital } = puzzle.hints;
+---
+
+<ol class="steps">
+  <li><details class="hint"><summary><span class="step-num">1</span><span class="step-label"><span class="step-kicker">Hint 1</span>Region</span></summary><div class="hint-body">This country is in <strong>{regionLabel(puzzle)}</strong>.</div></details></li>
+  <li><details class="hint"><summary><span class="step-num">2</span><span class="step-label"><span class="step-kicker">Hint 2</span>Capital</span></summary><div class="hint-body">Its capital city is <strong>{capital}</strong>.</div></details></li>
+  <li><details class="hint"><summary><span class="step-num">3</span><span class="step-label"><span class="step-kicker">Hint 3</span>First letter</span></summary><div class="hint-body">The country starts with <strong>{firstLetter}</strong>.</div></details></li>
+</ol>
+
+<details class="answer" id="answer" open={answerOpen}>
+  <summary><Icon name="unlock" size={20} class="answer-icon" /><span>Reveal the country</span></summary>
+  <div class="answer-body">
+    <p class="answer-kicker">Worldle answer</p>
+    <p class="answer-word"><span class="answer-flag">{puzzle.flag}</span>{puzzle.answer}</p>
+    <p class="answer-note">Capital: {capital} · {regionLabel(puzzle)}</p>
+  </div>
+</details>
+
+<style>
+  .steps { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+  details.hint { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); box-shadow: var(--shadow-sm); border-left: 5px solid var(--line); }
+  details.hint[open] { box-shadow: var(--shadow-md); }
+  .steps li:nth-child(1) details.hint { border-left-color: #c4b5fd; }
+  .steps li:nth-child(2) details.hint { border-left-color: #a78bfa; }
+  .steps li:nth-child(3) details.hint { border-left-color: #7c3aed; }
+  summary { cursor: pointer; padding: 0.9rem 1.1rem; font-weight: 700; list-style: none; display: flex; align-items: center; gap: 0.9rem; }
+  summary::-webkit-details-marker { display: none; }
+  .step-num { flex: 0 0 auto; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: #ede9fe; color: #6d28d9; font-weight: 800; font-size: 0.98rem; }
+  .step-label { display: flex; flex-direction: column; line-height: 1.2; }
+  .step-kicker { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+  summary::after { content: '＋'; margin-left: auto; color: var(--muted); font-weight: 700; }
+  details[open] > summary::after { content: '－'; }
+  summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: var(--radius-sm); }
+  .hint-body { padding: 0 1.1rem 1.1rem 4.1rem; color: var(--fg); }
+
+  details.answer { margin-top: 1.2rem; border: 1px solid color-mix(in srgb, var(--reveal) 40%, var(--line)); border-left: 5px solid var(--reveal); border-radius: var(--radius-sm); background: var(--card); box-shadow: var(--shadow-md); overflow: hidden; }
+  details.answer > summary { color: var(--reveal-ink); background: var(--reveal); padding: 1.05rem 1.2rem; font-size: 1.08rem; }
+  details.answer > summary::after { color: var(--reveal-ink); opacity: 0.9; }
+  .answer-body { padding: 0.5rem 1.2rem 1.3rem; }
+  .answer-kicker { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0.7rem 0 0.1rem; }
+  .answer-word { font-size: clamp(2rem, 6vw, 2.7rem); line-height: 1.05; font-weight: 800; letter-spacing: -0.02em; color: var(--fg); margin: 0.1rem 0 0.4rem; display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  .answer-flag { font-size: 1.1em; }
+  details.answer[open] .answer-word { animation: pop 0.34s cubic-bezier(0.2, 0.8, 0.2, 1.15); }
+  @keyframes pop { 0% { opacity: 0; transform: scale(0.8); } 100% { opacity: 1; transform: scale(1); } }
+  .answer-note { color: var(--muted); font-size: 0.95rem; margin: 0; }
+  @media (prefers-reduced-motion: reduce) { details.answer[open] .answer-word { animation: none; } }
+</style>
