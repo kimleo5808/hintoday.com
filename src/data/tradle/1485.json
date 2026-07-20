@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1485,
+  "date": "2026-07-06",
+  "answer": "France",
+  "answerIso2": "fr",
+  "flag": "🇫🇷",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "F",
+    "capital": "Paris",
+    "topExport": "Planes, Helicopters, and/or Spacecraft"
+  },
+  "exports": [
+    {
+      "name": "Planes, Helicopters, and/or Spacecraft",
+      "section": 17,
+      "share": 6.2
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 4.4
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 4
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 3.4
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 2.3
+    },
+    {
+      "name": "Beauty Products",
+      "section": 6,
+      "share": 2.1
+    },
+    {
+      "name": "Wine",
+      "section": 4,
+      "share": 2.1
+    },
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 2
+    },
+    {
+      "name": "Trunks and Cases",
+      "section": 8,
+      "share": 1.9
+    },
+    {
+      "name": "Perfumes",
+      "section": 6,
+      "share": 1.8
+    }
+  ],
+  "othersShare": 69.8,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 11.2
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 8.6
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 8
+    },
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪",
+      "share": 7.3
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 6.4
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 6.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:45.253Z"
+}

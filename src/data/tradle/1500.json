@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1500,
+  "date": "2026-07-21",
+  "answer": "Colombia",
+  "answerIso2": "co",
+  "flag": "🇨🇴",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "C",
+    "capital": "Bogotá",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 23.2
+    },
+    {
+      "name": "Coal, Briquettes and Similar Manufactured Solid Fuels",
+      "section": 5,
+      "share": 13.4
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 7.2
+    },
+    {
+      "name": "Coffee",
+      "section": 2,
+      "share": 6.9
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 4.7
+    },
+    {
+      "name": "Cut Flowers",
+      "section": 2,
+      "share": 4.3
+    },
+    {
+      "name": "Bananas",
+      "section": 2,
+      "share": 3.2
+    },
+    {
+      "name": "Coke",
+      "section": 5,
+      "share": 2.3
+    },
+    {
+      "name": "Aluminium Structures",
+      "section": 15,
+      "share": 1.1
+    },
+    {
+      "name": "Ferroalloys",
+      "section": 15,
+      "share": 1.1
+    }
+  ],
+  "othersShare": 32.6,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 29.7
+    },
+    {
+      "name": "Panama",
+      "iso2": "pa",
+      "flag": "🇵🇦",
+      "share": 8
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 5.2
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 4.6
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨",
+      "share": 4
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "share": 4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:06:19.060Z"
+}

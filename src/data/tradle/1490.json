@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1490,
+  "date": "2026-07-11",
+  "answer": "Greenland",
+  "answerIso2": "gl",
+  "flag": "🇬🇱",
+  "hints": {
+    "continent": "Americas",
+    "region": "North America",
+    "firstLetter": "G",
+    "capital": "Nuuk",
+    "topExport": "Non-fillet Frozen Fish"
+  },
+  "exports": [
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 36.2
+    },
+    {
+      "name": "Crustaceans",
+      "section": 1,
+      "share": 32.2
+    },
+    {
+      "name": "Processed Crustaceans",
+      "section": 4,
+      "share": 15
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 8.6
+    },
+    {
+      "name": "Fishing Ships",
+      "section": 17,
+      "share": 3.8
+    },
+    {
+      "name": "Dried/Salted/Smoked/Brined Fish",
+      "section": 1,
+      "share": 1.2
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 0.7
+    },
+    {
+      "name": "Feldspar",
+      "section": 5,
+      "share": 0.2
+    },
+    {
+      "name": "Molluscs",
+      "section": 1,
+      "share": 0.2
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 0.2
+    }
+  ],
+  "othersShare": 1.7,
+  "tradePartners": [
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰",
+      "share": 45.5
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 23.9
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 5.6
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 4.9
+    },
+    {
+      "name": "Iceland",
+      "iso2": "is",
+      "flag": "🇮🇸",
+      "share": 4.2
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 2.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:50.111Z"
+}

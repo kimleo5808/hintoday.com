@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1492,
+  "date": "2026-07-13",
+  "answer": "Ivory Coast",
+  "answerIso2": "ci",
+  "flag": "🇨🇮",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "I",
+    "capital": "Yamoussoukro",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 23
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 18.6
+    },
+    {
+      "name": "Rubber",
+      "section": 7,
+      "share": 10.6
+    },
+    {
+      "name": "Cocoa Paste",
+      "section": 4,
+      "share": 8.4
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 7.5
+    },
+    {
+      "name": "Coconuts, Brazil Nuts, and Cashews",
+      "section": 2,
+      "share": 4.9
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 4
+    },
+    {
+      "name": "Cocoa Butter",
+      "section": 4,
+      "share": 3.5
+    },
+    {
+      "name": "Cocoa Shells",
+      "section": 4,
+      "share": 2.2
+    },
+    {
+      "name": "Chocolate",
+      "section": 4,
+      "share": 1.4
+    }
+  ],
+  "othersShare": 15.9,
+  "tradePartners": [
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 21.6
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 11
+    },
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱",
+      "share": 6.6
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 4.8
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 4.4
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:52.272Z"
+}

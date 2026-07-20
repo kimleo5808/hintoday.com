@@ -1,0 +1,131 @@
+---
+// /tradle/ — game hub & how-to-play guide. Owns "how to play tradle", "what is
+// tradle", "tradle game". Guide intent (no answer keywords).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Countdown from '../../components/Countdown.astro';
+import Icon from '../../components/Icon.astro';
+import { getToday, allPuzzles } from '../../lib/tradle';
+
+const today = getToday();
+const recent = allPuzzles().slice(0, 6);
+const n = today.puzzleNumber;
+
+const path = '/tradle/';
+const title = 'How to Play Tradle — Guide, Strategy & Daily Answers | HinToday';
+const description = 'What Tradle is, how to play, and a full strategy guide: reading the export treemap, distance and direction feedback, best first guesses — plus today\'s answer and archive.';
+
+const faq = [
+  { q: 'What is Tradle?', a: 'Tradle is a daily geography game where you guess a mystery country from its export treemap — a chart of everything it sells to the world, sized by value. It rewards a feel for economic geography rather than spelling.' },
+  { q: 'How many guesses do you get in Tradle?', a: 'Six. After each guess Tradle shows the distance in kilometres to the answer and an arrow pointing toward it, so the challenge is using that feedback efficiently.' },
+  { q: 'How do you read a Tradle treemap?', a: 'Each tile is a product the country exports; the tile size is its share of total exports, and the colour is its category — metals, minerals, machinery, and so on. One dominant tile usually means a specialised, resource-led economy.' },
+  { q: 'What time does Tradle reset?', a: 'A new Tradle is released once per day at midnight UTC. When it rolls over, the previous country moves to our archive and today\'s page updates automatically.' },
+  { q: 'Where can I find past Tradle answers?', a: 'Every past country stays online in our archive with its full export breakdown, so you can revisit any earlier puzzle or study old export profiles.' },
+];
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Tradle', item: `${site}/tradle/` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path} keywords="how to play tradle, what is tradle, tradle game, tradle guide, tradle strategy, export treemap game">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">Tradle</span></nav>
+
+  <header class="hero">
+    <p class="hero-eyebrow">Tradle · Guide</p>
+    <h1 class="hero-title">How to Play Tradle <span class="np">— Full Guide</span></h1>
+    <p class="hero-sub">Everything about Tradle in one place: what it is, how to read the export treemap, the distance-and-direction feedback, and a solving strategy — plus where to grab today's answer.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/tradle-answer-today"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
+      <a class="btn-hero-ghost" href="/tradle/archive">Archive</a>
+    </div>
+  </header>
+
+  <section class="cd-wrap" aria-label="Next puzzle">
+    <h2>Next Tradle Countdown</h2>
+    <Countdown nextN={n + 1} />
+  </section>
+
+  <section class="recent" aria-label="Recent answers">
+    <div class="sec-head"><h2>Recent Tradle Answers</h2><a class="sec-link" href="/tradle/archive">Full archive →</a></div>
+    <ul class="rlist">
+      {recent.map((p) => {
+        const isToday = p.puzzleNumber === today.puzzleNumber;
+        return (<li><a class="rrow card" href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`}><span class="rrow-flag">{p.flag}</span><span class="rrow-name">#{p.puzzleNumber} {p.answer}</span><span class="rrow-tag">{p.hints.topExport}</span></a></li>);
+      })}
+    </ul>
+  </section>
+
+  <div class="divider" role="presentation"><span>The guide</span></div>
+
+  <section aria-label="What is Tradle">
+    <h2>What Is Tradle?</h2>
+    <p>Tradle is a daily browser game where you guess a mystery country from its <strong>export treemap</strong> — a single chart showing everything that country sells to the rest of the world, with each product sized by how much money it brings in. There are no letters and no map outline; the only clue is what the economy produces. It was built by the Observatory of Economic Complexity (OEC) on the same daily-guessing formula that made Wordle a habit, and it has become the go-to puzzle for anyone who likes geography with an economic twist.</p>
+  </section>
+
+  <section aria-label="How to play">
+    <h2>How to Play, Step by Step</h2>
+    <h3>Read the treemap first</h3>
+    <p>Start by naming the biggest tiles. Are they minerals, machinery, farm products, or textiles? The largest category is your strongest clue: a treemap ruled by crude petroleum points somewhere very different from one ruled by cars or cocoa.</p>
+    <h3>Guess, then read the feedback</h3>
+    <p>You get six guesses. After each one, Tradle tells you how far your country is from the answer in kilometres and shows an arrow pointing toward it. Treat that arrow like a compass — a single wrong guess still fences off half the world.</p>
+    <h3>Close in with geography plus economics</h3>
+    <p>Combine the two signals: the treemap tells you <em>what kind</em> of country it is, the arrow tells you <em>where</em>. Together they usually narrow six guesses down to one.</p>
+  </section>
+
+  <section aria-label="Strategy">
+    <h2>Tradle Strategy &amp; Best First Guesses</h2>
+    <p>Open with large, diversified economies that border many countries — Germany, China, the United States, Brazil, India. They rarely win outright, but the distance and direction they return map the board fast. From there, lean on signature exports: cocoa for West Africa, crude for the Gulf, coffee and soybeans for South America, machinery and cars for Western Europe and East Asia. Finally, read the top trade partner: the biggest buyer is a strong regional tell, since countries mostly sell to their neighbours and to the big economies in their orbit.</p>
+  </section>
+
+  <section aria-label="Why it is different">
+    <h2>What Makes Tradle Different</h2>
+    <p>Most daily games test spelling or trivia recall. Tradle tests a mental model of the world economy. That's why it pairs so well with a hint that points at a <em>category</em> or a <em>region</em> rather than a letter — and why our daily page shows the real export breakdown behind each answer, so every puzzle doubles as a quick economic-geography lesson.</p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Tradle FAQ</h2>
+    <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+  </section>
+
+  <nav class="more" aria-label="More Tradle"><ul>
+    <li><a href="/tradle-answer-today">Today's Tradle answer &amp; hints</a></li>
+    <li><a href="/tradle/archive">Browse the full archive</a></li>
+    <li><a href="/tradle-yesterday">Yesterday's Tradle answer</a></li>
+  </ul></nav>
+
+  <style>
+    section { margin: 2.2rem 0; }
+    .hero { margin: 0.8rem 0 1.8rem; padding: clamp(1.7rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #0ea5a5, #155e9c); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.18), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.92; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; } .hero-title .np { color: #ffe08a; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.96; margin: 0 0 1.4rem; max-width: 58ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #155e9c; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .cd-wrap h2 { margin-bottom: 0.4rem; }
+    .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .sec-link { font-weight: 700; font-size: 0.9rem; }
+    .rlist { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+    .rrow { display: flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1rem; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .rrow:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #0e9488 35%, var(--line)); }
+    .rrow-flag { font-size: 1.3rem; } .rrow-name { font-weight: 700; }
+    .rrow-tag { margin-left: auto; font-size: 0.72rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 45%; }
+    p { font-size: 1.03rem; line-height: 1.7; } h3 { margin: 1.3rem 0 0.3rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #d4a017, #6b7c93, #9c6644, #3fae9f, #2f74f0, #c65b9b); opacity: 0.5; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
+  </style>
+</BaseLayout>

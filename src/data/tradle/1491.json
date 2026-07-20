@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1491,
+  "date": "2026-07-12",
+  "answer": "Lebanon",
+  "answerIso2": "lb",
+  "flag": "🇱🇧",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "L",
+    "capital": "Beirut",
+    "topExport": "Cars"
+  },
+  "exports": [
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 12.7
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 6.6
+    },
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 4.8
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 4.6
+    },
+    {
+      "name": "Diamonds",
+      "section": 14,
+      "share": 4.5
+    },
+    {
+      "name": "Electric Generating Sets",
+      "section": 16,
+      "share": 3.5
+    },
+    {
+      "name": "Electrical Transformers",
+      "section": 16,
+      "share": 2.9
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 1.9
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 1.8
+    },
+    {
+      "name": "Calcium Phosphates",
+      "section": 5,
+      "share": 1.7
+    }
+  ],
+  "othersShare": 55,
+  "tradePartners": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "share": 24.6
+    },
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬",
+      "share": 7.1
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 6.3
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶",
+      "share": 4.9
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 4.7
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 3.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:51.240Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1499,
+  "date": "2026-07-20",
+  "answer": "Tajikistan",
+  "answerIso2": "tj",
+  "flag": "🇹🇯",
+  "hints": {
+    "continent": "Asia",
+    "region": "Central Asia",
+    "firstLetter": "T",
+    "capital": "Dushanbe",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 20.2
+    },
+    {
+      "name": "Antimony",
+      "section": 15,
+      "share": 17
+    },
+    {
+      "name": "Raw Aluminium",
+      "section": 15,
+      "share": 13.4
+    },
+    {
+      "name": "Precious Metal Ore",
+      "section": 5,
+      "share": 12.5
+    },
+    {
+      "name": "Lead Ore",
+      "section": 5,
+      "share": 7
+    },
+    {
+      "name": "Zinc Ore",
+      "section": 5,
+      "share": 5.6
+    },
+    {
+      "name": "Raw Cotton",
+      "section": 11,
+      "share": 3.1
+    },
+    {
+      "name": "Refined Copper",
+      "section": 15,
+      "share": 2.7
+    },
+    {
+      "name": "Coal, Briquettes and Similar Manufactured Solid Fuels",
+      "section": 5,
+      "share": 1.7
+    },
+    {
+      "name": "Pesticides",
+      "section": 6,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 15.2,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 20.3
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 20.3
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 14.6
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "kz",
+      "flag": "🇰🇿",
+      "share": 12.9
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "uz",
+      "flag": "🇺🇿",
+      "share": 8.6
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 6.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:06:18.299Z"
+}

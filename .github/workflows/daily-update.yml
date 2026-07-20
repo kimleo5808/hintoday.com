@@ -27,15 +27,17 @@ jobs:
         with:
           node-version: 20
 
-      - name: Fetch today's Contexto data
+      - name: Fetch today's puzzle data
         # Also pre-fetch a few days ahead as a buffer against API hiccups.
-        run: node scripts/fetch-daily.mjs --days 3
+        run: |
+          node scripts/fetch-daily.mjs --days 3
+          node scripts/fetch-tradle.mjs --days 3
 
       - name: Commit & push if changed
         run: |
           git config user.name "hintoday-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/contexto
+          git add src/data/contexto src/data/tradle
           if git diff --cached --quiet; then
             echo "No data changes — nothing to commit."
           else

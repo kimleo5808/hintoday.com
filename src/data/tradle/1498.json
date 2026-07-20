@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1498,
+  "date": "2026-07-19",
+  "answer": "Myanmar",
+  "answerIso2": "mm",
+  "flag": "🇲🇲",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "M",
+    "capital": "Naypyidaw",
+    "topExport": "Petroleum Gas"
+  },
+  "exports": [
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 13.9
+    },
+    {
+      "name": "Dried Legumes",
+      "section": 2,
+      "share": 9.5
+    },
+    {
+      "name": "Rice",
+      "section": 2,
+      "share": 6.6
+    },
+    {
+      "name": "Non-Knit Women's Coats",
+      "section": 11,
+      "share": 4.9
+    },
+    {
+      "name": "Rare-Earth Metal Compounds",
+      "section": 6,
+      "share": 3.9
+    },
+    {
+      "name": "Non-Knit Women's Suits",
+      "section": 11,
+      "share": 3.8
+    },
+    {
+      "name": "Corn",
+      "section": 2,
+      "share": 3.8
+    },
+    {
+      "name": "Non-Knit Men's Coats",
+      "section": 11,
+      "share": 3.6
+    },
+    {
+      "name": "Knit Sweaters",
+      "section": 11,
+      "share": 3
+    },
+    {
+      "name": "Rubber",
+      "section": 7,
+      "share": 2.6
+    }
+  ],
+  "othersShare": 44.4,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 25.9
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 13.8
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 7.1
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 6.7
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 5.9
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 4.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:57.934Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1494,
+  "date": "2026-07-15",
+  "answer": "Andorra",
+  "answerIso2": "ad",
+  "flag": "🇦🇩",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "A",
+    "capital": "Andorra la Vella",
+    "topExport": "Integrated Circuits"
+  },
+  "exports": [
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 33.6
+    },
+    {
+      "name": "Orthopedic Appliances",
+      "section": 18,
+      "share": 15.3
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 11.6
+    },
+    {
+      "name": "Blank Audio Media",
+      "section": 16,
+      "share": 2.6
+    },
+    {
+      "name": "Base Metal Watches",
+      "section": 18,
+      "share": 2.3
+    },
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 2.2
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.1
+    },
+    {
+      "name": "Vaccines, blood, antisera, toxins and cultures",
+      "section": 6,
+      "share": 1.8
+    },
+    {
+      "name": "Gypsum",
+      "section": 5,
+      "share": 1.8
+    },
+    {
+      "name": "Cigarette Paper",
+      "section": 10,
+      "share": 1.7
+    }
+  ],
+  "othersShare": 25,
+  "tradePartners": [
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 35.1
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 11
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 6.6
+    },
+    {
+      "name": "El Salvador",
+      "iso2": "sv",
+      "flag": "🇸🇻",
+      "share": 5.5
+    },
+    {
+      "name": "Nigeria",
+      "iso2": "ng",
+      "flag": "🇳🇬",
+      "share": 4.6
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 4.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:54.311Z"
+}

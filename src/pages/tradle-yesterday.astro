@@ -1,0 +1,163 @@
+---
+// /tradle-yesterday — yesterday's country, revealed by default, with its export
+// breakdown. Targets "tradle yesterday" / "yesterday's tradle answer".
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import TradleHints from '../components/TradleHints.astro';
+import TradeTreemap from '../components/TradeTreemap.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, regionLabel } from '../lib/tradle';
+
+const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 8);
+const path = '/tradle-yesterday';
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const diff = puzzle ? difficulty(puzzle) : null;
+const yN = puzzle?.puzzleNumber;
+
+const title = puzzle ? `Yesterday's Tradle Answer — #${yN} (${longDate}) | HinToday` : "Yesterday's Tradle Answer | HinToday";
+const description = puzzle ? `Yesterday's Tradle answer — country #${yN} from ${longDate}, with its real export breakdown, hints, and difficulty.` : "Yesterday's Tradle answer and hints.";
+
+const faq = puzzle ? [
+  { q: `What was yesterday's Tradle answer (#${yN})?`, a: `Yesterday's Tradle was puzzle #${yN} from ${longDate} — ${puzzle.answer}. The country and its export breakdown are shown above.` },
+  { q: "Can I still play yesterday's Tradle?", a: 'The official game shows today\'s puzzle, but you can replay past countries from the archive to practise reading export treemaps.' },
+  { q: "Where is today's Tradle answer?", a: 'Today\'s country, hints, export breakdown, and a live countdown are on our today\'s Tradle answer page, updated every day.' },
+  { q: `How hard was Tradle #${yN}?`, a: `We rated #${yN} ${diff.score}/10 (${diff.label}) — based on how concentrated its exports are and how dominant its top trade partner is.` },
+] : [];
+const site = 'https://hintoday.com';
+const articleLd = puzzle && { '@context': 'https://schema.org', '@type': 'Article', headline: `Yesterday's Tradle Answer — #${yN} (${longDate})`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = puzzle && { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Tradle', item: `${site}/tradle/` }, { '@type': 'ListItem', position: 3, name: 'Yesterday', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  {faqLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/tradle/">Tradle</a> <span>›</span> <span class="here">Yesterday</span></nav>
+
+  <article>
+    <header class="hero">
+      <p class="hero-eyebrow">Tradle · Yesterday{puzzle && <> · {longDate}</>}</p>
+      <h1 class="hero-title">Yesterday's Tradle Answer{puzzle && <> <span class="np">#{yN}</span></>}</h1>
+      <p class="hero-sub">{puzzle ? `The country and export breakdown for Tradle #${yN}, plus how hard it was.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href={puzzle ? '#answer' : '/tradle-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the country' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/tradle/archive">Archive</a>
+      </div>
+    </header>
+
+    {puzzle && diff ? (
+      <>
+        <div class="facts" aria-label="Facts">
+          <div class="fact"><span class="fact-k">Continent</span><span class="fact-v">{puzzle.hints.continent ?? '—'}</span></div>
+          <div class="fact"><span class="fact-k">Starts with</span><span class="fact-v">{puzzle.hints.firstLetter}</span></div>
+          <div class="fact"><span class="fact-k">Capital</span><span class="fact-v fact-cap">{puzzle.hints.capital ?? '—'}</span></div>
+          <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+        </div>
+
+        <section class="answer-panel" aria-label="Yesterday's answer">
+          <div class="ap-head"><h2>Yesterday's Country &amp; Hints</h2><span class="ap-badge">#{yN}</span></div>
+          <p class="ap-lead">The country is shown by default — the hint ladder is here if you'd rather test yourself.</p>
+          <TradleHints puzzle={puzzle} answerOpen={true} />
+        </section>
+
+        <section class="breakdown" aria-label="Export breakdown">
+          <h2>Yesterday's Export Breakdown</h2>
+          <p class="lead-p">The treemap Tradle #{yN} was built from — {puzzle.answer}'s real export profile.</p>
+          <TradeTreemap country={puzzle.answer} flag={puzzle.flag} exports={puzzle.exports} othersShare={puzzle.othersShare} tradePartners={puzzle.tradePartners} dataYear={puzzle.dataYear} />
+        </section>
+
+        <AdSlot label="top" />
+
+        <div class="inforow">
+          <a class="info-card card" href="/tradle-answer-today">
+            <h3><Icon name="unlock" size={17} /> Today's puzzle</h3>
+            <p class="info-p">Ready for a fresh one? See today's Tradle country, hints, export breakdown, and a live countdown →</p>
+          </a>
+          <div class="info-card card">
+            <h3><Icon name="book" size={17} /> Recent answers</h3>
+            <ul class="rlist">{recent.map((p) => (<li><a class="rrow" href={p.puzzleNumber === today.puzzleNumber ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`}><span class="rrow-flag">{p.flag}</span><span class="rrow-name">#{p.puzzleNumber} {p.answer}</span></a></li>))}</ul>
+            <a class="info-link" href="/tradle/archive">Full archive →</a>
+          </div>
+        </div>
+
+        <div class="divider" role="presentation"><span>Tradle guide</span></div>
+
+        <section class="guide" aria-label="How it played out">
+          <h2>How Tradle #{yN} Played Out</h2>
+          <p>Every country has an export fingerprint, and #{yN} rated <strong>{diff.score}/10</strong> on our scale. The solvers who cracked it quickly usually named the biggest export category first, then used the direction arrow to zero in on the right region before guessing a specific country.</p>
+          <h3>If you got stuck yesterday</h3>
+          <p>Look back at where your guesses stalled. The most common trap is fixating on one product — plenty of countries export gold or crude — instead of reading the whole mix and the top trade partner together. Comparing that to {puzzle.answer}'s treemap above is the fastest way to see what you missed.</p>
+        </section>
+
+        <section class="guide" aria-label="Refresher">
+          <h2>A Quick Tradle Refresher</h2>
+          <p>Tradle gives you an export treemap and six guesses to name the country. After each guess you get the distance in kilometres and an arrow pointing toward the answer. Read the treemap for <em>what</em> the country is, and the arrow for <em>where</em> it is.</p>
+        </section>
+
+        <section class="guide faq" aria-label="FAQ">
+          <h2>Yesterday's Tradle FAQ</h2>
+          <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+        </section>
+
+        <nav class="more" aria-label="More Tradle"><ul>
+          <li><a href="/tradle-answer-today">Today's Tradle answer &amp; hints</a></li>
+          <li><a href="/tradle/archive">Browse the full archive</a></li>
+          <li><a href="/tradle/">What is Tradle &amp; how to play</a></li>
+        </ul></nav>
+      </>
+    ) : (
+      <p class="lead"><a href="/tradle-answer-today">Today's Tradle answer</a> · <a href="/tradle/archive">Archive</a></p>
+    )}
+  </article>
+
+  <style>
+    .hero { margin: 0.8rem 0 1.4rem; padding: clamp(1.6rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #0ea5a5, #155e9c); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.18), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.92; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; } .hero-title .np { color: #ffe08a; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.96; margin: 0 0 1.4rem; max-width: 56ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #155e9c; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; } .fact-cap { font-size: 1.05rem; }
+    .answer-panel { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: var(--shadow-sm); margin: 0 0 1.4rem; }
+    .ap-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; } .ap-head h2 { margin: 0; }
+    .ap-badge { font-family: var(--font-mono); font-weight: 700; font-size: 0.85rem; color: #0e9488; background: #d7f2ec; padding: 0.25rem 0.6rem; border-radius: 8px; }
+    .ap-lead { color: var(--muted); font-size: 0.96rem; margin: 0.4rem 0 1.2rem; }
+    .breakdown { margin: 0 0 1.4rem; } .breakdown h2 { margin-bottom: 0.3rem; }
+    .lead-p { color: var(--muted); font-size: 1rem; margin: 0 0 1rem; max-width: var(--read); }
+    .inforow { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.4rem 0; }
+    .info-card { padding: 1.2rem 1.3rem; color: var(--fg); }
+    .info-card h3 { margin: 0 0 0.6rem; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; }
+    .info-card h3 :global(svg) { color: #0e9488; }
+    .info-p { margin: 0; font-size: 0.96rem; line-height: 1.6; color: var(--muted); }
+    a.info-card { transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    a.info-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #0e9488 35%, var(--line)); }
+    .rlist { list-style: none; padding: 0; margin: 0.2rem 0 0.8rem; display: grid; gap: 0.3rem; }
+    .rrow { display: flex; align-items: center; gap: 0.5rem; padding: 0.4rem 0.5rem; border-radius: 8px; font-size: 0.9rem; }
+    .rrow:hover { text-decoration: none; background: var(--bg-soft); } .rrow-flag { font-size: 1.05rem; } .rrow-name { font-weight: 700; color: var(--fg); }
+    .info-link { font-weight: 700; font-size: 0.9rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #d4a017, #6b7c93, #9c6644, #3fae9f, #2f74f0, #c65b9b); opacity: 0.5; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); } .guide h3 { margin: 1.2rem 0 0.3rem; } .guide p { font-size: 1rem; line-height: 1.65; max-width: var(--read); }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; } .lead { font-size: 1.05rem; }
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } .inforow { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>

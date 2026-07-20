@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1486,
+  "date": "2026-07-07",
+  "answer": "Tokelau",
+  "answerIso2": "tk",
+  "flag": "🇹🇰",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "T",
+    "capital": "Fakaofo",
+    "topExport": "Cars"
+  },
+  "exports": [
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 38
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 14.6
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 4.6
+    },
+    {
+      "name": "Petroleum Coke",
+      "section": 5,
+      "share": 3.5
+    },
+    {
+      "name": "Iron Fasteners",
+      "section": 15,
+      "share": 2.7
+    },
+    {
+      "name": "Interior Decorative Glassware",
+      "section": 13,
+      "share": 2
+    },
+    {
+      "name": "Air Pumps",
+      "section": 16,
+      "share": 1.9
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 1.8
+    },
+    {
+      "name": "Other Electrical Machinery",
+      "section": 16,
+      "share": 1.7
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 1.3
+    }
+  ],
+  "othersShare": 27.9,
+  "tradePartners": [
+    {
+      "name": "Czechia",
+      "iso2": "cz",
+      "flag": "🇨🇿",
+      "share": 38.4
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 14.6
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 13.8
+    },
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴",
+      "share": 4.4
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "share": 3.1
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 2.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:46.194Z"
+}

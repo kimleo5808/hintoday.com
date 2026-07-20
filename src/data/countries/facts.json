@@ -1,0 +1,4066 @@
+{
+  "aw": {
+    "name": "Aruba",
+    "iso2": "aw",
+    "iso3": "ABW",
+    "oecId": "naabw",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Oranjestad",
+    "borders": [],
+    "flag": "🇦🇼",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "af": {
+    "name": "Afghanistan",
+    "iso2": "af",
+    "iso3": "AFG",
+    "oecId": "asafg",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Kabul",
+    "borders": [
+      "ir",
+      "pk",
+      "tm",
+      "uz",
+      "tj",
+      "cn"
+    ],
+    "flag": "🇦🇫",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "ao": {
+    "name": "Angola",
+    "iso2": "ao",
+    "iso3": "AGO",
+    "oecId": "afago",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Luanda",
+    "borders": [
+      "cg",
+      "cd",
+      "zm",
+      "na"
+    ],
+    "flag": "🇦🇴",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "ai": {
+    "name": "Anguilla",
+    "iso2": "ai",
+    "iso3": "AIA",
+    "oecId": "naaia",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "The Valley",
+    "borders": [],
+    "flag": "🇦🇮",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "ax": {
+    "name": "Åland Islands",
+    "iso2": "ax",
+    "iso3": "ALA",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Mariehamn",
+    "borders": [],
+    "flag": "🇦🇽",
+    "firstLetter": "Å",
+    "inTradle": false
+  },
+  "al": {
+    "name": "Albania",
+    "iso2": "al",
+    "iso3": "ALB",
+    "oecId": "eualb",
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Tirana",
+    "borders": [
+      "me",
+      "gr",
+      "mk",
+      "xk"
+    ],
+    "flag": "🇦🇱",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "ad": {
+    "name": "Andorra",
+    "iso2": "ad",
+    "iso3": "AND",
+    "oecId": "euand",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Andorra la Vella",
+    "borders": [
+      "fr",
+      "es"
+    ],
+    "flag": "🇦🇩",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "ae": {
+    "name": "United Arab Emirates",
+    "iso2": "ae",
+    "iso3": "ARE",
+    "oecId": "asare",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Abu Dhabi",
+    "borders": [
+      "om",
+      "sa"
+    ],
+    "flag": "🇦🇪",
+    "firstLetter": "U",
+    "inTradle": true
+  },
+  "ar": {
+    "name": "Argentina",
+    "iso2": "ar",
+    "iso3": "ARG",
+    "oecId": "saarg",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Buenos Aires",
+    "borders": [
+      "bo",
+      "br",
+      "cl",
+      "py",
+      "uy"
+    ],
+    "flag": "🇦🇷",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "am": {
+    "name": "Armenia",
+    "iso2": "am",
+    "iso3": "ARM",
+    "oecId": "asarm",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Yerevan",
+    "borders": [
+      "az",
+      "ge",
+      "ir",
+      "tr"
+    ],
+    "flag": "🇦🇲",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "as": {
+    "name": "American Samoa",
+    "iso2": "as",
+    "iso3": "ASM",
+    "oecId": "ocasm",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Pago Pago",
+    "borders": [],
+    "flag": "🇦🇸",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "aq": {
+    "name": "Antarctica",
+    "iso2": "aq",
+    "iso3": "ATA",
+    "oecId": null,
+    "continent": "Antarctic",
+    "region": "",
+    "capital": null,
+    "borders": [],
+    "flag": "🇦🇶",
+    "firstLetter": "A",
+    "inTradle": false
+  },
+  "tf": {
+    "name": "French Southern and Antarctic Lands",
+    "iso2": "tf",
+    "iso3": "ATF",
+    "oecId": "xxatf",
+    "continent": "Antarctic",
+    "region": "",
+    "capital": "Port-aux-Français",
+    "borders": [],
+    "flag": "🇹🇫",
+    "firstLetter": "F",
+    "inTradle": true
+  },
+  "ag": {
+    "name": "Antigua and Barbuda",
+    "iso2": "ag",
+    "iso3": "ATG",
+    "oecId": "naatg",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Saint John's",
+    "borders": [],
+    "flag": "🇦🇬",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "au": {
+    "name": "Australia",
+    "iso2": "au",
+    "iso3": "AUS",
+    "oecId": "ocaus",
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "Canberra",
+    "borders": [],
+    "flag": "🇦🇺",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "at": {
+    "name": "Austria",
+    "iso2": "at",
+    "iso3": "AUT",
+    "oecId": "euaut",
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Vienna",
+    "borders": [
+      "cz",
+      "de",
+      "hu",
+      "it",
+      "li",
+      "sk",
+      "si",
+      "ch"
+    ],
+    "flag": "🇦🇹",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "az": {
+    "name": "Azerbaijan",
+    "iso2": "az",
+    "iso3": "AZE",
+    "oecId": "asaze",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Baku",
+    "borders": [
+      "am",
+      "ge",
+      "ir",
+      "ru",
+      "tr"
+    ],
+    "flag": "🇦🇿",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "bi": {
+    "name": "Burundi",
+    "iso2": "bi",
+    "iso3": "BDI",
+    "oecId": "afbdi",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Gitega",
+    "borders": [
+      "cd",
+      "rw",
+      "tz"
+    ],
+    "flag": "🇧🇮",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "be": {
+    "name": "Belgium",
+    "iso2": "be",
+    "iso3": "BEL",
+    "oecId": "eubel",
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Brussels",
+    "borders": [
+      "fr",
+      "de",
+      "lu",
+      "nl"
+    ],
+    "flag": "🇧🇪",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bj": {
+    "name": "Benin",
+    "iso2": "bj",
+    "iso3": "BEN",
+    "oecId": "afben",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Porto-Novo",
+    "borders": [
+      "bf",
+      "ne",
+      "ng",
+      "tg"
+    ],
+    "flag": "🇧🇯",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bf": {
+    "name": "Burkina Faso",
+    "iso2": "bf",
+    "iso3": "BFA",
+    "oecId": "afbfa",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Ouagadougou",
+    "borders": [
+      "bj",
+      "ci",
+      "gh",
+      "ml",
+      "ne",
+      "tg"
+    ],
+    "flag": "🇧🇫",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bd": {
+    "name": "Bangladesh",
+    "iso2": "bd",
+    "iso3": "BGD",
+    "oecId": "asbgd",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Dhaka",
+    "borders": [
+      "mm",
+      "in"
+    ],
+    "flag": "🇧🇩",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bg": {
+    "name": "Bulgaria",
+    "iso2": "bg",
+    "iso3": "BGR",
+    "oecId": "eubgr",
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Sofia",
+    "borders": [
+      "gr",
+      "mk",
+      "ro",
+      "rs",
+      "tr"
+    ],
+    "flag": "🇧🇬",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bh": {
+    "name": "Bahrain",
+    "iso2": "bh",
+    "iso3": "BHR",
+    "oecId": "asbhr",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Manama",
+    "borders": [],
+    "flag": "🇧🇭",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bs": {
+    "name": "Bahamas",
+    "iso2": "bs",
+    "iso3": "BHS",
+    "oecId": "nabhs",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Nassau",
+    "borders": [],
+    "flag": "🇧🇸",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "ba": {
+    "name": "Bosnia and Herzegovina",
+    "iso2": "ba",
+    "iso3": "BIH",
+    "oecId": "eubih",
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Sarajevo",
+    "borders": [
+      "hr",
+      "me",
+      "rs"
+    ],
+    "flag": "🇧🇦",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bl": {
+    "name": "Saint Barthélemy",
+    "iso2": "bl",
+    "iso3": "BLM",
+    "oecId": "nablm",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Gustavia",
+    "borders": [],
+    "flag": "🇧🇱",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sh": {
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "iso2": "sh",
+    "iso3": "SHN",
+    "oecId": "afshn",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Jamestown",
+    "borders": [],
+    "flag": "🇸🇭",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "by": {
+    "name": "Belarus",
+    "iso2": "by",
+    "iso3": "BLR",
+    "oecId": "eublr",
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "capital": "Minsk",
+    "borders": [
+      "lv",
+      "lt",
+      "pl",
+      "ru",
+      "ua"
+    ],
+    "flag": "🇧🇾",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bz": {
+    "name": "Belize",
+    "iso2": "bz",
+    "iso3": "BLZ",
+    "oecId": "nablz",
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "Belmopan",
+    "borders": [
+      "gt",
+      "mx"
+    ],
+    "flag": "🇧🇿",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bm": {
+    "name": "Bermuda",
+    "iso2": "bm",
+    "iso3": "BMU",
+    "oecId": "nabmu",
+    "continent": "Americas",
+    "region": "North America",
+    "capital": "Hamilton",
+    "borders": [],
+    "flag": "🇧🇲",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bo": {
+    "name": "Bolivia",
+    "iso2": "bo",
+    "iso3": "BOL",
+    "oecId": "sabol",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Sucre",
+    "borders": [
+      "ar",
+      "br",
+      "cl",
+      "py",
+      "pe"
+    ],
+    "flag": "🇧🇴",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bq": {
+    "name": "Caribbean Netherlands",
+    "iso2": "bq",
+    "iso3": "BES",
+    "oecId": "nabes",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Kralendijk",
+    "borders": [],
+    "flag": "",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "br": {
+    "name": "Brazil",
+    "iso2": "br",
+    "iso3": "BRA",
+    "oecId": "sabra",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Brasília",
+    "borders": [
+      "ar",
+      "bo",
+      "co",
+      "gf",
+      "gy",
+      "py",
+      "pe",
+      "sr",
+      "uy",
+      "ve"
+    ],
+    "flag": "🇧🇷",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bb": {
+    "name": "Barbados",
+    "iso2": "bb",
+    "iso3": "BRB",
+    "oecId": "nabrb",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Bridgetown",
+    "borders": [],
+    "flag": "🇧🇧",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bn": {
+    "name": "Brunei",
+    "iso2": "bn",
+    "iso3": "BRN",
+    "oecId": "asbrn",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Bandar Seri Begawan",
+    "borders": [
+      "my"
+    ],
+    "flag": "🇧🇳",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bt": {
+    "name": "Bhutan",
+    "iso2": "bt",
+    "iso3": "BTN",
+    "oecId": "asbtn",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Thimphu",
+    "borders": [
+      "cn",
+      "in"
+    ],
+    "flag": "🇧🇹",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "bv": {
+    "name": "Bouvet Island",
+    "iso2": "bv",
+    "iso3": "BVT",
+    "oecId": null,
+    "continent": "Antarctic",
+    "region": "",
+    "capital": null,
+    "borders": [],
+    "flag": "🇧🇻",
+    "firstLetter": "B",
+    "inTradle": false
+  },
+  "bw": {
+    "name": "Botswana",
+    "iso2": "bw",
+    "iso3": "BWA",
+    "oecId": "afbwa",
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Gaborone",
+    "borders": [
+      "na",
+      "za",
+      "zm",
+      "zw"
+    ],
+    "flag": "🇧🇼",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "cf": {
+    "name": "Central African Republic",
+    "iso2": "cf",
+    "iso3": "CAF",
+    "oecId": "afcaf",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Bangui",
+    "borders": [
+      "cm",
+      "td",
+      "cd",
+      "cg",
+      "ss",
+      "sd"
+    ],
+    "flag": "🇨🇫",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "ca": {
+    "name": "Canada",
+    "iso2": "ca",
+    "iso3": "CAN",
+    "oecId": "nacan",
+    "continent": "Americas",
+    "region": "North America",
+    "capital": "Ottawa",
+    "borders": [
+      "us"
+    ],
+    "flag": "🇨🇦",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cc": {
+    "name": "Cocos (Keeling) Islands",
+    "iso2": "cc",
+    "iso3": "CCK",
+    "oecId": "ascck",
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "West Island",
+    "borders": [],
+    "flag": "🇨🇨",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "ch": {
+    "name": "Switzerland",
+    "iso2": "ch",
+    "iso3": "CHE",
+    "oecId": "euche",
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Bern",
+    "borders": [
+      "at",
+      "fr",
+      "it",
+      "li",
+      "de"
+    ],
+    "flag": "🇨🇭",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "cl": {
+    "name": "Chile",
+    "iso2": "cl",
+    "iso3": "CHL",
+    "oecId": "sachl",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Santiago",
+    "borders": [
+      "ar",
+      "bo",
+      "pe"
+    ],
+    "flag": "🇨🇱",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cn": {
+    "name": "China",
+    "iso2": "cn",
+    "iso3": "CHN",
+    "oecId": "aschn",
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Beijing",
+    "borders": [
+      "af",
+      "bt",
+      "mm",
+      "hk",
+      "in",
+      "kz",
+      "np",
+      "kp",
+      "kg",
+      "la",
+      "mo",
+      "mn",
+      "pk",
+      "ru",
+      "tj",
+      "vn"
+    ],
+    "flag": "🇨🇳",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "ci": {
+    "name": "Ivory Coast",
+    "iso2": "ci",
+    "iso3": "CIV",
+    "oecId": "afciv",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Yamoussoukro",
+    "borders": [
+      "bf",
+      "gh",
+      "gn",
+      "lr",
+      "ml"
+    ],
+    "flag": "🇨🇮",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "cm": {
+    "name": "Cameroon",
+    "iso2": "cm",
+    "iso3": "CMR",
+    "oecId": "afcmr",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Yaoundé",
+    "borders": [
+      "cf",
+      "td",
+      "cg",
+      "gq",
+      "ga",
+      "ng"
+    ],
+    "flag": "🇨🇲",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cd": {
+    "name": "DR Congo",
+    "iso2": "cd",
+    "iso3": "COD",
+    "oecId": "afcod",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Kinshasa",
+    "borders": [
+      "ao",
+      "bi",
+      "cf",
+      "cg",
+      "rw",
+      "ss",
+      "tz",
+      "ug",
+      "zm"
+    ],
+    "flag": "🇨🇩",
+    "firstLetter": "D",
+    "inTradle": true
+  },
+  "cg": {
+    "name": "Congo",
+    "iso2": "cg",
+    "iso3": "COG",
+    "oecId": "afcog",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Brazzaville",
+    "borders": [
+      "ao",
+      "cm",
+      "cf",
+      "cd",
+      "ga"
+    ],
+    "flag": "🇨🇬",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "ck": {
+    "name": "Cook Islands",
+    "iso2": "ck",
+    "iso3": "COK",
+    "oecId": "occok",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Avarua",
+    "borders": [],
+    "flag": "🇨🇰",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "co": {
+    "name": "Colombia",
+    "iso2": "co",
+    "iso3": "COL",
+    "oecId": "sacol",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Bogotá",
+    "borders": [
+      "br",
+      "ec",
+      "pa",
+      "pe",
+      "ve"
+    ],
+    "flag": "🇨🇴",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "km": {
+    "name": "Comoros",
+    "iso2": "km",
+    "iso3": "COM",
+    "oecId": "afcom",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Moroni",
+    "borders": [],
+    "flag": "🇰🇲",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cv": {
+    "name": "Cape Verde",
+    "iso2": "cv",
+    "iso3": "CPV",
+    "oecId": "afcpv",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Praia",
+    "borders": [],
+    "flag": "🇨🇻",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cr": {
+    "name": "Costa Rica",
+    "iso2": "cr",
+    "iso3": "CRI",
+    "oecId": "nacri",
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "San José",
+    "borders": [
+      "ni",
+      "pa"
+    ],
+    "flag": "🇨🇷",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cu": {
+    "name": "Cuba",
+    "iso2": "cu",
+    "iso3": "CUB",
+    "oecId": "nacub",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Havana",
+    "borders": [],
+    "flag": "🇨🇺",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cw": {
+    "name": "Curaçao",
+    "iso2": "cw",
+    "iso3": "CUW",
+    "oecId": "nacuw",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Willemstad",
+    "borders": [],
+    "flag": "🇨🇼",
+    "firstLetter": "C",
+    "inTradle": false
+  },
+  "cx": {
+    "name": "Christmas Island",
+    "iso2": "cx",
+    "iso3": "CXR",
+    "oecId": "ascxr",
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "Flying Fish Cove",
+    "borders": [],
+    "flag": "🇨🇽",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "ky": {
+    "name": "Cayman Islands",
+    "iso2": "ky",
+    "iso3": "CYM",
+    "oecId": "nacym",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "George Town",
+    "borders": [],
+    "flag": "🇰🇾",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cy": {
+    "name": "Cyprus",
+    "iso2": "cy",
+    "iso3": "CYP",
+    "oecId": "ascyp",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Nicosia",
+    "borders": [],
+    "flag": "🇨🇾",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "cz": {
+    "name": "Czechia",
+    "iso2": "cz",
+    "iso3": "CZE",
+    "oecId": "eucze",
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Prague",
+    "borders": [
+      "at",
+      "de",
+      "pl",
+      "sk"
+    ],
+    "flag": "🇨🇿",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "de": {
+    "name": "Germany",
+    "iso2": "de",
+    "iso3": "DEU",
+    "oecId": "eudeu",
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Berlin",
+    "borders": [
+      "at",
+      "be",
+      "cz",
+      "dk",
+      "fr",
+      "lu",
+      "nl",
+      "pl",
+      "ch"
+    ],
+    "flag": "🇩🇪",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "dj": {
+    "name": "Djibouti",
+    "iso2": "dj",
+    "iso3": "DJI",
+    "oecId": "afdji",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Djibouti",
+    "borders": [
+      "er",
+      "et",
+      "so"
+    ],
+    "flag": "🇩🇯",
+    "firstLetter": "D",
+    "inTradle": true
+  },
+  "dm": {
+    "name": "Dominica",
+    "iso2": "dm",
+    "iso3": "DMA",
+    "oecId": "nadma",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Roseau",
+    "borders": [],
+    "flag": "🇩🇲",
+    "firstLetter": "D",
+    "inTradle": true
+  },
+  "dk": {
+    "name": "Denmark",
+    "iso2": "dk",
+    "iso3": "DNK",
+    "oecId": "eudnk",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Copenhagen",
+    "borders": [
+      "de"
+    ],
+    "flag": "🇩🇰",
+    "firstLetter": "D",
+    "inTradle": true
+  },
+  "do": {
+    "name": "Dominican Republic",
+    "iso2": "do",
+    "iso3": "DOM",
+    "oecId": "nadom",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Santo Domingo",
+    "borders": [
+      "ht"
+    ],
+    "flag": "🇩🇴",
+    "firstLetter": "D",
+    "inTradle": true
+  },
+  "dz": {
+    "name": "Algeria",
+    "iso2": "dz",
+    "iso3": "DZA",
+    "oecId": "afdza",
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Algiers",
+    "borders": [
+      "tn",
+      "ly",
+      "ne",
+      "eh",
+      "mr",
+      "ml",
+      "ma"
+    ],
+    "flag": "🇩🇿",
+    "firstLetter": "A",
+    "inTradle": true
+  },
+  "ec": {
+    "name": "Ecuador",
+    "iso2": "ec",
+    "iso3": "ECU",
+    "oecId": "saecu",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Quito",
+    "borders": [
+      "co",
+      "pe"
+    ],
+    "flag": "🇪🇨",
+    "firstLetter": "E",
+    "inTradle": true
+  },
+  "eg": {
+    "name": "Egypt",
+    "iso2": "eg",
+    "iso3": "EGY",
+    "oecId": "afegy",
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Cairo",
+    "borders": [
+      "il",
+      "ly",
+      "ps",
+      "sd"
+    ],
+    "flag": "🇪🇬",
+    "firstLetter": "E",
+    "inTradle": true
+  },
+  "er": {
+    "name": "Eritrea",
+    "iso2": "er",
+    "iso3": "ERI",
+    "oecId": "aferi",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Asmara",
+    "borders": [
+      "dj",
+      "et",
+      "sd"
+    ],
+    "flag": "🇪🇷",
+    "firstLetter": "E",
+    "inTradle": true
+  },
+  "eh": {
+    "name": "Western Sahara",
+    "iso2": "eh",
+    "iso3": "ESH",
+    "oecId": null,
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "El Aaiún",
+    "borders": [
+      "dz",
+      "mr",
+      "ma"
+    ],
+    "flag": "🇪🇭",
+    "firstLetter": "W",
+    "inTradle": false
+  },
+  "es": {
+    "name": "Spain",
+    "iso2": "es",
+    "iso3": "ESP",
+    "oecId": "euesp",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Madrid",
+    "borders": [
+      "ad",
+      "fr",
+      "gi",
+      "pt",
+      "ma"
+    ],
+    "flag": "🇪🇸",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "ee": {
+    "name": "Estonia",
+    "iso2": "ee",
+    "iso3": "EST",
+    "oecId": "euest",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Tallinn",
+    "borders": [
+      "lv",
+      "ru"
+    ],
+    "flag": "🇪🇪",
+    "firstLetter": "E",
+    "inTradle": true
+  },
+  "et": {
+    "name": "Ethiopia",
+    "iso2": "et",
+    "iso3": "ETH",
+    "oecId": "afeth",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Addis Ababa",
+    "borders": [
+      "dj",
+      "er",
+      "ke",
+      "so",
+      "ss",
+      "sd"
+    ],
+    "flag": "🇪🇹",
+    "firstLetter": "E",
+    "inTradle": true
+  },
+  "fi": {
+    "name": "Finland",
+    "iso2": "fi",
+    "iso3": "FIN",
+    "oecId": "eufin",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Helsinki",
+    "borders": [
+      "no",
+      "se",
+      "ru"
+    ],
+    "flag": "🇫🇮",
+    "firstLetter": "F",
+    "inTradle": true
+  },
+  "fj": {
+    "name": "Fiji",
+    "iso2": "fj",
+    "iso3": "FJI",
+    "oecId": "ocfji",
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "capital": "Suva",
+    "borders": [],
+    "flag": "🇫🇯",
+    "firstLetter": "F",
+    "inTradle": true
+  },
+  "fk": {
+    "name": "Falkland Islands",
+    "iso2": "fk",
+    "iso3": "FLK",
+    "oecId": "saflk",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Stanley",
+    "borders": [],
+    "flag": "🇫🇰",
+    "firstLetter": "F",
+    "inTradle": true
+  },
+  "fr": {
+    "name": "France",
+    "iso2": "fr",
+    "iso3": "FRA",
+    "oecId": "eufra",
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Paris",
+    "borders": [
+      "ad",
+      "be",
+      "de",
+      "it",
+      "lu",
+      "mc",
+      "es",
+      "ch"
+    ],
+    "flag": "🇫🇷",
+    "firstLetter": "F",
+    "inTradle": true
+  },
+  "fo": {
+    "name": "Faroe Islands",
+    "iso2": "fo",
+    "iso3": "FRO",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Tórshavn",
+    "borders": [],
+    "flag": "🇫🇴",
+    "firstLetter": "F",
+    "inTradle": false
+  },
+  "fm": {
+    "name": "Micronesia",
+    "iso2": "fm",
+    "iso3": "FSM",
+    "oecId": "ocfsm",
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Palikir",
+    "borders": [],
+    "flag": "🇫🇲",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "ga": {
+    "name": "Gabon",
+    "iso2": "ga",
+    "iso3": "GAB",
+    "oecId": "afgab",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Libreville",
+    "borders": [
+      "cm",
+      "cg",
+      "gq"
+    ],
+    "flag": "🇬🇦",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gb": {
+    "name": "United Kingdom",
+    "iso2": "gb",
+    "iso3": "GBR",
+    "oecId": "eugbr",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "London",
+    "borders": [
+      "ie"
+    ],
+    "flag": "🇬🇧",
+    "firstLetter": "U",
+    "inTradle": true
+  },
+  "ge": {
+    "name": "Georgia",
+    "iso2": "ge",
+    "iso3": "GEO",
+    "oecId": "asgeo",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Tbilisi",
+    "borders": [
+      "am",
+      "az",
+      "ru",
+      "tr"
+    ],
+    "flag": "🇬🇪",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gg": {
+    "name": "Guernsey",
+    "iso2": "gg",
+    "iso3": "GGY",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "St. Peter Port",
+    "borders": [],
+    "flag": "🇬🇬",
+    "firstLetter": "G",
+    "inTradle": false
+  },
+  "gh": {
+    "name": "Ghana",
+    "iso2": "gh",
+    "iso3": "GHA",
+    "oecId": "afgha",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Accra",
+    "borders": [
+      "bf",
+      "ci",
+      "tg"
+    ],
+    "flag": "🇬🇭",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gi": {
+    "name": "Gibraltar",
+    "iso2": "gi",
+    "iso3": "GIB",
+    "oecId": "eugib",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Gibraltar",
+    "borders": [
+      "es"
+    ],
+    "flag": "🇬🇮",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gn": {
+    "name": "Guinea",
+    "iso2": "gn",
+    "iso3": "GIN",
+    "oecId": "afgin",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Conakry",
+    "borders": [
+      "ci",
+      "gw",
+      "lr",
+      "ml",
+      "sn",
+      "sl"
+    ],
+    "flag": "🇬🇳",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gp": {
+    "name": "Guadeloupe",
+    "iso2": "gp",
+    "iso3": "GLP",
+    "oecId": null,
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Basse-Terre",
+    "borders": [],
+    "flag": "🇬🇵",
+    "firstLetter": "G",
+    "inTradle": false
+  },
+  "gm": {
+    "name": "Gambia",
+    "iso2": "gm",
+    "iso3": "GMB",
+    "oecId": "afgmb",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Banjul",
+    "borders": [
+      "sn"
+    ],
+    "flag": "🇬🇲",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gw": {
+    "name": "Guinea-Bissau",
+    "iso2": "gw",
+    "iso3": "GNB",
+    "oecId": "afgnb",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Bissau",
+    "borders": [
+      "gn",
+      "sn"
+    ],
+    "flag": "🇬🇼",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gq": {
+    "name": "Equatorial Guinea",
+    "iso2": "gq",
+    "iso3": "GNQ",
+    "oecId": "afgnq",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Malabo",
+    "borders": [
+      "cm",
+      "ga"
+    ],
+    "flag": "🇬🇶",
+    "firstLetter": "E",
+    "inTradle": true
+  },
+  "gr": {
+    "name": "Greece",
+    "iso2": "gr",
+    "iso3": "GRC",
+    "oecId": "eugrc",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Athens",
+    "borders": [
+      "al",
+      "bg",
+      "tr",
+      "mk"
+    ],
+    "flag": "🇬🇷",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gd": {
+    "name": "Grenada",
+    "iso2": "gd",
+    "iso3": "GRD",
+    "oecId": "nagrd",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "St. George's",
+    "borders": [],
+    "flag": "🇬🇩",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gl": {
+    "name": "Greenland",
+    "iso2": "gl",
+    "iso3": "GRL",
+    "oecId": "nagrl",
+    "continent": "Americas",
+    "region": "North America",
+    "capital": "Nuuk",
+    "borders": [],
+    "flag": "🇬🇱",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gt": {
+    "name": "Guatemala",
+    "iso2": "gt",
+    "iso3": "GTM",
+    "oecId": "nagtm",
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "Guatemala City",
+    "borders": [
+      "bz",
+      "sv",
+      "hn",
+      "mx"
+    ],
+    "flag": "🇬🇹",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "gf": {
+    "name": "French Guiana",
+    "iso2": "gf",
+    "iso3": "GUF",
+    "oecId": null,
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Cayenne",
+    "borders": [
+      "br",
+      "sr"
+    ],
+    "flag": "🇬🇫",
+    "firstLetter": "F",
+    "inTradle": false
+  },
+  "gu": {
+    "name": "Guam",
+    "iso2": "gu",
+    "iso3": "GUM",
+    "oecId": "ocgum",
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Hagåtña",
+    "borders": [],
+    "flag": "🇬🇺",
+    "firstLetter": "G",
+    "inTradle": false
+  },
+  "gy": {
+    "name": "Guyana",
+    "iso2": "gy",
+    "iso3": "GUY",
+    "oecId": "saguy",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Georgetown",
+    "borders": [
+      "br",
+      "sr",
+      "ve"
+    ],
+    "flag": "🇬🇾",
+    "firstLetter": "G",
+    "inTradle": true
+  },
+  "hk": {
+    "name": "Hong Kong",
+    "iso2": "hk",
+    "iso3": "HKG",
+    "oecId": "ashkg",
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "City of Victoria",
+    "borders": [
+      "cn"
+    ],
+    "flag": "🇭🇰",
+    "firstLetter": "H",
+    "inTradle": true
+  },
+  "hm": {
+    "name": "Heard Island and McDonald Islands",
+    "iso2": "hm",
+    "iso3": "HMD",
+    "oecId": null,
+    "continent": "Antarctic",
+    "region": "",
+    "capital": null,
+    "borders": [],
+    "flag": "🇭🇲",
+    "firstLetter": "H",
+    "inTradle": false
+  },
+  "hn": {
+    "name": "Honduras",
+    "iso2": "hn",
+    "iso3": "HND",
+    "oecId": "nahnd",
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "Tegucigalpa",
+    "borders": [
+      "gt",
+      "sv",
+      "ni"
+    ],
+    "flag": "🇭🇳",
+    "firstLetter": "H",
+    "inTradle": true
+  },
+  "hr": {
+    "name": "Croatia",
+    "iso2": "hr",
+    "iso3": "HRV",
+    "oecId": "euhrv",
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Zagreb",
+    "borders": [
+      "ba",
+      "hu",
+      "me",
+      "rs",
+      "si"
+    ],
+    "flag": "🇭🇷",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "ht": {
+    "name": "Haiti",
+    "iso2": "ht",
+    "iso3": "HTI",
+    "oecId": "nahti",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Port-au-Prince",
+    "borders": [
+      "do"
+    ],
+    "flag": "🇭🇹",
+    "firstLetter": "H",
+    "inTradle": true
+  },
+  "hu": {
+    "name": "Hungary",
+    "iso2": "hu",
+    "iso3": "HUN",
+    "oecId": "euhun",
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Budapest",
+    "borders": [
+      "at",
+      "hr",
+      "ro",
+      "rs",
+      "sk",
+      "si",
+      "ua"
+    ],
+    "flag": "🇭🇺",
+    "firstLetter": "H",
+    "inTradle": true
+  },
+  "id": {
+    "name": "Indonesia",
+    "iso2": "id",
+    "iso3": "IDN",
+    "oecId": "asidn",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Jakarta",
+    "borders": [
+      "tl",
+      "my",
+      "pg"
+    ],
+    "flag": "🇮🇩",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "im": {
+    "name": "Isle of Man",
+    "iso2": "im",
+    "iso3": "IMN",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Douglas",
+    "borders": [],
+    "flag": "🇮🇲",
+    "firstLetter": "I",
+    "inTradle": false
+  },
+  "in": {
+    "name": "India",
+    "iso2": "in",
+    "iso3": "IND",
+    "oecId": "asind",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "New Delhi",
+    "borders": [
+      "bd",
+      "bt",
+      "mm",
+      "cn",
+      "np",
+      "pk"
+    ],
+    "flag": "🇮🇳",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "io": {
+    "name": "British Indian Ocean Territory",
+    "iso2": "io",
+    "iso3": "IOT",
+    "oecId": "asiot",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Diego Garcia",
+    "borders": [],
+    "flag": "🇮🇴",
+    "firstLetter": "B",
+    "inTradle": false
+  },
+  "ie": {
+    "name": "Ireland",
+    "iso2": "ie",
+    "iso3": "IRL",
+    "oecId": "euirl",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Dublin",
+    "borders": [
+      "gb"
+    ],
+    "flag": "🇮🇪",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "ir": {
+    "name": "Iran",
+    "iso2": "ir",
+    "iso3": "IRN",
+    "oecId": "asirn",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Tehran",
+    "borders": [
+      "af",
+      "am",
+      "az",
+      "iq",
+      "pk",
+      "tr",
+      "tm"
+    ],
+    "flag": "🇮🇷",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "iq": {
+    "name": "Iraq",
+    "iso2": "iq",
+    "iso3": "IRQ",
+    "oecId": "asirq",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Baghdad",
+    "borders": [
+      "ir",
+      "jo",
+      "kw",
+      "sa",
+      "sy",
+      "tr"
+    ],
+    "flag": "🇮🇶",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "is": {
+    "name": "Iceland",
+    "iso2": "is",
+    "iso3": "ISL",
+    "oecId": "euisl",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Reykjavik",
+    "borders": [],
+    "flag": "🇮🇸",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "il": {
+    "name": "Israel",
+    "iso2": "il",
+    "iso3": "ISR",
+    "oecId": "asisr",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Jerusalem",
+    "borders": [
+      "eg",
+      "jo",
+      "lb",
+      "ps",
+      "sy"
+    ],
+    "flag": "🇮🇱",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "it": {
+    "name": "Italy",
+    "iso2": "it",
+    "iso3": "ITA",
+    "oecId": "euita",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Rome",
+    "borders": [
+      "at",
+      "fr",
+      "sm",
+      "si",
+      "ch",
+      "va"
+    ],
+    "flag": "🇮🇹",
+    "firstLetter": "I",
+    "inTradle": true
+  },
+  "jm": {
+    "name": "Jamaica",
+    "iso2": "jm",
+    "iso3": "JAM",
+    "oecId": "najam",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Kingston",
+    "borders": [],
+    "flag": "🇯🇲",
+    "firstLetter": "J",
+    "inTradle": true
+  },
+  "je": {
+    "name": "Jersey",
+    "iso2": "je",
+    "iso3": "JEY",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Saint Helier",
+    "borders": [],
+    "flag": "🇯🇪",
+    "firstLetter": "J",
+    "inTradle": false
+  },
+  "jo": {
+    "name": "Jordan",
+    "iso2": "jo",
+    "iso3": "JOR",
+    "oecId": "asjor",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Amman",
+    "borders": [
+      "iq",
+      "il",
+      "ps",
+      "sa",
+      "sy"
+    ],
+    "flag": "🇯🇴",
+    "firstLetter": "J",
+    "inTradle": true
+  },
+  "jp": {
+    "name": "Japan",
+    "iso2": "jp",
+    "iso3": "JPN",
+    "oecId": "asjpn",
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Tokyo",
+    "borders": [],
+    "flag": "🇯🇵",
+    "firstLetter": "J",
+    "inTradle": true
+  },
+  "kz": {
+    "name": "Kazakhstan",
+    "iso2": "kz",
+    "iso3": "KAZ",
+    "oecId": "askaz",
+    "continent": "Asia",
+    "region": "Central Asia",
+    "capital": "Astana",
+    "borders": [
+      "cn",
+      "kg",
+      "ru",
+      "tm",
+      "uz"
+    ],
+    "flag": "🇰🇿",
+    "firstLetter": "K",
+    "inTradle": true
+  },
+  "ke": {
+    "name": "Kenya",
+    "iso2": "ke",
+    "iso3": "KEN",
+    "oecId": "afken",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Nairobi",
+    "borders": [
+      "et",
+      "so",
+      "ss",
+      "tz",
+      "ug"
+    ],
+    "flag": "🇰🇪",
+    "firstLetter": "K",
+    "inTradle": true
+  },
+  "kg": {
+    "name": "Kyrgyzstan",
+    "iso2": "kg",
+    "iso3": "KGZ",
+    "oecId": "askgz",
+    "continent": "Asia",
+    "region": "Central Asia",
+    "capital": "Bishkek",
+    "borders": [
+      "cn",
+      "kz",
+      "tj",
+      "uz"
+    ],
+    "flag": "🇰🇬",
+    "firstLetter": "K",
+    "inTradle": true
+  },
+  "kh": {
+    "name": "Cambodia",
+    "iso2": "kh",
+    "iso3": "KHM",
+    "oecId": "askhm",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Phnom Penh",
+    "borders": [
+      "la",
+      "th",
+      "vn"
+    ],
+    "flag": "🇰🇭",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "ki": {
+    "name": "Kiribati",
+    "iso2": "ki",
+    "iso3": "KIR",
+    "oecId": "ockir",
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "South Tarawa",
+    "borders": [],
+    "flag": "🇰🇮",
+    "firstLetter": "K",
+    "inTradle": true
+  },
+  "kn": {
+    "name": "Saint Kitts and Nevis",
+    "iso2": "kn",
+    "iso3": "KNA",
+    "oecId": "nakna",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Basseterre",
+    "borders": [],
+    "flag": "🇰🇳",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "kr": {
+    "name": "South Korea",
+    "iso2": "kr",
+    "iso3": "KOR",
+    "oecId": "askor",
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Seoul",
+    "borders": [
+      "kp"
+    ],
+    "flag": "🇰🇷",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "xk": {
+    "name": "Kosovo",
+    "iso2": "xk",
+    "iso3": "UNK",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Pristina",
+    "borders": [
+      "al",
+      "mk",
+      "me",
+      "rs"
+    ],
+    "flag": "🇽🇰",
+    "firstLetter": "K",
+    "inTradle": false
+  },
+  "kw": {
+    "name": "Kuwait",
+    "iso2": "kw",
+    "iso3": "KWT",
+    "oecId": "askwt",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Kuwait City",
+    "borders": [
+      "iq",
+      "sa"
+    ],
+    "flag": "🇰🇼",
+    "firstLetter": "K",
+    "inTradle": true
+  },
+  "la": {
+    "name": "Laos",
+    "iso2": "la",
+    "iso3": "LAO",
+    "oecId": "aslao",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Vientiane",
+    "borders": [
+      "mm",
+      "kh",
+      "cn",
+      "th",
+      "vn"
+    ],
+    "flag": "🇱🇦",
+    "firstLetter": "L",
+    "inTradle": true
+  },
+  "lb": {
+    "name": "Lebanon",
+    "iso2": "lb",
+    "iso3": "LBN",
+    "oecId": "aslbn",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Beirut",
+    "borders": [
+      "il",
+      "sy"
+    ],
+    "flag": "🇱🇧",
+    "firstLetter": "L",
+    "inTradle": true
+  },
+  "lr": {
+    "name": "Liberia",
+    "iso2": "lr",
+    "iso3": "LBR",
+    "oecId": "aflbr",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Monrovia",
+    "borders": [
+      "gn",
+      "ci",
+      "sl"
+    ],
+    "flag": "🇱🇷",
+    "firstLetter": "L",
+    "inTradle": true
+  },
+  "ly": {
+    "name": "Libya",
+    "iso2": "ly",
+    "iso3": "LBY",
+    "oecId": "aflby",
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Tripoli",
+    "borders": [
+      "dz",
+      "td",
+      "eg",
+      "ne",
+      "sd",
+      "tn"
+    ],
+    "flag": "🇱🇾",
+    "firstLetter": "L",
+    "inTradle": true
+  },
+  "lc": {
+    "name": "Saint Lucia",
+    "iso2": "lc",
+    "iso3": "LCA",
+    "oecId": "nalca",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Castries",
+    "borders": [],
+    "flag": "🇱🇨",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "li": {
+    "name": "Liechtenstein",
+    "iso2": "li",
+    "iso3": "LIE",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Vaduz",
+    "borders": [
+      "at",
+      "ch"
+    ],
+    "flag": "🇱🇮",
+    "firstLetter": "L",
+    "inTradle": false
+  },
+  "lk": {
+    "name": "Sri Lanka",
+    "iso2": "lk",
+    "iso3": "LKA",
+    "oecId": "aslka",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Colombo",
+    "borders": [
+      "in"
+    ],
+    "flag": "🇱🇰",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "ls": {
+    "name": "Lesotho",
+    "iso2": "ls",
+    "iso3": "LSO",
+    "oecId": "aflso",
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Maseru",
+    "borders": [
+      "za"
+    ],
+    "flag": "🇱🇸",
+    "firstLetter": "L",
+    "inTradle": true
+  },
+  "lt": {
+    "name": "Lithuania",
+    "iso2": "lt",
+    "iso3": "LTU",
+    "oecId": "eultu",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Vilnius",
+    "borders": [
+      "by",
+      "lv",
+      "pl",
+      "ru"
+    ],
+    "flag": "🇱🇹",
+    "firstLetter": "L",
+    "inTradle": true
+  },
+  "lu": {
+    "name": "Luxembourg",
+    "iso2": "lu",
+    "iso3": "LUX",
+    "oecId": "eulux",
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Luxembourg",
+    "borders": [
+      "be",
+      "fr",
+      "de"
+    ],
+    "flag": "🇱🇺",
+    "firstLetter": "L",
+    "inTradle": true
+  },
+  "lv": {
+    "name": "Latvia",
+    "iso2": "lv",
+    "iso3": "LVA",
+    "oecId": "eulva",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Riga",
+    "borders": [
+      "by",
+      "ee",
+      "lt",
+      "ru"
+    ],
+    "flag": "🇱🇻",
+    "firstLetter": "L",
+    "inTradle": true
+  },
+  "mo": {
+    "name": "Macau",
+    "iso2": "mo",
+    "iso3": "MAC",
+    "oecId": "asmac",
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": null,
+    "borders": [
+      "cn"
+    ],
+    "flag": "🇲🇴",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mf": {
+    "name": "Saint Martin",
+    "iso2": "mf",
+    "iso3": "MAF",
+    "oecId": "namaf",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Marigot",
+    "borders": [
+      "sx"
+    ],
+    "flag": "🇲🇫",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "ma": {
+    "name": "Morocco",
+    "iso2": "ma",
+    "iso3": "MAR",
+    "oecId": "afmar",
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Rabat",
+    "borders": [
+      "dz",
+      "eh",
+      "es"
+    ],
+    "flag": "🇲🇦",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mc": {
+    "name": "Monaco",
+    "iso2": "mc",
+    "iso3": "MCO",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Monaco",
+    "borders": [
+      "fr"
+    ],
+    "flag": "🇲🇨",
+    "firstLetter": "M",
+    "inTradle": false
+  },
+  "md": {
+    "name": "Moldova",
+    "iso2": "md",
+    "iso3": "MDA",
+    "oecId": "eumda",
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "capital": "Chișinău",
+    "borders": [
+      "ro",
+      "ua"
+    ],
+    "flag": "🇲🇩",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mg": {
+    "name": "Madagascar",
+    "iso2": "mg",
+    "iso3": "MDG",
+    "oecId": "afmdg",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Antananarivo",
+    "borders": [],
+    "flag": "🇲🇬",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mv": {
+    "name": "Maldives",
+    "iso2": "mv",
+    "iso3": "MDV",
+    "oecId": "asmdv",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Malé",
+    "borders": [],
+    "flag": "🇲🇻",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mx": {
+    "name": "Mexico",
+    "iso2": "mx",
+    "iso3": "MEX",
+    "oecId": "namex",
+    "continent": "Americas",
+    "region": "North America",
+    "capital": "Mexico City",
+    "borders": [
+      "bz",
+      "gt",
+      "us"
+    ],
+    "flag": "🇲🇽",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mh": {
+    "name": "Marshall Islands",
+    "iso2": "mh",
+    "iso3": "MHL",
+    "oecId": "ocmhl",
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Majuro",
+    "borders": [],
+    "flag": "🇲🇭",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mk": {
+    "name": "North Macedonia",
+    "iso2": "mk",
+    "iso3": "MKD",
+    "oecId": "eumkd",
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Skopje",
+    "borders": [
+      "al",
+      "bg",
+      "gr",
+      "xk",
+      "rs"
+    ],
+    "flag": "🇲🇰",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "ml": {
+    "name": "Mali",
+    "iso2": "ml",
+    "iso3": "MLI",
+    "oecId": "afmli",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Bamako",
+    "borders": [
+      "dz",
+      "bf",
+      "gn",
+      "ci",
+      "mr",
+      "ne",
+      "sn"
+    ],
+    "flag": "🇲🇱",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mt": {
+    "name": "Malta",
+    "iso2": "mt",
+    "iso3": "MLT",
+    "oecId": "eumlt",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Valletta",
+    "borders": [],
+    "flag": "🇲🇹",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mm": {
+    "name": "Myanmar",
+    "iso2": "mm",
+    "iso3": "MMR",
+    "oecId": "asmmr",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Naypyidaw",
+    "borders": [
+      "bd",
+      "cn",
+      "in",
+      "la",
+      "th"
+    ],
+    "flag": "🇲🇲",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "me": {
+    "name": "Montenegro",
+    "iso2": "me",
+    "iso3": "MNE",
+    "oecId": "eumne",
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Podgorica",
+    "borders": [
+      "al",
+      "ba",
+      "hr",
+      "xk",
+      "rs"
+    ],
+    "flag": "🇲🇪",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mn": {
+    "name": "Mongolia",
+    "iso2": "mn",
+    "iso3": "MNG",
+    "oecId": "asmng",
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Ulan Bator",
+    "borders": [
+      "cn",
+      "ru"
+    ],
+    "flag": "🇲🇳",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mp": {
+    "name": "Northern Mariana Islands",
+    "iso2": "mp",
+    "iso3": "MNP",
+    "oecId": "ocmnp",
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Saipan",
+    "borders": [],
+    "flag": "🇲🇵",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "mz": {
+    "name": "Mozambique",
+    "iso2": "mz",
+    "iso3": "MOZ",
+    "oecId": "afmoz",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Maputo",
+    "borders": [
+      "mw",
+      "za",
+      "sz",
+      "tz",
+      "zm",
+      "zw"
+    ],
+    "flag": "🇲🇿",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mr": {
+    "name": "Mauritania",
+    "iso2": "mr",
+    "iso3": "MRT",
+    "oecId": "afmrt",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Nouakchott",
+    "borders": [
+      "dz",
+      "ml",
+      "sn",
+      "eh"
+    ],
+    "flag": "🇲🇷",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "ms": {
+    "name": "Montserrat",
+    "iso2": "ms",
+    "iso3": "MSR",
+    "oecId": "namsr",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Plymouth",
+    "borders": [],
+    "flag": "🇲🇸",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mq": {
+    "name": "Martinique",
+    "iso2": "mq",
+    "iso3": "MTQ",
+    "oecId": null,
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Fort-de-France",
+    "borders": [],
+    "flag": "🇲🇶",
+    "firstLetter": "M",
+    "inTradle": false
+  },
+  "mu": {
+    "name": "Mauritius",
+    "iso2": "mu",
+    "iso3": "MUS",
+    "oecId": "afmus",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Port Louis",
+    "borders": [],
+    "flag": "🇲🇺",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "mw": {
+    "name": "Malawi",
+    "iso2": "mw",
+    "iso3": "MWI",
+    "oecId": "afmwi",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Lilongwe",
+    "borders": [
+      "mz",
+      "tz",
+      "zm"
+    ],
+    "flag": "🇲🇼",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "my": {
+    "name": "Malaysia",
+    "iso2": "my",
+    "iso3": "MYS",
+    "oecId": "asmys",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Kuala Lumpur",
+    "borders": [
+      "bn",
+      "id",
+      "th"
+    ],
+    "flag": "🇲🇾",
+    "firstLetter": "M",
+    "inTradle": true
+  },
+  "yt": {
+    "name": "Mayotte",
+    "iso2": "yt",
+    "iso3": "MYT",
+    "oecId": "afmyt",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Mamoudzou",
+    "borders": [],
+    "flag": "🇾🇹",
+    "firstLetter": "M",
+    "inTradle": false
+  },
+  "na": {
+    "name": "Namibia",
+    "iso2": "na",
+    "iso3": "NAM",
+    "oecId": "afnam",
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Windhoek",
+    "borders": [
+      "ao",
+      "bw",
+      "za",
+      "zm"
+    ],
+    "flag": "🇳🇦",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "nc": {
+    "name": "New Caledonia",
+    "iso2": "nc",
+    "iso3": "NCL",
+    "oecId": "ocncl",
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "capital": "Nouméa",
+    "borders": [],
+    "flag": "🇳🇨",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "ne": {
+    "name": "Niger",
+    "iso2": "ne",
+    "iso3": "NER",
+    "oecId": "afner",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Niamey",
+    "borders": [
+      "dz",
+      "bj",
+      "bf",
+      "td",
+      "ly",
+      "ml",
+      "ng"
+    ],
+    "flag": "🇳🇪",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "nf": {
+    "name": "Norfolk Island",
+    "iso2": "nf",
+    "iso3": "NFK",
+    "oecId": "ocnfk",
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "Kingston",
+    "borders": [],
+    "flag": "🇳🇫",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "ng": {
+    "name": "Nigeria",
+    "iso2": "ng",
+    "iso3": "NGA",
+    "oecId": "afnga",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Abuja",
+    "borders": [
+      "bj",
+      "cm",
+      "td",
+      "ne"
+    ],
+    "flag": "🇳🇬",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "ni": {
+    "name": "Nicaragua",
+    "iso2": "ni",
+    "iso3": "NIC",
+    "oecId": "nanic",
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "Managua",
+    "borders": [
+      "cr",
+      "hn"
+    ],
+    "flag": "🇳🇮",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "nu": {
+    "name": "Niue",
+    "iso2": "nu",
+    "iso3": "NIU",
+    "oecId": "ocniu",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Alofi",
+    "borders": [],
+    "flag": "🇳🇺",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "nl": {
+    "name": "Netherlands",
+    "iso2": "nl",
+    "iso3": "NLD",
+    "oecId": "eunld",
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Amsterdam",
+    "borders": [
+      "be",
+      "de"
+    ],
+    "flag": "🇳🇱",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "no": {
+    "name": "Norway",
+    "iso2": "no",
+    "iso3": "NOR",
+    "oecId": "eunor",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Oslo",
+    "borders": [
+      "fi",
+      "se",
+      "ru"
+    ],
+    "flag": "🇳🇴",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "np": {
+    "name": "Nepal",
+    "iso2": "np",
+    "iso3": "NPL",
+    "oecId": "asnpl",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Kathmandu",
+    "borders": [
+      "cn",
+      "in"
+    ],
+    "flag": "🇳🇵",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "nr": {
+    "name": "Nauru",
+    "iso2": "nr",
+    "iso3": "NRU",
+    "oecId": "ocnru",
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Yaren",
+    "borders": [],
+    "flag": "🇳🇷",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "nz": {
+    "name": "New Zealand",
+    "iso2": "nz",
+    "iso3": "NZL",
+    "oecId": "ocnzl",
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "Wellington",
+    "borders": [],
+    "flag": "🇳🇿",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "om": {
+    "name": "Oman",
+    "iso2": "om",
+    "iso3": "OMN",
+    "oecId": "asomn",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Muscat",
+    "borders": [
+      "sa",
+      "ae",
+      "ye"
+    ],
+    "flag": "🇴🇲",
+    "firstLetter": "O",
+    "inTradle": true
+  },
+  "pk": {
+    "name": "Pakistan",
+    "iso2": "pk",
+    "iso3": "PAK",
+    "oecId": "aspak",
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Islamabad",
+    "borders": [
+      "af",
+      "cn",
+      "in",
+      "ir"
+    ],
+    "flag": "🇵🇰",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "pa": {
+    "name": "Panama",
+    "iso2": "pa",
+    "iso3": "PAN",
+    "oecId": "napan",
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "Panama City",
+    "borders": [
+      "co",
+      "cr"
+    ],
+    "flag": "🇵🇦",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "pn": {
+    "name": "Pitcairn Islands",
+    "iso2": "pn",
+    "iso3": "PCN",
+    "oecId": "ocpcn",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Adamstown",
+    "borders": [],
+    "flag": "🇵🇳",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "pe": {
+    "name": "Peru",
+    "iso2": "pe",
+    "iso3": "PER",
+    "oecId": "saper",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Lima",
+    "borders": [
+      "bo",
+      "br",
+      "cl",
+      "co",
+      "ec"
+    ],
+    "flag": "🇵🇪",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "ph": {
+    "name": "Philippines",
+    "iso2": "ph",
+    "iso3": "PHL",
+    "oecId": "asphl",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Manila",
+    "borders": [],
+    "flag": "🇵🇭",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "pw": {
+    "name": "Palau",
+    "iso2": "pw",
+    "iso3": "PLW",
+    "oecId": "ocplw",
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Ngerulmud",
+    "borders": [],
+    "flag": "🇵🇼",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "pg": {
+    "name": "Papua New Guinea",
+    "iso2": "pg",
+    "iso3": "PNG",
+    "oecId": "ocpng",
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "capital": "Port Moresby",
+    "borders": [
+      "id"
+    ],
+    "flag": "🇵🇬",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "pl": {
+    "name": "Poland",
+    "iso2": "pl",
+    "iso3": "POL",
+    "oecId": "eupol",
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Warsaw",
+    "borders": [
+      "by",
+      "cz",
+      "de",
+      "lt",
+      "ru",
+      "sk",
+      "ua"
+    ],
+    "flag": "🇵🇱",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "pr": {
+    "name": "Puerto Rico",
+    "iso2": "pr",
+    "iso3": "PRI",
+    "oecId": null,
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "San Juan",
+    "borders": [],
+    "flag": "🇵🇷",
+    "firstLetter": "P",
+    "inTradle": false
+  },
+  "kp": {
+    "name": "North Korea",
+    "iso2": "kp",
+    "iso3": "PRK",
+    "oecId": "asprk",
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Pyongyang",
+    "borders": [
+      "cn",
+      "kr",
+      "ru"
+    ],
+    "flag": "🇰🇵",
+    "firstLetter": "N",
+    "inTradle": true
+  },
+  "pt": {
+    "name": "Portugal",
+    "iso2": "pt",
+    "iso3": "PRT",
+    "oecId": "euprt",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Lisbon",
+    "borders": [
+      "es"
+    ],
+    "flag": "🇵🇹",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "py": {
+    "name": "Paraguay",
+    "iso2": "py",
+    "iso3": "PRY",
+    "oecId": "sapry",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Asunción",
+    "borders": [
+      "ar",
+      "bo",
+      "br"
+    ],
+    "flag": "🇵🇾",
+    "firstLetter": "P",
+    "inTradle": true
+  },
+  "ps": {
+    "name": "Palestine",
+    "iso2": "ps",
+    "iso3": "PSE",
+    "oecId": "aspse",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Ramallah",
+    "borders": [
+      "il",
+      "eg",
+      "jo"
+    ],
+    "flag": "🇵🇸",
+    "firstLetter": "P",
+    "inTradle": false
+  },
+  "pf": {
+    "name": "French Polynesia",
+    "iso2": "pf",
+    "iso3": "PYF",
+    "oecId": "ocpyf",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Papeetē",
+    "borders": [],
+    "flag": "🇵🇫",
+    "firstLetter": "F",
+    "inTradle": true
+  },
+  "qa": {
+    "name": "Qatar",
+    "iso2": "qa",
+    "iso3": "QAT",
+    "oecId": "asqat",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Doha",
+    "borders": [
+      "sa"
+    ],
+    "flag": "🇶🇦",
+    "firstLetter": "Q",
+    "inTradle": true
+  },
+  "re": {
+    "name": "Réunion",
+    "iso2": "re",
+    "iso3": "REU",
+    "oecId": null,
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Saint-Denis",
+    "borders": [],
+    "flag": "🇷🇪",
+    "firstLetter": "R",
+    "inTradle": false
+  },
+  "ro": {
+    "name": "Romania",
+    "iso2": "ro",
+    "iso3": "ROU",
+    "oecId": "eurou",
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Bucharest",
+    "borders": [
+      "bg",
+      "hu",
+      "md",
+      "rs",
+      "ua"
+    ],
+    "flag": "🇷🇴",
+    "firstLetter": "R",
+    "inTradle": true
+  },
+  "ru": {
+    "name": "Russia",
+    "iso2": "ru",
+    "iso3": "RUS",
+    "oecId": "eurus",
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "capital": "Moscow",
+    "borders": [
+      "az",
+      "by",
+      "cn",
+      "ee",
+      "fi",
+      "ge",
+      "kz",
+      "kp",
+      "lv",
+      "lt",
+      "mn",
+      "no",
+      "pl",
+      "ua"
+    ],
+    "flag": "🇷🇺",
+    "firstLetter": "R",
+    "inTradle": true
+  },
+  "rw": {
+    "name": "Rwanda",
+    "iso2": "rw",
+    "iso3": "RWA",
+    "oecId": "afrwa",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Kigali",
+    "borders": [
+      "bi",
+      "cd",
+      "tz",
+      "ug"
+    ],
+    "flag": "🇷🇼",
+    "firstLetter": "R",
+    "inTradle": true
+  },
+  "sa": {
+    "name": "Saudi Arabia",
+    "iso2": "sa",
+    "iso3": "SAU",
+    "oecId": "assau",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Riyadh",
+    "borders": [
+      "iq",
+      "jo",
+      "kw",
+      "om",
+      "qa",
+      "ae",
+      "ye"
+    ],
+    "flag": "🇸🇦",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sd": {
+    "name": "Sudan",
+    "iso2": "sd",
+    "iso3": "SDN",
+    "oecId": "afsdn",
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Khartoum",
+    "borders": [
+      "cf",
+      "td",
+      "eg",
+      "er",
+      "et",
+      "ly",
+      "ss"
+    ],
+    "flag": "🇸🇩",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sn": {
+    "name": "Senegal",
+    "iso2": "sn",
+    "iso3": "SEN",
+    "oecId": "afsen",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Dakar",
+    "borders": [
+      "gm",
+      "gn",
+      "gw",
+      "ml",
+      "mr"
+    ],
+    "flag": "🇸🇳",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sg": {
+    "name": "Singapore",
+    "iso2": "sg",
+    "iso3": "SGP",
+    "oecId": "assgp",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Singapore",
+    "borders": [],
+    "flag": "🇸🇬",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "gs": {
+    "name": "South Georgia",
+    "iso2": "gs",
+    "iso3": "SGS",
+    "oecId": null,
+    "continent": "Antarctic",
+    "region": "",
+    "capital": "King Edward Point",
+    "borders": [],
+    "flag": "🇬🇸",
+    "firstLetter": "S",
+    "inTradle": false
+  },
+  "sj": {
+    "name": "Svalbard and Jan Mayen",
+    "iso2": "sj",
+    "iso3": "SJM",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Longyearbyen",
+    "borders": [],
+    "flag": "🇸🇯",
+    "firstLetter": "S",
+    "inTradle": false
+  },
+  "sb": {
+    "name": "Solomon Islands",
+    "iso2": "sb",
+    "iso3": "SLB",
+    "oecId": "ocslb",
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "capital": "Honiara",
+    "borders": [],
+    "flag": "🇸🇧",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sl": {
+    "name": "Sierra Leone",
+    "iso2": "sl",
+    "iso3": "SLE",
+    "oecId": "afsle",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Freetown",
+    "borders": [
+      "gn",
+      "lr"
+    ],
+    "flag": "🇸🇱",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sv": {
+    "name": "El Salvador",
+    "iso2": "sv",
+    "iso3": "SLV",
+    "oecId": "naslv",
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "San Salvador",
+    "borders": [
+      "gt",
+      "hn"
+    ],
+    "flag": "🇸🇻",
+    "firstLetter": "E",
+    "inTradle": true
+  },
+  "sm": {
+    "name": "San Marino",
+    "iso2": "sm",
+    "iso3": "SMR",
+    "oecId": "eusmr",
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "City of San Marino",
+    "borders": [
+      "it"
+    ],
+    "flag": "🇸🇲",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "so": {
+    "name": "Somalia",
+    "iso2": "so",
+    "iso3": "SOM",
+    "oecId": "afsom",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Mogadishu",
+    "borders": [
+      "dj",
+      "et",
+      "ke"
+    ],
+    "flag": "🇸🇴",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "pm": {
+    "name": "Saint Pierre and Miquelon",
+    "iso2": "pm",
+    "iso3": "SPM",
+    "oecId": "naspm",
+    "continent": "Americas",
+    "region": "North America",
+    "capital": "Saint-Pierre",
+    "borders": [],
+    "flag": "🇵🇲",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "rs": {
+    "name": "Serbia",
+    "iso2": "rs",
+    "iso3": "SRB",
+    "oecId": "eusrb",
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Belgrade",
+    "borders": [
+      "ba",
+      "bg",
+      "hr",
+      "hu",
+      "xk",
+      "mk",
+      "me",
+      "ro"
+    ],
+    "flag": "🇷🇸",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "ss": {
+    "name": "South Sudan",
+    "iso2": "ss",
+    "iso3": "SSD",
+    "oecId": "afssd",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Juba",
+    "borders": [
+      "cf",
+      "cd",
+      "et",
+      "ke",
+      "sd",
+      "ug"
+    ],
+    "flag": "🇸🇸",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "st": {
+    "name": "São Tomé and Príncipe",
+    "iso2": "st",
+    "iso3": "STP",
+    "oecId": "afstp",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "São Tomé",
+    "borders": [],
+    "flag": "🇸🇹",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sr": {
+    "name": "Suriname",
+    "iso2": "sr",
+    "iso3": "SUR",
+    "oecId": "sasur",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Paramaribo",
+    "borders": [
+      "br",
+      "gf",
+      "gy"
+    ],
+    "flag": "🇸🇷",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sk": {
+    "name": "Slovakia",
+    "iso2": "sk",
+    "iso3": "SVK",
+    "oecId": "eusvk",
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Bratislava",
+    "borders": [
+      "at",
+      "cz",
+      "hu",
+      "pl",
+      "ua"
+    ],
+    "flag": "🇸🇰",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "si": {
+    "name": "Slovenia",
+    "iso2": "si",
+    "iso3": "SVN",
+    "oecId": "eusvn",
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Ljubljana",
+    "borders": [
+      "at",
+      "hr",
+      "it",
+      "hu"
+    ],
+    "flag": "🇸🇮",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "se": {
+    "name": "Sweden",
+    "iso2": "se",
+    "iso3": "SWE",
+    "oecId": "euswe",
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Stockholm",
+    "borders": [
+      "fi",
+      "no"
+    ],
+    "flag": "🇸🇪",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sz": {
+    "name": "Eswatini",
+    "iso2": "sz",
+    "iso3": "SWZ",
+    "oecId": "afswz",
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Lobamba",
+    "borders": [
+      "mz",
+      "za"
+    ],
+    "flag": "🇸🇿",
+    "firstLetter": "E",
+    "inTradle": true
+  },
+  "sx": {
+    "name": "Sint Maarten",
+    "iso2": "sx",
+    "iso3": "SXM",
+    "oecId": null,
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Philipsburg",
+    "borders": [
+      "mf"
+    ],
+    "flag": "🇸🇽",
+    "firstLetter": "S",
+    "inTradle": false
+  },
+  "sc": {
+    "name": "Seychelles",
+    "iso2": "sc",
+    "iso3": "SYC",
+    "oecId": "afsyc",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Victoria",
+    "borders": [],
+    "flag": "🇸🇨",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "sy": {
+    "name": "Syria",
+    "iso2": "sy",
+    "iso3": "SYR",
+    "oecId": "assyr",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Damascus",
+    "borders": [
+      "iq",
+      "il",
+      "jo",
+      "lb",
+      "tr"
+    ],
+    "flag": "🇸🇾",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "tc": {
+    "name": "Turks and Caicos Islands",
+    "iso2": "tc",
+    "iso3": "TCA",
+    "oecId": "natca",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Cockburn Town",
+    "borders": [],
+    "flag": "🇹🇨",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "td": {
+    "name": "Chad",
+    "iso2": "td",
+    "iso3": "TCD",
+    "oecId": "aftcd",
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "N'Djamena",
+    "borders": [
+      "cm",
+      "cf",
+      "ly",
+      "ne",
+      "ng",
+      "sd"
+    ],
+    "flag": "🇹🇩",
+    "firstLetter": "C",
+    "inTradle": true
+  },
+  "tg": {
+    "name": "Togo",
+    "iso2": "tg",
+    "iso3": "TGO",
+    "oecId": "aftgo",
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Lomé",
+    "borders": [
+      "bj",
+      "bf",
+      "gh"
+    ],
+    "flag": "🇹🇬",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "th": {
+    "name": "Thailand",
+    "iso2": "th",
+    "iso3": "THA",
+    "oecId": "astha",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Bangkok",
+    "borders": [
+      "mm",
+      "kh",
+      "la",
+      "my"
+    ],
+    "flag": "🇹🇭",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tj": {
+    "name": "Tajikistan",
+    "iso2": "tj",
+    "iso3": "TJK",
+    "oecId": "astjk",
+    "continent": "Asia",
+    "region": "Central Asia",
+    "capital": "Dushanbe",
+    "borders": [
+      "af",
+      "cn",
+      "kg",
+      "uz"
+    ],
+    "flag": "🇹🇯",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tk": {
+    "name": "Tokelau",
+    "iso2": "tk",
+    "iso3": "TKL",
+    "oecId": "octkl",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Fakaofo",
+    "borders": [],
+    "flag": "🇹🇰",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tm": {
+    "name": "Turkmenistan",
+    "iso2": "tm",
+    "iso3": "TKM",
+    "oecId": "astkm",
+    "continent": "Asia",
+    "region": "Central Asia",
+    "capital": "Ashgabat",
+    "borders": [
+      "af",
+      "ir",
+      "kz",
+      "uz"
+    ],
+    "flag": "🇹🇲",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tl": {
+    "name": "Timor-Leste",
+    "iso2": "tl",
+    "iso3": "TLS",
+    "oecId": "astls",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Dili",
+    "borders": [
+      "id"
+    ],
+    "flag": "🇹🇱",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "to": {
+    "name": "Tonga",
+    "iso2": "to",
+    "iso3": "TON",
+    "oecId": "octon",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Nuku'alofa",
+    "borders": [],
+    "flag": "🇹🇴",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tt": {
+    "name": "Trinidad and Tobago",
+    "iso2": "tt",
+    "iso3": "TTO",
+    "oecId": "natto",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Port of Spain",
+    "borders": [],
+    "flag": "🇹🇹",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tn": {
+    "name": "Tunisia",
+    "iso2": "tn",
+    "iso3": "TUN",
+    "oecId": "aftun",
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Tunis",
+    "borders": [
+      "dz",
+      "ly"
+    ],
+    "flag": "🇹🇳",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tr": {
+    "name": "Türkiye",
+    "iso2": "tr",
+    "iso3": "TUR",
+    "oecId": "astur",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Ankara",
+    "borders": [
+      "am",
+      "az",
+      "bg",
+      "ge",
+      "gr",
+      "ir",
+      "iq",
+      "sy"
+    ],
+    "flag": "🇹🇷",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tv": {
+    "name": "Tuvalu",
+    "iso2": "tv",
+    "iso3": "TUV",
+    "oecId": "octuv",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Funafuti",
+    "borders": [],
+    "flag": "🇹🇻",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tw": {
+    "name": "Taiwan",
+    "iso2": "tw",
+    "iso3": "TWN",
+    "oecId": "astwn",
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Taipei",
+    "borders": [],
+    "flag": "🇹🇼",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "tz": {
+    "name": "Tanzania",
+    "iso2": "tz",
+    "iso3": "TZA",
+    "oecId": "aftza",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Dodoma",
+    "borders": [
+      "bi",
+      "cd",
+      "ke",
+      "mw",
+      "mz",
+      "rw",
+      "ug",
+      "zm"
+    ],
+    "flag": "🇹🇿",
+    "firstLetter": "T",
+    "inTradle": true
+  },
+  "ug": {
+    "name": "Uganda",
+    "iso2": "ug",
+    "iso3": "UGA",
+    "oecId": "afuga",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Kampala",
+    "borders": [
+      "cd",
+      "ke",
+      "rw",
+      "ss",
+      "tz"
+    ],
+    "flag": "🇺🇬",
+    "firstLetter": "U",
+    "inTradle": true
+  },
+  "ua": {
+    "name": "Ukraine",
+    "iso2": "ua",
+    "iso3": "UKR",
+    "oecId": "euukr",
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "capital": "Kyiv",
+    "borders": [
+      "by",
+      "hu",
+      "md",
+      "pl",
+      "ro",
+      "ru",
+      "sk"
+    ],
+    "flag": "🇺🇦",
+    "firstLetter": "U",
+    "inTradle": true
+  },
+  "um": {
+    "name": "United States Minor Outlying Islands",
+    "iso2": "um",
+    "iso3": "UMI",
+    "oecId": "naumi",
+    "continent": "Americas",
+    "region": "North America",
+    "capital": null,
+    "borders": [],
+    "flag": "🇺🇲",
+    "firstLetter": "U",
+    "inTradle": false
+  },
+  "uy": {
+    "name": "Uruguay",
+    "iso2": "uy",
+    "iso3": "URY",
+    "oecId": "saury",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Montevideo",
+    "borders": [
+      "ar",
+      "br"
+    ],
+    "flag": "🇺🇾",
+    "firstLetter": "U",
+    "inTradle": true
+  },
+  "us": {
+    "name": "United States",
+    "iso2": "us",
+    "iso3": "USA",
+    "oecId": "nausa",
+    "continent": "Americas",
+    "region": "North America",
+    "capital": "Washington D.C.",
+    "borders": [
+      "ca",
+      "mx"
+    ],
+    "flag": "🇺🇸",
+    "firstLetter": "U",
+    "inTradle": true
+  },
+  "uz": {
+    "name": "Uzbekistan",
+    "iso2": "uz",
+    "iso3": "UZB",
+    "oecId": "asuzb",
+    "continent": "Asia",
+    "region": "Central Asia",
+    "capital": "Tashkent",
+    "borders": [
+      "af",
+      "kz",
+      "kg",
+      "tj",
+      "tm"
+    ],
+    "flag": "🇺🇿",
+    "firstLetter": "U",
+    "inTradle": true
+  },
+  "va": {
+    "name": "Vatican City",
+    "iso2": "va",
+    "iso3": "VAT",
+    "oecId": null,
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Vatican City",
+    "borders": [
+      "it"
+    ],
+    "flag": "🇻🇦",
+    "firstLetter": "V",
+    "inTradle": false
+  },
+  "vc": {
+    "name": "Saint Vincent and the Grenadines",
+    "iso2": "vc",
+    "iso3": "VCT",
+    "oecId": "navct",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Kingstown",
+    "borders": [],
+    "flag": "🇻🇨",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "ve": {
+    "name": "Venezuela",
+    "iso2": "ve",
+    "iso3": "VEN",
+    "oecId": "saven",
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Caracas",
+    "borders": [
+      "br",
+      "co",
+      "gy"
+    ],
+    "flag": "🇻🇪",
+    "firstLetter": "V",
+    "inTradle": true
+  },
+  "vg": {
+    "name": "British Virgin Islands",
+    "iso2": "vg",
+    "iso3": "VGB",
+    "oecId": "navgb",
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Road Town",
+    "borders": [],
+    "flag": "🇻🇬",
+    "firstLetter": "B",
+    "inTradle": true
+  },
+  "vi": {
+    "name": "United States Virgin Islands",
+    "iso2": "vi",
+    "iso3": "VIR",
+    "oecId": null,
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Charlotte Amalie",
+    "borders": [],
+    "flag": "🇻🇮",
+    "firstLetter": "U",
+    "inTradle": false
+  },
+  "vn": {
+    "name": "Vietnam",
+    "iso2": "vn",
+    "iso3": "VNM",
+    "oecId": "asvnm",
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Hanoi",
+    "borders": [
+      "kh",
+      "cn",
+      "la"
+    ],
+    "flag": "🇻🇳",
+    "firstLetter": "V",
+    "inTradle": true
+  },
+  "vu": {
+    "name": "Vanuatu",
+    "iso2": "vu",
+    "iso3": "VUT",
+    "oecId": "ocvut",
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "capital": "Port Vila",
+    "borders": [],
+    "flag": "🇻🇺",
+    "firstLetter": "V",
+    "inTradle": true
+  },
+  "wf": {
+    "name": "Wallis and Futuna",
+    "iso2": "wf",
+    "iso3": "WLF",
+    "oecId": "ocwlf",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Mata-Utu",
+    "borders": [],
+    "flag": "🇼🇫",
+    "firstLetter": "W",
+    "inTradle": true
+  },
+  "ws": {
+    "name": "Samoa",
+    "iso2": "ws",
+    "iso3": "WSM",
+    "oecId": "ocwsm",
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Apia",
+    "borders": [],
+    "flag": "🇼🇸",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "ye": {
+    "name": "Yemen",
+    "iso2": "ye",
+    "iso3": "YEM",
+    "oecId": "asyem",
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Sana'a",
+    "borders": [
+      "om",
+      "sa"
+    ],
+    "flag": "🇾🇪",
+    "firstLetter": "Y",
+    "inTradle": true
+  },
+  "za": {
+    "name": "South Africa",
+    "iso2": "za",
+    "iso3": "ZAF",
+    "oecId": "afzaf",
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Pretoria",
+    "borders": [
+      "bw",
+      "ls",
+      "mz",
+      "na",
+      "sz",
+      "zw"
+    ],
+    "flag": "🇿🇦",
+    "firstLetter": "S",
+    "inTradle": true
+  },
+  "zm": {
+    "name": "Zambia",
+    "iso2": "zm",
+    "iso3": "ZMB",
+    "oecId": "afzmb",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Lusaka",
+    "borders": [
+      "ao",
+      "bw",
+      "cd",
+      "mw",
+      "mz",
+      "na",
+      "tz",
+      "zw"
+    ],
+    "flag": "🇿🇲",
+    "firstLetter": "Z",
+    "inTradle": true
+  },
+  "zw": {
+    "name": "Zimbabwe",
+    "iso2": "zw",
+    "iso3": "ZWE",
+    "oecId": "afzwe",
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Harare",
+    "borders": [
+      "bw",
+      "mz",
+      "za",
+      "zm"
+    ],
+    "flag": "🇿🇼",
+    "firstLetter": "Z",
+    "inTradle": true
+  }
+}

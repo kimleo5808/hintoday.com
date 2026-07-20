@@ -1,0 +1,145 @@
+---
+// /tradle/archive — full past-answers hub, month-grouped, each card showing the
+// country + flag + signature export. Targets "tradle archive", "past tradle answers".
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../../components/Icon.astro';
+import { allPuzzles, formatShortDate } from '../../lib/tradle';
+
+const puzzles = allPuzzles();
+const total = puzzles.length;
+const newest = puzzles[0];
+const oldest = puzzles[puzzles.length - 1];
+
+const monthFmt = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const groups: { key: string; items: typeof puzzles }[] = [];
+for (const p of puzzles) {
+  const key = monthFmt.format(new Date(`${p.date}T00:00:00Z`));
+  const g = groups.find((x) => x.key === key);
+  if (g) g.items.push(p);
+  else groups.push({ key, items: [p] });
+}
+
+const path = '/tradle/archive';
+const title = 'Tradle Answer Archive — Every Past Country | HinToday';
+const description = 'The full Tradle answer archive: every past country by date with its signature export, grouped by month. Look up any previous Tradle answer and export breakdown.';
+
+const faq = [
+  { q: 'How far back does the Tradle archive go?', a: `Our archive currently lists ${total} ${total === 1 ? 'country' : 'countries'} and grows by one every day as each new answer is published.` },
+  { q: 'How do I find a specific Tradle answer?', a: 'Answers are grouped by month with the newest first. Find the month, then click a card to open that day\'s country, hints, and full export breakdown.' },
+  { q: 'Can I replay old Tradle puzzles?', a: 'The official game only shows today\'s puzzle, but the archive lets you look up past countries and study their export treemaps to sharpen your reading.' },
+];
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Tradle', item: `${site}/tradle/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/tradle/">Tradle</a> <span>›</span> <span class="here">Archive</span></nav>
+
+  <header class="hero">
+    <p class="hero-eyebrow">Tradle · Archive</p>
+    <h1 class="hero-title">Tradle Answer <span class="np">Archive</span></h1>
+    <p class="hero-sub">{total} {total === 1 ? 'country' : 'countries'} · updated daily. Every past Tradle answer with its signature export — open any day for the full export breakdown.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/tradle-answer-today"><Icon name="unlock" size={18} /> Today's answer →</a>
+      <a class="btn-hero-ghost" href="/tradle/">How to play</a>
+    </div>
+  </header>
+
+  {groups.map((g) => (
+    <section class="month" aria-label={g.key}>
+      <h2>{g.key}</h2>
+      <ul class="agrid">
+        {g.items.map((p) => {
+          const isToday = p.puzzleNumber === newest.puzzleNumber;
+          return (
+            <li>
+              <a class="acard card" href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`}>
+                <div class="acard-top">
+                  <span class="aflag">{p.flag}</span>
+                  <span class="acard-h">#{p.puzzleNumber} {p.answer}</span>
+                  {isToday && <span class="atag today">Today</span>}
+                </div>
+                <p class="acard-meta">{p.hints.continent ?? 'world'} · capital {p.hints.capital ?? '—'}</p>
+                <div class="acard-answer">
+                  <span class="al">Top export</span>
+                  <span class="av">{p.hints.topExport ?? '—'}</span>
+                </div>
+                <div class="acard-foot">
+                  <span class="adate">{formatShortDate(p.updatedAt)}</span>
+                  <span class="aview">{isToday ? 'Hints & answer →' : 'View →'}</span>
+                </div>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  ))}
+
+  <div class="divider" role="presentation"><span>About the archive</span></div>
+
+  <section aria-label="About the archive">
+    <h2>Every Past Tradle Country in One Place</h2>
+    <p>This is the complete <strong>Tradle answer archive</strong>. Every day a new country goes live, its answer and export breakdown are added here so nothing is ever lost. Whether you're settling a debate about last week's country, catching up on a day you missed, or studying export profiles to get faster, the full history is right above.</p>
+    {newest && oldest && (<p>The archive currently spans <strong>#{oldest.puzzleNumber}</strong> to <strong>#{newest.puzzleNumber}</strong> and grows by one country every single day. Each card links to a dedicated page with that day's laddered hints, a difficulty rating, and the real export treemap.</p>)}
+    <h3>How to use the archive</h3>
+    <p>Countries are grouped by month, newest first. Click any card to open its full page. New to the game? Start with our <a href="/tradle/">how-to-play guide</a>; for the latest, jump to <a href="/tradle-answer-today">today's Tradle answer</a>.</p>
+  </section>
+
+  <section aria-label="Why an archive matters">
+    <h2>Why Keep a Tradle Archive?</h2>
+    <p>A daily game is fleeting by design — the official site shows only today's puzzle. An archive fixes that, turning a stream of one-off countries into something you can browse and learn from. Because each entry keeps the real export treemap, the archive doubles as a compact atlas of what the world's economies actually sell.</p>
+    <h3>Learn the signature exports</h3>
+    <p>Reviewing past answers trains your eye for the tells that win Tradle fast: cocoa for West Africa, crude for the Gulf, coffee and soybeans for South America, machinery and cars for Western Europe and East Asia. Browse a month of the archive and those fingerprints start to stick.</p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Archive FAQ</h2>
+    <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+  </section>
+
+  <style>
+    section { margin: 2.4rem 0; }
+    .hero { margin: 0.8rem 0 1.8rem; padding: clamp(1.7rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #0ea5a5, #155e9c); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.18), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.92; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; } .hero-title .np { color: #ffe08a; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.96; margin: 0 0 1.4rem; max-width: 58ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #155e9c; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    p { font-size: 1.03rem; line-height: 1.7; } h3 { margin: 1.4rem 0 0.3rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.8rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #d4a017, #6b7c93, #9c6644, #3fae9f, #2f74f0, #c65b9b); opacity: 0.5; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .month h2 { padding-bottom: 0.4rem; border-bottom: 1px solid var(--line); }
+    .agrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+    .acard { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.2rem 1.3rem; color: var(--fg); transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease; }
+    .acard:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #0e9488 35%, var(--line)); }
+    .acard-top { display: flex; align-items: center; gap: 0.5rem; }
+    .aflag { font-size: 1.5rem; line-height: 1; }
+    .acard-h { font-weight: 700; font-size: 1.02rem; letter-spacing: -0.01em; }
+    .atag { font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.5rem; border-radius: 6px; margin-left: auto; }
+    .atag.today { color: #fff; background: #0e9488; }
+    .acard-meta { margin: 0; font-size: 0.74rem; color: var(--muted); font-family: var(--font-mono); }
+    .acard-answer { display: flex; align-items: baseline; gap: 0.5rem; background: var(--bg-soft); border-radius: 10px; padding: 0.55rem 0.8rem; }
+    .al { font-size: 0.62rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); flex: 0 0 auto; }
+    .av { font-weight: 700; font-size: 0.94rem; color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .acard-foot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; }
+    .adate { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); }
+    .aview { color: #0e9488; font-weight: 700; font-size: 0.86rem; }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+  </style>
+</BaseLayout>

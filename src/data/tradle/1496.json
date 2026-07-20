@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1496,
+  "date": "2026-07-17",
+  "answer": "Suriname",
+  "answerIso2": "sr",
+  "flag": "🇸🇷",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "S",
+    "capital": "Paramaribo",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 69.3
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 5.8
+    },
+    {
+      "name": "Rough Wood",
+      "section": 9,
+      "share": 3.3
+    },
+    {
+      "name": "Slag, Ash and Residues Containing Heavy Metals, not from Ferrous Metallurgy",
+      "section": 5,
+      "share": 3
+    },
+    {
+      "name": "Gravel and Crushed Stone",
+      "section": 5,
+      "share": 2
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 1.6
+    },
+    {
+      "name": "Rolled Tobacco",
+      "section": 4,
+      "share": 1.4
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 1.2
+    },
+    {
+      "name": "Hard Liquor",
+      "section": 4,
+      "share": 1.1
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 1
+    }
+  ],
+  "othersShare": 10.3,
+  "tradePartners": [
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 68.7
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾",
+      "share": 8.6
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 6.4
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 2.7
+    },
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 1.9
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 1.9
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:56.071Z"
+}

@@ -1,0 +1,170 @@
+---
+// Tradle's signature block: the answer country's REAL export composition as a
+// proportional CSS treemap (tiles sized by export share, coloured by HS section
+// like the official OEC treemap), plus top trade partners. This is the content
+// no Tradle competitor has — the export puzzle turned into a teaching visual.
+import type { ExportItem, TradePartner } from '../lib/tradle';
+
+export interface Props {
+  country: string;
+  flag?: string | null;
+  exports: ExportItem[];
+  othersShare: number;
+  tradePartners: TradePartner[];
+  dataYear: number;
+}
+const { country, flag, exports, othersShare, tradePartners, dataYear } = Astro.props;
+
+// HS sections 1–21 → OEC-style category colour + label (0 = unknown/other).
+const SECTION: Record<number, { c: string; label: string }> = {
+  1: { c: '#d1495b', label: 'Animal products' },
+  2: { c: '#2e8b57', label: 'Vegetable products' },
+  3: { c: '#8ab17d', label: 'Fats & oils' },
+  4: { c: '#e09f3e', label: 'Foodstuffs' },
+  5: { c: '#9c6644', label: 'Mineral products' },
+  6: { c: '#c65b9b', label: 'Chemicals' },
+  7: { c: '#8e6bd1', label: 'Plastics & rubbers' },
+  8: { c: '#a2673f', label: 'Hides & skins' },
+  9: { c: '#5b8c5a', label: 'Wood products' },
+  10: { c: '#b0a179', label: 'Paper goods' },
+  11: { c: '#3fae9f', label: 'Textiles' },
+  12: { c: '#c1739a', label: 'Footwear & headwear' },
+  13: { c: '#7a8b99', label: 'Stone & glass' },
+  14: { c: '#d4a017', label: 'Precious metals' },
+  15: { c: '#6b7c93', label: 'Metals' },
+  16: { c: '#2f74f0', label: 'Machinery & electrical' },
+  17: { c: '#5a5ad1', label: 'Transportation' },
+  18: { c: '#4aa3c4', label: 'Instruments' },
+  19: { c: '#8a8f98', label: 'Weapons' },
+  20: { c: '#9a8fb0', label: 'Miscellaneous' },
+  21: { c: '#b08968', label: 'Arts & antiques' },
+  0: { c: '#9aa0b0', label: 'Other' },
+};
+const sec = (n: number) => SECTION[n] ?? SECTION[0];
+
+// Tiles: exports + a trailing "Others" tile so the map reads as ~100%.
+const tiles = [
+  ...exports.map((e) => ({ name: e.name, share: e.share, ...sec(e.section) })),
+  ...(othersShare > 0.5 ? [{ name: 'Other exports', share: othersShare, c: '#c7ccd6', label: 'Other' }] : []),
+];
+const sizeClass = (s: number) => (s >= 15 ? 'lg' : s >= 6 ? 'md' : 'sm');
+
+// Legend: distinct sections actually present, largest first.
+const legendMap = new Map<string, string>();
+for (const e of exports) { const { c, label } = sec(e.section); if (!legendMap.has(label)) legendMap.set(label, c); }
+const legend = [...legendMap.entries()];
+---
+
+<div class="tt card">
+  <div class="tt-head">
+    <span class="tt-flag">{flag}</span>
+    <div>
+      <p class="tt-title">What {country} exports</p>
+      <p class="tt-sub">Share of total goods exports · {dataYear} · source OEC/BACI</p>
+    </div>
+  </div>
+
+  <div class="tt-map" role="img" aria-label={`Export treemap for ${country}`}>
+    {tiles.map((t, i) => (
+      <div
+        class:list={['tt-tile', sizeClass(t.share)]}
+        style={`--sh:${t.share}; --c:${t.c}; --i:${i}`}
+        title={`${t.name} — ${t.share}%`}
+      >
+        <span class="tt-name">{t.name}</span>
+        <span class="tt-pct">{t.share}%</span>
+      </div>
+    ))}
+  </div>
+
+  {legend.length > 0 && (
+    <ul class="tt-legend" aria-label="Export categories">
+      {legend.map(([label, c]) => (
+        <li><span class="tt-dot" style={`--c:${c}`}></span>{label}</li>
+      ))}
+    </ul>
+  )}
+
+  {tradePartners.length > 0 && (
+    <div class="tt-partners">
+      <p class="tt-partners-title">Top export partners</p>
+      <ul class="tt-plist">
+        {tradePartners.map((p) => (
+          <li class="tt-partner">
+            <span class="tt-pflag">{p.flag ?? '🏳️'}</span>
+            <span class="tt-pname">{p.name}</span>
+            <span class="tt-pshare">{p.share}%</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+</div>
+
+<style>
+  .tt { padding: clamp(1.1rem, 3vw, 1.6rem); }
+  .tt-head { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem; }
+  .tt-flag { font-size: 2rem; line-height: 1; }
+  .tt-title { margin: 0; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }
+  .tt-sub { margin: 0.1rem 0 0; font-size: 0.78rem; color: var(--muted); font-family: var(--font-mono); }
+
+  /* proportional treemap: flex-grow by share, height tier by magnitude */
+  .tt-map {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    border-radius: var(--radius-sm); overflow: hidden;
+  }
+  .tt-tile {
+    flex: var(--sh) 1 var(--basis, 120px);
+    background: var(--c);
+    color: #fff;
+    border-radius: 10px;
+    padding: 0.7rem 0.8rem;
+    display: flex; flex-direction: column; justify-content: space-between;
+    overflow: hidden; position: relative;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+    transform-origin: left center;
+    animation: tt-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--i) * 0.045s);
+  }
+  .tt-tile.lg { --basis: 200px; min-height: 108px; }
+  .tt-tile.md { --basis: 140px; min-height: 76px; }
+  .tt-tile.sm { --basis: 96px; min-height: 54px; }
+  .tt-tile:hover { filter: brightness(1.06) saturate(1.05); }
+  .tt-name {
+    font-weight: 700; font-size: 0.9rem; line-height: 1.15;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .tt-tile.sm .tt-name { font-size: 0.76rem; -webkit-line-clamp: 2; }
+  .tt-pct { font-weight: 800; font-size: 1rem; margin-top: 0.35rem; font-variant-numeric: tabular-nums; }
+  .tt-tile.sm .tt-pct { font-size: 0.82rem; }
+
+  .tt-legend {
+    list-style: none; margin: 0.9rem 0 0; padding: 0;
+    display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem;
+    font-size: 0.76rem; color: var(--muted);
+  }
+  .tt-legend li { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .tt-dot { width: 10px; height: 10px; border-radius: 3px; background: var(--c); display: inline-block; }
+
+  .tt-partners { margin-top: 1.2rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+  .tt-partners-title {
+    margin: 0 0 0.6rem; font-size: 0.72rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted);
+  }
+  .tt-plist { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .tt-partner {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    background: var(--bg-soft); border: 1px solid var(--line);
+    border-radius: var(--radius-pill); padding: 0.32rem 0.75rem;
+    font-size: 0.86rem; font-weight: 600;
+  }
+  .tt-pflag { font-size: 1rem; line-height: 1; }
+  .tt-pshare { color: var(--brand); font-weight: 800; font-variant-numeric: tabular-nums; }
+
+  @keyframes tt-in { from { opacity: 0; transform: scaleX(0.86); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .tt-tile { animation: none; } }
+  @media (max-width: 560px) {
+    .tt-tile.lg { --basis: 100%; }
+    .tt-tile.md { --basis: 45%; }
+  }
+</style>

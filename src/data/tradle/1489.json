@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1489,
+  "date": "2026-07-10",
+  "answer": "Brazil",
+  "answerIso2": "br",
+  "flag": "🇧🇷",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "B",
+    "capital": "Brasília",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 13.3
+    },
+    {
+      "name": "Soybeans",
+      "section": 2,
+      "share": 12.4
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 9.7
+    },
+    {
+      "name": "Raw Sugar",
+      "section": 4,
+      "share": 5.5
+    },
+    {
+      "name": "Sulfate Chemical Woodpulp",
+      "section": 10,
+      "share": 3.2
+    },
+    {
+      "name": "Coffee",
+      "section": 2,
+      "share": 3.2
+    },
+    {
+      "name": "Frozen Bovine Meat",
+      "section": 1,
+      "share": 2.8
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.7
+    },
+    {
+      "name": "Soybean Meal",
+      "section": 4,
+      "share": 2.7
+    },
+    {
+      "name": "Poultry Meat",
+      "section": 1,
+      "share": 2.6
+    }
+  ],
+  "othersShare": 41.9,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 27.4
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 11.6
+    },
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷",
+      "share": 4
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 3.2
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 2.7
+    },
+    {
+      "name": "Mexico",
+      "iso2": "mx",
+      "flag": "🇲🇽",
+      "share": 2.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:49.178Z"
+}

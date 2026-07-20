@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1493,
+  "date": "2026-07-14",
+  "answer": "Lithuania",
+  "answerIso2": "lt",
+  "flag": "🇱🇹",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "L",
+    "capital": "Vilnius",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 10.3
+    },
+    {
+      "name": "Other Furniture",
+      "section": 20,
+      "share": 5.5
+    },
+    {
+      "name": "Wheat",
+      "section": 2,
+      "share": 3.3
+    },
+    {
+      "name": "Other Plastic Products",
+      "section": 7,
+      "share": 2.6
+    },
+    {
+      "name": "Rolled Tobacco",
+      "section": 4,
+      "share": 2.2
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 2.1
+    },
+    {
+      "name": "Polyacetals",
+      "section": 7,
+      "share": 1.7
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 1.7
+    },
+    {
+      "name": "Seats",
+      "section": 20,
+      "share": 1.6
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 1.5
+    }
+  ],
+  "othersShare": 67.5,
+  "tradePartners": [
+    {
+      "name": "Latvia",
+      "iso2": "lv",
+      "flag": "🇱🇻",
+      "share": 11.6
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 8.6
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 7.8
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 6.3
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 5.6
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 4.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-20T03:12:53.310Z"
+}
