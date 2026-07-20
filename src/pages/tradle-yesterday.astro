@@ -6,6 +6,7 @@ import Icon from '../components/Icon.astro';
 import TradleHints from '../components/TradleHints.astro';
 import TradeTreemap from '../components/TradeTreemap.astro';
 import AdSlot from '../components/AdSlot.astro';
+import PuzzleCard from '../components/PuzzleCard.astro';
 import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, regionLabel } from '../lib/tradle';
 
 const puzzle = getYesterday();
@@ -72,17 +73,21 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
         <AdSlot label="top" />
 
-        <div class="inforow">
-          <a class="info-card card" href="/tradle-answer-today">
-            <h3><Icon name="unlock" size={17} /> Today's puzzle</h3>
-            <p class="info-p">Ready for a fresh one? See today's Tradle country, hints, export breakdown, and a live countdown →</p>
-          </a>
-          <div class="info-card card">
-            <h3><Icon name="book" size={17} /> Recent answers</h3>
-            <ul class="rlist">{recent.map((p) => (<li><a class="rrow" href={p.puzzleNumber === today.puzzleNumber ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`}><span class="rrow-flag">{p.flag}</span><span class="rrow-name">#{p.puzzleNumber} {p.answer}</span></a></li>))}</ul>
-            <a class="info-link" href="/tradle/archive">Full archive →</a>
-          </div>
-        </div>
+        <a class="info-card card today-cta" href="/tradle-answer-today">
+          <h3><Icon name="unlock" size={17} /> Today's puzzle</h3>
+          <p class="info-p">Ready for a fresh one? See today's Tradle country, hints, export breakdown, and a live countdown →</p>
+        </a>
+
+        <section class="recent" aria-label="Recent Tradle answers">
+          <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Tradle answers</h3></div>
+          <ul class="pgrid">
+            {recent.map((p) => {
+              const isToday = p.puzzleNumber === today.puzzleNumber;
+              return (<li><PuzzleCard puzzle={p} isToday={isToday} href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} /></li>);
+            })}
+          </ul>
+          <div class="recent-more"><a class="btn-viewall" href="/tradle/archive">View all Tradle answers →</a></div>
+        </section>
 
         <div class="divider" role="presentation"><span>Tradle guide</span></div>
 
@@ -143,10 +148,16 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     .info-p { margin: 0; font-size: 0.96rem; line-height: 1.6; color: var(--muted); }
     a.info-card { transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
     a.info-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #0e9488 35%, var(--line)); }
-    .rlist { list-style: none; padding: 0; margin: 0.2rem 0 0.8rem; display: grid; gap: 0.3rem; }
-    .rrow { display: flex; align-items: center; gap: 0.5rem; padding: 0.4rem 0.5rem; border-radius: 8px; font-size: 0.9rem; }
-    .rrow:hover { text-decoration: none; background: var(--bg-soft); } .rrow-flag { font-size: 1.05rem; } .rrow-name { font-weight: 700; color: var(--fg); }
-    .info-link { font-weight: 700; font-size: 0.9rem; }
+    .today-cta { display: block; margin: 1.4rem 0; }
+    .recent { margin: 1.4rem 0; }
+    .recent-head { margin-bottom: 0.8rem; }
+    .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; }
+    .recent-head h3 :global(svg) { color: #0e9488; }
+    .pgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+    .pgrid li { display: flex; }
+    .recent-more { text-align: center; margin-top: 1.5rem; }
+    .btn-viewall { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.95rem; color: #0e9488; padding: 0.7rem 1.5rem; border: 1px solid color-mix(in srgb, #0e9488 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); transition: background 0.14s ease, transform 0.14s ease; }
+    .btn-viewall:hover { text-decoration: none; background: color-mix(in srgb, #0e9488 8%, var(--card)); transform: translateY(-2px); }
     .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
     .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #d4a017, #6b7c93, #9c6644, #3fae9f, #2f74f0, #c65b9b); opacity: 0.5; }
     .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
