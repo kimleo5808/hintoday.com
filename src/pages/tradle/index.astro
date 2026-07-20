@@ -4,6 +4,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Countdown from '../../components/Countdown.astro';
 import Icon from '../../components/Icon.astro';
+import PuzzleCard from '../../components/PuzzleCard.astro';
 import { getToday, allPuzzles } from '../../lib/tradle';
 
 const today = getToday();
@@ -49,10 +50,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
   <section class="recent" aria-label="Recent answers">
     <div class="sec-head"><h2>Recent Tradle Answers</h2><a class="sec-link" href="/tradle/archive">Full archive →</a></div>
-    <ul class="rlist">
+    <ul class="pgrid">
       {recent.map((p) => {
         const isToday = p.puzzleNumber === today.puzzleNumber;
-        return (<li><a class="rrow card" href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`}><span class="rrow-flag">{p.flag}</span><span class="rrow-name">#{p.puzzleNumber} {p.answer}</span><span class="rrow-tag">{p.hints.topExport}</span></a></li>);
+        return (<li><PuzzleCard puzzle={p} isToday={isToday} href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} /></li>);
       })}
     </ul>
   </section>
@@ -111,11 +112,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     .cd-wrap h2 { margin-bottom: 0.4rem; }
     .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
     .sec-link { font-weight: 700; font-size: 0.9rem; }
-    .rlist { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
-    .rrow { display: flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1rem; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
-    .rrow:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #0e9488 35%, var(--line)); }
-    .rrow-flag { font-size: 1.3rem; } .rrow-name { font-weight: 700; }
-    .rrow-tag { margin-left: auto; font-size: 0.72rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 45%; }
+    .pgrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+    .pgrid li { display: flex; }
     p { font-size: 1.03rem; line-height: 1.7; } h3 { margin: 1.3rem 0 0.3rem; }
     .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
     .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #d4a017, #6b7c93, #9c6644, #3fae9f, #2f74f0, #c65b9b); opacity: 0.5; }

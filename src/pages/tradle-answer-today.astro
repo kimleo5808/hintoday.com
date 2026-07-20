@@ -8,6 +8,7 @@ import Countdown from '../components/Countdown.astro';
 import AdSlot from '../components/AdSlot.astro';
 import TradeTreemap from '../components/TradeTreemap.astro';
 import TradleHints from '../components/TradleHints.astro';
+import PuzzleCard from '../components/PuzzleCard.astro';
 import {
   getToday, getYesterday, allPuzzles, formatLongDate, formatShortDate, difficulty, regionLabel,
 } from '../lib/tradle';
@@ -117,20 +118,13 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <section class="recent" aria-label="Recent Tradle answers">
       <div class="recent-head">
         <h3><Icon name="book" size={17} /> Recent Tradle answers</h3>
-        <a class="recent-link" href="/tradle/archive">Full archive →</a>
       </div>
-      <ul class="rgrid">
-        {recent.map((p, i) => (
-          <li>
-            <a class="rcard" href={i === 0 ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`}>
-              <span class="rc-flag">{p.flag}</span>
-              <span class="rc-num">#{p.puzzleNumber}</span>
-              <span class="rc-name">{p.answer}</span>
-              {p.hints.topExport && <span class="rc-tag">{p.hints.topExport}</span>}
-            </a>
-          </li>
+      <ul class="pgrid">
+        {recent.slice(0, 8).map((p, i) => (
+          <li><PuzzleCard puzzle={p} isToday={i === 0} href={i === 0 ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} /></li>
         ))}
       </ul>
+      <div class="recent-more"><a class="btn-viewall" href="/tradle/archive">View all Tradle answers →</a></div>
     </section>
 
     <!-- ══ GUIDE ═══ -->
@@ -260,14 +254,11 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     .recent-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.8rem; }
     .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; }
     .recent-head h3 :global(svg) { color: #0e9488; }
-    .recent-link { font-weight: 700; font-size: 0.9rem; }
-    .rgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); }
-    .rcard { display: flex; align-items: center; gap: 0.5rem; padding: 0.6rem 0.8rem; border: 1px solid var(--line); border-radius: 10px; background: var(--card); font-size: 0.88rem; box-shadow: var(--shadow-sm); transition: transform 0.12s ease, border-color 0.12s ease; }
-    .rcard:hover { text-decoration: none; transform: translateY(-2px); border-color: #0e9488; }
-    .rc-flag { font-size: 1.1rem; flex: 0 0 auto; }
-    .rc-num { font-family: var(--font-mono); font-weight: 700; color: var(--muted); font-size: 0.76rem; flex: 0 0 auto; }
-    .rc-name { font-weight: 700; color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .rc-tag { margin-left: auto; font-size: 0.66rem; color: var(--muted); background: var(--bg-soft); border-radius: var(--radius-pill); padding: 0.1rem 0.5rem; max-width: 42%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 0 0 auto; }
+    .pgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+    .pgrid li { display: flex; }
+    .recent-more { text-align: center; margin-top: 1.5rem; }
+    .btn-viewall { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.95rem; color: #0e9488; padding: 0.7rem 1.5rem; border: 1px solid color-mix(in srgb, #0e9488 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); transition: background 0.14s ease, transform 0.14s ease; }
+    .btn-viewall:hover { text-decoration: none; background: color-mix(in srgb, #0e9488 8%, var(--card)); transform: translateY(-2px); }
     .cd-wrap { margin: 2rem 0; }
     .cd-wrap h2 { margin-bottom: 0.4rem; }
 
