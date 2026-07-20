@@ -1,0 +1,73 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1650,
+  "date": "2026-07-08",
+  "answer": "Liechtenstein",
+  "answerIso2": "li",
+  "flag": "🇱🇮",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "L",
+    "capital": "Vaduz"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Vaduz",
+    "population": 37910,
+    "area": 160,
+    "languages": [
+      "German"
+    ],
+    "currencies": [
+      "Swiss franc"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Austria",
+      "iso2": "at",
+      "flag": "🇦🇹"
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪"
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷"
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "lu",
+      "flag": "🇱🇺"
+    },
+    {
+      "name": "Monaco",
+      "iso2": "mc",
+      "flag": "🇲🇨"
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:30.826Z"
+}

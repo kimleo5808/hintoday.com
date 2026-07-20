@@ -1,0 +1,68 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1657,
+  "date": "2026-07-15",
+  "answer": "Netherlands",
+  "answerIso2": "nl",
+  "flag": "🇳🇱",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "N",
+    "capital": "Amsterdam"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Amsterdam",
+    "population": 17231624,
+    "area": 41850,
+    "languages": [
+      "Dutch"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪"
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭"
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷"
+    },
+    {
+      "name": "Liechtenstein",
+      "iso2": "li",
+      "flag": "🇱🇮"
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "lu",
+      "flag": "🇱🇺"
+    },
+    {
+      "name": "Monaco",
+      "iso2": "mc",
+      "flag": "🇲🇨"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:33.289Z"
+}

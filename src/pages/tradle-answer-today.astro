@@ -121,7 +121,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       </div>
       <ul class="pgrid">
         {recent.slice(0, 8).map((p, i) => (
-          <li><PuzzleCard puzzle={p} isToday={i === 0} href={i === 0 ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} /></li>
+          <li><PuzzleCard flag={p.flag} eyebrow={`Tradle #${p.puzzleNumber}`} title={p.answer} sub={[p.hints.region, p.hints.topExport].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} isToday={i === 0} /></li>
         ))}
       </ul>
       <div class="recent-more"><a class="btn-viewall" href="/tradle/archive">View all Tradle answers →</a></div>
@@ -153,7 +153,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <section class="cd-wrap" aria-label="Next puzzle">
       <h2>When Does the Next Tradle Reset?</h2>
       <p class="lead-p">A new Tradle unlocks every day at midnight UTC. Here's the live countdown to the next puzzle.</p>
-      <Countdown nextN={n + 1} />
+      <Countdown nextN={n + 1} game="Tradle" />
     </section>
 
     <section class="guide" aria-label="Tips">

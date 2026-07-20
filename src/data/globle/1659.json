@@ -1,0 +1,43 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1659,
+  "date": "2026-07-17",
+  "answer": "Tonga",
+  "answerIso2": "to",
+  "flag": "🇹🇴",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "T",
+    "capital": "Nuku'alofa"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Nuku'alofa",
+    "population": 103197,
+    "area": 747,
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "currencies": [
+      "Tongan paʻanga"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Tuvalu",
+      "iso2": "tv",
+      "flag": "🇹🇻"
+    },
+    {
+      "name": "Samoa",
+      "iso2": "ws",
+      "flag": "🇼🇸"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:33.718Z"
+}

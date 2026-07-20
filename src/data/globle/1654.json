@@ -1,0 +1,73 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1654,
+  "date": "2026-07-12",
+  "answer": "Bangladesh",
+  "answerIso2": "bd",
+  "flag": "🇧🇩",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "B",
+    "capital": "Dhaka"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Dhaka",
+    "population": 161356039,
+    "area": 147570,
+    "languages": [
+      "Bengali"
+    ],
+    "currencies": [
+      "Bangladeshi taka"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Afghanistan",
+      "iso2": "af",
+      "flag": "🇦🇫"
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "bt",
+      "flag": "🇧🇹"
+    },
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "lk",
+      "flag": "🇱🇰"
+    },
+    {
+      "name": "Maldives",
+      "iso2": "mv",
+      "flag": "🇲🇻"
+    },
+    {
+      "name": "Nepal",
+      "iso2": "np",
+      "flag": "🇳🇵"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:31.946Z"
+}

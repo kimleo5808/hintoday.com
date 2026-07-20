@@ -1,0 +1,54 @@
+---
+// Globle differentiator #1: today's country "file" — a passport-style fact card
+// (flag, continent, capital, population, area, languages, currency, neighbours).
+// No Globle competitor publishes this; every field is also a soft hint.
+import { formatPop, formatArea, type GlobleCountryFile } from '../lib/globle';
+
+export interface Props {
+  country: string;
+  flag?: string | null;
+  file: GlobleCountryFile;
+}
+const { country, flag, file } = Astro.props;
+
+const rows = [
+  { k: 'Region', v: [file.region, file.continent].filter(Boolean).join(' · ') || '—' },
+  { k: 'Capital', v: file.capital ?? '—' },
+  { k: 'Population', v: formatPop(file.population) },
+  { k: 'Area', v: formatArea(file.area) },
+  { k: 'Languages', v: file.languages.length ? file.languages.join(', ') : '—' },
+  { k: 'Currency', v: file.currencies.length ? file.currencies.join(', ') : '—' },
+  { k: 'Land neighbours', v: String(file.neighbourCount) },
+];
+---
+
+<div class="cf card">
+  <div class="cf-head">
+    <span class="cf-flag">{flag}</span>
+    <div>
+      <p class="cf-title">{country}</p>
+      <p class="cf-sub">Country file</p>
+    </div>
+  </div>
+  <dl class="cf-grid">
+    {rows.map((r) => (
+      <div class="cf-row">
+        <dt>{r.k}</dt>
+        <dd>{r.v}</dd>
+      </div>
+    ))}
+  </dl>
+</div>
+
+<style>
+  .cf { padding: clamp(1.1rem, 3vw, 1.6rem); }
+  .cf-head { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1rem; }
+  .cf-flag { font-size: 2.4rem; line-height: 1; }
+  .cf-title { margin: 0; font-weight: 800; font-size: 1.3rem; letter-spacing: -0.02em; }
+  .cf-sub { margin: 0.05rem 0 0; font-size: 0.72rem; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  .cf-grid { margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.1rem 1.2rem; }
+  .cf-row { display: flex; flex-direction: column; gap: 0.1rem; padding: 0.55rem 0; border-top: 1px solid var(--line); }
+  .cf-row dt { font-size: 0.66rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .cf-row dd { margin: 0; font-size: 0.98rem; font-weight: 700; color: var(--fg); }
+  @media (max-width: 520px) { .cf-grid { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,62 @@
+---
+// Globle differentiator #2: maps Globle's "warmer = closer" mechanic to real
+// geography. Bordering countries glow hottest (red), same-region countries run
+// warm (orange). It's a teaching aid AND a guess-planning hint — competitors have
+// nothing like it.
+import type { CountryRef } from '../lib/globle';
+
+export interface Props {
+  country: string;
+  neighbours: CountryRef[];
+  nearby: CountryRef[];
+}
+const { country, neighbours, nearby } = Astro.props;
+---
+
+<div class="px card">
+  <p class="px-lead">In Globle, guesses closest to <strong>{country}</strong> glow warmest. Here's what runs hot:</p>
+
+  {neighbours.length > 0 && (
+    <div class="px-group">
+      <span class="px-tag hot">Bordering · hottest</span>
+      <ul class="px-chips">
+        {neighbours.map((n) => (
+          <li class="px-chip hot"><span class="px-flag">{n.flag}</span>{n.name}</li>
+        ))}
+      </ul>
+    </div>
+  )}
+
+  {nearby.length > 0 && (
+    <div class="px-group">
+      <span class="px-tag warm">Same region · warm</span>
+      <ul class="px-chips">
+        {nearby.map((n) => (
+          <li class="px-chip warm"><span class="px-flag">{n.flag}</span>{n.name}</li>
+        ))}
+      </ul>
+    </div>
+  )}
+
+  {neighbours.length === 0 && (
+    <p class="px-note">{country} is an island with no land borders — which is exactly why almost every early guess stays cold. Work in from the correct region using the warm list above.</p>
+  )}
+</div>
+
+<style>
+  .px { padding: clamp(1.1rem, 3vw, 1.6rem); }
+  .px-lead { margin: 0 0 1rem; font-size: 0.98rem; color: var(--fg); }
+  .px-group { margin-top: 1rem; }
+  .px-tag { display: inline-block; font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.22rem 0.6rem; border-radius: 6px; margin-bottom: 0.5rem; }
+  .px-tag.hot { color: #dc2626; background: #fee2e2; }
+  .px-tag.warm { color: #c2410c; background: #ffedd5; }
+  .px-chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .px-chip { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.86rem; font-weight: 600; padding: 0.3rem 0.7rem; border-radius: var(--radius-pill); border: 1px solid; }
+  .px-chip.hot { color: #b91c1c; background: color-mix(in srgb, #ef4444 10%, var(--card)); border-color: color-mix(in srgb, #ef4444 35%, var(--line)); }
+  .px-chip.warm { color: #9a3412; background: color-mix(in srgb, #f97316 9%, var(--card)); border-color: color-mix(in srgb, #f97316 30%, var(--line)); }
+  .px-flag { font-size: 1rem; }
+  .px-note { margin: 0.6rem 0 0; font-size: 0.92rem; color: var(--muted); }
+  @media (prefers-color-scheme: dark) {
+    .px-tag.hot { background: #3a1a1a; } .px-tag.warm { background: #38220f; }
+  }
+</style>

@@ -26,6 +26,8 @@ const REST = 'https://raw.githubusercontent.com/mledoze/countries/master/countri
 const OEC_MEMBERS =
   'https://api-v2.oec.world/tesseract/members?cube=trade_i_baci_a_92&level=Exporter+Country&format=jsonrecords';
 const TRADLE_CSV = 'https://games.oec.world/en/tradle/data.new.csv';
+// mledoze has no population; samayo/country-json provides it by country name.
+const POP_URL = 'https://raw.githubusercontent.com/samayo/country-json/master/src/country-by-population.json';
 
 async function getJson(url) {
   const res = await fetch(url, { headers: { 'user-agent': 'hintoday-bot/1.0' } });
@@ -64,6 +66,12 @@ async function main() {
   );
   console.log(`  Tradle uses ${tradleIso2.size} distinct countries`);
 
+  console.log('Fetching population (samayo/country-json)…');
+  const popRaw = await getJson(POP_URL);
+  const popByName = new Map(
+    (popRaw ?? []).filter((p) => p.country && typeof p.population === 'number').map((p) => [p.country.toLowerCase(), p.population]),
+  );
+
   // ISO3(upper) -> ISO2(lower), to turn restcountries `borders` (ISO3) into ISO2.
   const iso3ToIso2 = new Map();
   for (const c of rc) if (c.cca3 && c.cca2) iso3ToIso2.set(c.cca3, c.cca2.toLowerCase());
@@ -88,6 +96,11 @@ async function main() {
       borders: (c.borders ?? []).map((b) => iso3ToIso2.get(b) ?? b.toLowerCase()),
       flag: c.flag ?? null, // emoji
       firstLetter: name[0]?.toUpperCase() ?? '',
+      // Extra fields for the Globle country file card:
+      population: popByName.get(name.toLowerCase()) ?? null,
+      area: typeof c.area === 'number' ? c.area : null,
+      languages: c.languages ? Object.values(c.languages) : [],
+      currencies: c.currencies ? Object.values(c.currencies).map((x) => x?.name).filter(Boolean) : [],
       inTradle: tradleIso2.has(iso2),
     };
   }

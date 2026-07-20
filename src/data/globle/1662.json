@@ -1,0 +1,79 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1662,
+  "date": "2026-07-20",
+  "answer": "Djibouti",
+  "answerIso2": "dj",
+  "flag": "🇩🇯",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "D",
+    "capital": "Djibouti"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Djibouti",
+    "population": 958920,
+    "area": 23200,
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencies": [
+      "Djiboutian franc"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Somalia",
+      "iso2": "so",
+      "flag": "🇸🇴"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "mg",
+      "flag": "🇲🇬"
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    },
+    {
+      "name": "Mauritius",
+      "iso2": "mu",
+      "flag": "🇲🇺"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:34.395Z"
+}

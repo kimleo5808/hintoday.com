@@ -1,0 +1,72 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1655,
+  "date": "2026-07-13",
+  "answer": "Namibia",
+  "answerIso2": "na",
+  "flag": "🇳🇦",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "N",
+    "capital": "Windhoek"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Windhoek",
+    "population": 2448255,
+    "area": 825615,
+    "languages": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero",
+      "Khoekhoe",
+      "Kwangali",
+      "Lozi",
+      "Ndonga",
+      "Tswana"
+    ],
+    "currencies": [
+      "Namibian dollar",
+      "South African rand"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Botswana",
+      "iso2": "bw",
+      "flag": "🇧🇼"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Lesotho",
+      "iso2": "ls",
+      "flag": "🇱🇸"
+    },
+    {
+      "name": "Eswatini",
+      "iso2": "sz",
+      "flag": "🇸🇿"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:32.174Z"
+}

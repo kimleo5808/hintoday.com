@@ -1,0 +1,62 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1653,
+  "date": "2026-07-11",
+  "answer": "Maldives",
+  "answerIso2": "mv",
+  "flag": "🇲🇻",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "M",
+    "capital": "Malé"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Malé",
+    "population": 515696,
+    "area": 300,
+    "languages": [
+      "Maldivian"
+    ],
+    "currencies": [
+      "Maldivian rufiyaa"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Afghanistan",
+      "iso2": "af",
+      "flag": "🇦🇫"
+    },
+    {
+      "name": "Bangladesh",
+      "iso2": "bd",
+      "flag": "🇧🇩"
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "bt",
+      "flag": "🇧🇹"
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳"
+    },
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "lk",
+      "flag": "🇱🇰"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:31.725Z"
+}

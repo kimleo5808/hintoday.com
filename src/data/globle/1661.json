@@ -1,0 +1,84 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1661,
+  "date": "2026-07-19",
+  "answer": "Cameroon",
+  "answerIso2": "cm",
+  "flag": "🇨🇲",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "C",
+    "capital": "Yaoundé"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Yaoundé",
+    "population": 25216237,
+    "area": 475442,
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currencies": [
+      "Central African CFA franc"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    },
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "gq",
+      "flag": "🇬🇶"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    },
+    {
+      "name": "Nigeria",
+      "iso2": "ng",
+      "flag": "🇳🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "st",
+      "flag": "🇸🇹"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:34.173Z"
+}

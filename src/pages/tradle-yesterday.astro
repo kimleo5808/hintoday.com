@@ -83,7 +83,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
           <ul class="pgrid">
             {recent.map((p) => {
               const isToday = p.puzzleNumber === today.puzzleNumber;
-              return (<li><PuzzleCard puzzle={p} isToday={isToday} href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} /></li>);
+              return (<li><PuzzleCard flag={p.flag} eyebrow={`Tradle #${p.puzzleNumber}`} title={p.answer} sub={[p.hints.region, p.hints.topExport].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} isToday={isToday} /></li>);
             })}
           </ul>
           <div class="recent-more"><a class="btn-viewall" href="/tradle/archive">View all Tradle answers →</a></div>

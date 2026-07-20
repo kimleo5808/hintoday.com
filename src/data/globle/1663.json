@@ -1,0 +1,73 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1663,
+  "date": "2026-07-21",
+  "answer": "Sierra Leone",
+  "answerIso2": "sl",
+  "flag": "🇸🇱",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "S",
+    "capital": "Freetown"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Freetown",
+    "population": 7650154,
+    "area": 71740,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Sierra Leonean leone"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Liberia",
+      "iso2": "lr",
+      "flag": "🇱🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:35.231Z"
+}

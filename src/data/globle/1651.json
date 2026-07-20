@@ -1,0 +1,88 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1651,
+  "date": "2026-07-09",
+  "answer": "Myanmar",
+  "answerIso2": "mm",
+  "flag": "🇲🇲",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "M",
+    "capital": "Naypyidaw"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Naypyidaw",
+    "population": 53708395,
+    "area": 676578,
+    "languages": [
+      "Burmese"
+    ],
+    "currencies": [
+      "Burmese kyat"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Bangladesh",
+      "iso2": "bd",
+      "flag": "🇧🇩"
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳"
+    },
+    {
+      "name": "Laos",
+      "iso2": "la",
+      "flag": "🇱🇦"
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Brunei",
+      "iso2": "bn",
+      "flag": "🇧🇳"
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭"
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾"
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭"
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:31.050Z"
+}

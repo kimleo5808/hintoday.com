@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1660,
+  "date": "2026-07-18",
+  "answer": "Croatia",
+  "answerIso2": "hr",
+  "flag": "🇭🇷",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "C",
+    "capital": "Zagreb"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Zagreb",
+    "population": 4087843,
+    "area": 56594,
+    "languages": [
+      "Croatian"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "ba",
+      "flag": "🇧🇦"
+    },
+    {
+      "name": "Hungary",
+      "iso2": "hu",
+      "flag": "🇭🇺"
+    },
+    {
+      "name": "Montenegro",
+      "iso2": "me",
+      "flag": "🇲🇪"
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸"
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "si",
+      "flag": "🇸🇮"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Albania",
+      "iso2": "al",
+      "flag": "🇦🇱"
+    },
+    {
+      "name": "Bulgaria",
+      "iso2": "bg",
+      "flag": "🇧🇬"
+    },
+    {
+      "name": "Kosovo",
+      "iso2": "xk",
+      "flag": "🇽🇰"
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "mk",
+      "flag": "🇲🇰"
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴"
+    }
+  ],
+  "updatedAt": "2026-07-20T05:20:33.947Z"
+}

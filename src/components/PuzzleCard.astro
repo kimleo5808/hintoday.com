@@ -1,45 +1,53 @@
 ---
-// Recent-answer card (pinpointanswer.today-style): flag badge + puzzle number +
-// Today tag, country name, region · top export, then a footer with the date and a
-// "View answer" CTA. Reused by the money page and hub so cards look identical.
-import { formatShortDate, type TradlePuzzle } from '../lib/tradle';
+// Recent-answer card (pinpointanswer.today-style), game-agnostic: flag badge +
+// eyebrow + Today tag, big title, a subtitle line, then date + "View answer" CTA.
+// Accent colour is themed per game (Tradle teal, Globle warm). Reused everywhere.
+import { formatShortDate } from '../lib/puzzle';
 
 export interface Props {
-  puzzle: TradlePuzzle;
-  isToday?: boolean;
+  flag?: string | null;
+  /** Small label above the title, e.g. "Tradle #1499" or "Globle". */
+  eyebrow: string;
+  /** Main title — the country name. */
+  title: string;
+  /** One-line subtitle, e.g. "Central Asia · Gold" or "Eastern Africa · Djibouti". */
+  sub: string;
+  /** ISO date (YYYY-MM-DD) shown in the footer. */
+  date: string;
   href: string;
+  isToday?: boolean;
+  /** Theme accent hex. Defaults to Tradle teal. */
+  accent?: string;
 }
-const { puzzle, isToday = false, href } = Astro.props;
-const region = puzzle.hints.region ?? puzzle.hints.continent ?? '';
-const sub = [region, puzzle.hints.topExport].filter(Boolean).join(' · ');
-const date = formatShortDate(`${puzzle.date}T12:00:00Z`);
+const { flag, eyebrow, title, sub, date, href, isToday = false, accent = '#0e9488' } = Astro.props;
+const dateLabel = formatShortDate(`${date}T12:00:00Z`);
 ---
 
-<a class:list={['pcard', { today: isToday }]} href={href}>
+<a class:list={['pcard', { today: isToday }]} href={href} style={`--accent:${accent}`}>
   <div class="pc-head">
-    <span class="pc-badge">{puzzle.flag}</span>
-    <span class="pc-num">Tradle #{puzzle.puzzleNumber}</span>
+    <span class="pc-badge">{flag}</span>
+    <span class="pc-num">{eyebrow}</span>
     {isToday && <span class="pc-today">Today</span>}
   </div>
   <div class="pc-body">
-    <span class="pc-name">{puzzle.answer}</span>
+    <span class="pc-name">{title}</span>
     <span class="pc-sub">{sub}</span>
   </div>
   <div class="pc-foot">
-    <span class="pc-date">{date}</span>
+    <span class="pc-date">{dateLabel}</span>
     <span class="pc-cta">View answer →</span>
   </div>
 </a>
 
 <style>
   .pcard { display: flex; flex-direction: column; gap: 0.8rem; padding: 1.2rem 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; height: 100%; }
-  .pcard:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #0e9488 50%, var(--line)); }
-  .pcard.today { border-color: color-mix(in srgb, #0e9488 45%, var(--line)); background: color-mix(in srgb, #0e9488 5%, var(--card)); }
+  .pcard:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
+  .pcard.today { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); background: color-mix(in srgb, var(--accent) 5%, var(--card)); }
 
   .pc-head { display: flex; align-items: center; gap: 0.6rem; }
   .pc-badge { width: 42px; height: 42px; flex: 0 0 auto; display: grid; place-items: center; font-size: 1.35rem; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px; }
   .pc-num { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; color: var(--muted); }
-  .pc-today { margin-left: auto; font-size: 0.6rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #fff; background: #0e9488; padding: 0.2rem 0.5rem; border-radius: 6px; }
+  .pc-today { margin-left: auto; font-size: 0.6rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #fff; background: var(--accent); padding: 0.2rem 0.5rem; border-radius: 6px; }
 
   .pc-body { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; }
   .pc-name { font-size: 1.18rem; font-weight: 800; letter-spacing: -0.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -47,5 +55,5 @@ const date = formatShortDate(`${puzzle.date}T12:00:00Z`);
 
   .pc-foot { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: auto; padding-top: 0.7rem; border-top: 1px solid var(--line); }
   .pc-date { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); }
-  .pc-cta { font-size: 0.84rem; font-weight: 700; color: #0e9488; }
+  .pc-cta { font-size: 0.84rem; font-weight: 700; color: var(--accent); }
 </style>

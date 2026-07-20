@@ -1,0 +1,123 @@
+---
+// /globle/ — game hub & how-to-play guide. Owns "how to play globle", "what is
+// globle", "globle game". Guide intent (no answer keywords).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Countdown from '../../components/Countdown.astro';
+import Icon from '../../components/Icon.astro';
+import PuzzleCard from '../../components/PuzzleCard.astro';
+import { getToday, allPuzzles } from '../../lib/globle';
+
+const today = getToday();
+const recent = allPuzzles().slice(0, 6);
+
+const path = '/globle/';
+const title = 'How to Play Globle — Guide, Strategy & Daily Answers | HinToday';
+const description = 'What Globle is, how to play, and a full strategy guide: reading the warmth colours, best starting countries, and tips — plus today\'s answer and archive.';
+
+const faq = [
+  { q: 'What is Globle?', a: 'Globle is a daily geography game where you guess a mystery country using only warmth: each guess is shaded by how geographically close it is to the answer, with no map outline and no letters.' },
+  { q: 'How many guesses do you get in Globle?', a: 'Unlimited. There is no cap, so the challenge is efficiency — reaching the answer in as few guesses as possible by following the warmth.' },
+  { q: 'What do the colours mean in Globle?', a: 'Warmer (redder) means your guess is geographically closer to the answer; colder (bluer) means farther. Countries that border the answer glow the hottest of all.' },
+  { q: 'Is Globle the same for everyone?', a: 'Yes. Every player worldwide gets the same country each day; only the interface language changes. It rolls over at your local midnight.' },
+  { q: 'Where can I find past Globle answers?', a: 'Every past country stays online in our archive with its full country file, so you can revisit any earlier puzzle.' },
+];
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Globle', item: `${site}/globle/` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path} keywords="how to play globle, what is globle, globle game, globle guide, globle strategy, globle country game">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">Globle</span></nav>
+
+  <header class="hero">
+    <p class="hero-eyebrow">Globle · Guide</p>
+    <h1 class="hero-title">How to Play Globle <span class="np">— Full Guide</span></h1>
+    <p class="hero-sub">Everything about Globle in one place: what it is, how the warmth colours work, the best starting countries, and a solving strategy — plus where to grab today's answer.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/globle-answer-today"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
+      <a class="btn-hero-ghost" href="/globle/archive">Archive</a>
+    </div>
+  </header>
+
+  <section class="cd-wrap" aria-label="Next puzzle"><h2>Next Globle Countdown</h2><Countdown game="Globle" /></section>
+
+  <section class="recent" aria-label="Recent answers">
+    <div class="recent-head"><h2>Recent Globle Answers</h2><a class="recent-link" href="/globle/archive">Full archive →</a></div>
+    <ul class="pgrid">
+      {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.flag} eyebrow="Globle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/globle-answer-today' : `/globle/${p.puzzleNumber}`} isToday={isToday} accent="#c2410c" /></li>); })}
+    </ul>
+  </section>
+
+  <div class="divider" role="presentation"><span>The guide</span></div>
+
+  <section aria-label="What is Globle">
+    <h2>What Is Globle?</h2>
+    <p>Globle is a daily browser game where you guess a mystery country using nothing but <strong>warmth</strong>. There's no map outline, no letters, and no clues about the name — every country you guess is shaded on a globe by how geographically close it is to the hidden answer. It was created by Abe Train (Trainwreck Labs) and rides the same daily-guessing habit as Wordle, but rewards a feel for world geography instead of spelling.</p>
+  </section>
+
+  <section aria-label="How to play">
+    <h2>How to Play, Step by Step</h2>
+    <h3>Read the warmth</h3>
+    <p>Type any country and watch its colour. Deep red means you're right beside the answer; orange is in the neighbourhood; pale blue is a whole ocean away. The country that shares a land border with the answer glows the hottest of all.</p>
+    <h3>Follow the heat</h3>
+    <p>Each guess narrows the search. Step toward your warmest country, try its neighbours, and keep chasing the rising temperature until a guess turns the deepest red — that's the answer.</p>
+    <h3>Triangulate</h3>
+    <p>Once two or three guesses run warm, the answer usually sits in the region they surround. Guess the countries between them and you'll close it out fast.</p>
+  </section>
+
+  <section aria-label="Strategy">
+    <h2>Globle Strategy &amp; Best Starting Countries</h2>
+    <p>Because Globle scores distance, the strongest openers are large, central countries that border many others — one guess rules a whole region in or out. Try Kazakhstan or DR Congo to sweep the middle of a continent, Brazil for South America, China for Asia, Egypt or Sudan for Africa, and Germany for Europe. Play one opener on each landmass and within a few guesses the warmth tells you where the answer lives. From there, lean on your knowledge of who borders whom: a single hot country hands you a short list of its neighbours to finish the job.</p>
+  </section>
+
+  <section aria-label="Why it is different">
+    <h2>What Makes Globle Different</h2>
+    <p>Most daily games test spelling or trivia. Globle tests a mental map of the world. That's why a useful hint points at a <em>region</em> or a <em>neighbour</em> rather than a letter — and why our daily page shows a full country file and the warmest neighbours behind each answer, turning every puzzle into a quick geography lesson.</p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Globle FAQ</h2>
+    <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+  </section>
+
+  <nav class="more" aria-label="More Globle"><ul>
+    <li><a href="/globle-answer-today">Today's Globle answer &amp; hints</a></li>
+    <li><a href="/globle/archive">Browse the full archive</a></li>
+    <li><a href="/globle-yesterday">Yesterday's Globle answer</a></li>
+  </ul></nav>
+
+  <style>
+    section { margin: 2.2rem 0; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.8rem; padding: clamp(1.7rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #f59e0b, #c2410c); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; } .hero-title .np { color: #ffe08a; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 58ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #c2410c; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .cd-wrap h2 { margin-bottom: 0.4rem; }
+    .recent-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .recent-link { font-weight: 700; font-size: 0.9rem; }
+    .pgrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); } .pgrid li { display: flex; }
+    p { font-size: 1.03rem; line-height: 1.7; } h3 { margin: 1.3rem 0 0.3rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #3b82f6, #94a3b8, #fbbf24, #f97316, #ef4444); opacity: 0.55; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
+  </style>
+</BaseLayout>

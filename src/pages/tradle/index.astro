@@ -45,7 +45,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
   <section class="cd-wrap" aria-label="Next puzzle">
     <h2>Next Tradle Countdown</h2>
-    <Countdown nextN={n + 1} />
+    <Countdown nextN={n + 1} game="Tradle" />
   </section>
 
   <section class="recent" aria-label="Recent answers">
@@ -53,7 +53,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <ul class="pgrid">
       {recent.map((p) => {
         const isToday = p.puzzleNumber === today.puzzleNumber;
-        return (<li><PuzzleCard puzzle={p} isToday={isToday} href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} /></li>);
+        return (<li><PuzzleCard flag={p.flag} eyebrow={`Tradle #${p.puzzleNumber}`} title={p.answer} sub={[p.hints.region, p.hints.topExport].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} isToday={isToday} /></li>);
       })}
     </ul>
   </section>
