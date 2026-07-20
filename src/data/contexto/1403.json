@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1403,
+  "date": "2026-07-22",
+  "answer": "drain",
+  "lemma": "drain",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A conduit allowing liquid to flow out of an otherwise contained volume; a plughole (UK)",
+    "letters": 5,
+    "firstLetter": "D",
+    "nudge": "An access point or conduit for rainwater that ___ directly downstream in a (drainage) basin without going through sewers or water treatment in order to prevent or belay floods."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-07-20T06:40:29.913Z"
+}
