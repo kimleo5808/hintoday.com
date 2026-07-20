@@ -101,30 +101,37 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <AdSlot label="top" />
 
-    <!-- ══ Yesterday + Recent ═══ -->
-    <div class="inforow">
-      {yesterday && (
-        <a class="info-card card yday" href="/tradle-yesterday">
-          <h3><Icon name="clock" size={17} /> Yesterday</h3>
-          <p class="info-p">Tradle #{yesterday.puzzleNumber} — {yesterday.flag} {yesterday.answer}. See its export breakdown &amp; hints →</p>
-        </a>
-      )}
-      <div class="info-card card">
-        <h3><Icon name="book" size={17} /> Recent answers</h3>
-        <ul class="rlist">
-          {recent.map((p, i) => (
-            <li>
-              <a class="rrow" href={i === 0 ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`}>
-                <span class="rrow-flag">{p.flag}</span>
-                <span class="rrow-name">#{p.puzzleNumber} {p.answer}</span>
-                {p.hints.topExport && <span class="rrow-tag">{p.hints.topExport}</span>}
-              </a>
-            </li>
-          ))}
-        </ul>
-        <a class="info-link" href="/tradle/archive">Full archive →</a>
+    <!-- ══ Yesterday (full-width) + Recent (multi-column) ═══ -->
+    {yesterday && (
+      <a class="yday-card card" href="/tradle-yesterday">
+        <span class="yc-flag">{yesterday.flag}</span>
+        <div class="yc-body">
+          <span class="yc-kicker">Yesterday · Tradle #{yesterday.puzzleNumber}</span>
+          <span class="yc-name">{yesterday.answer}</span>
+          <span class="yc-meta">Top export: {yesterday.hints.topExport} · see the full breakdown &amp; hints</span>
+        </div>
+        <span class="yc-arrow" aria-hidden="true">→</span>
+      </a>
+    )}
+
+    <section class="recent" aria-label="Recent Tradle answers">
+      <div class="recent-head">
+        <h3><Icon name="book" size={17} /> Recent Tradle answers</h3>
+        <a class="recent-link" href="/tradle/archive">Full archive →</a>
       </div>
-    </div>
+      <ul class="rgrid">
+        {recent.map((p, i) => (
+          <li>
+            <a class="rcard" href={i === 0 ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`}>
+              <span class="rc-flag">{p.flag}</span>
+              <span class="rc-num">#{p.puzzleNumber}</span>
+              <span class="rc-name">{p.answer}</span>
+              {p.hints.topExport && <span class="rc-tag">{p.hints.topExport}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
 
     <!-- ══ GUIDE ═══ -->
     <div class="divider" role="presentation"><span>Tradle guide</span></div>
@@ -238,20 +245,29 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     .breakdown h4 { margin: 1.2rem 0 0.3rem; font-size: 1.02rem; }
     .breakdown h4 + p { margin-top: 0; max-width: var(--read); }
 
-    .inforow { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.4rem 0; }
-    .info-card { padding: 1.2rem 1.3rem; color: var(--fg); }
-    .info-card h3 { margin: 0 0 0.6rem; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; }
-    .info-card h3 :global(svg) { color: #0e9488; }
-    .info-p { margin: 0; font-size: 0.96rem; line-height: 1.6; color: var(--muted); }
-    a.info-card { transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
-    a.info-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #0e9488 35%, var(--line)); }
-    .rlist { list-style: none; padding: 0; margin: 0.2rem 0 0.8rem; display: grid; gap: 0.3rem; }
-    .rrow { display: flex; align-items: center; gap: 0.5rem; padding: 0.4rem 0.5rem; border-radius: 8px; font-size: 0.9rem; }
-    .rrow:hover { text-decoration: none; background: var(--bg-soft); }
-    .rrow-flag { font-size: 1.05rem; }
-    .rrow-name { font-weight: 700; color: var(--fg); }
-    .rrow-tag { margin-left: auto; font-size: 0.72rem; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 0.1rem 0.55rem; max-width: 45%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .info-link { font-weight: 700; font-size: 0.9rem; }
+    /* Yesterday — full-width horizontal card */
+    .yday-card { display: flex; align-items: center; gap: 1rem; padding: 1.1rem 1.3rem; margin: 1.4rem 0; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .yday-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #0e9488 35%, var(--line)); }
+    .yc-flag { font-size: 2.1rem; line-height: 1; flex: 0 0 auto; }
+    .yc-body { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; }
+    .yc-kicker { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .yc-name { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
+    .yc-meta { font-size: 0.9rem; color: var(--muted); }
+    .yc-arrow { margin-left: auto; font-size: 1.3rem; color: #0e9488; flex: 0 0 auto; }
+
+    /* Recent — full-width multi-column grid */
+    .recent { margin: 1.4rem 0; }
+    .recent-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.8rem; }
+    .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; }
+    .recent-head h3 :global(svg) { color: #0e9488; }
+    .recent-link { font-weight: 700; font-size: 0.9rem; }
+    .rgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); }
+    .rcard { display: flex; align-items: center; gap: 0.5rem; padding: 0.6rem 0.8rem; border: 1px solid var(--line); border-radius: 10px; background: var(--card); font-size: 0.88rem; box-shadow: var(--shadow-sm); transition: transform 0.12s ease, border-color 0.12s ease; }
+    .rcard:hover { text-decoration: none; transform: translateY(-2px); border-color: #0e9488; }
+    .rc-flag { font-size: 1.1rem; flex: 0 0 auto; }
+    .rc-num { font-family: var(--font-mono); font-weight: 700; color: var(--muted); font-size: 0.76rem; flex: 0 0 auto; }
+    .rc-name { font-weight: 700; color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .rc-tag { margin-left: auto; font-size: 0.66rem; color: var(--muted); background: var(--bg-soft); border-radius: var(--radius-pill); padding: 0.1rem 0.5rem; max-width: 42%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 0 0 auto; }
     .cd-wrap { margin: 2rem 0; }
     .cd-wrap h2 { margin-bottom: 0.4rem; }
 
@@ -277,6 +293,6 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     .byline p { margin: 0; font-size: 0.9rem; color: var(--muted); max-width: var(--read); }
     .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
 
-    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } .inforow { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } }
   </style>
 </BaseLayout>
