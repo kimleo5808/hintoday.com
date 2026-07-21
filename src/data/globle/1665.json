@@ -1,0 +1,43 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1665,
+  "date": "2026-07-23",
+  "answer": "Samoa",
+  "answerIso2": "ws",
+  "flag": "🇼🇸",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "S",
+    "capital": "Apia"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Apia",
+    "population": 196130,
+    "area": 2842,
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "currencies": [
+      "Samoan tālā"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Tonga",
+      "iso2": "to",
+      "flag": "🇹🇴"
+    },
+    {
+      "name": "Tuvalu",
+      "iso2": "tv",
+      "flag": "🇹🇻"
+    }
+  ],
+  "updatedAt": "2026-07-21T06:23:24.462Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1502,
+  "date": "2026-07-23",
+  "answer": "Caribbean Netherlands",
+  "answerIso2": "bq",
+  "flag": "",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "C",
+    "capital": "Kralendijk",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 68.8
+    },
+    {
+      "name": "Salt",
+      "section": 5,
+      "share": 12.4
+    },
+    {
+      "name": "Orthopedic Appliances",
+      "section": 18,
+      "share": 4.9
+    },
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 3.9
+    },
+    {
+      "name": "Electrical Control Boards",
+      "section": 16,
+      "share": 2.2
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 1
+    },
+    {
+      "name": "Flavored Water",
+      "section": 4,
+      "share": 0.7
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 0.6
+    },
+    {
+      "name": "Other Nuts",
+      "section": 2,
+      "share": 0.4
+    },
+    {
+      "name": "Other Fermented Beverages",
+      "section": 4,
+      "share": 0.4
+    }
+  ],
+  "othersShare": 4.7,
+  "tradePartners": [
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "tt",
+      "flag": "🇹🇹",
+      "share": 71
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 16.1
+    },
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪",
+      "share": 10.1
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 1.5
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "lu",
+      "flag": "🇱🇺",
+      "share": 0.4
+    },
+    {
+      "name": "Sweden",
+      "iso2": "se",
+      "flag": "🇸🇪",
+      "share": 0.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-21T06:23:24.054Z"
+}
