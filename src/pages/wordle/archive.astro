@@ -1,34 +1,34 @@
 ---
-// /wordle/archive — the full answer list back to #0 (2021-06-19). Recent 30 days
-// as cards; older years as compact rows so ~1,860 entries stay light. The word
-// itself is printed for every entry (spoiler page by nature, like every archive).
+// /wordle/archive — the full answer list back to #0 (2021-06-19), month-grouped
+// cards in the pinpointanswer.today style: each month clamps to ~2.5 rows with a
+// fade + "Show More" toggle. All ~1,860 entries stay in the HTML (crawlable);
+// the clamp is visual only and applied by JS, so no-JS falls back to expanded.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Icon from '../../components/Icon.astro';
+import ClampMonth from '../../components/ClampMonth.astro';
 import { allPuzzles, formatShortDate } from '../../lib/wordle';
 
 const puzzles = allPuzzles();
 const total = puzzles.length;
 const newest = puzzles[0];
-const recentCards = puzzles.slice(0, 30);
-const older = puzzles.slice(30);
 
-const yearOf = (p: (typeof puzzles)[number]) => p.date.slice(0, 4);
-const years: { key: string; items: typeof puzzles }[] = [];
-for (const p of older) {
-  const key = yearOf(p);
-  const g = years.find((x) => x.key === key);
-  if (g) g.items.push(p);
-  else years.push({ key, items: [p] });
+const monthFmt = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const groups: { key: string; items: typeof puzzles }[] = [];
+for (const p of puzzles) {
+  const key = monthFmt.format(new Date(`${p.date}T00:00:00Z`));
+  const g = groups.at(-1);
+  if (g && g.key === key) g.items.push(p);
+  else groups.push({ key, items: [p] });
 }
 
 const path = '/wordle/archive';
 const title = 'Wordle Answer Archive — Every Past Answer Since #0 | HinToday';
-const description = `The full Wordle answer archive: all ${total} past answers back to #0 ("CIGAR", June 19, 2021), by puzzle number and date — each with hints, meaning, and difficulty.`;
+const description = `The full Wordle answer archive: all ${total} past answers back to #0 ("CIGAR", June 19, 2021), grouped by month — each with hints, meaning, and difficulty.`;
 
 const faq = [
   { q: 'How far back does the Wordle archive go?', a: `All the way: ${total} answers, from today back to puzzle #0 — "CIGAR" on June 19, 2021, the game's launch day — and it grows by one every day.` },
-  { q: 'How do I find a specific Wordle answer?', a: 'The last 30 days are shown as cards; every earlier answer is listed by year with its number, date, and word. Use your browser\'s find-in-page (Ctrl/Cmd+F) to jump to a number like "#1720" or a word.' },
-  { q: 'Has Wordle ever repeated an answer?', a: 'The NYT curates the list to avoid re-using past answers, though close variants and plurals of earlier words have appeared. Scanning a year in this archive is the quickest way to check a word.' },
+  { q: 'How do I find a specific Wordle answer?', a: 'Answers are grouped by month, newest first, with a Show More button under each month. You can also use your browser\'s find-in-page (Ctrl/Cmd+F) to jump to a number like "#1720" or a word.' },
+  { q: 'Has Wordle ever repeated an answer?', a: 'The NYT curates the list to avoid re-using past answers, though close variants and plurals of earlier words have appeared. Scanning a month in this archive is the quickest way to check a word.' },
 ];
 const site = 'https://hintoday.com';
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
@@ -42,7 +42,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/wordle/">Wordle</a> <span>›</span> <span class="here">Archive</span></nav>
 
   <header class="hero">
-    <p class="hero-eyebrow">Wordle · Archive · #{0}–#{newest.puzzleNumber}</p>
+    <p class="hero-eyebrow">Wordle · Archive · #0–#{newest.puzzleNumber}</p>
     <h1 class="hero-title">Wordle Answer Archive</h1>
     <p class="hero-sub">{total} answers · updated daily. Every Wordle ever, back to "CIGAR" on launch day — each with hints, meaning, and a difficulty score.</p>
     <div class="hero-cta">
@@ -51,41 +51,35 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     </div>
   </header>
 
-  <section class="month" aria-label="Last 30 days">
-    <h2>Last 30 Days</h2>
-    <ul class="agrid">
-      {recentCards.map((p) => {
-        const isToday = p.puzzleNumber === newest.puzzleNumber;
-        return (
-          <li>
-            <a class="acard card" href={isToday ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`}>
-              <div class="acard-top">
-                <span class="aletter">{p.hints.firstLetter}</span>
-                <span class="acard-h">{p.answer.toUpperCase()}</span>
-                {isToday && <span class="atag today">Today</span>}
-              </div>
-              <p class="acard-meta">#{p.puzzleNumber} · {p.hints.partOfSpeech ?? 'word'}</p>
-              <div class="acard-foot">
-                <span class="adate">{formatShortDate(`${p.date}T12:00:00Z`)}</span>
-                <span class="aview">{isToday ? 'Hints & answer →' : 'View →'}</span>
-              </div>
-            </a>
-          </li>
-        );
-      })}
-    </ul>
-  </section>
-
-  {years.map((y) => (
-    <section class="year" aria-label={`Answers from ${y.key}`}>
-      <h2>{y.key} <span class="ycount">({y.items.length} answers)</span></h2>
-      <ul class="rows">
-        {y.items.map((p) => (
-          <li><a class="row" href={`/wordle/${p.puzzleNumber}`}><span class="r-num">#{p.puzzleNumber}</span><span class="r-word">{p.answer.toUpperCase()}</span><span class="r-date">{formatShortDate(`${p.date}T12:00:00Z`)}</span></a></li>
-        ))}
-      </ul>
-    </section>
-  ))}
+  {groups.map((g) => {
+    const lo = g.items.at(-1)!.puzzleNumber;
+    const hi = g.items[0].puzzleNumber;
+    return (
+      <ClampMonth heading={`Wordle #${lo}–#${hi} Answers`} sub={g.key} accent="#16a34a">
+        <ul class="agrid">
+            {g.items.map((p) => {
+              const isToday = p.puzzleNumber === newest.puzzleNumber;
+              return (
+                <li>
+                  <a class="acard card" href={isToday ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`}>
+                    <div class="acard-top">
+                      <span class="aletter">{p.hints.firstLetter}</span>
+                      <span class="acard-h">{p.answer.toUpperCase()}</span>
+                      {isToday && <span class="atag today">Today</span>}
+                    </div>
+                    <p class="acard-meta">#{p.puzzleNumber} · {p.hints.partOfSpeech ?? 'word'}</p>
+                    <div class="acard-foot">
+                      <span class="adate">{formatShortDate(`${p.date}T12:00:00Z`)}</span>
+                      <span class="aview">{isToday ? 'Hints & answer →' : 'View →'}</span>
+                    </div>
+                  </a>
+                </li>
+              );
+            })}
+        </ul>
+      </ClampMonth>
+    );
+  })}
 
   <div class="divider" role="presentation"><span>About the archive</span></div>
 
@@ -93,7 +87,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <h2>Every Wordle Answer Since Launch Day</h2>
     <p>This is the complete <strong>Wordle answer archive</strong> — all {total} words, from today's puzzle back to <a href="/wordle/0">#0, "CIGAR"</a>, on June 19, 2021. Every entry opens a full page with spoiler-safe hints, the word's meaning, and our difficulty score, so the archive doubles as a record of <em>why</em> each day felt easy or brutal.</p>
     <h3>How to use the archive</h3>
-    <p>The last 30 days are cards; earlier answers are compact rows grouped by year. Looking for a specific puzzle? Find-in-page a number ("#1500") or a word. New to the game? Start with our <a href="/wordle/">how-to-play guide</a>, or jump to <a href="/wordle-answer-today">today's Wordle answer</a>.</p>
+    <p>Answers are grouped by month, newest first; tap <strong>Show More</strong> under a month to unfold it. Looking for a specific puzzle? Find-in-page a number ("#1500") or a word. New to the game? Start with our <a href="/wordle/">how-to-play guide</a>, or jump to <a href="/wordle-answer-today">today's Wordle answer</a>.</p>
   </section>
 
   <section class="faq" aria-label="FAQ">
@@ -120,8 +114,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     .divider { display: flex; align-items: center; gap: 1rem; margin: 2.8rem 0 1.6rem; color: var(--muted); }
     .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #bbf7d0, #4ade80, #22c55e, #16a34a); opacity: 0.6; }
     .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
-    .month h2, .year h2 { padding-bottom: 0.4rem; border-bottom: 1px solid var(--line); }
-    .ycount { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+
     .agrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
     .acard { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.2rem 1.3rem; color: var(--fg); transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease; }
     .acard:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #16a34a 35%, var(--line)); }
@@ -134,12 +127,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     .acard-foot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 0.3rem; }
     .adate { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); }
     .aview { color: #15803d; font-weight: 700; font-size: 0.86rem; }
-    .rows { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.3rem; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
-    .row { display: flex; align-items: baseline; gap: 0.6rem; padding: 0.42rem 0.7rem; border-radius: 8px; color: var(--fg); font-size: 0.9rem; border: 1px solid transparent; }
-    .row:hover { text-decoration: none; background: color-mix(in srgb, #16a34a 6%, var(--card)); border-color: color-mix(in srgb, #16a34a 30%, var(--line)); }
-    .r-num { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); flex: 0 0 auto; min-width: 3.4em; }
-    .r-word { font-weight: 700; letter-spacing: 0.05em; }
-    .r-date { margin-left: auto; font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted); }
+
     .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
     .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
     .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }

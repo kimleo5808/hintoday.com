@@ -5,6 +5,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import Icon from '../../components/Icon.astro';
+import ClampMonth from '../../components/ClampMonth.astro';
 import { allPuzzles, formatShortDate } from '../../lib/contexto';
 
 const puzzles = allPuzzles(); // newest first
@@ -57,9 +58,11 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   </PageHero>
 
   {
-    groups.map((g) => (
-      <section class="month" aria-label={g.key}>
-        <h2>{g.key}</h2>
+    groups.map((g) => {
+      const lo = g.items[g.items.length - 1].puzzleNumber;
+      const hi = g.items[0].puzzleNumber;
+      return (
+      <ClampMonth heading={`Contexto #${lo}–#${hi} Answers`} sub={g.key} accent="#2f74f0" maxHeight={620}>
         <ul class="agrid">
           {g.items.map((p) => {
             const isToday = p.puzzleNumber === newest.puzzleNumber;
@@ -86,8 +89,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
             );
           })}
         </ul>
-      </section>
-    ))
+      </ClampMonth>
+      );
+    })
   }
 
   <div class="divider" role="presentation"><span>About the archive</span></div>

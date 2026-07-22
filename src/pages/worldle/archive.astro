@@ -3,6 +3,7 @@
 // country + flag + capital. Free archive (official one is paywalled).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Icon from '../../components/Icon.astro';
+import ClampMonth from '../../components/ClampMonth.astro';
 import { allPuzzles, formatShortDate } from '../../lib/worldle';
 
 const puzzles = allPuzzles();
@@ -48,8 +49,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   </header>
 
   {groups.map((g) => (
-    <section class="month" aria-label={g.key}>
-      <h2>{g.key}</h2>
+    <ClampMonth heading="Worldle Answers" sub={g.key} accent="#7c3aed">
       <ul class="agrid">
         {g.items.map((p) => {
           const isToday = p.puzzleNumber === newest.puzzleNumber;
@@ -71,7 +71,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
           );
         })}
       </ul>
-    </section>
+    </ClampMonth>
   ))}
 
   <div class="divider" role="presentation"><span>About the archive</span></div>

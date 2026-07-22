@@ -1,0 +1,72 @@
+---
+// Month section that clamps to ~2.5 card rows with a fade-out + "Show More"
+// toggle (pinpointanswer.today pattern). Used by every game's /archive page.
+// The full list stays in the HTML — the clamp is visual only and applied by JS,
+// so crawlers and no-JS users see the section fully expanded.
+interface Props {
+  /** Section heading, e.g. "Wordle #1830–#1859 Answers". */
+  heading: string;
+  /** Muted suffix, e.g. "July 2026" → rendered as "(July 2026)". */
+  sub?: string;
+  /** Game accent colour for the toggle button. */
+  accent?: string;
+  /** Collapsed height in px (~2.5 rows of this game's cards). */
+  maxHeight?: number;
+}
+const { heading, sub, accent = '#16a34a', maxHeight = 430 } = Astro.props;
+---
+
+<section class="cmonth" data-clamp data-clamp-max={maxHeight} aria-label={sub ? `${heading} (${sub})` : heading} style={`--clamp-accent:${accent}`}>
+  <h2 class="cmonth-h">{heading}{sub && <> <span class="cmonth-sub">({sub})</span></>}</h2>
+  <div class="clamp-wrap">
+    <slot />
+    <div class="clamp-fade" aria-hidden="true"></div>
+  </div>
+  <div class="more-wrap">
+    <button class="btn-more" type="button" hidden>Show More <span class="chev" aria-hidden="true">⌄</span></button>
+  </div>
+</section>
+
+<script>
+  // Deduped by Astro — runs once per page even with many ClampMonth instances.
+  document.querySelectorAll<HTMLElement>('[data-clamp]').forEach((sec) => {
+    const wrap = sec.querySelector<HTMLElement>('.clamp-wrap');
+    const btn = sec.querySelector<HTMLButtonElement>('.btn-more');
+    if (!wrap || !btn) return;
+    const max = parseInt(sec.dataset.clampMax ?? '430', 10);
+    if (wrap.scrollHeight <= max + 80) return; // fits (or nearly) — no clamp
+    sec.classList.add('clamped');
+    wrap.style.maxHeight = `${max}px`;
+    btn.hidden = false;
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = sec.classList.toggle('expanded');
+      sec.classList.toggle('clamped', !open);
+      wrap.style.maxHeight = open ? '' : `${max}px`;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.innerHTML = open
+        ? 'Show Less <span class="chev" aria-hidden="true">⌃</span>'
+        : 'Show More <span class="chev" aria-hidden="true">⌄</span>';
+      if (!open) sec.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
+  });
+</script>
+
+<style>
+  .cmonth { margin: 2.4rem 0; }
+  .cmonth-h { padding-bottom: 0.4rem; border-bottom: 1px solid var(--line); }
+  .cmonth-sub { font-size: 0.88rem; font-weight: 600; color: var(--muted); }
+
+  .clamp-wrap { position: relative; }
+  .cmonth.clamped .clamp-wrap { overflow: hidden; }
+  .clamp-fade { display: none; position: absolute; left: 0; right: 0; bottom: 0; height: 130px; pointer-events: none; background: linear-gradient(to bottom, transparent, var(--bg) 88%); }
+  .cmonth.clamped .clamp-fade { display: block; }
+
+  .more-wrap { text-align: center; margin-top: 0.5rem; }
+  .cmonth.clamped .more-wrap { margin-top: -0.6rem; position: relative; z-index: 1; }
+  .btn-more { cursor: pointer; display: inline-flex; align-items: center; gap: 0.4rem; font: inherit; font-weight: 700; font-size: 0.92rem; color: var(--clamp-accent); padding: 0.6rem 1.6rem; border: 1px solid color-mix(in srgb, var(--clamp-accent) 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); box-shadow: var(--shadow-sm); transition: transform 0.14s ease, background 0.14s ease; }
+  .btn-more:hover { background: color-mix(in srgb, var(--clamp-accent) 8%, var(--card)); transform: translateY(-2px); }
+  .btn-more:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  .btn-more :global(.chev) { font-size: 1.05em; line-height: 1; }
+  @media (prefers-reduced-motion: reduce) { .btn-more:hover { transform: none; } }
+</style>
