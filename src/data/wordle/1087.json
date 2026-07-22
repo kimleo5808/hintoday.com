@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1087,
+  "date": "2024-06-10",
+  "answer": "manga",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A comic originating in Japan.",
+    "nudge": "An artistic style heavily used in, and associated with, Japanese comics, and that has also been adopted by a comparatively low number of comics from other countries.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A comic originating in Japan.",
+    "example": "Lately I've been reading a Brazilian manga.",
+    "phonetic": "/ˈmæŋɡə/"
+  },
+  "updatedAt": "2026-07-22T03:28:46.644Z"
+}

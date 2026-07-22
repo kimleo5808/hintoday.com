@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 623,
+  "date": "2023-03-04",
+  "answer": "trend",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An inclination in a particular direction.",
+    "nudge": "A fad or fashion style.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An inclination in a particular direction.",
+    "example": "the trend of a coastline",
+    "phonetic": "/tɹɛnd/"
+  },
+  "updatedAt": "2026-07-22T03:47:38.641Z"
+}

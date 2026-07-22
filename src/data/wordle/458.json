@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 458,
+  "date": "2022-09-20",
+  "answer": "alike",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having resemblance or similitude; similar; without difference.",
+    "nudge": "In the same manner, form, or degree; in common; equally.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having resemblance or similitude; similar; without difference.",
+    "example": "The twins were alike.",
+    "phonetic": "/əˈlaɪk/"
+  },
+  "updatedAt": "2026-07-22T03:54:23.370Z"
+}

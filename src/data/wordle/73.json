@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 73,
+  "date": "2021-08-31",
+  "answer": "argue",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To show grounds for concluding (that); to indicate, imply.",
+    "nudge": "To debate, disagree or discuss opposing or differing viewpoints.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To show grounds for concluding (that); to indicate, imply.",
+    "example": "He also argued for stronger methods to be used against China.",
+    "phonetic": "/ˈɑː.ɡjuː/"
+  },
+  "updatedAt": "2026-07-22T04:10:28.146Z"
+}

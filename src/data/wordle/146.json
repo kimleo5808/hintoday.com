@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 146,
+  "date": "2021-11-12",
+  "answer": "badly",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "In a bad manner.",
+    "nudge": "Very much; to a great degree.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Ill, unwell.",
+    "example": "He's never badly.",
+    "phonetic": "/ˈbæd.li/"
+  },
+  "updatedAt": "2026-07-22T04:07:22.244Z"
+}

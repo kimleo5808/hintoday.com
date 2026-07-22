@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1162,
+  "date": "2024-08-24",
+  "answer": "filet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A headband; a ribbon or other band used to tie the hair up, or keep a headdress in place, or for decoration.",
+    "nudge": "A fine strip of any material, in various technical uses.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A headband; a ribbon or other band used to tie the hair up, or keep a headdress in place, or for decoration.",
+    "phonetic": "/ˈfɪleɪ/"
+  },
+  "relatedWords": [
+    "bone",
+    "debone"
+  ],
+  "updatedAt": "2026-07-22T03:25:45.802Z"
+}

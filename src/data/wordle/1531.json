@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1531,
+  "date": "2025-08-28",
+  "answer": "split",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A crack or longitudinal fissure.",
+    "nudge": "A breach or separation, as in a political party; a division.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A crack or longitudinal fissure.",
+    "example": "He’s got a nasty split.",
+    "phonetic": "/splɪt/"
+  },
+  "relatedWords": [
+    "cleave"
+  ],
+  "updatedAt": "2026-07-22T03:10:54.789Z"
+}

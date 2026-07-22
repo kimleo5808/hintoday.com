@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 904,
+  "date": "2023-12-10",
+  "answer": "chain",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A series of interconnected rings or links usually made of metal.",
+    "nudge": "A series of interconnected things.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A series of interconnected rings or links usually made of metal.",
+    "example": "He wore a gold chain around the neck.",
+    "phonetic": "/ˈt͡ʃeɪn/"
+  },
+  "relatedWords": [
+    "rackle"
+  ],
+  "updatedAt": "2026-07-22T03:36:11.929Z"
+}

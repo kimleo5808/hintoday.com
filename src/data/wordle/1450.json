@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1450,
+  "date": "2025-06-08",
+  "answer": "lease",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(chiefly dialectal) To gather.",
+    "nudge": "(chiefly dialectal) To pick, select, pick out; to pick up.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(chiefly dialectal) To gather.",
+    "phonetic": "/liːs/"
+  },
+  "updatedAt": "2026-07-22T03:14:07.858Z"
+}

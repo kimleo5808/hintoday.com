@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1063,
+  "date": "2024-05-17",
+  "answer": "tutor",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who teaches another (usually called a student, learner, or tutee) in a one-on-one or small-group interaction.",
+    "nudge": "A university officer responsible for students in a particular hall.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who teaches another (usually called a student, learner, or tutee) in a one-on-one or small-group interaction.",
+    "example": "He passed the difficult class with help from his tutor.",
+    "phonetic": "/ˈtjuːtə/"
+  },
+  "relatedWords": [
+    "preceptor"
+  ],
+  "updatedAt": "2026-07-22T03:29:45.058Z"
+}

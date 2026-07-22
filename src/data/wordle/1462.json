@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1462,
+  "date": "2025-06-20",
+  "answer": "taupe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A dark brownish-grey colour, the colour of moleskin.",
+    "nudge": "Of a dark brownish-grey colour.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A dark brownish-grey colour, the colour of moleskin.",
+    "phonetic": "/təʊp/"
+  },
+  "updatedAt": "2026-07-22T03:13:39.032Z"
+}

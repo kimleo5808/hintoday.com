@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 62,
+  "date": "2021-08-20",
+  "answer": "yearn",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To long, have a strong desire (for something).",
+    "nudge": "To long for something in the past with melancholy, nostalgically.",
+    "letters": 5,
+    "firstLetter": "Y",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To long, have a strong desire (for something).",
+    "example": "All I yearn for is a simple life.",
+    "phonetic": "/jɜːn/"
+  },
+  "updatedAt": "2026-07-22T04:10:56.592Z"
+}

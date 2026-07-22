@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 158,
+  "date": "2021-11-24",
+  "answer": "retch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An unsuccessful effort to vomit.",
+    "nudge": "To make an unsuccessful effort to vomit; to strain, as in vomiting.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An unsuccessful effort to vomit.",
+    "phonetic": "/ɹɛtʃ/"
+  },
+  "updatedAt": "2026-07-22T04:06:52.939Z"
+}

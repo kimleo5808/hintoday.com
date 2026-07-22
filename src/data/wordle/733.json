@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 733,
+  "date": "2023-06-22",
+  "answer": "taste",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One of the sensations produced by the tongue in response to certain chemicals; the quality of giving this sensation.",
+    "nudge": "The sense that consists in the perception and interpretation of this sensation.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One of the sensations produced by the tongue in response to certain chemicals; the quality of giving this sensation.",
+    "example": "He had a strange taste in his mouth.",
+    "phonetic": "/teɪst/"
+  },
+  "relatedWords": [
+    "smack",
+    "smatch",
+    "culture",
+    "discernment"
+  ],
+  "updatedAt": "2026-07-22T03:43:10.982Z"
+}

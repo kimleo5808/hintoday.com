@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1186,
+  "date": "2024-09-17",
+  "answer": "beaut",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something or someone that is physically attractive.",
+    "nudge": "Something that is a remarkable example of its type.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something or someone that is physically attractive.",
+    "example": "That new car of yours is a real beaut.",
+    "phonetic": "/bjuːt/"
+  },
+  "updatedAt": "2026-07-22T03:24:47.130Z"
+}

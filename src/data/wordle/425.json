@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 425,
+  "date": "2022-08-18",
+  "answer": "twang",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sharp, quick sound of a vibrating tight string, for example, of a bow or a musical instrument.",
+    "nudge": "A particular sharp vibrating sound characteristic of electric guitars.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sharp, quick sound of a vibrating tight string, for example, of a bow or a musical instrument.",
+    "example": "Despite having lived in Canada for 20 years, he still has that Eastern-European twang in his voice.",
+    "phonetic": "/twæŋ/"
+  },
+  "updatedAt": "2026-07-22T03:55:45.871Z"
+}

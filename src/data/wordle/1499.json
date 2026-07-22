@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1499,
+  "date": "2025-07-27",
+  "answer": "whole",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something complete, without any parts missing.",
+    "nudge": "Entire, undivided.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something complete, without any parts missing.",
+    "example": "This variety of fascinating details didn't fall together into an enjoyable, coherent whole.",
+    "phonetic": "/həʊl/"
+  },
+  "relatedWords": [
+    "entireness",
+    "totality",
+    "total",
+    "hale"
+  ],
+  "updatedAt": "2026-07-22T03:12:11.175Z"
+}

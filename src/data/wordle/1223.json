@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1223,
+  "date": "2024-10-24",
+  "answer": "bossy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Tending to give orders to others, especially when unwarranted; domineering.",
+    "nudge": "Ornamented with bosses; studded.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Tending to give orders to others, especially when unwarranted; domineering.",
+    "phonetic": "/ˈbɑsi/"
+  },
+  "relatedWords": [
+    "authoritarian",
+    "commanding",
+    "demanding",
+    "dictatorial"
+  ],
+  "updatedAt": "2026-07-22T03:23:17.236Z"
+}

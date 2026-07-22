@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 625,
+  "date": "2023-03-06",
+  "answer": "pinky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Methylated spirits mixed with red wine or Condy's crystals.",
+    "nudge": "A baby mouse, especially when used as food for a snake, etc.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Methylated spirits mixed with red wine or Condy's crystals.",
+    "phonetic": "/ˈpɪŋki/"
+  },
+  "updatedAt": "2026-07-22T03:47:33.647Z"
+}

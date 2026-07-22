@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1178,
+  "date": "2024-09-09",
+  "answer": "debit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "In bookkeeping, an entry in the left hand column of an account.",
+    "nudge": "A sum of money taken out of a bank account. Thus called, because in bank's bookkeeping a cash withdrawal diminishes the amount of money held on the account, i.e. bank's debt to the customer.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "In bookkeeping, an entry in the left hand column of an account.",
+    "example": "A cash sale is recorded as debit on the cash account and as credit on the sales account.",
+    "phonetic": "/ˈdɛb.ɪt/"
+  },
+  "updatedAt": "2026-07-22T03:25:06.734Z"
+}

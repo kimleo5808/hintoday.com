@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 827,
+  "date": "2023-09-24",
+  "answer": "right",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Straight, not bent.",
+    "nudge": "Of an angle, having a size of 90 degrees, or one quarter of a complete rotation; the angle between two perpendicular lines.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Straight, not bent.",
+    "example": "a right line",
+    "phonetic": "/ˈɹaɪt/"
+  },
+  "relatedWords": [
+    "correct",
+    "just",
+    "conservative",
+    "right-wing"
+  ],
+  "updatedAt": "2026-07-22T03:39:20.811Z"
+}

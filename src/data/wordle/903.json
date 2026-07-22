@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 903,
+  "date": "2023-12-09",
+  "answer": "shift",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A modifier key whose main function is ___ between two or more functions of any of certain other keys (usually by pressing ___ and the other button simultaneously).",
+    "nudge": "A type of women's undergarment, a slip.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A modifier key whose main function is shifting between two or more functions of any of certain other keys (usually by pressing Shift and the other button simultaneously).",
+    "example": "Just last week she bought a new shift at the market.",
+    "phonetic": "/ʃɪft/"
+  },
+  "relatedWords": [
+    "reposition",
+    "interchange",
+    "swap",
+    "remove"
+  ],
+  "updatedAt": "2026-07-22T03:36:14.325Z"
+}

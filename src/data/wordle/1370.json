@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1370,
+  "date": "2025-03-20",
+  "answer": "baste",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To sew with long or loose stitches, as for temporary use, or in preparation for gathering the fabric.",
+    "nudge": "A ___; a sprinkling of drippings etc. in cooking.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To sew with long or loose stitches, as for temporary use, or in preparation for gathering the fabric.",
+    "phonetic": "/beɪst/"
+  },
+  "updatedAt": "2026-07-22T03:17:19.064Z"
+}

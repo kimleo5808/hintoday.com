@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 115,
+  "date": "2021-10-12",
+  "answer": "thumb",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The short thick digit of the hand that for humans has the most mobility and can be made to oppose (moved to touch) all of the other fingers.",
+    "nudge": "The part of a slider that may be moved linearly along the slider.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The short thick digit of the hand that for humans has the most mobility and can be made to oppose (moved to touch) all of the other fingers.",
+    "example": "2001, \"Gary\", Wanna See Porn? Take a Look At These (Free Expandable Thumbs) - CLICK HERE (on newsgroup alt.sex.services)",
+    "phonetic": "/θʌm/"
+  },
+  "relatedWords": [
+    "pollex",
+    "thumby",
+    "browse",
+    "leaf"
+  ],
+  "updatedAt": "2026-07-22T04:08:39.860Z"
+}

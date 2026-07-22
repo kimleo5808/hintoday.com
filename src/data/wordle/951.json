@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 951,
+  "date": "2024-01-26",
+  "answer": "aloof",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Reserved and remote; either physically or emotionally distant; standoffish.",
+    "nudge": "At or from a distance, but within view, or at a small distance; apart; away.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Reserved and remote; either physically or emotionally distant; standoffish.",
+    "phonetic": "/əˈluːf/"
+  },
+  "updatedAt": "2026-07-22T03:34:18.491Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 646,
+  "date": "2023-03-27",
+  "answer": "guano",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Dung from a sea bird or from a bat.",
+    "nudge": "A variety of seabird.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Dung from a sea bird or from a bat.",
+    "phonetic": "/ˈɡwɑːnəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:46:42.304Z"
+}

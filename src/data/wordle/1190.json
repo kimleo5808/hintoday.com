@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1190,
+  "date": "2024-09-21",
+  "answer": "seven",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The digit/figure 7 or an occurrence thereof.",
+    "nudge": "A card bearing ___ pips.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The digit/figure 7 or an occurrence thereof.",
+    "example": "He wrote three sevens on the paper.",
+    "phonetic": "/ˈsɛv.ən/"
+  },
+  "updatedAt": "2026-07-22T03:24:37.341Z"
+}

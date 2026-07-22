@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1175,
+  "date": "2024-09-06",
+  "answer": "rerun",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A television program shown after its initial presentation — particularly many weeks after its initial presentation; a repeat.",
+    "nudge": "Another printing run (impression; batch of copies of a given edition) of a book, cartoon, etc.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A television program shown after its initial presentation — particularly many weeks after its initial presentation; a repeat.",
+    "example": "Each rerun of the algorithm takes several minutes.",
+    "phonetic": "/ˈɹiːɹʌn/"
+  },
+  "relatedWords": [
+    "repeat",
+    "reair"
+  ],
+  "updatedAt": "2026-07-22T03:25:14.017Z"
+}

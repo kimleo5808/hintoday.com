@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1275,
+  "date": "2024-12-15",
+  "answer": "funky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Offbeat, unconventional or eccentric.",
+    "nudge": "Not quite right; of questionable quality; not appropriate to the context.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Offbeat, unconventional or eccentric."
+  },
+  "updatedAt": "2026-07-22T03:21:10.113Z"
+}

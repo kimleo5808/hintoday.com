@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1790,
+  "date": "2026-05-14",
+  "answer": "waver",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act of ___, vacillating, etc.",
+    "nudge": "Someone who waves, enjoys waving, etc.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of wavering, vacillating, etc.",
+    "example": "I felt encouraged by all the enthusiastic wavers in the crowd.",
+    "phonetic": "/ˈweɪ.və(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:00:25.315Z"
+}

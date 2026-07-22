@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 641,
+  "date": "2023-03-22",
+  "answer": "duvet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thick, padded quilt used instead of blankets.",
+    "nudge": "A cover for a quilt or comforter.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thick, padded quilt used instead of blankets.",
+    "phonetic": "/ˈduːveɪ/"
+  },
+  "relatedWords": [
+    "doona",
+    "quilt"
+  ],
+  "updatedAt": "2026-07-22T03:46:54.568Z"
+}

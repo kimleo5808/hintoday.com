@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 311,
+  "date": "2022-04-26",
+  "answer": "heist",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A robbery or burglary, especially from an institution such as a bank or museum.",
+    "nudge": "A fiction genre in which a ___ is central to the plot.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A robbery or burglary, especially from an institution such as a bank or museum.",
+    "phonetic": "/ˈhaɪst/"
+  },
+  "updatedAt": "2026-07-22T04:00:28.289Z"
+}

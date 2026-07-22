@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 701,
+  "date": "2023-05-21",
+  "answer": "brash",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A rash or eruption; a sudden or transient fit of sickness.",
+    "nudge": "A sudden burst of rain.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rash or eruption; a sudden or transient fit of sickness.",
+    "example": "a brash young businessman; a brash tabloid; a brash sense of humour",
+    "phonetic": "/bɹæʃ/"
+  },
+  "relatedWords": [
+    "audacious",
+    "brassy",
+    "brazen",
+    "cocky"
+  ],
+  "updatedAt": "2026-07-22T03:44:28.358Z"
+}

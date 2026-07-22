@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 844,
+  "date": "2023-10-11",
+  "answer": "skunk",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various small mammals, of the family Mephitidae, native to North and Central America, having a glossy black with a white coat and two musk glands at the base of the tail for emitting a noxious smell as a defensive measure.",
+    "nudge": "A despicable person.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various small mammals, of the family Mephitidae, native to North and Central America, having a glossy black with a white coat and two musk glands at the base of the tail for emitting a noxious smell as a defensive measure.",
+    "example": "I skunked him at cards.",
+    "phonetic": "/skʌŋk/"
+  },
+  "updatedAt": "2026-07-22T03:38:38.820Z"
+}

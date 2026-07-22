@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 703,
+  "date": "2023-05-23",
+  "answer": "clerk",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who occupationally works with records, accounts, letters, etc.; an office worker.",
+    "nudge": "A facilitator of a Quaker meeting for business affairs.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who occupationally works with records, accounts, letters, etc.; an office worker.",
+    "example": "The law school graduate clerked for the supreme court judge for the summer.",
+    "phonetic": "/klɐːk/"
+  },
+  "updatedAt": "2026-07-22T03:44:23.474Z"
+}

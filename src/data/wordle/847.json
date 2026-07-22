@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 847,
+  "date": "2023-10-14",
+  "answer": "agent",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who exerts power, or has the power to act",
+    "nudge": "One who acts for, or in the place of, another (the principal), by authority from him/her; someone entrusted to do the business of another",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who exerts power, or has the power to act",
+    "phonetic": "/ˈeɪ.dʒənt/"
+  },
+  "relatedWords": [
+    "actor",
+    "performer",
+    "manager",
+    "rep"
+  ],
+  "updatedAt": "2026-07-22T03:38:31.566Z"
+}

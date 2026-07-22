@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1107,
+  "date": "2024-06-30",
+  "answer": "buddy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A friend or casual acquaintance.",
+    "nudge": "A partner for a particular activity.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A friend or casual acquaintance.",
+    "example": "They have been buddies since they were in school.",
+    "phonetic": "/bʌd.i/"
+  },
+  "relatedWords": [
+    "bud",
+    "mate",
+    "companion",
+    "partner"
+  ],
+  "updatedAt": "2026-07-22T03:27:57.919Z"
+}

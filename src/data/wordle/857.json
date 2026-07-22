@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 857,
+  "date": "2023-10-24",
+  "answer": "cause",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(often with of, typically of adverse results) The source of, or reason for, an event or action; that which produces or effects a result.",
+    "nudge": "(especially with for and a bare noun) Sufficient reason for a state, as of emotion.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(often with of, typically of adverse results) The source of, or reason for, an event or action; that which produces or effects a result.",
+    "example": "They identified a burst pipe as the cause of the flooding.",
+    "phonetic": "/kɔːz/"
+  },
+  "relatedWords": [
+    "grounds",
+    "justification"
+  ],
+  "updatedAt": "2026-07-22T03:38:07.633Z"
+}

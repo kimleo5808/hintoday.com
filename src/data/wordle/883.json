@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 883,
+  "date": "2023-11-19",
+  "answer": "queue",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An animal's tail.",
+    "nudge": "A men's hairstyle whose primary attribute is a braid or ponytail at the back of the head, such as that worn by men in Imperial China.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 4,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An animal's tail.",
+    "phonetic": "/kjuː/"
+  },
+  "relatedWords": [
+    "line",
+    "lineup",
+    "join"
+  ],
+  "updatedAt": "2026-07-22T03:37:02.464Z"
+}

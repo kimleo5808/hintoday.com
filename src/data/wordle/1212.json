@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1212,
+  "date": "2024-10-13",
+  "answer": "prone",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Lying face downward.",
+    "nudge": "Having a downward inclination or slope.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Lying face downward.",
+    "example": "prone position",
+    "phonetic": "/pɹəʊn/"
+  },
+  "relatedWords": [
+    "neveling",
+    "nuel",
+    "prostrate"
+  ],
+  "updatedAt": "2026-07-22T03:23:43.913Z"
+}

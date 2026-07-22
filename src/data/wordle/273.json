@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 273,
+  "date": "2022-03-19",
+  "answer": "allow",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To grant, give, admit, accord, afford, or yield; to let one have.",
+    "nudge": "To acknowledge; to accept as true; to concede; to accede to an opinion.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To grant, give, admit, accord, afford, or yield; to let one have.",
+    "example": "to allow a servant his liberty;  to allow a free passage;  to allow one day for rest",
+    "phonetic": "/əˈlaʊ/"
+  },
+  "relatedWords": [
+    "admit",
+    "allot",
+    "assign",
+    "bestow"
+  ],
+  "updatedAt": "2026-07-22T04:02:03.460Z"
+}

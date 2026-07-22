@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1560,
+  "date": "2025-09-26",
+  "answer": "dally",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To waste time in trivial activities, or in idleness; to trifle.",
+    "nudge": "To caress, especially of a sexual nature; to fondle or pet",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To waste time in trivial activities, or in idleness; to trifle.",
+    "phonetic": "/ˈdæli/"
+  },
+  "relatedWords": [
+    "grope",
+    "dawdle",
+    "dilly-dally"
+  ],
+  "updatedAt": "2026-07-22T03:09:45.877Z"
+}

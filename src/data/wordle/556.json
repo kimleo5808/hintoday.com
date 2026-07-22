@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 556,
+  "date": "2022-12-27",
+  "answer": "condo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Joint sovereignty over a territory by two or more countries.",
+    "nudge": "A region or territory under such rule.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Joint sovereignty over a territory by two or more countries.",
+    "phonetic": "/ˈkɒndəʊ/"
+  },
+  "relatedWords": [
+    "strata"
+  ],
+  "updatedAt": "2026-07-22T03:50:22.549Z"
+}

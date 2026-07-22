@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 260,
+  "date": "2022-03-06",
+  "answer": "cloth",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A woven fabric such as used in dressing, decorating, cleaning or other practical use.",
+    "nudge": "Specifically, a tablecloth, especially as spread before a meal or removed afterwards.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A woven fabric such as used in dressing, decorating, cleaning or other practical use.",
+    "example": "He is a respected man of the cloth.",
+    "phonetic": "/klɑθ/"
+  },
+  "relatedWords": [
+    "material",
+    "stuff"
+  ],
+  "updatedAt": "2026-07-22T04:02:34.503Z"
+}

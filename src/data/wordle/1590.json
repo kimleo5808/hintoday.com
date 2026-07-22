@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1590,
+  "date": "2025-10-26",
+  "answer": "plump",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To grow ___; to swell out.",
+    "nudge": "To make ___; to fill (out) or support; often with up.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To grow plump; to swell out.",
+    "example": "Her cheeks have plumped.",
+    "phonetic": "/plʌmp/"
+  },
+  "updatedAt": "2026-07-22T03:08:34.901Z"
+}

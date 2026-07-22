@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1096,
+  "date": "2024-06-19",
+  "answer": "terse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(by extension) Of speech or style: brief, concise, to the point.",
+    "nudge": "(by extension) Of manner or speech: abruptly or brusquely short; curt.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(by extension) Of speech or style: brief, concise, to the point.",
+    "phonetic": "/tɝːs/"
+  },
+  "relatedWords": [
+    "abrupt",
+    "brusque",
+    "mardy",
+    "short-spoken"
+  ],
+  "updatedAt": "2026-07-22T03:28:24.667Z"
+}

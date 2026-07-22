@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1237,
+  "date": "2024-11-07",
+  "answer": "event",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An occurrence; something that happens.",
+    "nudge": "A prearranged social activity (function, etc.)",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An occurrence; something that happens.",
+    "example": "I went to an event in San Francisco last week.",
+    "phonetic": "/əˈvɛnt/"
+  },
+  "updatedAt": "2026-07-22T03:22:43.198Z"
+}

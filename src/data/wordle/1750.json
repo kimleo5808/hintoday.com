@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1750,
+  "date": "2026-04-04",
+  "answer": "sandy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Covered with sand.",
+    "nudge": "Sprinkled with sand.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Covered with sand.",
+    "example": "Some plants grow best in sandy soil.",
+    "phonetic": "/ˈsændi/"
+  },
+  "updatedAt": "2026-07-22T03:01:59.722Z"
+}

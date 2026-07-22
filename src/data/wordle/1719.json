@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1719,
+  "date": "2026-03-04",
+  "answer": "theft",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of stealing property.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of stealing property.",
+    "phonetic": "/θɛft/"
+  },
+  "updatedAt": "2026-07-22T03:03:13.564Z"
+}

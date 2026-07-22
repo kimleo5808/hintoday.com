@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1355,
+  "date": "2025-03-05",
+  "answer": "scrum",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tightly-packed and disorderly crowd of people.",
+    "nudge": "Specifically used in the Canadian media to describe a tightly-packed group of reporters surrounding a member of the Canadian House of Commons while in the Parliament Buildings.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tightly-packed and disorderly crowd of people.",
+    "example": "A scrum developed around the bar when free beer was announced.",
+    "phonetic": "/skɹʌm/"
+  },
+  "updatedAt": "2026-07-22T03:17:55.447Z"
+}

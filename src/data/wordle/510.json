@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 510,
+  "date": "2022-11-11",
+  "answer": "medal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stamped metal disc used as a personal ornament, a charm, or a religious object.",
+    "nudge": "A stamped or cast metal object (usually a disc), particularly one awarded as a prize or reward.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stamped metal disc used as a personal ornament, a charm, or a religious object.",
+    "example": "He medalled twice at the Olympics.",
+    "phonetic": "[ˈmeɾ.ɫ̩]"
+  },
+  "updatedAt": "2026-07-22T03:52:14.376Z"
+}

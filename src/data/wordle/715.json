@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 715,
+  "date": "2023-06-04",
+  "answer": "beast",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any animal other than a human; usually only applied to land vertebrates, especially large or dangerous four-footed ones.",
+    "nudge": "(more specific) A domestic animal, especially a bovine farm animal.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any animal other than a human; usually only applied to land vertebrates, especially large or dangerous four-footed ones.",
+    "example": "That is a beast of a stadium.",
+    "phonetic": "/biːst/"
+  },
+  "updatedAt": "2026-07-22T03:43:54.368Z"
+}

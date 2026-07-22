@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 286,
+  "date": "2022-04-01",
+  "answer": "snout",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The long, projecting nose, mouth, and jaw of a beast, as of pigs.",
+    "nudge": "The front of the prow of a ship or boat.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The long, projecting nose, mouth, and jaw of a beast, as of pigs.",
+    "example": "The pig rooted around in the dirt with its snout.",
+    "phonetic": "/snʌʊt/"
+  },
+  "updatedAt": "2026-07-22T04:01:29.770Z"
+}

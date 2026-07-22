@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1823,
+  "date": "2026-06-16",
+  "answer": "amaze",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Amazement, astonishment.",
+    "nudge": "To fill with wonder and surprise; to astonish, astound, surprise or perplex.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Amazement, astonishment.",
+    "example": "He was amazed when he found that the girl was a robot.",
+    "phonetic": "/əˈmeɪz/"
+  },
+  "updatedAt": "2026-07-22T02:59:08.156Z"
+}

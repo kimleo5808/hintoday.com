@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1043,
+  "date": "2024-04-27",
+  "answer": "gleam",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small or indistinct shaft or stream of light.",
+    "nudge": "A glimpse or hint; an indistinct sign of something.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small or indistinct shaft or stream of light.",
+    "example": "The rescue workers preserved a gleam of optimism that they might still survive.",
+    "phonetic": "/ɡliːm/"
+  },
+  "relatedWords": [
+    "dazzle",
+    "lambency",
+    "shine",
+    "flicker"
+  ],
+  "updatedAt": "2026-07-22T03:30:33.547Z"
+}

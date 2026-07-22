@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 107,
+  "date": "2021-10-04",
+  "answer": "spend",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Amount of money spent (during a period); expenditure.",
+    "nudge": "(in the plural) Expenditures; money or pocket money.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Amount of money spent (during a period); expenditure.",
+    "example": "I’m sorry, boss, but the advertising spend exceeded the budget again this month.",
+    "phonetic": "/spɛnd/"
+  },
+  "updatedAt": "2026-07-22T04:09:00.977Z"
+}

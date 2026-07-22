@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1773,
+  "date": "2026-04-27",
+  "answer": "eerie",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Strange, weird, fear-inspiring.",
+    "nudge": "Frightened, timid.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 4,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Strange, weird, fear-inspiring.",
+    "example": "The eerie sounds seemed to come from the graveyard after midnight.",
+    "phonetic": "/ˈɪəɹi/"
+  },
+  "relatedWords": [
+    "creepy",
+    "spooky"
+  ],
+  "updatedAt": "2026-07-22T03:01:05.598Z"
+}

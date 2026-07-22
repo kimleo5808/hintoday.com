@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 713,
+  "date": "2023-06-02",
+  "answer": "humid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Containing perceptible moisture (usually describing air or atmosphere); damp; moist; somewhat wet or watery.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Containing perceptible moisture (usually describing air or atmosphere); damp; moist; somewhat wet or watery.",
+    "example": "humid earth",
+    "phonetic": "/ˈhjuːmɪd/"
+  },
+  "relatedWords": [
+    "damp",
+    "moist"
+  ],
+  "updatedAt": "2026-07-22T03:43:59.063Z"
+}

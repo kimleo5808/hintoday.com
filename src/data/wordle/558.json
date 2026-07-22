@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 558,
+  "date": "2022-12-29",
+  "answer": "havoc",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Widespread devastation, destruction",
+    "nudge": "A cry in war as the signal for indiscriminate slaughter.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Widespread devastation, destruction",
+    "phonetic": "/ˈhæv.ək/"
+  },
+  "updatedAt": "2026-07-22T03:50:17.739Z"
+}

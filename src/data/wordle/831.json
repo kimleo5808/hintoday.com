@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 831,
+  "date": "2023-09-28",
+  "answer": "coach",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wheeled vehicle, generally drawn by horse power.",
+    "nudge": "A passenger car, either drawn by a locomotive or part of a multiple unit.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wheeled vehicle, generally drawn by horse power.",
+    "example": "John flew coach to Vienna, but first-class back home.",
+    "phonetic": "/kəʊtʃ/"
+  },
+  "relatedWords": [
+    "carriage"
+  ],
+  "updatedAt": "2026-07-22T03:39:11.026Z"
+}

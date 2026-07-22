@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1711,
+  "date": "2026-02-24",
+  "answer": "buyer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who makes one or more purchases.",
+    "nudge": "(retailing) A person who purchases items for resale in a retail establishment.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who makes one or more purchases.",
+    "example": "Every person who steps through the door is a potential buyer, so acknowledge their presence.",
+    "phonetic": "/ˈbaɪ.ə(ɹ)/"
+  },
+  "relatedWords": [
+    "purchaser"
+  ],
+  "updatedAt": "2026-07-22T03:03:33.206Z"
+}

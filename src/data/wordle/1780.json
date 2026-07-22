@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1780,
+  "date": "2026-05-04",
+  "answer": "riser",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone or something which rises.",
+    "nudge": "A platform or stand used to lift or elevate something.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone or something which rises.",
+    "example": "The choir stood on risers for the performance.",
+    "phonetic": "/ˈɹaɪ.zə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:00:49.172Z"
+}

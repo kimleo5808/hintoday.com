@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1154,
+  "date": "2024-08-16",
+  "answer": "brace",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Armor for the arm; vambrace.",
+    "nudge": "A measurement of length, originally representing a person's outstretched arms.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Armor for the arm; vambrace.",
+    "example": "All hands, brace for impact!",
+    "phonetic": "/bɹeɪs/"
+  },
+  "relatedWords": [
+    "fathom",
+    "dyad",
+    "twosome"
+  ],
+  "updatedAt": "2026-07-22T03:26:04.865Z"
+}

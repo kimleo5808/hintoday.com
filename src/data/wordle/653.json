@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 653,
+  "date": "2023-04-03",
+  "answer": "flora",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Plants considered as a group, especially those of a particular country, region, time, etc.",
+    "nudge": "A book describing the plants of a country, region, time, etc.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Plants considered as a group, especially those of a particular country, region, time, etc.",
+    "phonetic": "/ˈflɔː.ɹə/"
+  },
+  "relatedWords": [
+    "microflora"
+  ],
+  "updatedAt": "2026-07-22T03:46:25.344Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1216,
+  "date": "2024-10-17",
+  "answer": "halve",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To reduce to half the original amount.",
+    "nudge": "To divide into two ___.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To reduce to half the original amount.",
+    "example": "to halve a hole or a match",
+    "phonetic": "/hɑːv/"
+  },
+  "relatedWords": [
+    "dichotomize",
+    "dimidiate"
+  ],
+  "updatedAt": "2026-07-22T03:23:34.322Z"
+}

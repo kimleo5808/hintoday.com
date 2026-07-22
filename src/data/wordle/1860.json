@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1860,
+  "date": "2026-07-23",
+  "answer": "orbit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A circular or elliptical path of one object around another object, particularly in astronomy and space travel.",
+    "nudge": "A sphere of influence; an area of control.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A circular or elliptical path of one object around another object, particularly in astronomy and space travel.",
+    "example": "The Moon's orbit around the Earth takes nearly one month to complete.",
+    "phonetic": "/ˈɔː(ɹ)bɪt/"
+  },
+  "relatedWords": [
+    "circumambulate",
+    "launch"
+  ],
+  "updatedAt": "2026-07-22T02:57:34.361Z"
+}

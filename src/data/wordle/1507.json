@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1507,
+  "date": "2025-08-04",
+  "answer": "rigid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bicycle with no suspension system.",
+    "nudge": "Stiff, rather than flexible.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bicycle with no suspension system.",
+    "phonetic": "/ˈɹɪdʒɪd/"
+  },
+  "relatedWords": [
+    "inflexible"
+  ],
+  "updatedAt": "2026-07-22T03:11:52.227Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 612,
+  "date": "2023-02-21",
+  "answer": "ruddy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ ground dove.",
+    "nudge": "To make reddish in colour.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A ruddy duck.",
+    "example": "The sunset ruddied our faces.",
+    "phonetic": "/ˈɹʌdi/"
+  },
+  "relatedWords": [
+    "bally",
+    "bleeding",
+    "blimming",
+    "bloody"
+  ],
+  "updatedAt": "2026-07-22T03:48:05.752Z"
+}

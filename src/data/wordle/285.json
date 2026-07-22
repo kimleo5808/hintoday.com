@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 285,
+  "date": "2022-03-31",
+  "answer": "lowly",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Not high; not elevated in place; low.",
+    "nudge": "Low in rank or social importance.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Not high; not elevated in place; low.",
+    "example": "He muttered lowly.",
+    "phonetic": "/ˈləʊli/"
+  },
+  "updatedAt": "2026-07-22T04:01:32.191Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 636,
+  "date": "2023-03-17",
+  "answer": "mealy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Resembling meal (the foodstuff).",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Resembling meal (the foodstuff).",
+    "phonetic": "/miːli/"
+  },
+  "updatedAt": "2026-07-22T03:47:06.504Z"
+}

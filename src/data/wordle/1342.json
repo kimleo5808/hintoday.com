@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1342,
+  "date": "2025-02-20",
+  "answer": "roach",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Certain members of the fish family Cyprinidae, including:",
+    "nudge": "An extra curve of material added to the leech (aft edge) of a sail to increase the sail area.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Certain members of the fish family Cyprinidae, including:",
+    "phonetic": "/ɹəʊtʃ/"
+  },
+  "updatedAt": "2026-07-22T03:18:25.794Z"
+}

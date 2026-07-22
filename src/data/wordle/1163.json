@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1163,
+  "date": "2024-08-25",
+  "answer": "skate",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A light boot, fitted with a blade, used for ice ___.",
+    "nudge": "A boot having small wheels or casters attached to its sole; used for roller ___",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A light boot, fitted with a blade, used for ice skating.",
+    "example": "There's time for a quick skate before dinner.",
+    "phonetic": "/skeɪt/"
+  },
+  "updatedAt": "2026-07-22T03:25:43.416Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1051,
+  "date": "2024-05-05",
+  "answer": "decal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A design or picture produced in order to be transferred to another surface either permanently or temporarily.",
+    "nudge": "A decorative sticker.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A design or picture produced in order to be transferred to another surface either permanently or temporarily.",
+    "phonetic": "/dɪˈkæl/"
+  },
+  "updatedAt": "2026-07-22T03:30:14.229Z"
+}

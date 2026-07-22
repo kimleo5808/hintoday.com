@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 950,
+  "date": "2024-01-25",
+  "answer": "block",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A substantial, often approximately cuboid, piece of any substance.",
+    "nudge": "A chopping ___; cuboid base for cutting or beheading.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A substantial, often approximately cuboid, piece of any substance.",
+    "example": "a block of ice",
+    "phonetic": "/blɒk/"
+  },
+  "relatedWords": [
+    "roof",
+    "stuff",
+    "wall",
+    "barrier"
+  ],
+  "updatedAt": "2026-07-22T03:34:20.881Z"
+}

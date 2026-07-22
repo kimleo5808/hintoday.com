@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1035,
+  "date": "2024-04-19",
+  "answer": "raise",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An increase in wages or salary; a rise (UK).",
+    "nudge": "A shoulder exercise in which the arms are elevated against resistance.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An increase in wages or salary; a rise (UK).",
+    "example": "The boss gave me a raise.",
+    "phonetic": "/ɹeɪz/"
+  },
+  "relatedWords": [
+    "lift"
+  ],
+  "updatedAt": "2026-07-22T03:30:52.993Z"
+}

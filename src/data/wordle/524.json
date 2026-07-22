@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 524,
+  "date": "2022-11-25",
+  "answer": "itchy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having or creating an itch, causing a person or animal to tend to want to scratch.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having or creating an itch, causing a person or animal to tend to want to scratch.",
+    "phonetic": "/ˈɪtʃi/"
+  },
+  "updatedAt": "2026-07-22T03:51:40.304Z"
+}

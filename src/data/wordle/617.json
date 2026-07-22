@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 617,
+  "date": "2023-02-26",
+  "answer": "syrup",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any thick liquid that has a high sugar content and which is added to or poured over food as a flavouring.",
+    "nudge": "(by extension) Any viscous liquid.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any thick liquid that has a high sugar content and which is added to or poured over food as a flavouring.",
+    "example": "maple syrup",
+    "phonetic": "/ˈsɪ.ɹəp/"
+  },
+  "updatedAt": "2026-07-22T03:47:53.506Z"
+}

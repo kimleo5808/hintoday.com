@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 71,
+  "date": "2021-08-29",
+  "answer": "error",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The state, quality, or condition of being wrong.",
+    "nudge": "A mistake; an accidental wrong action or a false statement not made deliberately.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The state, quality, or condition of being wrong.",
+    "example": "Remove that line of code and the script should stop erroring there.",
+    "phonetic": "/ˈɛɹə(ɹ)/"
+  },
+  "relatedWords": [
+    "blooper",
+    "blunder",
+    "boo-boo",
+    "defect"
+  ],
+  "updatedAt": "2026-07-22T04:10:33.743Z"
+}

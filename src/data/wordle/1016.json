@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1016,
+  "date": "2024-03-31",
+  "answer": "taboo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An inhibition or ban that results from social custom or emotional aversion.",
+    "nudge": "(in Polynesia) Something which may not be used, approached or mentioned because it is sacred.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An inhibition or ban that results from social custom or emotional aversion.",
+    "phonetic": "/tæˈbuː/"
+  },
+  "updatedAt": "2026-07-22T03:31:40.750Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 362,
+  "date": "2022-06-16",
+  "answer": "apron",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An article of clothing worn over the front of the torso and/or legs for protection from spills; also historically worn by Freemasons and as part of women's fashion.",
+    "nudge": "The short cassock ordinarily worn by English bishops.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An article of clothing worn over the front of the torso and/or legs for protection from spills; also historically worn by Freemasons and as part of women's fashion.",
+    "phonetic": "/ˈeɪ.pɹən/"
+  },
+  "updatedAt": "2026-07-22T03:58:23.059Z"
+}

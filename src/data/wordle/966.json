@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 966,
+  "date": "2024-02-10",
+  "answer": "fried",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Cooked by frying.",
+    "nudge": "(specifically, of an egg) ___ with the yolk unbroken.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Cooked by frying.",
+    "example": "He always ate his eggs fried, never scrambled.",
+    "phonetic": "/fɹaɪd/"
+  },
+  "updatedAt": "2026-07-22T03:33:42.248Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1695,
+  "date": "2026-02-08",
+  "answer": "embed",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An embedded reporter or journalist, such as a war reporter assigned to and travelling with a military unit, or a political reporter assigned to follow and report on the campaign of a candidate.",
+    "nudge": "An element of an advertisement, etc. serving as a subliminal message.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An embedded reporter or journalist, such as a war reporter assigned to and travelling with a military unit, or a political reporter assigned to follow and report on the campaign of a candidate.",
+    "example": "to embed something in clay, mortar, or sand",
+    "phonetic": "/əmˈbɛd/"
+  },
+  "updatedAt": "2026-07-22T03:04:12.218Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1779,
+  "date": "2026-05-03",
+  "answer": "puffy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Swollen or inflated in shape, as if filled with air; pillow-like.",
+    "nudge": "Coming or exhaling in puffs.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Swollen or inflated in shape, as if filled with air; pillow-like.",
+    "example": "A puffy fat man in a tracksuit came jogging around the corner.",
+    "phonetic": "/ˈpʌfi/"
+  },
+  "updatedAt": "2026-07-22T03:00:51.516Z"
+}

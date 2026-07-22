@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 344,
+  "date": "2022-05-29",
+  "answer": "bayou",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A slow-moving, often stagnant creek or river.",
+    "nudge": "A swamp, a marshy (stagnant) body of water.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A slow-moving, often stagnant creek or river.",
+    "phonetic": "/ˈbaɪ.oʊ/"
+  },
+  "updatedAt": "2026-07-22T03:59:07.404Z"
+}

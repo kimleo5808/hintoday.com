@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1415,
+  "date": "2025-05-04",
+  "answer": "trout",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of several species of fish in Salmonidae, closely related to salmon, and distinguished by spawning more than once.",
+    "nudge": "An objectionable elderly woman.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of several species of fish in Salmonidae, closely related to salmon, and distinguished by spawning more than once.",
+    "example": "Many anglers consider trout to be the archetypical quarry.",
+    "phonetic": "/tɹʌʊt/"
+  },
+  "updatedAt": "2026-07-22T03:15:31.676Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1754,
+  "date": "2026-04-08",
+  "answer": "inlet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To let in; admit.",
+    "nudge": "To insert; inlay.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To let in; admit."
+  },
+  "updatedAt": "2026-07-22T03:01:49.531Z"
+}

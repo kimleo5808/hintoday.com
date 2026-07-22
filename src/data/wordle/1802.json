@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1802,
+  "date": "2026-05-26",
+  "answer": "couch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "___ grass, a species of persistent grass, Elymus repens, usually considered a weed.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Couch grass, a species of persistent grass, Elymus repens, usually considered a weed.",
+    "phonetic": "/kaʊtʃ/"
+  },
+  "updatedAt": "2026-07-22T02:59:57.084Z"
+}

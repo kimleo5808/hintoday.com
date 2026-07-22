@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 818,
+  "date": "2023-09-15",
+  "answer": "exert",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To put in vigorous action.",
+    "nudge": "To make use of, to apply, especially of something non-material.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To put in vigorous action.",
+    "example": "I exerted myself in today's training.",
+    "phonetic": "/ɪɡˈzɜːt/"
+  },
+  "updatedAt": "2026-07-22T03:39:43.084Z"
+}

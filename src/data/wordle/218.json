@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 218,
+  "date": "2022-01-23",
+  "answer": "crimp",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fastener or a fastening method that secures parts by bending metal around a joint and squeezing it together, often with a tool that adds indentations to capture the parts.",
+    "nudge": "The natural curliness of wool fibres.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fastener or a fastening method that secures parts by bending metal around a joint and squeezing it together, often with a tool that adds indentations to capture the parts.",
+    "example": "The strap was held together by a simple metal crimp.",
+    "phonetic": "/kɹɪmp/"
+  },
+  "updatedAt": "2026-07-22T04:04:18.588Z"
+}

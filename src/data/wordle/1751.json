@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1751,
+  "date": "2026-04-05",
+  "answer": "envoy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A short stanza at the end of a poem, used either to address a person or to comment on the preceding body of the poem.",
+    "nudge": "A diplomatic agent of the second rank, next in status after an ambassador.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A short stanza at the end of a poem, used either to address a person or to comment on the preceding body of the poem.",
+    "phonetic": "/ˈɛn.vɔɪ/"
+  },
+  "updatedAt": "2026-07-22T03:01:56.514Z"
+}

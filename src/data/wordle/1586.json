@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1586,
+  "date": "2025-10-22",
+  "answer": "stunt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A daring or dangerous feat, often involving the display of gymnastic skills.",
+    "nudge": "A special means of rushing the quarterback done to confuse the opposing team's offensive line.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A daring or dangerous feat, often involving the display of gymnastic skills.",
+    "example": "Some have said smoking stunts your growth.",
+    "phonetic": "/stʌnt/"
+  },
+  "updatedAt": "2026-07-22T03:08:44.396Z"
+}

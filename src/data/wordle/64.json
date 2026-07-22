@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 64,
+  "date": "2021-08-22",
+  "answer": "bribe",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something (usually money) given in exchange for influence or as an inducement to dishonesty.",
+    "nudge": "That which seduces; seduction; allurement.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something (usually money) given in exchange for influence or as an inducement to dishonesty.",
+    "example": "She was accused of trying to bribe the jury into making false statements.",
+    "phonetic": "/bɹaɪb/"
+  },
+  "updatedAt": "2026-07-22T04:10:51.892Z"
+}

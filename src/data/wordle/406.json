@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 406,
+  "date": "2022-07-30",
+  "answer": "bluff",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act of ___; a false expression of the strength of one's position in order to intimidate; braggadocio.",
+    "nudge": "An attempt to represent oneself as holding a stronger hand than one actually does.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of bluffing; a false expression of the strength of one's position in order to intimidate; braggadocio.",
+    "example": "That is only bluff, or a bluff.",
+    "phonetic": "/blʌf/"
+  },
+  "relatedWords": [
+    "abrupt",
+    "blunt",
+    "brusque",
+    "unceremonious"
+  ],
+  "updatedAt": "2026-07-22T03:56:34.418Z"
+}

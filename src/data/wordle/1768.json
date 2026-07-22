@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1768,
+  "date": "2026-04-22",
+  "answer": "snore",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of ___, and the noise produced.",
+    "nudge": "An extremely boring person or event.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of snoring, and the noise produced.",
+    "phonetic": "/snɔː/"
+  },
+  "relatedWords": [
+    "snoozefest",
+    "snorefest"
+  ],
+  "updatedAt": "2026-07-22T03:01:16.900Z"
+}

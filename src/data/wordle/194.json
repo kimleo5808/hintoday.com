@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 194,
+  "date": "2021-12-30",
+  "answer": "troll",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A supernatural being of varying size, now especially a grotesque humanoid creature living in caves or hills or under bridges.",
+    "nudge": "An ugly person of either sex, especially one seeking sexual experiences.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A supernatural being of varying size, now especially a grotesque humanoid creature living in caves or hills or under bridges.",
+    "example": "He spends most of his waking hours trolling on WIRE.",
+    "phonetic": "/tɹɒl/"
+  },
+  "relatedWords": [
+    "cruise"
+  ],
+  "updatedAt": "2026-07-22T04:05:20.866Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1124,
+  "date": "2024-07-17",
+  "answer": "quite",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "(heading) To the greatest extent or degree; completely, entirely.",
+    "nudge": "(heading) In a fully justified sense; truly, perfectly, actually.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "(heading) To the greatest extent or degree; completely, entirely.",
+    "phonetic": "/kwaɪt/"
+  },
+  "relatedWords": [
+    "absolutely",
+    "fully",
+    "thoroughly",
+    "totally"
+  ],
+  "updatedAt": "2026-07-22T03:27:16.237Z"
+}

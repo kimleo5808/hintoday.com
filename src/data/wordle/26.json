@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 26,
+  "date": "2021-07-15",
+  "answer": "abase",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To lower, as in condition in life, office, rank, etc., so as to cause pain or hurt feelings; to degrade, to depress, to humble, to humiliate.",
+    "nudge": "To lower physically; to depress; to cast or throw down; to stoop.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To lower, as in condition in life, office, rank, etc., so as to cause pain or hurt feelings; to degrade, to depress, to humble, to humiliate.",
+    "example": "to abase the eye",
+    "phonetic": "/əˈbeɪs/"
+  },
+  "relatedWords": [
+    "downgrade",
+    "lower",
+    "reduce",
+    "degrade"
+  ],
+  "updatedAt": "2026-07-22T04:12:28.885Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1583,
+  "date": "2025-10-19",
+  "answer": "ideal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A perfect standard of beauty, intellect etc., or a standard of excellence to aim at.",
+    "nudge": "A subring closed under multiplication by its containing ring.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A perfect standard of beauty, intellect etc., or a standard of excellence to aim at.",
+    "example": "the ideal theory or philosophy",
+    "phonetic": "/aɪˈdiː.əl/"
+  },
+  "updatedAt": "2026-07-22T03:08:51.677Z"
+}

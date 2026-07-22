@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1726,
+  "date": "2026-03-11",
+  "answer": "teddy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "By extension, any stuffed toy.",
+    "nudge": "A type of all-in-one piece of women's underwear.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "By extension, any stuffed toy.",
+    "phonetic": "/ˈtɛdi/"
+  },
+  "updatedAt": "2026-07-22T03:02:57.305Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1037,
+  "date": "2024-04-21",
+  "answer": "jolly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A pleasure trip or excursion.",
+    "nudge": "A marine in the English navy.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A pleasure trip or excursion.",
+    "phonetic": "/ˈdʒɒli/"
+  },
+  "relatedWords": [
+    "joey"
+  ],
+  "updatedAt": "2026-07-22T03:30:48.137Z"
+}

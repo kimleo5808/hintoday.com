@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 919,
+  "date": "2023-12-25",
+  "answer": "evoke",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To call out; to draw out or bring forth.",
+    "nudge": "To cause the manifestation of something (emotion, picture, etc.) in someone's mind or imagination.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To call out; to draw out or bring forth.",
+    "example": "Being here evokes long forgotten memories.",
+    "phonetic": "/ɪˈvəʊk/"
+  },
+  "updatedAt": "2026-07-22T03:35:35.806Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1080,
+  "date": "2024-06-03",
+  "answer": "stark",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Hard, firm; obdurate.",
+    "nudge": "Severe; violent; fierce (now usually in describing the weather).",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Hard, firm; obdurate.",
+    "example": "I picked my way forlornly through the stark, sharp rocks.",
+    "phonetic": "/stɑːk/"
+  },
+  "updatedAt": "2026-07-22T03:29:03.766Z"
+}

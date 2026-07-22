@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 76,
+  "date": "2021-09-03",
+  "answer": "flick",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A short, quick movement, especially a brush, sweep, or flip.",
+    "nudge": "A motion picture; (in plural, usually preceded by \"the\") movie theater, cinema.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A short, quick movement, especially a brush, sweep, or flip.",
+    "example": "He removed the speck of dust with a flick of his finger.",
+    "phonetic": "/flɪk/"
+  },
+  "relatedWords": [
+    "fillip",
+    "pictures"
+  ],
+  "updatedAt": "2026-07-22T04:10:20.941Z"
+}

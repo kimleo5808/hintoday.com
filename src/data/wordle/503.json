@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 503,
+  "date": "2022-11-04",
+  "answer": "photo",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A photograph.",
+    "nudge": "To take a photograph of.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A photograph.",
+    "phonetic": "/ˈfəʊ.təʊ/"
+  },
+  "updatedAt": "2026-07-22T03:52:31.504Z"
+}

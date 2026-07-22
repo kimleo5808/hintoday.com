@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1339,
+  "date": "2025-02-17",
+  "answer": "trail",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The track or indication marking the route followed by something that has passed, such as the footprints of animal on land or the contrail of an airplane in the sky.",
+    "nudge": "A route for travel over land, especially a narrow, unpaved pathway for use by hikers, horseback riders, etc.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The track or indication marking the route followed by something that has passed, such as the footprints of animal on land or the contrail of an airplane in the sky.",
+    "example": "The hunters trailed their prey deep into the woods.",
+    "phonetic": "/tɹeɪl/"
+  },
+  "relatedWords": [
+    "footpath",
+    "path",
+    "track",
+    "sign"
+  ],
+  "updatedAt": "2026-07-22T03:18:32.958Z"
+}

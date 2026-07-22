@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 769,
+  "date": "2023-07-28",
+  "answer": "ethos",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The character or fundamental values of a person, people, culture, or movement.",
+    "nudge": "A form of rhetoric in which the writer or speaker invokes their authority, competence or expertise in an attempt to persuade others that their view is correct.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The character or fundamental values of a person, people, culture, or movement.",
+    "phonetic": "/ˈiːθɒs/"
+  },
+  "updatedAt": "2026-07-22T03:41:42.238Z"
+}

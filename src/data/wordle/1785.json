@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1785,
+  "date": "2026-05-09",
+  "answer": "satin",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cloth woven from silk, nylon or polyester with a glossy surface and a dull back. (The same weaving technique applied to cotton produces cloth termed sateen).",
+    "nudge": "To make (paper, silver, etc.) smooth and glossy like ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cloth woven from silk, nylon or polyester with a glossy surface and a dull back. (The same weaving technique applied to cotton produces cloth termed sateen).",
+    "example": "satin paint",
+    "phonetic": "/ˈsætɪn/"
+  },
+  "updatedAt": "2026-07-22T03:00:37.124Z"
+}

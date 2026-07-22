@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1619,
+  "date": "2025-11-24",
+  "answer": "dough",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thick, malleable substance made by mixing flour with other ingredients such as water, eggs, and/or butter, that is made into a particular form and then baked.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thick, malleable substance made by mixing flour with other ingredients such as water, eggs, and/or butter, that is made into a particular form and then baked.",
+    "example": "Pizza dough is very stretchy.",
+    "phonetic": "/dʌf/"
+  },
+  "updatedAt": "2026-07-22T03:07:20.140Z"
+}

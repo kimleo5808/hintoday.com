@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1357,
+  "date": "2025-03-07",
+  "answer": "troop",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(collective) A collection of people; a number; a multitude (in general).",
+    "nudge": "A small unit of cavalry or armour commanded by a captain, corresponding to a platoon or company of infantry.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(collective) A collection of people; a number; a multitude (in general).",
+    "example": "The children trooped into the room.",
+    "phonetic": "/tɹuːp/"
+  },
+  "updatedAt": "2026-07-22T03:17:50.650Z"
+}

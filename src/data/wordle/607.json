@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 607,
+  "date": "2023-02-16",
+  "answer": "magic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The application of rituals or actions, especially those based on occult knowledge, to subdue or manipulate natural or supernatural beings and forces in order to have some benefit from them",
+    "nudge": "A specific ritual or procedure associated with such ___; a spell.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The application of rituals or actions, especially those based on occult knowledge, to subdue or manipulate natural or supernatural beings and forces in order to have some benefit from them",
+    "example": "a magic moment",
+    "phonetic": "/ˈmadʒɪk/"
+  },
+  "relatedWords": [
+    "charmwork",
+    "conjuring",
+    "dweomercraft",
+    "dwimmer"
+  ],
+  "updatedAt": "2026-07-22T03:48:17.861Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 973,
+  "date": "2024-02-17",
+  "answer": "psalm",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sacred song; a poetical composition for use in the praise or worship of God.",
+    "nudge": "One of the hymns by David and others, collected into one book of the Old Testament, or a modern metrical version of such a hymn for public worship.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sacred song; a poetical composition for use in the praise or worship of God.",
+    "example": "to psalm his praises.",
+    "phonetic": "/sɑːm/"
+  },
+  "updatedAt": "2026-07-22T03:33:25.111Z"
+}

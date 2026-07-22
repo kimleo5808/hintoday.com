@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1184,
+  "date": "2024-09-15",
+  "answer": "recur",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To have recourse (to) someone or something for assistance, support etc.",
+    "nudge": "To happen again.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To have recourse (to) someone or something for assistance, support etc.",
+    "example": "The theme of the prodigal son recurs later in the third act.",
+    "phonetic": "/ɹɪˈkɜː(ɹ)/"
+  },
+  "relatedWords": [
+    "repeat"
+  ],
+  "updatedAt": "2026-07-22T03:24:52.043Z"
+}

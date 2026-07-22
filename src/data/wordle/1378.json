@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1378,
+  "date": "2025-03-28",
+  "answer": "verse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A poetic form with regular meter and a fixed rhyme scheme.",
+    "nudge": "Poetic form in general.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A poetic form with regular meter and a fixed rhyme scheme.",
+    "example": "Restoration literature is well known for its carefully constructed verse.",
+    "phonetic": "/ˈvɜːs/"
+  },
+  "relatedWords": [
+    "poetry",
+    "stanza"
+  ],
+  "updatedAt": "2026-07-22T03:16:59.486Z"
+}

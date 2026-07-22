@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1757,
+  "date": "2026-04-11",
+  "answer": "prude",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who is or tries to be excessively proper, especially one who is easily offended by matters of a sexual nature.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who is or tries to be excessively proper, especially one who is easily offended by matters of a sexual nature.",
+    "phonetic": "/pɹuːd/"
+  },
+  "relatedWords": [
+    "antisexualist",
+    "celibacist",
+    "erotophobe",
+    "goody-goody"
+  ],
+  "updatedAt": "2026-07-22T03:01:42.424Z"
+}

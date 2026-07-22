@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1549,
+  "date": "2025-09-15",
+  "answer": "along",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In company; together.",
+    "nudge": "Onward, forward, with progressive action.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In company; together.",
+    "example": "John played the piano and everyone sang along.",
+    "phonetic": "/əˈlɑŋ/"
+  },
+  "relatedWords": [
+    "alongst",
+    "endlong"
+  ],
+  "updatedAt": "2026-07-22T03:10:11.320Z"
+}

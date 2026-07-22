@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1115,
+  "date": "2024-07-08",
+  "answer": "shape",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The status or condition of something",
+    "nudge": "Condition of personal health, especially muscular health.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The status or condition of something",
+    "example": "The used bookshop wouldn't offer much due to the poor shape of the book.",
+    "phonetic": "/ʃeɪp/"
+  },
+  "relatedWords": [
+    "form",
+    "mold"
+  ],
+  "updatedAt": "2026-07-22T03:27:38.514Z"
+}

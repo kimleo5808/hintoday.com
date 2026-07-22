@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1593,
+  "date": "2025-10-29",
+  "answer": "glare",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An intense, blinding light.",
+    "nudge": "Showy brilliance; gaudiness.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An intense, blinding light.",
+    "example": "a glare of ice",
+    "phonetic": "/ɡlɛə/"
+  },
+  "updatedAt": "2026-07-22T03:08:27.674Z"
+}

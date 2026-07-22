@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1592,
+  "date": "2025-10-28",
+  "answer": "holly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various shrubs or (mostly) small trees, of the genus Ilex, either evergreen or deciduous, used as decoration especially at Christmas.",
+    "nudge": "The wood from this tree.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various shrubs or (mostly) small trees, of the genus Ilex, either evergreen or deciduous, used as decoration especially at Christmas.",
+    "phonetic": "/ˈhɒli/"
+  },
+  "updatedAt": "2026-07-22T03:08:30.150Z"
+}

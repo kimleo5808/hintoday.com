@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 334,
+  "date": "2022-05-19",
+  "answer": "glass",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To apply fibreglass to.",
+    "nudge": "An amorphous solid, often transparent substance made by melting sand with a mixture of soda, potash and lime.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To apply fibreglass to.",
+    "example": "to fibreglass the hull of a fishing-boat",
+    "phonetic": "/ɡlɑːs/"
+  },
+  "updatedAt": "2026-07-22T03:59:32.306Z"
+}

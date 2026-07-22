@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 240,
+  "date": "2022-02-14",
+  "answer": "cynic",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who believes that all people are motivated by selfishness.",
+    "nudge": "A person whose outlook is scornfully negative.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who believes that all people are motivated by selfishness.",
+    "example": "the cynic, or Sothic, year; cynic cycle",
+    "phonetic": "/ˈsɪnɪk/"
+  },
+  "updatedAt": "2026-07-22T04:03:25.223Z"
+}

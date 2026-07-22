@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1157,
+  "date": "2024-08-19",
+  "answer": "meter",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(always ___) A device that measures things.",
+    "nudge": "(always ___) A parking ___ or similar device for collecting payment.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(always meter) A device that measures things.",
+    "example": "a labouring coal-meter",
+    "phonetic": "/ˈmiːtə/"
+  },
+  "updatedAt": "2026-07-22T03:25:57.601Z"
+}

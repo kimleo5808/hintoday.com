@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1485,
+  "date": "2025-07-13",
+  "answer": "gnome",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A brief reflection or maxim; a pithy saying.",
+    "nudge": "(magic, Rosicrucianism) An elemental (spirit or corporeal creature associated with a classical element) associated with earth.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A brief reflection or maxim; a pithy saying.",
+    "example": "the gnomes of Zurich",
+    "phonetic": "/nəʊm/"
+  },
+  "relatedWords": [
+    "adage",
+    "apothegm",
+    "maxim",
+    "paroemia"
+  ],
+  "updatedAt": "2026-07-22T03:12:44.076Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 51,
+  "date": "2021-08-09",
+  "answer": "linen",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Thread or cloth made from flax fiber.",
+    "nudge": "Domestic textiles, such as tablecloths, bedding, towels, underclothes, etc., that are made of ___ or ___-like fabrics of cotton or other fibers; ___.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Thread or cloth made from flax fiber.",
+    "example": "She put the freshly cleaned linens into the linen closet.",
+    "phonetic": "/ˈlɪnɪn/"
+  },
+  "updatedAt": "2026-07-22T04:11:24.426Z"
+}

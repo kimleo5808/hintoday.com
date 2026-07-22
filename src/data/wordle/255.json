@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 255,
+  "date": "2022-03-01",
+  "answer": "rupee",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The common name for the monetary currencies used in modern India, Mauritius, Nepal, Pakistan, the Seychelles, or Sri Lanka, often abbreviated ₨.",
+    "nudge": "A silver coin circulating in India between the 16th and 20th centuries, weighing one tola (formerly 170–180 troy grains; from 1833, 180 troy grains).",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The common name for the monetary currencies used in modern India, Mauritius, Nepal, Pakistan, the Seychelles, or Sri Lanka, often abbreviated ₨.",
+    "phonetic": "/ɹʊ-/"
+  },
+  "updatedAt": "2026-07-22T04:02:47.186Z"
+}

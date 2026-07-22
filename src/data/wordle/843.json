@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 843,
+  "date": "2023-10-10",
+  "answer": "snail",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell.",
+    "nudge": "(by extension) A slow person; a sluggard.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell.",
+    "example": "The cars were snailing along the motorway during the rush hour.",
+    "phonetic": "/sneɪl/"
+  },
+  "relatedWords": [
+    "dodman",
+    "hodmandod"
+  ],
+  "updatedAt": "2026-07-22T03:38:41.303Z"
+}

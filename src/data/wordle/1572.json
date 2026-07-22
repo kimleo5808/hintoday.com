@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1572,
+  "date": "2025-10-08",
+  "answer": "annoy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A feeling of discomfort or vexation caused by what one dislikes.",
+    "nudge": "That which causes such a feeling.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A feeling of discomfort or vexation caused by what one dislikes.",
+    "example": "Marc loved his sister, but when she annoyed him he wanted to switch her off.",
+    "phonetic": "/əˈnɔɪ/"
+  },
+  "relatedWords": [
+    "annoyance",
+    "bother",
+    "bug",
+    "hassle"
+  ],
+  "updatedAt": "2026-07-22T03:09:17.843Z"
+}

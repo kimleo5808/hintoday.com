@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1693,
+  "date": "2026-02-06",
+  "answer": "gavel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Usury; interest on money.",
+    "nudge": "An old Saxon and Welsh form of tenure by which an estate passed, on the holder's death, to all the sons equally.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Rent.",
+    "example": "The judge gavelled for order in the courtroom after the defendant burst out with a confession.",
+    "phonetic": "/ˈɡa.vəl/"
+  },
+  "updatedAt": "2026-07-22T03:04:16.737Z"
+}

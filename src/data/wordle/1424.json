@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1424,
+  "date": "2025-05-13",
+  "answer": "aware",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Vigilant or on one's guard against danger or difficulty.",
+    "nudge": "Conscious or having knowledge of something.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Vigilant or on one's guard against danger or difficulty.",
+    "example": "Stay aware! Don't let your guard down.",
+    "phonetic": "/əˈweːɹ/"
+  },
+  "relatedWords": [
+    "apprised",
+    "cognizant",
+    "conscious",
+    "informed"
+  ],
+  "updatedAt": "2026-07-22T03:15:09.995Z"
+}

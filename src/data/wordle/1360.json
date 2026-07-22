@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1360,
+  "date": "2025-03-10",
+  "answer": "spite",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Ill will or hatred toward another, accompanied with the desire to irritate, annoy, or thwart; a want to disturb or put out another; mild malice",
+    "nudge": "Vexation; chagrin; mortification.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Ill will or hatred toward another, accompanied with the desire to irritate, annoy, or thwart; a want to disturb or put out another; mild malice",
+    "example": "He was so filled with spite for his ex-wife, he could not hold down a job.",
+    "phonetic": "/spaɪt/"
+  },
+  "relatedWords": [
+    "grudge",
+    "rancor"
+  ],
+  "updatedAt": "2026-07-22T03:17:43.388Z"
+}

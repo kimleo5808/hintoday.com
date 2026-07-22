@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 765,
+  "date": "2023-07-24",
+  "answer": "hobby",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An activity that one enjoys doing in one's spare time.",
+    "nudge": "An extinct breed of horse native to the British Isles, also known as the Irish ___",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An activity that one enjoys doing in one's spare time.",
+    "example": "I like to collect stamps from different countries as a hobby.",
+    "phonetic": "/ˈhɒ.bi/"
+  },
+  "relatedWords": [
+    "avocation",
+    "pastime"
+  ],
+  "updatedAt": "2026-07-22T03:41:51.993Z"
+}

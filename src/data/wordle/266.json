@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 266,
+  "date": "2022-03-12",
+  "answer": "today",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A current day or date.",
+    "nudge": "From 6am to 6pm on the current day.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A current day or date.",
+    "example": "Today is the day we'll fix this once and for all.",
+    "phonetic": "/təˈdeɪ/"
+  },
+  "updatedAt": "2026-07-22T04:02:19.943Z"
+}

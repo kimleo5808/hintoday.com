@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 526,
+  "date": "2022-11-27",
+  "answer": "happy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ event, thing, person, etc.",
+    "nudge": "Preceded by the: ___ people as a group.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A happy event, thing, person, etc.",
+    "example": "Music makes me feel happy.",
+    "phonetic": "/ˈhæpiː/"
+  },
+  "relatedWords": [
+    "happify",
+    "cheerful",
+    "content",
+    "delighted"
+  ],
+  "updatedAt": "2026-07-22T03:51:35.445Z"
+}

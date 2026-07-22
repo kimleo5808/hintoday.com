@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1234,
+  "date": "2024-11-04",
+  "answer": "vinyl",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The univalent radical CH2=CH−, derived from ethylene.",
+    "nudge": "Any of various compounds and substances containing the ___ radical, especially various tough, flexible, shiny plastics.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The univalent radical CH2=CH−, derived from ethylene.",
+    "example": "Many DJs prefer vinyl to CDs.",
+    "phonetic": "/ˈvaɪ.nəl/"
+  },
+  "relatedWords": [
+    "vinylic"
+  ],
+  "updatedAt": "2026-07-22T03:22:50.557Z"
+}

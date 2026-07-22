@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 38,
+  "date": "2021-07-27",
+  "answer": "trawl",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A net or dragnet used for ___.",
+    "nudge": "A long fishing line having many short lines bearing hooks attached to it; a setline.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A net or dragnet used for trawling.",
+    "phonetic": "/tɹɔːl/"
+  },
+  "updatedAt": "2026-07-22T04:11:57.872Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 899,
+  "date": "2023-12-05",
+  "answer": "young",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "People who are ___; ___ people, collectively; youth.",
+    "nudge": "___ or immature offspring (especially of an animal).",
+    "letters": 5,
+    "firstLetter": "Y",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "People who are young; young people, collectively; youth.",
+    "example": "The young of today are well-educated.",
+    "phonetic": "/jʌŋ/"
+  },
+  "relatedWords": [
+    "junior",
+    "youthful",
+    "juvenile",
+    "immature"
+  ],
+  "updatedAt": "2026-07-22T03:36:24.025Z"
+}

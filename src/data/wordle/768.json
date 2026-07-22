@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 768,
+  "date": "2023-07-27",
+  "answer": "disco",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A genre of dance music that was popular in the 1970s, characterized by elements of soul music with a strong Latin-American beat and often accompanied by pulsating lights.",
+    "nudge": "To dance ___-style dances.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A genre of dance music that was popular in the 1970s, characterized by elements of soul music with a strong Latin-American beat and often accompanied by pulsating lights.",
+    "phonetic": "/ˈdɪskəʊ/"
+  },
+  "relatedWords": [
+    "club",
+    "nightclub"
+  ],
+  "updatedAt": "2026-07-22T03:41:44.733Z"
+}

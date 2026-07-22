@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1713,
+  "date": "2026-02-26",
+  "answer": "lance",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A weapon of war, consisting of a long shaft or handle and a steel blade or head; a spear carried by horsemen.",
+    "nudge": "A wooden spear, sometimes hollow, used in jousting or tilting, designed to shatter on impact with the opposing knight’s armour.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A weapon of war, consisting of a long shaft or handle and a steel blade or head; a spear carried by horsemen.",
+    "example": "Seized the due victim, and with fury lanced Her back. Dryden.",
+    "phonetic": "/lɑːns/"
+  },
+  "updatedAt": "2026-07-22T03:03:28.157Z"
+}

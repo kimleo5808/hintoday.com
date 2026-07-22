@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 823,
+  "date": "2023-09-20",
+  "answer": "snare",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A trap (especially one made from a loop of wire, string, or leather).",
+    "nudge": "A mental or psychological trap.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A trap (especially one made from a loop of wire, string, or leather).",
+    "phonetic": "/snɛə/"
+  },
+  "updatedAt": "2026-07-22T03:39:30.775Z"
+}

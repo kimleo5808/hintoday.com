@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 574,
+  "date": "2023-01-14",
+  "answer": "koala",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tree-dwelling marsupial, Phascolarctos cinereus, that resembles a small bear with a broad head, large ears and sharp claws, mainly found in eastern Australia.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tree-dwelling marsupial, Phascolarctos cinereus, that resembles a small bear with a broad head, large ears and sharp claws, mainly found in eastern Australia.",
+    "phonetic": "/koʊ.ˈɑː.lə/"
+  },
+  "updatedAt": "2026-07-22T03:49:38.567Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1018,
+  "date": "2024-04-02",
+  "answer": "serum",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The clear yellowish liquid obtained upon separating whole blood into its solid and liquid components after it has been allowed to clot.",
+    "nudge": "Blood ___ from the tissues of immunized animals, containing antibodies and used to transfer immunity to another individual, called antiserum.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The clear yellowish liquid obtained upon separating whole blood into its solid and liquid components after it has been allowed to clot.",
+    "phonetic": "/ˈsiɹəm/"
+  },
+  "updatedAt": "2026-07-22T03:31:35.960Z"
+}

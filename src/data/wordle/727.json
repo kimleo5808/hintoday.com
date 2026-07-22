@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 727,
+  "date": "2023-06-16",
+  "answer": "strap",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long, narrow, pliable strip of leather, cloth, or the like.",
+    "nudge": "A strip of thick leather used in flogging.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long, narrow, pliable strip of leather, cloth, or the like.",
+    "example": "to strap a razor",
+    "phonetic": "/stɹæp/"
+  },
+  "updatedAt": "2026-07-22T03:43:25.387Z"
+}

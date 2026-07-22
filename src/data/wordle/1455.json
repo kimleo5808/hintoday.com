@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1455,
+  "date": "2025-06-13",
+  "answer": "bilge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The rounded portion of a ship's hull, forming a transition between the bottom and the sides.",
+    "nudge": "The lowest inner part of a ship's hull, where water accumulates.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The rounded portion of a ship's hull, forming a transition between the bottom and the sides.",
+    "phonetic": "/bɪldʒ/"
+  },
+  "updatedAt": "2026-07-22T03:13:56.048Z"
+}

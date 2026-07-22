@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 441,
+  "date": "2022-09-03",
+  "answer": "gully",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A trench, ravine or narrow channel which was worn by water flow, especially on a hillside.",
+    "nudge": "A small valley.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A trench, ravine or narrow channel which was worn by water flow, especially on a hillside.",
+    "phonetic": "/ˈɡʌli/"
+  },
+  "relatedWords": [
+    "gill"
+  ],
+  "updatedAt": "2026-07-22T03:55:06.049Z"
+}

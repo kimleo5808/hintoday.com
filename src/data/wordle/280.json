@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 280,
+  "date": "2022-03-26",
+  "answer": "epoxy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thermosetting polyepoxide resin used chiefly in strong adhesives, coatings and laminates; ___ resin.",
+    "nudge": "Derived from an epoxide.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thermosetting polyepoxide resin used chiefly in strong adhesives, coatings and laminates; epoxy resin."
+  },
+  "updatedAt": "2026-07-22T04:01:44.387Z"
+}

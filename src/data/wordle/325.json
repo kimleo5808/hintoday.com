@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 325,
+  "date": "2022-05-10",
+  "answer": "gecko",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any lizard of the family Gekkonidae. They are small, carnivorous, mostly nocturnal animals with large eyes and adhesive toes enabling them to climb on vertical and upside-down surfaces.",
+    "nudge": "To move in the manner of a ___; to attach to a vertical or upside-down surface.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any lizard of the family Gekkonidae. They are small, carnivorous, mostly nocturnal animals with large eyes and adhesive toes enabling them to climb on vertical and upside-down surfaces.",
+    "phonetic": "/ˈɡɛ.kəʊ/"
+  },
+  "relatedWords": [
+    "geckotian",
+    "geckotid",
+    "gekkonid"
+  ],
+  "updatedAt": "2026-07-22T03:59:54.692Z"
+}

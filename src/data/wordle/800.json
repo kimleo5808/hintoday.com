@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 800,
+  "date": "2023-08-28",
+  "answer": "write",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act or style of ___.",
+    "nudge": "The operation of storing data, as in memory or onto disk.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act or style of writing.",
+    "example": "How many writes per second can this hard disk handle?",
+    "phonetic": "/ɹaɪt/"
+  },
+  "relatedWords": [
+    "author",
+    "pen",
+    "save",
+    "store"
+  ],
+  "updatedAt": "2026-07-22T03:40:26.909Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1556,
+  "date": "2025-09-22",
+  "answer": "quill",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The lower shaft of a feather, specifically the region lacking barbs.",
+    "nudge": "A pen made from a feather.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The lower shaft of a feather, specifically the region lacking barbs.",
+    "example": "He picked up his quill and wrote a poem.",
+    "phonetic": "/kwɪl/"
+  },
+  "updatedAt": "2026-07-22T03:09:54.840Z"
+}

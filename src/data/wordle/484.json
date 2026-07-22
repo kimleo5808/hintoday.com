@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 484,
+  "date": "2022-10-16",
+  "answer": "spade",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A garden tool with a handle and a flat blade for digging. Not to be confused with a shovel which is used for moving earth or other materials.",
+    "nudge": "A playing card marked with the symbol ♠.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A garden tool with a handle and a flat blade for digging. Not to be confused with a shovel which is used for moving earth or other materials.",
+    "example": "I've got only one spade in my hand.",
+    "phonetic": "/speɪd/"
+  },
+  "updatedAt": "2026-07-22T03:53:18.232Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 235,
+  "date": "2022-02-09",
+  "answer": "humor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The quality of being amusing, comical, funny.",
+    "nudge": "A mood, especially a bad mood; a temporary state of mind or disposition brought upon by an event; an abrupt illogical inclination or whim.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The quality of being amusing, comical, funny.",
+    "example": "She has a great sense of humour, and I always laugh a lot whenever we get together.",
+    "phonetic": "/hjuː.mə(ɹ)/"
+  },
+  "relatedWords": [
+    "comedy",
+    "wit",
+    "witticism",
+    "amusingness"
+  ],
+  "updatedAt": "2026-07-22T04:03:37.566Z"
+}

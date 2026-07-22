@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 117,
+  "date": "2021-10-14",
+  "answer": "ought",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Property; possession",
+    "nudge": "Duty; place; office",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Property; possession"
+  },
+  "updatedAt": "2026-07-22T04:08:34.928Z"
+}

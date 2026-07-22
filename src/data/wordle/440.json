@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 440,
+  "date": "2022-09-02",
+  "answer": "charm",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An object, act or words believed to have magic power (usually carries a positive connotation).",
+    "nudge": "The ability to persuade, delight or arouse admiration; often constructed in the plural.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An object, act or words believed to have magic power (usually carries a positive connotation).",
+    "example": "It works like a charm.",
+    "phonetic": "/tʃɑːm/"
+  },
+  "relatedWords": [
+    "ddeltadtime",
+    "appeal",
+    "attraction",
+    "charisma"
+  ],
+  "updatedAt": "2026-07-22T03:55:08.548Z"
+}

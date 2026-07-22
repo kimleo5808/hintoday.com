@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 314,
+  "date": "2022-04-29",
+  "answer": "trash",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Useless things to be discarded; rubbish; refuse.",
+    "nudge": "A container into which things are discarded.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Useless things to be discarded; rubbish; refuse.",
+    "example": "I am Harry Potter trash.",
+    "phonetic": "/tɹæʃ/"
+  },
+  "relatedWords": [
+    "garbage",
+    "junk",
+    "refuse",
+    "rubbish"
+  ],
+  "updatedAt": "2026-07-22T04:00:21.018Z"
+}

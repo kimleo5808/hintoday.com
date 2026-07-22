@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1181,
+  "date": "2024-09-12",
+  "answer": "brass",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A metallic alloy of copper and zinc used in many industrial and plumbing applications.",
+    "nudge": "A class of wind instruments, usually made of metal (such as ___), that use vibrations of the player's lips to produce sound; the section of an orchestra that features such instruments",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A metallic alloy of copper and zinc used in many industrial and plumbing applications.",
+    "example": "The brass are not going to like this.",
+    "phonetic": "/bɹɑːs/"
+  },
+  "updatedAt": "2026-07-22T03:24:59.279Z"
+}

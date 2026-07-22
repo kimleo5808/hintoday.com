@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1547,
+  "date": "2025-09-13",
+  "answer": "nadir",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The point of the celestial sphere, directly opposite the zenith; inferior pole of the horizon; point of the celestial sphere directly under the place of observation.",
+    "nudge": "The lowest point; time of greatest depression.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The point of the celestial sphere, directly opposite the zenith; inferior pole of the horizon; point of the celestial sphere directly under the place of observation.",
+    "example": "The nadir of the sun is the axis of the shadow projected by the Earth.",
+    "phonetic": "/neɪˈdɪə(ɹ)/"
+  },
+  "relatedWords": [
+    "bathos",
+    "trough",
+    "down"
+  ],
+  "updatedAt": "2026-07-22T03:10:16.226Z"
+}

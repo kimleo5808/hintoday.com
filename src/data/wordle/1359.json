@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1359,
+  "date": "2025-03-09",
+  "answer": "greed",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A selfish or excessive desire for more than is needed or deserved, especially of money, wealth, food, or other possessions.",
+    "nudge": "To desire in a greedy manner, or to act on such a desire.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A selfish or excessive desire for more than is needed or deserved, especially of money, wealth, food, or other possessions.",
+    "example": "His greed was his undoing.",
+    "phonetic": "/ɡɹid/"
+  },
+  "relatedWords": [
+    "avarice",
+    "covetousness",
+    "gluttony",
+    "greediness"
+  ],
+  "updatedAt": "2026-07-22T03:17:45.795Z"
+}

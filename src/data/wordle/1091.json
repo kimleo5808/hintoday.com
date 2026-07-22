@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1091,
+  "date": "2024-06-14",
+  "answer": "vault",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An arched masonry structure supporting and forming a ceiling, whether freestanding or forming part of a larger building.",
+    "nudge": "Any arched ceiling or roof.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An arched masonry structure supporting and forming a ceiling, whether freestanding or forming part of a larger building.",
+    "example": "Family members had been buried in the vault for centuries.",
+    "phonetic": "/vɒlt/"
+  },
+  "updatedAt": "2026-07-22T03:28:36.698Z"
+}

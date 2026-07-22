@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1774,
+  "date": "2026-04-28",
+  "answer": "quack",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sound made by a duck.",
+    "nudge": "To make a noise like a duck.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sound made by a duck.",
+    "example": "Did you hear that duck make a quack?",
+    "phonetic": "/kwæk/"
+  },
+  "relatedWords": [
+    "medicaster",
+    "quacksalver",
+    "boast"
+  ],
+  "updatedAt": "2026-07-22T03:01:03.296Z"
+}

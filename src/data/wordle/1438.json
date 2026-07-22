@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1438,
+  "date": "2025-05-27",
+  "answer": "sport",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any activity that uses physical exertion or skills competitively under a set of rules that is not based on aesthetics.",
+    "nudge": "Something done for fun, regardless of its design or intended purpose.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any activity that uses physical exertion or skills competitively under a set of rules that is not based on aesthetics.",
+    "example": "Joe was banned from getting legal help. He seemed to view lawsuits as a sport.",
+    "phonetic": "/spɔːt/"
+  },
+  "updatedAt": "2026-07-22T03:14:36.255Z"
+}

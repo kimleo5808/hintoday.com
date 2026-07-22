@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1056,
+  "date": "2024-05-10",
+  "answer": "media",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The middle layer of the wall of a blood vessel or lymph vessel which is composed of connective and muscular tissue.",
+    "nudge": "A voiced stop consonant.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The middle layer of the wall of a blood vessel or lymph vessel which is composed of connective and muscular tissue.",
+    "example": "As a result of the rise of, first, television news and entertainment media and, second, web-based media, traditional print-based media has declined in popularity.",
+    "phonetic": "/ˈmiːdɪə/"
+  },
+  "relatedWords": [
+    "m"
+  ],
+  "updatedAt": "2026-07-22T03:30:02.081Z"
+}

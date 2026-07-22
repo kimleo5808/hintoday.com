@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 564,
+  "date": "2023-01-04",
+  "answer": "layer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A single thickness of some material covering a surface.",
+    "nudge": "A (usually) horizontal deposit; a stratum.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A single thickness of some material covering a surface.",
+    "example": "After the first coat of paint dried, he applied another layer.",
+    "phonetic": "/leɪə/"
+  },
+  "relatedWords": [
+    "lay",
+    "stratum"
+  ],
+  "updatedAt": "2026-07-22T03:50:03.167Z"
+}

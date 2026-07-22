@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1000,
+  "date": "2024-03-15",
+  "answer": "erupt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To eject something violently (such as lava or water, as from a volcano or geyser).",
+    "nudge": "To burst forth; to break out.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To eject something violently (such as lava or water, as from a volcano or geyser).",
+    "example": "The volcano erupted, spewing lava across a wide area.",
+    "phonetic": "/ɪˈɹʌpt/"
+  },
+  "relatedWords": [
+    "burst"
+  ],
+  "updatedAt": "2026-07-22T03:32:19.231Z"
+}

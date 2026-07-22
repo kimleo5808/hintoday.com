@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1796,
+  "date": "2026-05-20",
+  "answer": "wreck",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something or someone that has been ruined.",
+    "nudge": "The remains of something that has been severely damaged or worn down.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something or someone that has been ruined.",
+    "example": "He was an emotional wreck after the death of his wife.",
+    "phonetic": "/ˈɹɛk/"
+  },
+  "relatedWords": [
+    "crash",
+    "ruins"
+  ],
+  "updatedAt": "2026-07-22T03:00:11.525Z"
+}

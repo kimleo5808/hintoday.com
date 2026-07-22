@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1580,
+  "date": "2025-10-16",
+  "answer": "catty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(of a person or remark) With subtle hostility in an effort to hurt, annoy or upset, particularly among women.",
+    "nudge": "Resembling or characteristic of a cat.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(of a person or remark) With subtle hostility in an effort to hurt, annoy or upset, particularly among women.",
+    "example": "a catty smell",
+    "phonetic": "/ˈkæti/"
+  },
+  "relatedWords": [
+    "bitchy",
+    "cattish",
+    "malicious",
+    "nasty"
+  ],
+  "updatedAt": "2026-07-22T03:08:58.887Z"
+}

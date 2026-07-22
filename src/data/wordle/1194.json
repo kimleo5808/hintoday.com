@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1194,
+  "date": "2024-09-25",
+  "answer": "torch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stick with a flame on one end, used chiefly as a light source; a similarly shaped implement with a replaceable supply of flammable material.",
+    "nudge": "A portable light source powered by electricity; a flashlight.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stick with a flame on one end, used chiefly as a light source; a similarly shaped implement with a replaceable supply of flammable material.",
+    "example": "The mob of angry villagers carried torches and pitchforks to the vampire's castle.",
+    "phonetic": "/tɔːtʃ/"
+  },
+  "relatedWords": [
+    "flashlight",
+    "brand",
+    "ablaze",
+    "burn"
+  ],
+  "updatedAt": "2026-07-22T03:24:27.784Z"
+}

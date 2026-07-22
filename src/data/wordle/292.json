@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 292,
+  "date": "2022-04-07",
+  "answer": "foray",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sudden or irregular incursion in border warfare; hence, any irregular incursion for war or spoils; a raid.",
+    "nudge": "A brief excursion or attempt, especially outside one's accustomed sphere.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sudden or irregular incursion in border warfare; hence, any irregular incursion for war or spoils; a raid.",
+    "phonetic": "/ˈfɒ.ɹeɪ/"
+  },
+  "updatedAt": "2026-07-22T04:01:14.812Z"
+}

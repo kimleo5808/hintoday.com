@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 501,
+  "date": "2022-11-02",
+  "answer": "inept",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Not able to do something; not proficient; displaying incompetence.",
+    "nudge": "Unfit; unsuitable.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Not able to do something; not proficient; displaying incompetence.",
+    "phonetic": "/ɪnˈɛpt/"
+  },
+  "updatedAt": "2026-07-22T03:52:36.302Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1752,
+  "date": "2026-04-06",
+  "answer": "sworn",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To take an oath, to promise.",
+    "nudge": "To use offensive, profane, or obscene language.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To take an oath, to promise.",
+    "example": "His sworn statement convinced the judge.",
+    "phonetic": "/swɔːn/"
+  },
+  "updatedAt": "2026-07-22T03:01:54.143Z"
+}

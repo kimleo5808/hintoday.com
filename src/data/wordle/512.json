@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 512,
+  "date": "2022-11-13",
+  "answer": "inane",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which is void or empty.",
+    "nudge": "Lacking sense or meaning (often to the point of boredom or annoyance)",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which is void or empty.",
+    "example": "This supremely gifted kid told me that in the early elementary grades, the songs sung in music class were so inane that he wanted to skip grades already! Eventually he did, so better late than never.",
+    "phonetic": "/ɪˈneɪn/"
+  },
+  "relatedWords": [
+    "fatuous",
+    "silly",
+    "vapid"
+  ],
+  "updatedAt": "2026-07-22T03:52:09.658Z"
+}

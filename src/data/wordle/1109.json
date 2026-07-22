@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1109,
+  "date": "2024-07-02",
+  "answer": "inlay",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The material placed within a different material in the form of a decoration.",
+    "nudge": "A filling for a tooth, made of ceramic or gold to fit the cavity and shape of tooth and cemented into place.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The material placed within a different material in the form of a decoration."
+  },
+  "updatedAt": "2026-07-22T03:27:52.972Z"
+}

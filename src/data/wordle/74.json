@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 74,
+  "date": "2021-09-01",
+  "answer": "bleed",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An incident of ___, as in haemophilia.",
+    "nudge": "A narrow edge around a page layout, to be printed but cut off afterwards (added to allow for slight misalignment, especially with pictures that should run to the edge of the finished sheet).",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An incident of bleeding, as in haemophilia.",
+    "example": "If her nose bleeds, try to use ice.",
+    "phonetic": "/ˈbliːd/"
+  },
+  "updatedAt": "2026-07-22T04:10:25.710Z"
+}

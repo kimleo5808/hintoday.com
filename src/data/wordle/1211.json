@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1211,
+  "date": "2024-10-12",
+  "answer": "stain",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A discoloured spot or area.",
+    "nudge": "A blemish on one's character or reputation.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A discoloured spot or area.",
+    "example": "armour stained with blood",
+    "phonetic": "/steɪn/"
+  },
+  "updatedAt": "2026-07-22T03:23:46.331Z"
+}

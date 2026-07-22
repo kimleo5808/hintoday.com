@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 125,
+  "date": "2021-10-22",
+  "answer": "steed",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stallion, especially in the sense of mount.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stallion, especially in the sense of mount.",
+    "example": "And govern'd him in strength, though not in lust. — Shakespeare, \"Venus and Adonis\".",
+    "phonetic": "/stiːd/"
+  },
+  "updatedAt": "2026-07-22T04:08:15.417Z"
+}

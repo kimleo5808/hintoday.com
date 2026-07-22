@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 361,
+  "date": "2022-06-15",
+  "answer": "primo",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The principal part of a duet.",
+    "nudge": "Best; first-class.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The principal part of a duet.",
+    "phonetic": "/ˈpɹiː.moʊ/"
+  },
+  "updatedAt": "2026-07-22T03:58:25.466Z"
+}

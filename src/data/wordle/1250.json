@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1250,
+  "date": "2024-11-20",
+  "answer": "niche",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cavity, hollow, or recess, generally within the thickness of a wall, for a statue, bust, or other erect ornament. Hence, any similar position, literal or figurative.",
+    "nudge": "A function within an ecological system to which an organism is especially suited.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cavity, hollow, or recess, generally within the thickness of a wall, for a statue, bust, or other erect ornament. Hence, any similar position, literal or figurative.",
+    "example": "a niched vase",
+    "phonetic": "/niːʃ/"
+  },
+  "relatedWords": [
+    "nook",
+    "specialization",
+    "specialty"
+  ],
+  "updatedAt": "2026-07-22T03:22:11.371Z"
+}

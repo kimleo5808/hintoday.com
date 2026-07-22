@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1820,
+  "date": "2026-06-13",
+  "answer": "quell",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "To subdue, to put down; to silence or force (someone) to submit.",
+    "nudge": "To suppress, to put an end to (something); to extinguish.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A subduing.",
+    "example": "to quell grief",
+    "phonetic": "/kwɛl/"
+  },
+  "updatedAt": "2026-07-22T02:59:15.297Z"
+}

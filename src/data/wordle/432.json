@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 432,
+  "date": "2022-08-25",
+  "answer": "clown",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A slapstick performance artist often associated with a circus and usually characterized by bright, oversized clothing, a red nose, face paint, and a brightly colored wig.",
+    "nudge": "A person who acts in a silly fashion.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A slapstick performance artist often associated with a circus and usually characterized by bright, oversized clothing, a red nose, face paint, and a brightly colored wig.",
+    "phonetic": "/klaʊn/"
+  },
+  "relatedWords": [
+    "buffoon",
+    "fool"
+  ],
+  "updatedAt": "2026-07-22T03:55:28.569Z"
+}

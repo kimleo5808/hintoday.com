@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 795,
+  "date": "2023-08-23",
+  "answer": "verve",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Excitement of imagination such as that which animates a poet, artist, or musician, in composing or performing",
+    "nudge": "Artistic energy and enthusiasm",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Excitement of imagination such as that which animates a poet, artist, or musician, in composing or performing",
+    "phonetic": "/vɜː(r)v/"
+  },
+  "updatedAt": "2026-07-22T03:40:39.111Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 243,
+  "date": "2022-02-17",
+  "answer": "shake",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of ___ or being shaken; tremulous or back-and-forth motion.",
+    "nudge": "A beverage made by adding ice cream to a (usually carbonated) drink; a float.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of shaking or being shaken; tremulous or back-and-forth motion.",
+    "example": "She replied in the negative, with a shake of her head.",
+    "phonetic": "/ˈʃeɪk/"
+  },
+  "relatedWords": [
+    "shiver",
+    "tremble",
+    "traumatize"
+  ],
+  "updatedAt": "2026-07-22T04:03:17.854Z"
+}

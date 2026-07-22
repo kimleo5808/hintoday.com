@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1366,
+  "date": "2025-03-16",
+  "answer": "stamp",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act of ___ the foot, paw or hoof.",
+    "nudge": "An indentation, imprint, or mark made by ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of stamping the foot, paw or hoof.",
+    "example": "The horse gave two quick stamps and rose up on its hind legs.",
+    "phonetic": "/stæmp/"
+  },
+  "relatedWords": [
+    "impress",
+    "imprint",
+    "dent",
+    "emboss"
+  ],
+  "updatedAt": "2026-07-22T03:17:28.587Z"
+}

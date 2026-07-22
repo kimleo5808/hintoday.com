@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1463,
+  "date": "2025-06-21",
+  "answer": "glade",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An open passage through a wood; a grassy open or cleared space in a forest.",
+    "nudge": "An everglade.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An open passage through a wood; a grassy open or cleared space in a forest.",
+    "example": "a glade of ice",
+    "phonetic": "/ɡleɪd/"
+  },
+  "relatedWords": [
+    "clearing"
+  ],
+  "updatedAt": "2026-07-22T03:13:36.652Z"
+}

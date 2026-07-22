@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1057,
+  "date": "2024-05-11",
+  "answer": "tidal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Relating to tides",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Relating to tides",
+    "phonetic": "/ˈtaɪd(ə)l/"
+  },
+  "updatedAt": "2026-07-22T03:29:59.608Z"
+}

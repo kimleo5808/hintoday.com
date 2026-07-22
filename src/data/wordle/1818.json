@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1818,
+  "date": "2026-06-11",
+  "answer": "testy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Easily annoyed, irritable.",
+    "nudge": "Marked by impatience or ill humor.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Easily annoyed, irritable.",
+    "example": "He made testy remarks.",
+    "phonetic": "/ˈtɛsti/"
+  },
+  "relatedWords": [
+    "tetchy",
+    "touchy"
+  ],
+  "updatedAt": "2026-07-22T02:59:19.976Z"
+}

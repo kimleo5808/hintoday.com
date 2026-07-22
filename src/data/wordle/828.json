@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 828,
+  "date": "2023-09-25",
+  "answer": "rocky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Unstable; easily rocked.",
+    "nudge": "In the style of rock music.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Unstable; easily rocked.",
+    "example": "The table was rocky, so we put a book under one leg.",
+    "phonetic": "[ˈɹʷɔkiː]"
+  },
+  "updatedAt": "2026-07-22T03:39:18.389Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1612,
+  "date": "2025-11-17",
+  "answer": "clamp",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A brace, band, or clasp for strengthening or holding things together.",
+    "nudge": "An instrument used to temporarily shut off blood vessels, etc.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A brace, band, or clasp for strengthening or holding things together.",
+    "phonetic": "/klæmp/"
+  },
+  "updatedAt": "2026-07-22T03:07:40.654Z"
+}

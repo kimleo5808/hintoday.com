@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1416,
+  "date": "2025-05-05",
+  "answer": "shush",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To be quiet; to keep quiet.",
+    "nudge": "To ask someone to be quiet, especially by saying shh.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To be quiet; to keep quiet.",
+    "example": "He wouldn't shush so I kicked him.",
+    "phonetic": "/ʃʊʃ/"
+  },
+  "updatedAt": "2026-07-22T03:15:29.336Z"
+}

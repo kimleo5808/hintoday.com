@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1136,
+  "date": "2024-07-29",
+  "answer": "super",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of excellent quality, superfine.",
+    "nudge": "Better than average, better than usual; wonderful.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of excellent quality, superfine.",
+    "example": "The party was super awesome.",
+    "phonetic": "/ˈs(j)uːpə(ɹ)/"
+  },
+  "relatedWords": [
+    "awesome",
+    "excellent"
+  ],
+  "updatedAt": "2026-07-22T03:26:47.549Z"
+}

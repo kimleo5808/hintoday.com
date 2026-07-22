@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 178,
+  "date": "2021-12-14",
+  "answer": "vital",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Relating to, or characteristic of life.",
+    "nudge": "Necessary to the continuation of life; being the seat of life; being that on which life depends.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Relating to, or characteristic of life.",
+    "example": "vital energies; vital functions; vital actions",
+    "phonetic": "/ˈvaɪt̬əl/"
+  },
+  "relatedWords": [
+    "crucial",
+    "necessary",
+    "significant",
+    "extant"
+  ],
+  "updatedAt": "2026-07-22T04:06:02.973Z"
+}

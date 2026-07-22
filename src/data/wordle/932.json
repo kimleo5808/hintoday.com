@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 932,
+  "date": "2024-01-07",
+  "answer": "stony",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "As hard as stone.",
+    "nudge": "Containing or made up of stones.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "As hard as stone.",
+    "example": "a stony path",
+    "phonetic": "/ˈstəʊni/"
+  },
+  "relatedWords": [
+    "cold",
+    "cool",
+    "frosty",
+    "unwelcoming"
+  ],
+  "updatedAt": "2026-07-22T03:35:04.368Z"
+}

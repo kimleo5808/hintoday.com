@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1615,
+  "date": "2025-11-20",
+  "answer": "grave",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An excavation in the earth as a place of burial",
+    "nudge": "Any place of interment; a tomb; a sepulcher.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An excavation in the earth as a place of burial",
+    "example": "to grave an image",
+    "phonetic": "/ɡɹeɪv/"
+  },
+  "relatedWords": [
+    "demure",
+    "sage",
+    "thoughtful",
+    "weighty"
+  ],
+  "updatedAt": "2026-07-22T03:07:31.318Z"
+}

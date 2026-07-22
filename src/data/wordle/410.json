@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 410,
+  "date": "2022-08-03",
+  "answer": "youth",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The quality or state of being young.",
+    "nudge": "The part of life following childhood; the period of existence preceding maturity or age; the whole early part of life, from childhood, or, sometimes, from infancy, to adulthood.",
+    "letters": 5,
+    "firstLetter": "Y",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The quality or state of being young.",
+    "example": "Her youth and beauty attracted him to her.",
+    "phonetic": "/juθ/"
+  },
+  "relatedWords": [
+    "adolescent",
+    "child",
+    "kid",
+    "lad"
+  ],
+  "updatedAt": "2026-07-22T03:56:24.514Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 309,
+  "date": "2022-04-24",
+  "answer": "inert",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A substance that does not react chemically.",
+    "nudge": "To fill with an ___ gas to reduce the risk of explosion.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A substance that does not react chemically.",
+    "phonetic": "/ɪnˈɝt/"
+  },
+  "relatedWords": [
+    "unreactive",
+    "dormant",
+    "motionless"
+  ],
+  "updatedAt": "2026-07-22T04:00:32.961Z"
+}

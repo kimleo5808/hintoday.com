@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 28,
+  "date": "2021-07-17",
+  "answer": "react",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An emoji used to express a reaction to a post on social media.",
+    "nudge": "To act or perform a second time; to do over again; to reenact.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An emoji used to express a reaction to a post on social media.",
+    "example": "Sad reacts only",
+    "phonetic": "/ɹiːˈækt/"
+  },
+  "updatedAt": "2026-07-22T04:12:23.280Z"
+}

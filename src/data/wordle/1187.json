@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1187,
+  "date": "2024-09-18",
+  "answer": "fully",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In a full manner; without lack or defect.",
+    "nudge": "In a full degree; to a full extent.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In a full manner; without lack or defect.",
+    "example": "He fully met his responsibilities.",
+    "phonetic": "/ˈfʊli/"
+  },
+  "relatedWords": [
+    "abundantly",
+    "amply",
+    "completely",
+    "copiously"
+  ],
+  "updatedAt": "2026-07-22T03:24:44.729Z"
+}

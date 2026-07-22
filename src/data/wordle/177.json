@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 177,
+  "date": "2021-12-13",
+  "answer": "sonic",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or relating to sound.",
+    "nudge": "Having a speed approaching that of the speed of sound in air.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to sound.",
+    "phonetic": "/ˈsɒnɪk/"
+  },
+  "updatedAt": "2026-07-22T04:06:05.328Z"
+}

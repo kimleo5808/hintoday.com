@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 111,
+  "date": "2021-10-08",
+  "answer": "motor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A machine or device that converts other energy forms into mechanical energy, or imparts motion.",
+    "nudge": "A ___ car, or automobile.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A machine or device that converts other energy forms into mechanical energy, or imparts motion.",
+    "example": "Nice motor!",
+    "phonetic": "/ˈməʊtə/"
+  },
+  "relatedWords": [
+    "engine",
+    "kicker"
+  ],
+  "updatedAt": "2026-07-22T04:08:49.564Z"
+}

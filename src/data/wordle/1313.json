@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1313,
+  "date": "2025-01-22",
+  "answer": "reach",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of stretching or extending; extension.",
+    "nudge": "The ability to ___ or touch with the person, a limb, or something held or thrown.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of stretching or extending; extension.",
+    "example": "The fruit is beyond my reach.",
+    "phonetic": "/ɹiːt͡ʃ/"
+  },
+  "relatedWords": [
+    "contact"
+  ],
+  "updatedAt": "2026-07-22T03:19:36.144Z"
+}

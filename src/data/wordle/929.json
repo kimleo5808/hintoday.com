@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 929,
+  "date": "2024-01-04",
+  "answer": "scant",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Very little, very few.",
+    "nudge": "Not full, large, or plentiful; scarcely sufficient; scanty; meager; not enough.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Very little, very few.",
+    "example": "After his previous escapades, Mary had scant reason to believe John.",
+    "phonetic": "/skænt/"
+  },
+  "relatedWords": [
+    "geason",
+    "few",
+    "little",
+    "slight"
+  ],
+  "updatedAt": "2026-07-22T03:35:11.750Z"
+}

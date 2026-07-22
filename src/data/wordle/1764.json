@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1764,
+  "date": "2026-04-18",
+  "answer": "toady",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sycophant who flatters others to gain personal advantage or an obsequious lackey or minion",
+    "nudge": "A coarse, rustic woman.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sycophant who flatters others to gain personal advantage or an obsequious lackey or minion"
+  },
+  "updatedAt": "2026-07-22T03:01:26.073Z"
+}

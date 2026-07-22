@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 135,
+  "date": "2021-11-01",
+  "answer": "briar",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of many plants with thorny stems growing in dense clusters, such as many in the Rosa, Rubus, and Smilax genera.",
+    "nudge": "Anything sharp or unpleasant to the feelings.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of many plants with thorny stems growing in dense clusters, such as many in the Rosa, Rubus, and Smilax genera.",
+    "phonetic": "/bɹʌɪə/"
+  },
+  "updatedAt": "2026-07-22T04:07:49.062Z"
+}

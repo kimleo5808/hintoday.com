@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1019,
+  "date": "2024-04-03",
+  "answer": "plait",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A flat fold; a doubling, as of cloth; a pleat.",
+    "nudge": "A braid, as of hair or straw; a plat.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A flat fold; a doubling, as of cloth; a pleat.",
+    "example": "a box plait",
+    "phonetic": "/pleɪt/"
+  },
+  "updatedAt": "2026-07-22T03:31:33.484Z"
+}

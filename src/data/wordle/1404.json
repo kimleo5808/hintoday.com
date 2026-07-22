@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1404,
+  "date": "2025-04-23",
+  "answer": "ozone",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An allotrope of oxygen (symbol O₃) having three atoms in the molecule instead of the usual two; it is a blue gas, generated from oxygen by electrical discharge.",
+    "nudge": "Fresh air, especially that breathed at the seaside and smelling of seaweed.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An allotrope of oxygen (symbol O₃) having three atoms in the molecule instead of the usual two; it is a blue gas, generated from oxygen by electrical discharge.",
+    "phonetic": "/ˈoʊzoʊn/"
+  },
+  "updatedAt": "2026-07-22T03:15:57.817Z"
+}

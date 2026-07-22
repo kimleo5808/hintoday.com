@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 294,
+  "date": "2022-04-09",
+  "answer": "stair",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A single step in a staircase.",
+    "nudge": "A series of steps; a staircase.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A single step in a staircase.",
+    "phonetic": "/stɛə/"
+  },
+  "updatedAt": "2026-07-22T04:01:09.914Z"
+}

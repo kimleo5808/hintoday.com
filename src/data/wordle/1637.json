@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1637,
+  "date": "2025-12-12",
+  "answer": "truck",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small wheel or roller, specifically the wheel of a gun carriage.",
+    "nudge": "The ball on top of a flagpole.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small wheel or roller, specifically the wheel of a gun carriage.",
+    "example": "Mexican open-bed trucks haul most of the fresh produce that comes into the United States from Mexico.",
+    "phonetic": "/tɹʌk/"
+  },
+  "relatedWords": [
+    "hauler",
+    "lorry",
+    "rig"
+  ],
+  "updatedAt": "2026-07-22T03:06:33.197Z"
+}

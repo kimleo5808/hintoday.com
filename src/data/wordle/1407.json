@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1407,
+  "date": "2025-04-26",
+  "answer": "clash",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A loud sound, like the crashing together of metal objects.",
+    "nudge": "A skirmish, a hostile encounter.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A loud sound, like the crashing together of metal objects.",
+    "example": "I heard a clash from the kitchen, and rushed in to find the cat had knocked over some pots and pans.",
+    "phonetic": "/klaʃ/"
+  },
+  "updatedAt": "2026-07-22T03:15:50.885Z"
+}

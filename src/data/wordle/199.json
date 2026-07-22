@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 199,
+  "date": "2022-01-04",
+  "answer": "siege",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(heading) Military action.",
+    "nudge": "(heading) A seat.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(heading) Military action.",
+    "phonetic": "/siːdʒ/"
+  },
+  "relatedWords": [
+    "besiege"
+  ],
+  "updatedAt": "2026-07-22T04:05:08.735Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1834,
+  "date": "2026-06-27",
+  "answer": "scoop",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any cup- or bowl-shaped tool, usually with a handle, used to lift and move loose or soft solid material.",
+    "nudge": "The amount or volume of loose or solid material held by a particular ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any cup- or bowl-shaped tool, usually with a handle, used to lift and move loose or soft solid material.",
+    "example": "She kept a scoop in the dog food.",
+    "phonetic": "/skuːp/"
+  },
+  "relatedWords": [
+    "scoopful",
+    "scooper"
+  ],
+  "updatedAt": "2026-07-22T02:58:41.989Z"
+}

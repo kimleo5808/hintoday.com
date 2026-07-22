@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 610,
+  "date": "2023-02-19",
+  "answer": "kiosk",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small enclosed structure, often freestanding, open on one side or with a window, used as a booth to sell newspapers, cigarettes, etc.",
+    "nudge": "A similar unattended stand for the automatic dispensing of tickets, etc.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small enclosed structure, often freestanding, open on one side or with a window, used as a booth to sell newspapers, cigarettes, etc.",
+    "phonetic": "/ˈkiːˌɒsk/"
+  },
+  "updatedAt": "2026-07-22T03:48:10.533Z"
+}

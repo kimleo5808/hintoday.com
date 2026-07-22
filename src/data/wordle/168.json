@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 168,
+  "date": "2021-12-04",
+  "answer": "exult",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To rejoice; to be very happy, especially in triumph.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To rejoice; to be very happy, especially in triumph.",
+    "phonetic": "/ɪɡˈzʌlt/"
+  },
+  "updatedAt": "2026-07-22T04:06:28.433Z"
+}

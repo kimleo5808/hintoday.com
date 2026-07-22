@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1289,
+  "date": "2024-12-29",
+  "answer": "mambo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A voodoo priestess (in Haiti)",
+    "nudge": "A Latin-American musical genre, adapted from rumba, originating from Cuba in the 1940s, or a dance or rhythm of this genre.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A voodoo priestess (in Haiti)",
+    "phonetic": "/ˈmæmbəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:20:35.361Z"
+}

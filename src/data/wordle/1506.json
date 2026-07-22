@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1506,
+  "date": "2025-08-03",
+  "answer": "lumpy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Full of lumps, not smooth.",
+    "nudge": "Of a water surface: covered in many small waves as a result of wind; choppy.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Full of lumps, not smooth.",
+    "example": "I don't know which was worse, the lumpy soup or the lumpy bed."
+  },
+  "updatedAt": "2026-07-22T03:11:54.779Z"
+}

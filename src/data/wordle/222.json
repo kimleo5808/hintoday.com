@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 222,
+  "date": "2022-01-27",
+  "answer": "mount",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hill or mountain.",
+    "nudge": "Any of seven fleshy prominences in the palm of the hand, taken to represent the influences of various heavenly bodies.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A hill or mountain.",
+    "example": "the mount of Jupiter",
+    "phonetic": "/maʊnt/"
+  },
+  "relatedWords": [
+    "coitize"
+  ],
+  "updatedAt": "2026-07-22T04:04:09.179Z"
+}

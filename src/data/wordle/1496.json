@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1496,
+  "date": "2025-07-24",
+  "answer": "quake",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A trembling or shaking.",
+    "nudge": "An earthquake, a trembling of the ground with force.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A trembling or shaking.",
+    "example": "We felt a quake in the apartment every time the train went by.",
+    "phonetic": "/kweɪk/"
+  },
+  "updatedAt": "2026-07-22T03:12:18.173Z"
+}

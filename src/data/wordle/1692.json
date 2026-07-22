@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1692,
+  "date": "2026-02-05",
+  "answer": "swoop",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An instance, or the act of suddenly plunging downward.",
+    "nudge": "A sudden act of seizing.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An instance, or the act of suddenly plunging downward.",
+    "example": "The quality of decision is like the well-timed swoop of a falcon which enables it to strike and destroy its victim. – Sun Tzu",
+    "phonetic": "/ˈswuːp/"
+  },
+  "updatedAt": "2026-07-22T03:04:19.101Z"
+}

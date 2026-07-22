@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 161,
+  "date": "2021-11-27",
+  "answer": "tilde",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The grapheme of character ~.",
+    "nudge": "The character used to represent negation, usually ~ or ¬.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The grapheme of character ~.",
+    "phonetic": "/ˈtɪldi/"
+  },
+  "relatedWords": [
+    "squiggle",
+    "twiddle"
+  ],
+  "updatedAt": "2026-07-22T04:06:45.843Z"
+}

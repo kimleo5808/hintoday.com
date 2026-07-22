@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1606,
+  "date": "2025-11-11",
+  "answer": "gizmo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something, generally a device, for which one does not know the proper term.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something, generally a device, for which one does not know the proper term.",
+    "phonetic": "/ˈɡɪzmoʊ/"
+  },
+  "relatedWords": [
+    "gadget",
+    "thingamajig",
+    "whatchamacallit"
+  ],
+  "updatedAt": "2026-07-22T03:07:55.911Z"
+}

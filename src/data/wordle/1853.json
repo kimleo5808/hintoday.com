@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1853,
+  "date": "2026-07-16",
+  "answer": "butte",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An isolated hill with steep sides and a flat top.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An isolated hill with steep sides and a flat top.",
+    "phonetic": "/ˈbjuːt/"
+  },
+  "updatedAt": "2026-07-22T02:57:58.695Z"
+}

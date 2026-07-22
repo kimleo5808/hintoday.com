@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1657,
+  "date": "2026-01-01",
+  "answer": "fable",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fictitious narrative intended to enforce some useful truth or precept, usually with animals, etc. as characters; an apologue. Prototypically, Aesop's ___.",
+    "nudge": "Any story told to excite wonder; common talk; the theme of talk.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fictitious narrative intended to enforce some useful truth or precept, usually with animals, etc. as characters; an apologue. Prototypically, Aesop's Fables.",
+    "phonetic": "/ˈfeɪbəl/"
+  },
+  "relatedWords": [
+    "legend",
+    "devise",
+    "feign",
+    "invent"
+  ],
+  "updatedAt": "2026-07-22T03:05:44.270Z"
+}

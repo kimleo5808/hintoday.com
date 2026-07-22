@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 931,
+  "date": "2024-01-06",
+  "answer": "cable",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(material) A long object used to make a physical connection.",
+    "nudge": "(communications) A system for transmitting television or Internet services over a network of coaxial or fibreoptic ___.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(material) A long object used to make a physical connection.",
+    "example": "I tried to watch the movie last night but my cable was out.",
+    "phonetic": "/keɪ.bl/"
+  },
+  "relatedWords": [
+    "cablegram",
+    "cord"
+  ],
+  "updatedAt": "2026-07-22T03:35:06.779Z"
+}

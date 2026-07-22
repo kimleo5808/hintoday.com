@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 820,
+  "date": "2023-09-17",
+  "answer": "music",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A series of sounds organized in time, employing melody, harmony, tempo etc. usually to convey a mood.",
+    "nudge": "Any pleasing or interesting sounds.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A series of sounds organized in time, employing melody, harmony, tempo etc. usually to convey a mood.",
+    "example": "I keep listening to this music because it's a masterpiece.",
+    "phonetic": "/ˈmjuːzɪk/"
+  },
+  "relatedWords": [
+    "melody",
+    "vibe"
+  ],
+  "updatedAt": "2026-07-22T03:39:38.049Z"
+}

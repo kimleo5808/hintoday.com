@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 437,
+  "date": "2022-08-30",
+  "answer": "onset",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An attack; an assault especially of an army.",
+    "nudge": "The initial phase of a disease or condition, in which symptoms first become apparent.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An attack; an assault especially of an army.",
+    "example": "the onset of schizophrenia",
+    "phonetic": "/ˈɒnˌsɛt/"
+  },
+  "relatedWords": [
+    "beginning",
+    "start",
+    "storming"
+  ],
+  "updatedAt": "2026-07-22T03:55:16.549Z"
+}

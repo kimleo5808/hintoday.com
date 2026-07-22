@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1847,
+  "date": "2026-07-10",
+  "answer": "canal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An artificial waterway or artificially improved river used for travel, shipping, or irrigation.",
+    "nudge": "A tubular channel within the body.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An artificial waterway or artificially improved river used for travel, shipping, or irrigation.",
+    "phonetic": "/kəˈnɛl/"
+  },
+  "updatedAt": "2026-07-22T02:58:12.186Z"
+}

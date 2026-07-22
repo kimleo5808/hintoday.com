@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1515,
+  "date": "2025-08-12",
+  "answer": "nomad",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A member of a society or class who herd animals from pasture to pasture with no fixed home.",
+    "nudge": "A person who changes residence frequently.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A member of a society or class who herd animals from pasture to pasture with no fixed home.",
+    "phonetic": "/ˈnəʊmæd/"
+  },
+  "relatedWords": [
+    "ambling",
+    "ambulant",
+    "ambulatory",
+    "discursive"
+  ],
+  "updatedAt": "2026-07-22T03:11:33.015Z"
+}

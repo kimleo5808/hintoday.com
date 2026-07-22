@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 704,
+  "date": "2023-05-24",
+  "answer": "utter",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Outer; furthest out, most remote.",
+    "nudge": "Absolute, unconditional, total, complete.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Outer; furthest out, most remote.",
+    "example": "utter ruin; utter darkness",
+    "phonetic": "/ˈʌtə/"
+  },
+  "relatedWords": [
+    "circulate",
+    "declare",
+    "say",
+    "tell"
+  ],
+  "updatedAt": "2026-07-22T03:44:21.092Z"
+}

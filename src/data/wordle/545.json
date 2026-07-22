@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 545,
+  "date": "2022-12-16",
+  "answer": "probe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various medical instruments used to explore wounds, organs, etc.",
+    "nudge": "Something which penetrates something else, as though to explore; something which obtains information.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various medical instruments used to explore wounds, organs, etc.",
+    "example": "They launched a probe into the cause of the accident.",
+    "phonetic": "/pɹəʊb/"
+  },
+  "relatedWords": [
+    "yosu-miru"
+  ],
+  "updatedAt": "2026-07-22T03:50:49.517Z"
+}

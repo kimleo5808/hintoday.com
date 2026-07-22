@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 661,
+  "date": "2023-04-11",
+  "answer": "qualm",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A feeling of apprehension, doubt, fear etc.",
+    "nudge": "A sudden sickly feeling; queasiness.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A feeling of apprehension, doubt, fear etc.",
+    "example": "This lawyer has no qualms about saving people who are on the wrong side of the law.",
+    "phonetic": "/kwɑːm/"
+  },
+  "relatedWords": [
+    "compunction",
+    "misgiving",
+    "scruple",
+    "unease"
+  ],
+  "updatedAt": "2026-07-22T03:46:06.111Z"
+}

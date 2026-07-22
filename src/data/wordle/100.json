@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 100,
+  "date": "2021-09-27",
+  "answer": "basic",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A necessary commodity, a staple requirement.",
+    "nudge": "An elementary building block, e.g. a fundamental piece of knowledge.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A necessary commodity, a staple requirement.",
+    "example": "Rice is a basic for many Asian villagers.",
+    "phonetic": "/ˈbeɪsɪk/"
+  },
+  "relatedWords": [
+    "alkaline"
+  ],
+  "updatedAt": "2026-07-22T04:09:20.092Z"
+}

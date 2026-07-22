@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 353,
+  "date": "2022-06-07",
+  "answer": "flood",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A (usually disastrous) overflow of water from a lake or other body of water due to excessive rainfall or other input of water.",
+    "nudge": "A large number or quantity of anything appearing more rapidly than can easily be dealt with.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A (usually disastrous) overflow of water from a lake or other body of water due to excessive rainfall or other input of water.",
+    "example": "a flood of complaints",
+    "phonetic": "/flʌd/"
+  },
+  "relatedWords": [
+    "inundate",
+    "overfill",
+    "deluge",
+    "swamp"
+  ],
+  "updatedAt": "2026-07-22T03:58:44.525Z"
+}

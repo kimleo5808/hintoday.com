@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1100,
+  "date": "2024-06-23",
+  "answer": "bugle",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A horn used by hunters.",
+    "nudge": "A simple brass instrument consisting of a horn with no valves, playing only pitches in its harmonic series",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A horn used by hunters.",
+    "phonetic": "/ˈbjuːɡəl/"
+  },
+  "relatedWords": [
+    "cone",
+    "funnel",
+    "bugleweed",
+    "trumpet"
+  ],
+  "updatedAt": "2026-07-22T03:28:14.828Z"
+}

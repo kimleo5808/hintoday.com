@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1521,
+  "date": "2025-08-18",
+  "answer": "issue",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The action or an instance of flowing or coming out, an outflow, particularly:",
+    "nudge": "Someone or something that flows out or comes out, particularly:",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The action or an instance of flowing or coming out, an outflow, particularly:",
+    "example": "The issue of the directive from the treasury prompted the central bank's most recent issue of currency.",
+    "phonetic": "/ˈɪsjuː/"
+  },
+  "relatedWords": [
+    "charge",
+    "sally",
+    "sortie",
+    "descendant"
+  ],
+  "updatedAt": "2026-07-22T03:11:18.366Z"
+}

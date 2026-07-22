@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 926,
+  "date": "2024-01-01",
+  "answer": "mural",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large painting, usually drawn on a wall.",
+    "nudge": "Of or relating to a wall; on, or in, or against a wall.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large painting, usually drawn on a wall.",
+    "example": "a mural quadrant",
+    "phonetic": "/ˈmjʊəɹəl/"
+  },
+  "updatedAt": "2026-07-22T03:35:19.001Z"
+}

@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 32,
+  "date": "2021-07-21",
+  "answer": "helix",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A curve on the surface of a cylinder or cone such that its angle to a plane perpendicular to the axis is constant; the three-dimensional curve seen in a screw or a spiral staircase.",
+    "nudge": "A small volute under the abacus of a Corinthian capital.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A curve on the surface of a cylinder or cone such that its angle to a plane perpendicular to the axis is constant; the three-dimensional curve seen in a screw or a spiral staircase.",
+    "phonetic": "/ˈhiːlɪks/"
+  },
+  "relatedWords": [
+    "spiral"
+  ],
+  "updatedAt": "2026-07-22T04:12:12.703Z"
+}

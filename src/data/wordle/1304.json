@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1304,
+  "date": "2025-01-13",
+  "answer": "cloak",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long outer garment worn over the shoulders covering the back; a cape, often with a hood.",
+    "nudge": "A blanket-like covering, often metaphorical.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long outer garment worn over the shoulders covering the back; a cape, often with a hood.",
+    "example": "Night hid her movements with its cloak of darkness.",
+    "phonetic": "/ˈkloʊk/"
+  },
+  "updatedAt": "2026-07-22T03:19:57.852Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1062,
+  "date": "2024-05-16",
+  "answer": "stall",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A compartment for a single animal in a stable or cattle shed.",
+    "nudge": "A stable; a place for cattle.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A compartment for a single animal in a stable or cattle shed.",
+    "example": "to stall an ox",
+    "phonetic": "/stɔːl/"
+  },
+  "relatedWords": [
+    "boose"
+  ],
+  "updatedAt": "2026-07-22T03:29:47.446Z"
+}

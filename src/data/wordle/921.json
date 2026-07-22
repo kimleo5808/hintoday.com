@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 921,
+  "date": "2023-12-27",
+  "answer": "daisy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wild flowering plant Bellis perennis of the Asteraceae family, with a yellow head and white petals",
+    "nudge": "Many other flowering plants of various species.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wild flowering plant Bellis perennis of the Asteraceae family, with a yellow head and white petals",
+    "phonetic": "/ˈdeɪ.zi/"
+  },
+  "updatedAt": "2026-07-22T03:35:30.985Z"
+}

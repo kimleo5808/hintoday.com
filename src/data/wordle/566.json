@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 566,
+  "date": "2023-01-06",
+  "answer": "belie",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To lie around; encompass.",
+    "nudge": "(of an army) To surround; beleaguer.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To lie around; encompass.",
+    "example": "Her obvious nervousness belied what she said.",
+    "phonetic": "/bɪˈlʌɪ/"
+  },
+  "relatedWords": [
+    "calumniate",
+    "slander",
+    "contradict",
+    "misrepresent"
+  ],
+  "updatedAt": "2026-07-22T03:49:58.145Z"
+}

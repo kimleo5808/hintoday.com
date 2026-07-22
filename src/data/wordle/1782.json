@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1782,
+  "date": "2026-05-06",
+  "answer": "liken",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(followed by to or unto) To compare; to state that (something) is like (something else).",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(followed by to or unto) To compare; to state that (something) is like (something else).",
+    "example": "The physics teacher likened the effect of mass on space to an indentation in a sheet of rubber.",
+    "phonetic": "/ˈlaɪkən/"
+  },
+  "updatedAt": "2026-07-22T03:00:44.432Z"
+}

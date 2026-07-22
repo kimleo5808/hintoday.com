@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 695,
+  "date": "2023-05-15",
+  "answer": "canoe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small long and narrow boat, propelled by one or more people (depending on the size of ___), using single-bladed paddles. The paddlers face in the direction of travel, in either a seated position, or kneeling on the bottom of the boat. ___ are open on top, and pointed at both ends.",
+    "nudge": "An oversize, usually older, luxury car.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small long and narrow boat, propelled by one or more people (depending on the size of canoe), using single-bladed paddles. The paddlers face in the direction of travel, in either a seated position, or kneeling on the bottom of the boat. Canoes are open on top, and pointed at both ends.",
+    "phonetic": "/kəˈnuː/"
+  },
+  "updatedAt": "2026-07-22T03:44:43.006Z"
+}

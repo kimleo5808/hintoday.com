@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 521,
+  "date": "2022-11-22",
+  "answer": "prime",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The first hour of daylight; the first canonical hour.",
+    "nudge": "The religious service appointed to this hour.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The first hour of daylight; the first canonical hour.",
+    "example": "3 is a prime.",
+    "phonetic": "/pɹaɪ̯m/"
+  },
+  "relatedWords": [
+    "choice",
+    "prize",
+    "quality",
+    "select"
+  ],
+  "updatedAt": "2026-07-22T03:51:47.814Z"
+}

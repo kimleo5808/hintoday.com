@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1567,
+  "date": "2025-10-03",
+  "answer": "spasm",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sudden, involuntary contraction of a muscle, a group of muscles, or a hollow organ.",
+    "nudge": "A violent, excruciating seizure of pain.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sudden, involuntary contraction of a muscle, a group of muscles, or a hollow organ.",
+    "phonetic": "/ˈspæz.əm/"
+  },
+  "updatedAt": "2026-07-22T03:09:29.760Z"
+}

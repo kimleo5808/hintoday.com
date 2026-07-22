@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 555,
+  "date": "2022-12-26",
+  "answer": "judge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+    "nudge": "A person who decides the fate of someone or something that has been called into question.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+    "example": "At a boxing match, the decision of the judges is final.",
+    "phonetic": "/d͡ʒʌd͡ʒ/"
+  },
+  "updatedAt": "2026-07-22T03:50:24.890Z"
+}

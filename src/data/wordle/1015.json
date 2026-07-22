@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1015,
+  "date": "2024-03-30",
+  "answer": "force",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Strength or energy of body or mind; active power; vigour; might; capacity of exercising an influence or producing an effect.",
+    "nudge": "Power exerted against will or consent; compulsory power; violence; coercion.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Strength or energy of body or mind; active power; vigour; might; capacity of exercising an influence or producing an effect.",
+    "example": "the force of an appeal, an argument, or a contract",
+    "phonetic": "/fɔːs/"
+  },
+  "relatedWords": [
+    "police"
+  ],
+  "updatedAt": "2026-07-22T03:31:43.233Z"
+}

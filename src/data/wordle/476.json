@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 476,
+  "date": "2022-10-08",
+  "answer": "vigor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Active strength or force of body or mind; capacity for exertion, physically, intellectually, or morally; energy.",
+    "nudge": "Strength or force in animal or vegetable nature or action.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Active strength or force of body or mind; capacity for exertion, physically, intellectually, or morally; energy.",
+    "phonetic": "/ˈvɪɡɚ/"
+  },
+  "updatedAt": "2026-07-22T03:53:38.943Z"
+}

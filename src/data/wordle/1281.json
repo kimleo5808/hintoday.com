@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1281,
+  "date": "2024-12-21",
+  "answer": "blade",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sharp cutting edge of a knife, chisel, or other tool, a razor ___/sword.",
+    "nudge": "The flat functional end of a propeller, oar, hockey stick, screwdriver, skate, etc.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sharp cutting edge of a knife, chisel, or other tool, a razor blade/sword.",
+    "example": "Want to go blading with me later in the park?",
+    "phonetic": "/bleɪd/"
+  },
+  "updatedAt": "2026-07-22T03:20:55.265Z"
+}

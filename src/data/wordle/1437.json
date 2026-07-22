@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1437,
+  "date": "2025-05-26",
+  "answer": "drone",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A male ant, bee or wasp, which does not work but can fertilize the queen bee.",
+    "nudge": "Someone who does not work; a lazy person, an idler.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A male ant, bee or wasp, which does not work but can fertilize the queen bee.",
+    "example": "One team member launched a camera drone over the Third Pole.",
+    "phonetic": "/dɹəʊn/"
+  },
+  "relatedWords": [
+    "uas",
+    "uav",
+    "drudge"
+  ],
+  "updatedAt": "2026-07-22T03:14:38.683Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1305,
+  "date": "2025-01-14",
+  "answer": "fancy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The imagination.",
+    "nudge": "An image or representation of anything formed in the mind.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The imagination.",
+    "example": "I had a fancy to learn to play the flute.",
+    "phonetic": "/ˈfæn.si/"
+  },
+  "relatedWords": [
+    "conception",
+    "idea",
+    "thought",
+    "hobby"
+  ],
+  "updatedAt": "2026-07-22T03:19:55.373Z"
+}

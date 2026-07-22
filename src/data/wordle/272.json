@@ -1,0 +1,19 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 272,
+  "date": "2022-03-18",
+  "answer": "saute",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To cook (food) using a small amount of fat in an open pan over a relatively high heat, allowing the food to brown and form a crust stopping it from sticking to the pan as it cooks.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To cook (food) using a small amount of fat in an open pan over a relatively high heat, allowing the food to brown and form a crust stopping it from sticking to the pan as it cooks."
+  },
+  "updatedAt": "2026-07-22T04:02:05.747Z"
+}

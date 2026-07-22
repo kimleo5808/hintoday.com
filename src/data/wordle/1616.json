@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1616,
+  "date": "2025-11-21",
+  "answer": "vowel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sound produced by the vocal cords with relatively little restriction of the oral cavity, forming the prominent sound of a syllable.",
+    "nudge": "A letter representing the sound of ___; in English, the ___ are a, e, i, o, u, and sometimes y.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sound produced by the vocal cords with relatively little restriction of the oral cavity, forming the prominent sound of a syllable.",
+    "phonetic": "/vaʊl/"
+  },
+  "relatedWords": [
+    "vocalize",
+    "vowelize"
+  ],
+  "updatedAt": "2026-07-22T03:07:28.778Z"
+}

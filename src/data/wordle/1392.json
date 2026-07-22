@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1392,
+  "date": "2025-04-11",
+  "answer": "arrow",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A projectile consisting of a shaft, a point and a tail with stabilizing fins that is shot from a bow.",
+    "nudge": "A sign or symbol used to indicate a direction (e.g. →).",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A projectile consisting of a shaft, a point and a tail with stabilizing fins that is shot from a bow.",
+    "example": "Arrow left until you reach the start of the text you want to delete.",
+    "phonetic": "/ˈæɹ.əʊ/"
+  },
+  "relatedWords": [
+    "arc",
+    "streal"
+  ],
+  "updatedAt": "2026-07-22T03:16:26.149Z"
+}

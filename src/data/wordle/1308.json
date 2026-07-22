@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1308,
+  "date": "2025-01-17",
+  "answer": "prose",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Language, particularly written language, not intended as poetry.",
+    "nudge": "Language which evinces little imagination or animation; dull and commonplace discourse.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Language, particularly written language, not intended as poetry.",
+    "example": "Though known mostly for her prose, she also produced a small body of excellent poems.",
+    "phonetic": "/ˈpɹəʊz/"
+  },
+  "updatedAt": "2026-07-22T03:19:48.174Z"
+}

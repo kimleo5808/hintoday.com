@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 297,
+  "date": "2022-04-12",
+  "answer": "royal",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ person; a member of a ___ family.",
+    "nudge": "A standard size of printing paper, measuring 25 by 20 inches.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A royal person; a member of a royal family.",
+    "example": "royal mast;  royal sail",
+    "phonetic": "/ˈɹɔɪəl/"
+  },
+  "relatedWords": [
+    "imperial",
+    "majestic",
+    "regal",
+    "stately"
+  ],
+  "updatedAt": "2026-07-22T04:01:02.773Z"
+}

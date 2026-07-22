@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 246,
+  "date": "2022-02-20",
+  "answer": "tacit",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Expressed in silence; implied, but not made explicit; silent.",
+    "nudge": "Not derived from formal principles of reasoning; based on induction rather than deduction.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Expressed in silence; implied, but not made explicit; silent.",
+    "example": "tacit consent : consent by silence, or by not raising an objection",
+    "phonetic": "/ˈtæsɪt/"
+  },
+  "updatedAt": "2026-07-22T04:03:09.666Z"
+}

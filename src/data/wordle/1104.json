@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1104,
+  "date": "2024-06-27",
+  "answer": "order",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Arrangement, disposition, or sequence.",
+    "nudge": "A position in an arrangement, disposition, or sequence.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Arrangement, disposition, or sequence.",
+    "example": "The house is in order; the machinery is out of order.",
+    "phonetic": "/ˈɔːdə/"
+  },
+  "relatedWords": [
+    "rank",
+    "sort",
+    "command"
+  ],
+  "updatedAt": "2026-07-22T03:28:05.014Z"
+}

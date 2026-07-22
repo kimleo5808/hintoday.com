@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 944,
+  "date": "2024-01-19",
+  "answer": "thing",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which is considered to exist as a separate entity, object, quality or concept.",
+    "nudge": "A word, symbol, sign, or other referent that can be used to refer to any entity.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which is considered to exist as a separate entity, object, quality or concept.",
+    "example": "Bacon pie? Is that a thing?",
+    "phonetic": "/θɪŋ/"
+  },
+  "relatedWords": [
+    "item",
+    "stuff",
+    "uncountable",
+    "yoke"
+  ],
+  "updatedAt": "2026-07-22T03:34:35.285Z"
+}

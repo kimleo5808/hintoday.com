@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 711,
+  "date": "2023-05-31",
+  "answer": "agile",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having the faculty of quick motion in the limbs; apt or ready to move",
+    "nudge": "Characterised by quick motion",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having the faculty of quick motion in the limbs; apt or ready to move",
+    "example": "an agile creature",
+    "phonetic": "/ˈæd͡ʒ.aɪl/"
+  },
+  "relatedWords": [
+    "active",
+    "alert",
+    "brisk",
+    "lively"
+  ],
+  "updatedAt": "2026-07-22T03:44:03.904Z"
+}

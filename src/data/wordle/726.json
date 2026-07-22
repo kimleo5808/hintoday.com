@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 726,
+  "date": "2023-06-15",
+  "answer": "maybe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something that is possibly true.",
+    "nudge": "An answer that shows neither agreement nor disagreement.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something that is possibly true.",
+    "example": "The results of the poll were inconclusive. We got two yeses, three nos, and four maybes.",
+    "phonetic": "/ˈmeɪbi/"
+  },
+  "relatedWords": [
+    "perhaps",
+    "mayhaps",
+    "possible",
+    "possibly"
+  ],
+  "updatedAt": "2026-07-22T03:43:27.802Z"
+}

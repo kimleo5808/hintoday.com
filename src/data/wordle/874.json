@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 874,
+  "date": "2023-11-10",
+  "answer": "leash",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A strap, cord or rope with which to restrain an animal, often a dog.",
+    "nudge": "A brace and a half; a tierce.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A strap, cord or rope with which to restrain an animal, often a dog.",
+    "phonetic": "/liːʃ/"
+  },
+  "relatedWords": [
+    "lead"
+  ],
+  "updatedAt": "2026-07-22T03:37:24.322Z"
+}

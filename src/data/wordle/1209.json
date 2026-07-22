@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1209,
+  "date": "2024-10-10",
+  "answer": "carve",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "To cut meat in order to serve it.",
+    "nudge": "To shape to sculptural effect; to produce (a work) by cutting, or to cut (a material) into a finished work.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A carucate.",
+    "example": "give that turkey a careful carve",
+    "phonetic": "/kɑːv/"
+  },
+  "updatedAt": "2026-07-22T03:23:51.186Z"
+}

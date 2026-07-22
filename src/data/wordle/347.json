@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 347,
+  "date": "2022-06-01",
+  "answer": "creak",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sound produced by anything that ___; a ___.",
+    "nudge": "To make a prolonged sharp grating or squeaking sound, as by the friction of hard substances.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sound produced by anything that creaks; a creaking.",
+    "phonetic": "/kɹiːk/"
+  },
+  "updatedAt": "2026-07-22T03:58:59.401Z"
+}

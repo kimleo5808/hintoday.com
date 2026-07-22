@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 517,
+  "date": "2022-11-18",
+  "answer": "glyph",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A figure carved in relief or incised, especially representing a sound, word, or idea.",
+    "nudge": "Any non-verbal symbol that imparts information.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 0,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A figure carved in relief or incised, especially representing a sound, word, or idea.",
+    "phonetic": "/ɡlɪf/"
+  },
+  "relatedWords": [
+    "sort"
+  ],
+  "updatedAt": "2026-07-22T03:51:57.600Z"
+}

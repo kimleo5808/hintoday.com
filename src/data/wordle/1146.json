@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1146,
+  "date": "2024-08-08",
+  "answer": "saucy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Similar to sauce; having the consistency or texture of sauce.",
+    "nudge": "Impertinent or disrespectful, often in a manner that is regarded as entertaining or amusing; smart.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Similar to sauce; having the consistency or texture of sauce.",
+    "example": "She is a loud, saucy child who doesn't show a lot of respect to her elders.",
+    "phonetic": "/ˈsɔː.sɪ/"
+  },
+  "updatedAt": "2026-07-22T03:26:23.951Z"
+}

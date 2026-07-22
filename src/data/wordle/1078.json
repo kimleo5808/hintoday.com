@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1078,
+  "date": "2024-06-01",
+  "answer": "basin",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wide bowl for washing, sometimes affixed to a wall",
+    "nudge": "A shallow bowl used for a single serving of a drink or liquidy food",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wide bowl for washing, sometimes affixed to a wall",
+    "phonetic": "/ˈbeɪsɪn/"
+  },
+  "relatedWords": [
+    "sink"
+  ],
+  "updatedAt": "2026-07-22T03:29:08.646Z"
+}

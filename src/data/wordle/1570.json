@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1570,
+  "date": "2025-10-06",
+  "answer": "amuse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To entertain or occupy in a pleasant manner; to stir with pleasing emotions.",
+    "nudge": "To cause laughter or amusement; to be funny.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To entertain or occupy in a pleasant manner; to stir with pleasing emotions.",
+    "example": "I watch these movies because they amuse me.",
+    "phonetic": "/əˈmjuːz/"
+  },
+  "relatedWords": [
+    "beguile",
+    "divert",
+    "entertain",
+    "exhilarate"
+  ],
+  "updatedAt": "2026-07-22T03:09:22.445Z"
+}

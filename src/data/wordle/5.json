@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 5,
+  "date": "2021-06-24",
+  "answer": "blush",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act of ___; a red glow on the face caused by shame, modesty, etc.",
+    "nudge": "A glow; a flush of colour, especially pink or red.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of blushing; a red glow on the face caused by shame, modesty, etc.",
+    "example": "He wasn't used to this much attention, so he blushed as he saw dozens of pairs of eyes watching him.",
+    "phonetic": "/blʌʃ/"
+  },
+  "relatedWords": [
+    "rosé",
+    "blusher",
+    "rouge",
+    "flush"
+  ],
+  "updatedAt": "2026-07-22T04:13:22.669Z"
+}

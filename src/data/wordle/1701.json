@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1701,
+  "date": "2026-02-14",
+  "answer": "bloom",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A blossom; the flower of a plant; an expanded bud.",
+    "nudge": "Flowers, collectively.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A blossom; the flower of a plant; an expanded bud.",
+    "example": "The cherry trees are in bloom.",
+    "phonetic": "/bluːm/"
+  },
+  "relatedWords": [
+    "flush",
+    "glow",
+    "blossom",
+    "flower"
+  ],
+  "updatedAt": "2026-07-22T03:03:57.909Z"
+}

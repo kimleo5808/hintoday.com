@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 478,
+  "date": "2022-10-10",
+  "answer": "enjoy",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To receive pleasure or satisfaction from something",
+    "nudge": "To have the use or benefit of something.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To receive pleasure or satisfaction from something",
+    "example": "Enjoy your holidays!   I enjoy dancing.",
+    "phonetic": "/ənˈd͡ʒɔɪ/"
+  },
+  "relatedWords": [
+    "coitize",
+    "appreciate",
+    "rejoice",
+    "relish"
+  ],
+  "updatedAt": "2026-07-22T03:53:33.885Z"
+}

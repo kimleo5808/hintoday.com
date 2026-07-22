@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1705,
+  "date": "2026-02-18",
+  "answer": "mogul",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A rich or powerful person; a magnate.",
+    "nudge": "A hump or bump on a skiing piste.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rich or powerful person; a magnate.",
+    "example": "a Silicon Valley tech mogul",
+    "phonetic": "/ˈmoʊɡəl/"
+  },
+  "relatedWords": [
+    "magnate",
+    "tycoon"
+  ],
+  "updatedAt": "2026-07-22T03:03:47.961Z"
+}

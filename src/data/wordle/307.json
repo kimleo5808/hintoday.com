@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 307,
+  "date": "2022-04-22",
+  "answer": "plant",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An organism that is not an animal, especially an organism capable of photosynthesis. Typically a small or herbaceous organism of this kind, rather than a tree.",
+    "nudge": "An organism of the kingdom Plantae; now specifically, a living organism of the Embryophyta (land ___) or of the Chlorophyta (green algae), a eukaryote that includes double-membraned chloroplasts in its cells containing chlorophyll a and b, or any organism closely related to such an organism.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An organism that is not an animal, especially an organism capable of photosynthesis. Typically a small or herbaceous organism of this kind, rather than a tree.",
+    "example": "The garden had a couple of trees, and a cluster of colourful plants around the border.",
+    "phonetic": "/plænt/"
+  },
+  "updatedAt": "2026-07-22T04:00:38.146Z"
+}

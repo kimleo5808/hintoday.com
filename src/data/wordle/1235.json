@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1235,
+  "date": "2024-11-05",
+  "answer": "octet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group or set of eight of something.",
+    "nudge": "A group of eight musicians performing together.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group or set of eight of something.",
+    "example": "An octet of waiters sang her \"Happy Birthday\".",
+    "phonetic": "/ɒkˈtɛt/"
+  },
+  "relatedWords": [
+    "byte",
+    "nundine",
+    "octad",
+    "octonary"
+  ],
+  "updatedAt": "2026-07-22T03:22:48.049Z"
+}

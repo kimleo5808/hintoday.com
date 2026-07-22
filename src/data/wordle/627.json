@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 627,
+  "date": "2023-03-08",
+  "answer": "regal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or relating to royalty.",
+    "nudge": "Befitting a king, queen, emperor, or empress.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to royalty.",
+    "example": "regal authority;   the regal title",
+    "phonetic": "/ˈɹiːɡəl/"
+  },
+  "updatedAt": "2026-07-22T03:47:28.773Z"
+}

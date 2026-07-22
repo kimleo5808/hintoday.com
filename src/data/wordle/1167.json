@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1167,
+  "date": "2024-08-29",
+  "answer": "flunk",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "Of a student, to fail a class; to not pass.",
+    "nudge": "Of a teacher, to deny a student a passing grade.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "Of a student, to fail a class; to not pass.",
+    "example": "He flunked math, again.",
+    "phonetic": "/flʌŋk/"
+  },
+  "updatedAt": "2026-07-22T03:25:33.571Z"
+}

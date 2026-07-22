@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 244,
+  "date": "2022-02-18",
+  "answer": "dodge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A trick, evasion or wile.",
+    "nudge": "A line of work.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of dodging.",
+    "example": "He dodged traffic crossing the street.",
+    "phonetic": "/dɒdʒ/"
+  },
+  "relatedWords": [
+    "duck",
+    "evade",
+    "fudge",
+    "shun"
+  ],
+  "updatedAt": "2026-07-22T04:03:14.494Z"
+}

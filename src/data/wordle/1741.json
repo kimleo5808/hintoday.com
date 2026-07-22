@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1741,
+  "date": "2026-03-26",
+  "answer": "befit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To be fit for",
+    "example": "His conduct was not befitting an officer of his station."
+  },
+  "relatedWords": [
+    "behoove"
+  ],
+  "updatedAt": "2026-07-22T03:02:21.035Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 960,
+  "date": "2024-02-04",
+  "answer": "verge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A rod or staff of office, e.g. of a verger.",
+    "nudge": "An edge or border.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rod or staff of office, e.g. of a verger.",
+    "example": "Eating blowfish verges on insanity.",
+    "phonetic": "/vɜːd͡ʒ/"
+  },
+  "updatedAt": "2026-07-22T03:33:56.439Z"
+}

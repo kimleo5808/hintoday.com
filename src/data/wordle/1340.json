@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1340,
+  "date": "2025-02-18",
+  "answer": "indie",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An independent publisher.",
+    "nudge": "A work released by an independent publisher.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An independent publisher.",
+    "example": "an indie pop group",
+    "phonetic": "/ˈɪndi/"
+  },
+  "updatedAt": "2026-07-22T03:18:30.551Z"
+}

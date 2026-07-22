@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1677,
+  "date": "2026-01-21",
+  "answer": "cubic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Used in the names of units of volume formed by multiplying a unit of length by itself twice.",
+    "nudge": "Of a class of polynomial of the form ax^3 + bx^2 + cx + d",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cubic curve.",
+    "example": "cubic foot",
+    "phonetic": "/ˈkjuː.bɪk/"
+  },
+  "relatedWords": [
+    "isometric",
+    "monometric"
+  ],
+  "updatedAt": "2026-07-22T03:04:55.571Z"
+}

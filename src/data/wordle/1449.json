@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1449,
+  "date": "2025-06-07",
+  "answer": "reuse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of salvaging or in some manner restoring a discarded item to yield something usable.",
+    "nudge": "The act of using again, or in another place.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of salvaging or in some manner restoring a discarded item to yield something usable.",
+    "example": "Code reuse can save programmers a lot of typing.",
+    "phonetic": "/ɹiːˈjuːs/"
+  },
+  "updatedAt": "2026-07-22T03:14:10.269Z"
+}

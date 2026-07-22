@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1743,
+  "date": "2026-03-28",
+  "answer": "afoot",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(predicative) That is on foot, in motion, in action, in progress.",
+    "nudge": "On foot. (means of locomotion, walking)",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(predicative) That is on foot, in motion, in action, in progress.",
+    "phonetic": "/əˈfʊt/"
+  },
+  "updatedAt": "2026-07-22T03:02:16.332Z"
+}

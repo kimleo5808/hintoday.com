@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1663,
+  "date": "2026-01-07",
+  "answer": "pecan",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A deciduous tree, Carya illinoinensis, of the central and southern United States, having deeply furrowed bark, pinnately compound leaves, and edible nuts.",
+    "nudge": "A smooth, thin-shelled, edible oval nut of this tree.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A deciduous tree, Carya illinoinensis, of the central and southern United States, having deeply furrowed bark, pinnately compound leaves, and edible nuts.",
+    "phonetic": "/piːˈkæn/"
+  },
+  "updatedAt": "2026-07-22T03:05:29.449Z"
+}

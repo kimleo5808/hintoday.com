@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1608,
+  "date": "2025-11-13",
+  "answer": "tinge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small added amount of colour; (by extension) a small added amount of some other thing.",
+    "nudge": "The degree of vividness of a colour; hue, shade, tint.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small added amount of colour; (by extension) a small added amount of some other thing.",
+    "phonetic": "/tɪn(d)ʒ/"
+  },
+  "relatedWords": [
+    "teint",
+    "teinture",
+    "tincture",
+    "tinct"
+  ],
+  "updatedAt": "2026-07-22T03:07:50.961Z"
+}

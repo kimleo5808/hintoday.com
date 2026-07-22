@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 198,
+  "date": "2022-01-03",
+  "answer": "truss",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bandage and belt used to hold a hernia in place.",
+    "nudge": "A structure made up of one or more triangular units made from straight beams of wood or metal, which is used to support a structure as in a roof or bridge.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bandage and belt used to hold a hernia in place.",
+    "phonetic": "/tɹʌs/"
+  },
+  "updatedAt": "2026-07-22T04:05:11.164Z"
+}

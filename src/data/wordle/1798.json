@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1798,
+  "date": "2026-05-22",
+  "answer": "vocal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ sound; specifically, a purely ___ element of speech, unmodified except by resonance; a vowel or a diphthong; a tonic element; a tonic; distinguished from a subvocal, and a nonvocal",
+    "nudge": "(Roman Catholic Church) A man who has a right to vote in certain elections.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A vocal sound; specifically, a purely vocal element of speech, unmodified except by resonance; a vowel or a diphthong; a tonic element; a tonic; distinguished from a subvocal, and a nonvocal",
+    "example": "vocal problems",
+    "phonetic": "/ˈvəʊ.kəl/"
+  },
+  "relatedWords": [
+    "audible",
+    "loud"
+  ],
+  "updatedAt": "2026-07-22T03:00:06.769Z"
+}

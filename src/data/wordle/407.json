@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 407,
+  "date": "2022-07-31",
+  "answer": "cramp",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A painful contraction of a muscle which cannot be controlled.",
+    "nudge": "That which confines or contracts; a restraint; a shackle; a hindrance.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A painful contraction of a muscle which cannot be controlled.",
+    "example": "You're cramping my style.",
+    "phonetic": "/kɹæmp/"
+  },
+  "updatedAt": "2026-07-22T03:56:32.008Z"
+}

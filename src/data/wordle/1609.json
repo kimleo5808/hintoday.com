@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1609,
+  "date": "2025-11-14",
+  "answer": "lurid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Shocking, horrifying.",
+    "nudge": "Melodramatic.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Shocking, horrifying.",
+    "example": "The accident was described with lurid detail.",
+    "phonetic": "/ˈl(j)ʊə.ɹɪd/"
+  },
+  "updatedAt": "2026-07-22T03:07:48.314Z"
+}

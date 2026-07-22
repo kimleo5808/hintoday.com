@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 189,
+  "date": "2021-12-25",
+  "answer": "picky",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Fussy; particular; demanding to have things just right.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A picture.",
+    "example": "I am very picky about the way my kitchen is laid out.",
+    "phonetic": "/ˈpɪki/"
+  },
+  "relatedWords": [
+    "pic",
+    "anal-retentive",
+    "choosy",
+    "finicky"
+  ],
+  "updatedAt": "2026-07-22T04:05:33.450Z"
+}

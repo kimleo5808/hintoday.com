@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1797,
+  "date": "2026-05-21",
+  "answer": "agree",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To harmonize in opinion, statement, or action; to be in unison or concord; to be or become united or consistent; to concur.",
+    "nudge": "To yield assent; to accede;—followed by to.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To harmonize in opinion, statement, or action; to be in unison or concord; to be or become united or consistent; to concur.",
+    "example": "all parties agree in the expediency of the law.",
+    "phonetic": "/əˈɡɹi/"
+  },
+  "relatedWords": [
+    "coincide",
+    "correspond",
+    "match",
+    "resemble"
+  ],
+  "updatedAt": "2026-07-22T03:00:09.106Z"
+}

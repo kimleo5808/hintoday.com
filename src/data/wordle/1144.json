@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1144,
+  "date": "2024-08-06",
+  "answer": "anvil",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A heavy iron block used in the blacksmithing trade as a surface upon which metal can be struck and shaped.",
+    "nudge": "An incus bone in the middle ear.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A heavy iron block used in the blacksmithing trade as a surface upon which metal can be struck and shaped.",
+    "phonetic": "/ˈæn.vɪl/"
+  },
+  "updatedAt": "2026-07-22T03:26:28.742Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 864,
+  "date": "2023-10-31",
+  "answer": "bleak",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Without color; pale; pallid.",
+    "nudge": "Desolate and exposed; swept by cold winds.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Without color; pale; pallid.",
+    "example": "A bleak and bare rock.",
+    "phonetic": "/bliːk/"
+  },
+  "relatedWords": [
+    "ablet",
+    "alburn",
+    "blay"
+  ],
+  "updatedAt": "2026-07-22T03:37:48.755Z"
+}

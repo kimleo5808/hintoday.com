@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1090,
+  "date": "2024-06-13",
+  "answer": "angst",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Emotional turmoil; painful sadness.",
+    "nudge": "A feeling of acute but vague anxiety or apprehension often accompanied by depression, especially philosophical anxiety.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Emotional turmoil; painful sadness.",
+    "phonetic": "/æŋ(k)st/"
+  },
+  "updatedAt": "2026-07-22T03:28:39.253Z"
+}

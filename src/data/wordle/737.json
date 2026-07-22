@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 737,
+  "date": "2023-06-26",
+  "answer": "guest",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A recipient of hospitality, specifically someone staying by invitation at the house of another.",
+    "nudge": "A patron or customer in a hotel etc.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A recipient of hospitality, specifically someone staying by invitation at the house of another.",
+    "example": "The guests were let in by the butler.",
+    "phonetic": "/ɡɛst/"
+  },
+  "updatedAt": "2026-07-22T03:43:01.168Z"
+}

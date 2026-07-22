@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 527,
+  "date": "2022-11-28",
+  "answer": "tepid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Lukewarm; neither warm nor cool.",
+    "nudge": "Uninterested; exhibiting little passion or eagerness.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Lukewarm; neither warm nor cool.",
+    "example": "I'm drinking a cup of tepid water.",
+    "phonetic": "/ˈtɛpɪd/"
+  },
+  "relatedWords": [
+    "lukewarm",
+    "uninterested"
+  ],
+  "updatedAt": "2026-07-22T03:51:32.990Z"
+}

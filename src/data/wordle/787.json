@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 787,
+  "date": "2023-08-15",
+  "answer": "index",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An alphabetical listing of items and their location.",
+    "nudge": "The ___ finger; the forefinger.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An alphabetical listing of items and their location.",
+    "example": "The index of a book lists words or expressions and the pages of the book upon which they are to be found.",
+    "phonetic": "/ˈɪndɛks/"
+  },
+  "relatedWords": [
+    "manicule"
+  ],
+  "updatedAt": "2026-07-22T03:40:58.558Z"
+}

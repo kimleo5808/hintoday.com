@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1565,
+  "date": "2025-10-01",
+  "answer": "spoil",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(Also in plural: ___) Plunder taken from an enemy or victim.",
+    "nudge": "Material (such as rock or earth) removed in the course of an excavation, or in mining or dredging. Tailings.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(Also in plural: spoils) Plunder taken from an enemy or victim.",
+    "example": "Make sure you put the milk back in the fridge, otherwise it will spoil.",
+    "phonetic": "/spɔɪl/"
+  },
+  "relatedWords": [
+    "gangue",
+    "slag",
+    "tailings",
+    "coddle"
+  ],
+  "updatedAt": "2026-07-22T03:09:34.431Z"
+}

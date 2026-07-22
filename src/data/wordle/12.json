@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 12,
+  "date": "2021-07-01",
+  "answer": "model",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who serves as a subject for artwork or fashion, usually in the medium of photography but also for painting or drawing.",
+    "nudge": "A person, usually an attractive female, hired to show items or goods to the public, such as items given away as prizes on a TV game show.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who serves as a subject for artwork or fashion, usually in the medium of photography but also for painting or drawing.",
+    "example": "The beautiful model had her face on the cover of almost every fashion magazine imaginable.",
+    "phonetic": "/ˈmɒdl̩/"
+  },
+  "relatedWords": [
+    "modelise",
+    "modelize",
+    "ideal"
+  ],
+  "updatedAt": "2026-07-22T04:13:05.250Z"
+}

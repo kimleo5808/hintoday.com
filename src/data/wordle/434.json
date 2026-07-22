@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 434,
+  "date": "2022-08-27",
+  "answer": "ruder",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Bad-mannered.",
+    "nudge": "Somewhat obscene, pornographic, offensive.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Bad-mannered.",
+    "example": "Karen broke up with Fred because he was often rude to her."
+  },
+  "relatedWords": [
+    "ill-mannered",
+    "uncouth",
+    "adult",
+    "blue"
+  ],
+  "updatedAt": "2026-07-22T03:55:23.765Z"
+}

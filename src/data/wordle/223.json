@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 223,
+  "date": "2022-01-28",
+  "answer": "perky",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Lively or enthusiastic.",
+    "nudge": "Standing upright; firm.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Lively or enthusiastic.",
+    "example": "She answered with a perky smile and bounced off.",
+    "phonetic": "/ˈpɝki/"
+  },
+  "updatedAt": "2026-07-22T04:04:06.753Z"
+}

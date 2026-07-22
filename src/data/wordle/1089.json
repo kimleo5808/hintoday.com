@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1089,
+  "date": "2024-06-12",
+  "answer": "deter",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To prevent something from happening.",
+    "nudge": "To persuade someone not to do something; to discourage.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To prevent something from happening.",
+    "phonetic": "/dɪˈtɜː(ɹ)/"
+  },
+  "relatedWords": [
+    "dissuade"
+  ],
+  "updatedAt": "2026-07-22T03:28:41.747Z"
+}

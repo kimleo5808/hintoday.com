@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1529,
+  "date": "2025-08-26",
+  "answer": "annex",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An addition, an extension.",
+    "nudge": "An appendix to a book or document.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An addition, an extension.",
+    "example": "The ancient city of Petra was annexed by Rome.",
+    "phonetic": "/ˈænɛks/"
+  },
+  "relatedWords": [
+    "underjoin"
+  ],
+  "updatedAt": "2026-07-22T03:10:59.663Z"
+}

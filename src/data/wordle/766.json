@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 766,
+  "date": "2023-07-25",
+  "answer": "wheel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A circular device capable of rotating on its axis, facilitating movement or transportation or performing labour in machines.",
+    "nudge": "The breaking ___, an old instrument of torture.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A circular device capable of rotating on its axis, facilitating movement or transportation or performing labour in machines.",
+    "example": "the wheel of life",
+    "phonetic": "/ʍiːl/"
+  },
+  "relatedWords": [
+    "rim"
+  ],
+  "updatedAt": "2026-07-22T03:41:49.514Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 767,
+  "date": "2023-07-26",
+  "answer": "heart",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A muscular organ that pumps blood through the body, traditionally thought to be the seat of emotion.",
+    "nudge": "Emotions, kindness, moral effort, or spirit in general.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A muscular organ that pumps blood through the body, traditionally thought to be the seat of emotion.",
+    "example": "The team lost, but they showed a lot of heart.",
+    "phonetic": "/hɑːt/"
+  },
+  "relatedWords": [
+    "bravery",
+    "nerve",
+    "crux",
+    "gist"
+  ],
+  "updatedAt": "2026-07-22T03:41:47.127Z"
+}

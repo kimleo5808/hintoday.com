@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1588,
+  "date": "2025-10-24",
+  "answer": "tuber",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fleshy, thickened underground stem of a plant, usually containing stored starch, for example a potato or arrowroot.",
+    "nudge": "A thickened rootstock.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fleshy, thickened underground stem of a plant, usually containing stored starch, for example a potato or arrowroot.",
+    "phonetic": "/tjuːbə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:08:39.612Z"
+}

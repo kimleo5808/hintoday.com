@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 466,
+  "date": "2022-09-28",
+  "answer": "usurp",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To seize power from another, usually by illegitimate means.",
+    "nudge": "To use and assume the coat of arms of another person.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To seize power from another, usually by illegitimate means.",
+    "phonetic": "/juːˈzɜːp/"
+  },
+  "updatedAt": "2026-07-22T03:54:03.456Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1587,
+  "date": "2025-10-23",
+  "answer": "drill",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tool used to remove material so as to create a hole, typically by plunging a rotating cutting bit into a stationary workpiece.",
+    "nudge": "The portion of a ___ tool that drives the bit.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tool used to remove material so as to create a hole, typically by plunging a rotating cutting bit into a stationary workpiece.",
+    "example": "Wear safety glasses when operating an electric drill.",
+    "phonetic": "/dɹɪl/"
+  },
+  "relatedWords": [
+    "bore",
+    "excavate",
+    "gouge",
+    "plow"
+  ],
+  "updatedAt": "2026-07-22T03:08:41.993Z"
+}

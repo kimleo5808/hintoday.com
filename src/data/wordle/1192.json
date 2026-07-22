@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1192,
+  "date": "2024-09-23",
+  "answer": "steam",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The vapor formed when water changes from liquid phase to gas phase.",
+    "nudge": "Pressurized water vapour used for heating, cooking, or to provide mechanical energy.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The vapor formed when water changes from liquid phase to gas phase.",
+    "example": "After three weeks in bed he was finally able to sit up under his own steam.",
+    "phonetic": "/stiːm/"
+  },
+  "relatedWords": [
+    "steamer"
+  ],
+  "updatedAt": "2026-07-22T03:24:32.613Z"
+}

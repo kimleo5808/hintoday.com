@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 453,
+  "date": "2022-09-15",
+  "answer": "doubt",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Disbelief or uncertainty (about something); a particular instance of such disbelief or uncertainty.",
+    "nudge": "A point of uncertainty; a query.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Disbelief or uncertainty (about something); a particular instance of such disbelief or uncertainty.",
+    "example": "I have doubts about how to convert this code to JavaScript.",
+    "phonetic": "/dʌʊt/"
+  },
+  "relatedWords": [
+    "distrust",
+    "mistrust"
+  ],
+  "updatedAt": "2026-07-22T03:54:35.787Z"
+}

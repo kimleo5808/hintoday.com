@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1668,
+  "date": "2026-01-12",
+  "answer": "trial",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An opportunity to test something out; a test.",
+    "nudge": "Appearance at judicial court in order to be examined.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An opportunity to test something out; a test.",
+    "example": "They will perform the trials for the new equipment next week.",
+    "phonetic": "/ˈtɹaɪəl/"
+  },
+  "updatedAt": "2026-07-22T03:05:16.998Z"
+}

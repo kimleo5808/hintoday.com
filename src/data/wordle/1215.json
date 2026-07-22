@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1215,
+  "date": "2024-10-16",
+  "answer": "grant",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of ___; a bestowing or conferring; concession; allowance; permission.",
+    "nudge": "The yielding or admission of something in dispute.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of granting; a bestowing or conferring; concession; allowance; permission.",
+    "example": "I got a grant from the government to study archeology in Egypt.",
+    "phonetic": "/ɡɹɑːnt/"
+  },
+  "relatedWords": [
+    "allow",
+    "concede",
+    "concur"
+  ],
+  "updatedAt": "2026-07-22T03:23:36.730Z"
+}

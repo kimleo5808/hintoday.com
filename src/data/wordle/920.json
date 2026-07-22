@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 920,
+  "date": "2023-12-26",
+  "answer": "phone",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A device for transmitting conversations and other sounds in real time across distances, now often a small portable unit also capable of running software etc.",
+    "nudge": "To call (someone) using a telephone.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A device for transmitting conversations and other sounds in real time across distances, now often a small portable unit also capable of running software etc.",
+    "phonetic": "/fəʊ̯n/"
+  },
+  "relatedWords": [
+    "call",
+    "ring",
+    "telephone"
+  ],
+  "updatedAt": "2026-07-22T03:35:33.404Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 530,
+  "date": "2022-12-01",
+  "answer": "eject",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To compel (a person or persons) to leave.",
+    "nudge": "To throw out or remove forcefully.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To compel (a person or persons) to leave.",
+    "example": "Andrew was ejected from his apartment for not paying the rent.",
+    "phonetic": "/ɪˈdʒɛkt/"
+  },
+  "relatedWords": [
+    "remove",
+    "toss",
+    "discharge",
+    "dismiss"
+  ],
+  "updatedAt": "2026-07-22T03:51:25.807Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 731,
+  "date": "2023-06-20",
+  "answer": "frost",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cover of minute ice crystals on objects that are exposed to the air. ___ is formed by the same process as dew, except that the temperature of the ___ object is below freezing.",
+    "nudge": "The cold weather that causes these ice crystals to form.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cover of minute ice crystals on objects that are exposed to the air. Frost is formed by the same process as dew, except that the temperature of the frosted object is below freezing.",
+    "example": "I think the boss's decision frosted him a bit.",
+    "phonetic": "/fɹɑst/"
+  },
+  "updatedAt": "2026-07-22T03:43:15.720Z"
+}

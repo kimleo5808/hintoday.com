@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 900,
+  "date": "2023-12-06",
+  "answer": "woman",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An adult female human.",
+    "nudge": "(collective) All females collectively; womankind.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An adult female human.",
+    "phonetic": "/ˈwʊmɘn/"
+  },
+  "relatedWords": [
+    "female",
+    "lady"
+  ],
+  "updatedAt": "2026-07-22T03:36:21.682Z"
+}

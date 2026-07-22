@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 738,
+  "date": "2023-06-27",
+  "answer": "about",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Moving around; astir.",
+    "nudge": "In existence; being in evidence; apparent.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Moving around; astir.",
+    "example": "After my bout with Guillan-Barre Syndrome, it took me 6 months to be up and about again.",
+    "phonetic": "/əˈbɛʊt/"
+  },
+  "relatedWords": [
+    "around",
+    "active",
+    "astir",
+    "mobile"
+  ],
+  "updatedAt": "2026-07-22T03:42:58.786Z"
+}

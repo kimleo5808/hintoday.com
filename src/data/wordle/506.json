@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 506,
+  "date": "2022-11-07",
+  "answer": "begin",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Beginning; start.",
+    "nudge": "To start, to initiate or take the first step into something.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Beginning; start.",
+    "example": "I began playing the piano at the age of five.   Now that everyone is here, we should begin the presentation.",
+    "phonetic": "/biˈɡɪn/"
+  },
+  "relatedWords": [
+    "commence",
+    "initiate",
+    "start"
+  ],
+  "updatedAt": "2026-07-22T03:52:24.163Z"
+}

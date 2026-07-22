@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 401,
+  "date": "2022-07-25",
+  "answer": "elope",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(of a married person) To run away from home with a paramour.",
+    "nudge": "(of an unmarried person) To run away secretly for the purpose of getting married with one's intended spouse; to marry in a quick or private fashion, especially without a public period of engagement.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(of a married person) To run away from home with a paramour.",
+    "phonetic": "/ɛˈləʊp/"
+  },
+  "updatedAt": "2026-07-22T03:56:46.882Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 790,
+  "date": "2023-08-18",
+  "answer": "exact",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To demand and enforce the payment or performance of, sometimes in a forcible or imperious way.",
+    "nudge": "To make desirable or necessary.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To demand and enforce the payment or performance of, sometimes in a forcible or imperious way.",
+    "example": "to exact tribute, fees, or obedience from someone",
+    "phonetic": "/ɪɡˈzækt/"
+  },
+  "relatedWords": [
+    "correct",
+    "perfect",
+    "precise",
+    "true"
+  ],
+  "updatedAt": "2026-07-22T03:40:51.454Z"
+}

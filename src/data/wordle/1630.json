@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1630,
+  "date": "2025-12-05",
+  "answer": "among",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "preposition",
+    "theme": "Denotes a mingling or intermixing with distinct or separable objects. (See Usage Note at amidst.)",
+    "nudge": "Denotes a belonging of a person or a thing to a group.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "preposition",
+    "definition": "Denotes a mingling or intermixing with distinct or separable objects. (See Usage Note at amidst.)",
+    "example": "How can you speak with authority about their customs when you have never lived among them?",
+    "phonetic": "/əˈmɒŋ/"
+  },
+  "relatedWords": [
+    "amid",
+    "amidst",
+    "amongst"
+  ],
+  "updatedAt": "2026-07-22T03:06:51.925Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1205,
+  "date": "2024-10-06",
+  "answer": "lager",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A type of beer, brewed using a bottom-fermenting yeast.",
+    "nudge": "To store (___ beer) at a low temperature for maturing and clarification.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A type of beer, brewed using a bottom-fermenting yeast.",
+    "phonetic": "/ˈlɑːɡə/"
+  },
+  "updatedAt": "2026-07-22T03:24:00.866Z"
+}

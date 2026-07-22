@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 231,
+  "date": "2022-02-05",
+  "answer": "aloft",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "At, to, or in the air or sky.",
+    "nudge": "Above, overhead, in a high place; up.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "At, to, or in the air or sky.",
+    "example": "high winds aloft",
+    "phonetic": "/əˈlɑft/"
+  },
+  "updatedAt": "2026-07-22T04:03:47.446Z"
+}

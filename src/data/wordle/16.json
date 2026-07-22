@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 16,
+  "date": "2021-07-05",
+  "answer": "quiet",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The absence of sound; quietness.",
+    "nudge": "The absence of movement; stillness, tranquility",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The absence of sound; quietness.",
+    "example": "There was a strange quiet in the normally very lively plaza.",
+    "phonetic": "/ˈkwaɪ.ət/"
+  },
+  "relatedWords": [
+    "quieten",
+    "slow",
+    "unbusy",
+    "modest"
+  ],
+  "updatedAt": "2026-07-22T04:12:55.687Z"
+}

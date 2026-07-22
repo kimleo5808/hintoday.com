@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 455,
+  "date": "2022-09-17",
+  "answer": "chute",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A framework, trough or tube, upon or through which objects are made to slide from a higher to a lower level, or through which water passes to a wheel.",
+    "nudge": "A waterfall or rapid.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A framework, trough or tube, upon or through which objects are made to slide from a higher to a lower level, or through which water passes to a wheel.",
+    "phonetic": "/ʃ(j)uːt/"
+  },
+  "updatedAt": "2026-07-22T03:54:30.675Z"
+}

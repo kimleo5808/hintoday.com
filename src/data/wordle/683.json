@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 683,
+  "date": "2023-05-03",
+  "answer": "horde",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wandering troop or gang; especially, a clan or tribe of a nomadic people (originally Tatars) migrating from place to place for the sake of pasturage, plunder, etc.; a predatory multitude.",
+    "nudge": "A large number of people.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wandering troop or gang; especially, a clan or tribe of a nomadic people (originally Tatars) migrating from place to place for the sake of pasturage, plunder, etc.; a predatory multitude.",
+    "example": "We were beset by a horde of street vendors who thought we were tourists and would buy their cheap souvenirs.",
+    "phonetic": "/hɔːd/"
+  },
+  "updatedAt": "2026-07-22T03:45:12.951Z"
+}

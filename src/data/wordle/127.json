@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 127,
+  "date": "2021-10-24",
+  "answer": "growl",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A deep, rumbling, threatening sound made in the throat by an animal.",
+    "nudge": "(by extension) The rumbling sound made by a person's stomach when hungry.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A deep, rumbling, threatening sound made in the throat by an animal.",
+    "example": "The dog growled at me as I walked past.",
+    "phonetic": "/ɡɹaʊl/"
+  },
+  "relatedWords": [
+    "gnar",
+    "gnarl",
+    "gurl",
+    "snarl"
+  ],
+  "updatedAt": "2026-07-22T04:08:10.482Z"
+}

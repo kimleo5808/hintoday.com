@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 183,
+  "date": "2021-12-19",
+  "answer": "baton",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A staff or truncheon, used for various purposes",
+    "nudge": "The stick of a conductor in musical performances.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A staff or truncheon, used for various purposes",
+    "example": "the baton of a field marshal",
+    "phonetic": "/ˈbætɒn/"
+  },
+  "relatedWords": [
+    "nightstick"
+  ],
+  "updatedAt": "2026-07-22T04:05:49.981Z"
+}

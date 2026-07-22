@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1311,
+  "date": "2025-01-20",
+  "answer": "squid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of several carnivorous marine cephalopod mollusks, of the order Teuthida, having a mantle, eight arms, and a pair of tentacles",
+    "nudge": "A fishhook with a piece of bright lead, bone, or other substance fastened on its shank to imitate a ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of several carnivorous marine cephalopod mollusks, of the order Teuthida, having a mantle, eight arms, and a pair of tentacles",
+    "example": "Can you lend me five squid? I feel like a bacon sarnie.",
+    "phonetic": "/skwɪd/"
+  },
+  "updatedAt": "2026-07-22T03:19:40.941Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1844,
+  "date": "2026-07-07",
+  "answer": "sling",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An instrument for throwing stones or other missiles, consisting of a short strap with two strings fastened to its ends, or with a string fastened to one end and a light stick to the other.",
+    "nudge": "A kind of hanging bandage put around the neck, in which a wounded arm or hand is supported.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An instrument for throwing stones or other missiles, consisting of a short strap with two strings fastened to its ends, or with a string fastened to one end and a light stick to the other.",
+    "example": "a Singapore sling",
+    "phonetic": "/ˈslɪŋ/"
+  },
+  "updatedAt": "2026-07-22T02:58:18.960Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 192,
+  "date": "2021-12-28",
+  "answer": "aside",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An incidental remark made quietly so as to be heard by the person to whom it is said and not by any others in the vicinity.",
+    "nudge": "A brief comment by a character addressing the audience, unheard by other characters.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An incidental remark made quietly so as to be heard by the person to whom it is said and not by any others in the vicinity.",
+    "example": "Move aside, please, so that these people can come through.",
+    "phonetic": "/əˈsaɪd/"
+  },
+  "relatedWords": [
+    "sidebar"
+  ],
+  "updatedAt": "2026-07-22T04:05:26.339Z"
+}

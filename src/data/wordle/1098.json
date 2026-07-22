@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1098,
+  "date": "2024-06-21",
+  "answer": "paint",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A substance that is applied as a liquid or paste, and dries into a solid coating that protects or adds color/colour to an object or surface to which it has been applied.",
+    "nudge": "(in the plural) A set of containers or blocks of ___ of different colors/colours, used for ___ pictures.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A substance that is applied as a liquid or paste, and dries into a solid coating that protects or adds color/colour to an object or surface to which it has been applied.",
+    "example": "The Nimrods are strong on the outside, but not very good in the paint.",
+    "phonetic": "/peɪnt/"
+  },
+  "updatedAt": "2026-07-22T03:28:19.737Z"
+}

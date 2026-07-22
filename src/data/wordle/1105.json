@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1105,
+  "date": "2024-06-28",
+  "answer": "drove",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A number of cattle driven to market or new pastures.",
+    "nudge": "(usually in the plural) A large number of people on the move (literally or figuratively).",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A number of cattle driven to market or new pastures.",
+    "example": "You drive nails into wood with a hammer.",
+    "phonetic": "/dɹəʊv/"
+  },
+  "relatedWords": [
+    "move",
+    "operate",
+    "make",
+    "render"
+  ],
+  "updatedAt": "2026-07-22T03:28:02.719Z"
+}

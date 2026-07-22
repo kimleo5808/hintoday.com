@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 712,
+  "date": "2023-06-01",
+  "answer": "jazzy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "In the style of jazz.",
+    "nudge": "Flashy or showy.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "In the style of jazz.",
+    "phonetic": "/ˈdʒæzi/"
+  },
+  "relatedWords": [
+    "flashy",
+    "showy",
+    "jazzlike",
+    "jangling"
+  ],
+  "updatedAt": "2026-07-22T03:44:01.446Z"
+}

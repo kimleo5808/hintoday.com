@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 50,
+  "date": "2021-08-08",
+  "answer": "maxim",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A self-evident axiom or premise; a pithy expression of a general principle or rule.",
+    "nudge": "A precept; a succinct statement or observation of a rule of conduct or moral teaching.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A self-evident axiom or premise; a pithy expression of a general principle or rule.",
+    "phonetic": "/ˈmæk.sɪm/"
+  },
+  "relatedWords": [
+    "aphorism",
+    "cliche",
+    "enthymeme",
+    "proverb"
+  ],
+  "updatedAt": "2026-07-22T04:11:26.888Z"
+}

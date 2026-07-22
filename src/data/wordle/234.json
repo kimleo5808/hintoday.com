@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 234,
+  "date": "2022-02-08",
+  "answer": "frame",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The structural elements of a building or other constructed object.",
+    "nudge": "Anything composed of parts fitted and united together; a fabric; a structure.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The structural elements of a building or other constructed object.",
+    "example": "Now that the frame is complete, we can start on the walls.",
+    "phonetic": "/fɹeɪm/"
+  },
+  "updatedAt": "2026-07-22T04:03:40.163Z"
+}

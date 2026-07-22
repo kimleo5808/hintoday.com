@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 256,
+  "date": "2022-03-02",
+  "answer": "nasty",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(preceded by \"the\") Sexual intercourse.",
+    "nudge": "Dirty, filthy.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something nasty.",
+    "example": "Processed foods are full of aspartame and other nasties.",
+    "phonetic": "/ˈnaː.sti/"
+  },
+  "updatedAt": "2026-07-22T04:02:44.716Z"
+}

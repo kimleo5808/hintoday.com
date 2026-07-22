@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 500,
+  "date": "2022-11-01",
+  "answer": "piney",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of, pertaining to, or having many pines",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of, pertaining to, or having many pines",
+    "example": "a piny fragrance"
+  },
+  "updatedAt": "2026-07-22T03:52:38.790Z"
+}

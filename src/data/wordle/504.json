@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 504,
+  "date": "2022-11-05",
+  "answer": "dream",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Imaginary events seen in the mind while sleeping.",
+    "nudge": "A hope or wish.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Imaginary events seen in the mind while sleeping.",
+    "example": "a dream of bliss",
+    "phonetic": "/dɹiːm/"
+  },
+  "relatedWords": [
+    "sweven",
+    "vision"
+  ],
+  "updatedAt": "2026-07-22T03:52:29.052Z"
+}

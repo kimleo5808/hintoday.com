@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1725,
+  "date": "2026-03-10",
+  "answer": "shoal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sandbank or sandbar creating a shallow.",
+    "nudge": "A shallow in a body of water.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sandbank or sandbar creating a shallow.",
+    "example": "The colour of the water shows where it shoals.",
+    "phonetic": "/ʃɒʊl/"
+  },
+  "relatedWords": [
+    "sandbank",
+    "sandbar",
+    "school"
+  ],
+  "updatedAt": "2026-07-22T03:02:59.691Z"
+}

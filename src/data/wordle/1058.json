@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1058,
+  "date": "2024-05-12",
+  "answer": "outer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The 4th circle on a target, outside the inner and magpie.",
+    "nudge": "A shot which strikes the ___ of a target.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An outer part.",
+    "phonetic": "/ˈaʊtə/"
+  },
+  "updatedAt": "2026-07-22T03:29:57.154Z"
+}

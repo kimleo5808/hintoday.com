@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 326,
+  "date": "2022-05-11",
+  "answer": "farce",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A style of humor marked by broad improbabilities with little regard to regularity or method.",
+    "nudge": "A motion picture or play featuring this style of humor.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A style of humor marked by broad improbabilities with little regard to regularity or method.",
+    "example": "The farce that we saw last night had us laughing and shaking our heads at the same time.",
+    "phonetic": "/fɑːs/"
+  },
+  "updatedAt": "2026-07-22T03:59:52.263Z"
+}

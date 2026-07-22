@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 93,
+  "date": "2021-09-20",
+  "answer": "gamma",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The third letter of the Greek alphabet (Γ, γ), preceded by beta (Β, β) and followed by delta, (Δ, δ).",
+    "nudge": "The ___ function, symbolized by Γ.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The third letter of the Greek alphabet (Γ, γ), preceded by beta (Β, β) and followed by delta, (Δ, δ).",
+    "phonetic": "/ˈɡæmə/"
+  },
+  "updatedAt": "2026-07-22T04:09:37.649Z"
+}

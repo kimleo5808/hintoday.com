@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1803,
+  "date": "2026-05-27",
+  "answer": "stuff",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Miscellaneous items or objects; (with possessive) personal effects.",
+    "nudge": "Unspecified things or matters.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Miscellaneous items or objects; (with possessive) personal effects.",
+    "example": "What is all that stuff on your bedroom floor?  He didn't want his pockets to bulge so he was walking around with all his stuff in his hands.",
+    "phonetic": "/stʌf/"
+  },
+  "relatedWords": [
+    "doodad",
+    "thingamabob",
+    "dope",
+    "gear"
+  ],
+  "updatedAt": "2026-07-22T02:59:54.613Z"
+}

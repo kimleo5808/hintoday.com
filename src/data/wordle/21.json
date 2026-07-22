@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 21,
+  "date": "2021-07-10",
+  "answer": "death",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The cessation of life and all associated processes; the end of an organism's existence as an entity independent from its environment and its return to an inert, nonliving state.",
+    "nudge": "(often capitalized) The personification of ___ as a hooded figure with a scythe; the Grim Reaper. The pronoun he is not the only option, but probably the most traditional one, as it matches with the male grammatical gender of Old English dēaþ, also with cognate German der Tod. The fourth apocalyptic rider (Bible, revelations 6:8) is male θᾰ́νᾰτος (thanatos) in Greek. It has the female name Mors in Latin, but is referred to with male forms qui and eum. The following quotes show this rider on a pale horse is his in the English Bible and she in Peter Gabriel's lyrics.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The cessation of life and all associated processes; the end of an organism's existence as an entity independent from its environment and its return to an inert, nonliving state.",
+    "example": "The death of my grandmother saddened the whole family.",
+    "phonetic": "/diːθ/"
+  },
+  "updatedAt": "2026-07-22T04:12:42.039Z"
+}

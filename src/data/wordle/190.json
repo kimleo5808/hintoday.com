@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 190,
+  "date": "2021-12-26",
+  "answer": "acute",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who has the ___ form of a disorder, such as schizophrenia.",
+    "nudge": "An accent or tone higher than others.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who has the acute form of a disorder, such as schizophrenia.",
+    "example": "The word ‘cafe’ often has an acute over the ‘e’.",
+    "phonetic": "/əˈkjuːt/"
+  },
+  "relatedWords": [
+    "acute-angled",
+    "emergent",
+    "pressing",
+    "sudden"
+  ],
+  "updatedAt": "2026-07-22T04:05:31.104Z"
+}

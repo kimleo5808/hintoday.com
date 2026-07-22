@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 405,
+  "date": "2022-07-29",
+  "answer": "upset",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Disturbance or disruption.",
+    "nudge": "An unexpected victory of a competitor or candidate that was not favored to win.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Disturbance or disruption.",
+    "example": "My late arrival caused the professor considerable upset."
+  },
+  "relatedWords": [
+    "disruption",
+    "disturbance",
+    "disrupt",
+    "disturb"
+  ],
+  "updatedAt": "2026-07-22T03:56:36.851Z"
+}

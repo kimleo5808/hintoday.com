@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1562,
+  "date": "2025-09-28",
+  "answer": "gooey",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or relating to goo",
+    "nudge": "Soft, sticky and viscous",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to goo",
+    "phonetic": "/ˈɡuː.i/"
+  },
+  "relatedWords": [
+    "gummy",
+    "icky",
+    "sticky"
+  ],
+  "updatedAt": "2026-07-22T03:09:41.446Z"
+}

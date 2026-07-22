@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1832,
+  "date": "2026-06-25",
+  "answer": "unity",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Oneness; the state or fact of being one undivided entity.",
+    "nudge": "Agreement; harmony.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Oneness; the state or fact of being one undivided entity.",
+    "phonetic": "/ˈjuːnɪtɪ/"
+  },
+  "updatedAt": "2026-07-22T02:58:46.691Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 229,
+  "date": "2022-02-03",
+  "answer": "shard",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A piece of broken glass or pottery, especially one found in an archaeological dig.",
+    "nudge": "(by extension) A piece of material, especially rock and similar materials, reminding of a broken piece of glass or pottery.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A piece of broken glass or pottery, especially one found in an archaeological dig.",
+    "phonetic": "/ʃaːd/"
+  },
+  "relatedWords": [
+    "partition",
+    "potsherd",
+    "splinter"
+  ],
+  "updatedAt": "2026-07-22T04:03:52.177Z"
+}

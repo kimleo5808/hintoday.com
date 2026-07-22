@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 614,
+  "date": "2023-02-23",
+  "answer": "vague",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wandering; a vagary.",
+    "nudge": "An indefinite expanse.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wandering; a vagary.",
+    "example": "a vague term of abuse",
+    "phonetic": "/veɪɡ/"
+  },
+  "relatedWords": [
+    "ambiguous",
+    "equivocal",
+    "indistinct",
+    "obscure"
+  ],
+  "updatedAt": "2026-07-22T03:48:00.820Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 505,
+  "date": "2022-11-06",
+  "answer": "stale",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something ___; a loaf of bread or the like that is no longer fresh.",
+    "nudge": "(of alcohol) To make ___; to age in order to clear and strengthen (a drink, especially beer).",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something stale; a loaf of bread or the like that is no longer fresh.",
+    "example": "a stale affidavit",
+    "phonetic": "/steɪl/"
+  },
+  "relatedWords": [
+    "haft",
+    "handle",
+    "helve",
+    "shaft"
+  ],
+  "updatedAt": "2026-07-22T03:52:26.620Z"
+}

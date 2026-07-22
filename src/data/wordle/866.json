@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 866,
+  "date": "2023-11-02",
+  "answer": "until",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "preposition",
+    "theme": "Up to the time of (something happening).",
+    "nudge": "Up to (a certain place)",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "preposition",
+    "definition": "Up to the time of (something happening).",
+    "example": "If you can wait until after my meeting with her, we'll talk then.",
+    "phonetic": "/ənˈtɪl/"
+  },
+  "relatedWords": [
+    "'til",
+    "till",
+    "afore",
+    "before"
+  ],
+  "updatedAt": "2026-07-22T03:37:44.005Z"
+}

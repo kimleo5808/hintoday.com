@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 815,
+  "date": "2023-09-12",
+  "answer": "whisk",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A quick, light sweeping motion.",
+    "nudge": "A kitchen utensil, made from stiff wire loops fixed to a handle, used for whipping (or a mechanical device with the same function).",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A quick, light sweeping motion.",
+    "example": "With a quick whisk, she swept the cat from the pantry with her broom.",
+    "phonetic": "/(h)wɪsk/"
+  },
+  "updatedAt": "2026-07-22T03:39:50.462Z"
+}

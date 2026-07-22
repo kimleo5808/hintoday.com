@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1269,
+  "date": "2024-12-09",
+  "answer": "flung",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To move (oneself) abruptly or violently; to rush or dash.",
+    "nudge": "To throw with violence or quick movement; to hurl.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To move (oneself) abruptly or violently; to rush or dash.",
+    "example": "The scold began to flout and fling.",
+    "phonetic": "/ˈflʌŋ/"
+  },
+  "updatedAt": "2026-07-22T03:21:24.578Z"
+}

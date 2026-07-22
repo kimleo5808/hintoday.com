@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 54,
+  "date": "2021-08-12",
+  "answer": "booby",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stupid person.",
+    "nudge": "Any of various large tropical seabirds from the genera Sula and Papasula in the gannet family Sulidae, traditionally considered to be stupid.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stupid person.",
+    "phonetic": "/ˈbuːbi/"
+  },
+  "relatedWords": [
+    "sulid"
+  ],
+  "updatedAt": "2026-07-22T04:11:17.041Z"
+}

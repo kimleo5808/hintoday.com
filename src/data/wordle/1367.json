@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1367,
+  "date": "2025-03-17",
+  "answer": "lasso",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long rope with a sliding loop on one end, generally used in ranching to catch cattle and horses.",
+    "nudge": "An image-editing function allowing the user to capture an irregularly-shaped object by drawing an approximate outline.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long rope with a sliding loop on one end, generally used in ranching to catch cattle and horses.",
+    "phonetic": "/læsˈuː/"
+  },
+  "updatedAt": "2026-07-22T03:17:26.140Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1514,
+  "date": "2025-08-11",
+  "answer": "south",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One of the four major compass points, specifically 180°, directed toward the ___ Pole, and conventionally downwards on a map, abbreviated as S.",
+    "nudge": "The side of a church on the right hand of a person facing the altar.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One of the four major compass points, specifically 180°, directed toward the South Pole, and conventionally downwards on a map, abbreviated as S.",
+    "example": "The moon souths at nine.",
+    "phonetic": "/sæoθ/"
+  },
+  "updatedAt": "2026-07-22T03:11:35.519Z"
+}

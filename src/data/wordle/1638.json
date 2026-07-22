@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1638,
+  "date": "2025-12-13",
+  "answer": "miser",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who hoards money rather than spending it; one who is cheap or extremely parsimonious.",
+    "nudge": "A kind of earth auger, typically large-bored and often hand-operated.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who hoards money rather than spending it; one who is cheap or extremely parsimonious.",
+    "phonetic": "/ˈmaɪzə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:06:30.760Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 418,
+  "date": "2022-08-11",
+  "answer": "glean",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A collection made by ___.",
+    "nudge": "To collect (grain, grapes, etc.) left behind after the main harvest or gathering.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A collection made by gleaning.",
+    "example": "to glean a field",
+    "phonetic": "/ɡliːn/"
+  },
+  "relatedWords": [
+    "learn",
+    "lease"
+  ],
+  "updatedAt": "2026-07-22T03:56:03.970Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1730,
+  "date": "2026-03-15",
+  "answer": "grade",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The performance of an individual or group on an examination or test, expressed by a number, letter, or other symbol; a score.",
+    "nudge": "A degree or level of something; a position within a scale; a degree of quality.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rating.",
+    "example": "I gave him a good grade for effort.",
+    "phonetic": "/ɡɹeɪd/"
+  },
+  "relatedWords": [
+    "group",
+    "paraphyletic",
+    "mark"
+  ],
+  "updatedAt": "2026-07-22T03:02:47.673Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 389,
+  "date": "2022-07-13",
+  "answer": "bland",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having a soothing effect; not irritating or stimulating.",
+    "nudge": "Lacking in taste, flavor, or vigor.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having a soothing effect; not irritating or stimulating.",
+    "example": "a bland diet",
+    "phonetic": "/blænd/"
+  },
+  "updatedAt": "2026-07-22T03:57:16.220Z"
+}

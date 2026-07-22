@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 557,
+  "date": "2022-12-28",
+  "answer": "impel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To urge a person; to press on; to incite to action or motion via intrinsic motivation.",
+    "nudge": "To drive forward; to propel an object, to provide an impetus for motion or action.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To urge a person; to press on; to incite to action or motion via intrinsic motivation.",
+    "phonetic": "/ɪmˈpɛl/"
+  },
+  "relatedWords": [
+    "propel"
+  ],
+  "updatedAt": "2026-07-22T03:50:20.153Z"
+}

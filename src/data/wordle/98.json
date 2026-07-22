@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 98,
+  "date": "2021-09-25",
+  "answer": "corny",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Boring and unoriginal.",
+    "nudge": "Hackneyed or excessively sentimental.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Boring and unoriginal.",
+    "example": "The duct tape and wire were a pretty corny solution.",
+    "phonetic": "/ˈkɔːni/"
+  },
+  "relatedWords": [
+    "drunkish",
+    "squiffy",
+    "campy",
+    "cheesy"
+  ],
+  "updatedAt": "2026-07-22T04:09:24.970Z"
+}

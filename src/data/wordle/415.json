@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 415,
+  "date": "2022-08-08",
+  "answer": "unfit",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make ___; to render unsuitable, spoil, disqualify.",
+    "nudge": "Not fit; not having the correct requirements.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make unfit; to render unsuitable, spoil, disqualify.",
+    "example": "Jack cannot run, making him unfit for the track team.",
+    "phonetic": "/ʌnˈfɪt/"
+  },
+  "updatedAt": "2026-07-22T03:56:11.411Z"
+}

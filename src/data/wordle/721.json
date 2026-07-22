@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 721,
+  "date": "2023-06-10",
+  "answer": "again",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "Another time; once more.",
+    "nudge": "Over and above a factor of one.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "Another time; once more.",
+    "example": "Great, thanks again!",
+    "phonetic": "/əˈɡeɪn/"
+  },
+  "updatedAt": "2026-07-22T03:43:39.927Z"
+}

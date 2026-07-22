@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1321,
+  "date": "2025-01-30",
+  "answer": "false",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One of two options on a true-or-___ test.",
+    "nudge": "Untrue, not factual, factually incorrect.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One of two options on a true-or-false test.",
+    "example": "The student received a failing grade for circling every true and false on her quiz.",
+    "phonetic": "/fɒls/"
+  },
+  "relatedWords": [
+    "lease"
+  ],
+  "updatedAt": "2026-07-22T03:19:16.537Z"
+}

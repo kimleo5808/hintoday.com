@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 360,
+  "date": "2022-06-14",
+  "answer": "atone",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make reparation, compensation, amends or satisfaction for an offence, crime, mistake or deficiency.",
+    "nudge": "To bring at one or at concordance; to reconcile; to suffer appeasement.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make reparation, compensation, amends or satisfaction for an offence, crime, mistake or deficiency.",
+    "phonetic": "/əˈtəʊn/"
+  },
+  "relatedWords": [
+    "expiate",
+    "propitiate"
+  ],
+  "updatedAt": "2026-07-22T03:58:27.936Z"
+}

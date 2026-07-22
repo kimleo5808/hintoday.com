@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1659,
+  "date": "2026-01-03",
+  "answer": "sitar",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A Hindustani/Indian classical stringed instrument, typically having a gourd as its resonating chamber.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A Hindustani/Indian classical stringed instrument, typically having a gourd as its resonating chamber."
+  },
+  "updatedAt": "2026-07-22T03:05:39.227Z"
+}

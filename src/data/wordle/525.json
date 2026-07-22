@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 525,
+  "date": "2022-11-26",
+  "answer": "clean",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Removal of dirt.",
+    "nudge": "The first part of the event ___ and jerk in which the weight is brought from the ground to the shoulders.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Removal of dirt.",
+    "example": "This place needs a clean.",
+    "phonetic": "/kleːn/"
+  },
+  "updatedAt": "2026-07-22T03:51:37.810Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1379,
+  "date": "2025-03-29",
+  "answer": "sorry",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of saying ___; an apology.",
+    "nudge": "(of a person) Regretful for an action; grieved or saddened, especially by the loss of something or someone.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of saying sorry; an apology.",
+    "example": "I am sorry I stepped on your toes. It was an accident.",
+    "phonetic": "/ˈsɔɹi/"
+  },
+  "relatedWords": [
+    "apologetic",
+    "attritional",
+    "compunctious",
+    "contrite"
+  ],
+  "updatedAt": "2026-07-22T03:16:57.125Z"
+}

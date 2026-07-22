@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1123,
+  "date": "2024-07-16",
+  "answer": "decoy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person or object meant to lure somebody into danger.",
+    "nudge": "A real or fake animal used by hunters to lure game.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person or object meant to lure somebody into danger.",
+    "example": "to decoy troops into an ambush; to decoy ducks into a net",
+    "phonetic": "/ˈdiːkɔɪ/"
+  },
+  "updatedAt": "2026-07-22T03:27:18.725Z"
+}

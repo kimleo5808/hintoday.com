@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1242,
+  "date": "2024-11-12",
+  "answer": "flown",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Suspended in the flies.",
+    "nudge": "To travel through the air, another gas or a vacuum, without being in contact with a grounded surface.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Suspended in the flies.",
+    "example": "flown scenery",
+    "phonetic": "/ˈfləʊn/"
+  },
+  "relatedWords": [
+    "hurry",
+    "zoom",
+    "abscond",
+    "escape"
+  ],
+  "updatedAt": "2026-07-22T03:22:31.070Z"
+}

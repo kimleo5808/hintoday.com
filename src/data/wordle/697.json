@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 697,
+  "date": "2023-05-17",
+  "answer": "plank",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long, broad and thick piece of timber, as opposed to a board which is less thick.",
+    "nudge": "A political issue that is of concern to a faction or a party of the people and the political position that is taken on that issue.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long, broad and thick piece of timber, as opposed to a board which is less thick.",
+    "example": "Germanization was a central plank of German conservative thinking in the 19th and 20th centuries.",
+    "phonetic": "/plæŋk/"
+  },
+  "updatedAt": "2026-07-22T03:44:38.214Z"
+}

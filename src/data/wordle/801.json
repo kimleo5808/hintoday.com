@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 801,
+  "date": "2023-08-29",
+  "answer": "caper",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A playful leap or jump.",
+    "nudge": "A jump while dancing.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A playful leap or jump.",
+    "phonetic": "/ˈkeɪpə/"
+  },
+  "relatedWords": [
+    "caperberry"
+  ],
+  "updatedAt": "2026-07-22T03:40:24.463Z"
+}

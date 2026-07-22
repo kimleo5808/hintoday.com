@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 269,
+  "date": "2022-03-15",
+  "answer": "tease",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A single act of ___.",
+    "nudge": "One who deliberately arouses others (usually men) sexually with no intention of satisfying that arousal.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who teases.",
+    "phonetic": "/tiːz/"
+  },
+  "relatedWords": [
+    "cocktease",
+    "cockteaser",
+    "prickteaser"
+  ],
+  "updatedAt": "2026-07-22T04:02:13.038Z"
+}

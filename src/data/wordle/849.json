@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 849,
+  "date": "2023-10-16",
+  "answer": "graph",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(applied mathematics) A data chart (graphical representation of data) intended to illustrate the relationship between a set (or sets) of numbers (quantities, measurements or indicative numbers) and a reference set, whose elements are indexed to those of the former set(s) and may or may not be numbers.",
+    "nudge": "A set of points constituting a graphical representation of a real function; (formally) a set of tuples (x_1, x_2, \\ldots, x_m, y)\\in\\R^{m+1}, where y=f(x_1, x_2, \\ldots, x_m) for a given function f: \\R^m\\rightarrow\\R.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(applied mathematics) A data chart (graphical representation of data) intended to illustrate the relationship between a set (or sets) of numbers (quantities, measurements or indicative numbers) and a reference set, whose elements are indexed to those of the former set(s) and may or may not be numbers.",
+    "phonetic": "/ɡɹæf/"
+  },
+  "relatedWords": [
+    "glyph",
+    "chart",
+    "plot"
+  ],
+  "updatedAt": "2026-07-22T03:38:26.845Z"
+}

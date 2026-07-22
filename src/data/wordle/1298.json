@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1298,
+  "date": "2025-01-07",
+  "answer": "atlas",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bound collection of maps often including tables, illustrations or other text.",
+    "nudge": "A bound collection of tables, illustrations etc. on any given subject.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bound collection of maps often including tables, illustrations or other text.",
+    "phonetic": "/ˈætləs/"
+  },
+  "updatedAt": "2026-07-22T03:20:12.466Z"
+}

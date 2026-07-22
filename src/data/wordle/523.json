@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 523,
+  "date": "2022-11-24",
+  "answer": "feast",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A very large meal, often of a ceremonial nature.",
+    "nudge": "Something delightful",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A very large meal, often of a ceremonial nature.",
+    "example": "We had a feast to celebrate the harvest.",
+    "phonetic": "/fiːst/"
+  },
+  "relatedWords": [
+    "banquet"
+  ],
+  "updatedAt": "2026-07-22T03:51:42.986Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1295,
+  "date": "2025-01-04",
+  "answer": "relax",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make something loose.",
+    "nudge": "To become loose.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To calm down.",
+    "example": "to relax a rope or cord",
+    "phonetic": "/ɹɪˈlæks/"
+  },
+  "updatedAt": "2026-07-22T03:20:19.861Z"
+}

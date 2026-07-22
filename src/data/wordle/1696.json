@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1696,
+  "date": "2026-02-09",
+  "answer": "cello",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large stringed instrument of the violin family with four strings, tuned from lowest to highest C-G-D-A, and played with a bow, also possessing an endpin to support the instrument's weight.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large stringed instrument of the violin family with four strings, tuned from lowest to highest C-G-D-A, and played with a bow, also possessing an endpin to support the instrument's weight.",
+    "phonetic": "/ˈtʃɛləʊ/"
+  },
+  "relatedWords": [
+    "violoncello"
+  ],
+  "updatedAt": "2026-07-22T03:04:09.926Z"
+}

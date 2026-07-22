@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1673,
+  "date": "2026-01-17",
+  "answer": "fiery",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or relating to fire.",
+    "nudge": "Burning or glowing.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to fire.",
+    "example": "a fiery temper",
+    "phonetic": "/ˈfaɪəɹi/"
+  },
+  "updatedAt": "2026-07-22T03:05:05.263Z"
+}

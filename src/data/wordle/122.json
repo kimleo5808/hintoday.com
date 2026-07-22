@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 122,
+  "date": "2021-10-19",
+  "answer": "comet",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A celestial body consisting mainly of ice, dust and gas in a (usually very eccentric) orbit around the Sun and having a \"tail\" of matter blown back from it by the solar wind as it approaches the Sun.",
+    "nudge": "A celestial phenomenon with the appearance given by the orbiting celestial body.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A celestial body consisting mainly of ice, dust and gas in a (usually very eccentric) orbit around the Sun and having a \"tail\" of matter blown back from it by the solar wind as it approaches the Sun.",
+    "phonetic": "/ˈkɒmət/"
+  },
+  "updatedAt": "2026-07-22T04:08:22.947Z"
+}

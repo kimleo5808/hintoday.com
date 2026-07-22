@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1445,
+  "date": "2025-06-03",
+  "answer": "admin",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Administration, or administrative work.",
+    "nudge": "A systems administrator; one who maintains a computer system or network.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Administration, or administrative work.",
+    "example": "There's a lot of admin involved in the birth of a child.",
+    "phonetic": "/ədˈmɪn/"
+  },
+  "updatedAt": "2026-07-22T03:14:19.758Z"
+}

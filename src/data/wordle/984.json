@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 984,
+  "date": "2024-02-28",
+  "answer": "devil",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An evil creature.",
+    "nudge": "(with article) The chief ___; Satan.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An evil creature.",
+    "example": "The devil in me wants to let him suffer.",
+    "phonetic": "/ˈdɛvəl/"
+  },
+  "relatedWords": [
+    "bastard",
+    "bitch",
+    "bugger",
+    "stinker"
+  ],
+  "updatedAt": "2026-07-22T03:32:58.187Z"
+}

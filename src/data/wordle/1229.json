@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1229,
+  "date": "2024-10-30",
+  "answer": "easel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An upright frame, typically on three legs, for displaying or supporting something, such as an artist's canvas.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An upright frame, typically on three legs, for displaying or supporting something, such as an artist's canvas.",
+    "phonetic": "/ˈiː.z(ə)l/"
+  },
+  "updatedAt": "2026-07-22T03:23:02.676Z"
+}

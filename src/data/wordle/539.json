@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 539,
+  "date": "2022-12-10",
+  "answer": "knock",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Sudden fatigue as a result of glycogen depletion from not having taken in enough nutrition.",
+    "nudge": "An abrupt rapping sound, as from an impact of a hard object against wood.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Sudden fatigue as a result of glycogen depletion from not having taken in enough nutrition.",
+    "example": "I heard a knock on my door.",
+    "phonetic": "/nɒk/"
+  },
+  "updatedAt": "2026-07-22T03:51:04.203Z"
+}

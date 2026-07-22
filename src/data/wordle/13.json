@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 13,
+  "date": "2021-07-02",
+  "answer": "karma",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sum total of a person's actions, which determine the person's next incarnation in samsara, the cycle of death and rebirth.",
+    "nudge": "A force or law of nature which causes one to reap what one sows; destiny; fate.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sum total of a person's actions, which determine the person's next incarnation in samsara, the cycle of death and rebirth.",
+    "phonetic": "[ˈkəɾm(ə)]"
+  },
+  "updatedAt": "2026-07-22T04:13:02.804Z"
+}

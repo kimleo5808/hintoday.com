@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1011,
+  "date": "2024-03-26",
+  "answer": "mayor",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The chief executive of the municipal government of a city, borough, &c., formerly usually appointed as a caretaker by European royal courts but now usually appointed or elected locally.",
+    "nudge": "Short for ___ of the palace, the royal stewards of the Frankish Empire.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The chief executive of the municipal government of a city, borough, &c., formerly usually appointed as a caretaker by European royal courts but now usually appointed or elected locally.",
+    "phonetic": "/ˈmeɪ.ə/"
+  },
+  "relatedWords": [
+    "mayoress",
+    "boroughmaster",
+    "burgomaster",
+    "praetor"
+  ],
+  "updatedAt": "2026-07-22T03:31:52.782Z"
+}

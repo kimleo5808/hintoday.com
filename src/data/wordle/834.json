@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 834,
+  "date": "2023-10-01",
+  "answer": "beret",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A type of round, brimless cap with a soft top and a headband to secure it to the head; usually culturally associated with France.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A type of round, brimless cap with a soft top and a headband to secure it to the head; usually culturally associated with France.",
+    "phonetic": "/ˈbeɹ.eɪ/"
+  },
+  "updatedAt": "2026-07-22T03:39:03.690Z"
+}

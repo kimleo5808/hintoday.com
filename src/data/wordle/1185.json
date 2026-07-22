@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1185,
+  "date": "2024-09-16",
+  "answer": "honey",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A viscous, sweet fluid produced from plant nectar by bees. Often used to sweeten tea or to spread on baked goods.",
+    "nudge": "A variety of this substance.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A viscous, sweet fluid produced from plant nectar by bees. Often used to sweeten tea or to spread on baked goods.",
+    "example": "Honey, I'm home.",
+    "phonetic": "/ˈhʌni/"
+  },
+  "relatedWords": [
+    "mel",
+    "darling",
+    "sweetie"
+  ],
+  "updatedAt": "2026-07-22T03:24:49.572Z"
+}

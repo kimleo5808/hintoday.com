@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1151,
+  "date": "2024-08-13",
+  "answer": "neigh",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The cry of a horse.",
+    "nudge": "(of a horse) To make its cry.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The cry of a horse.",
+    "phonetic": "/neɪ/"
+  },
+  "updatedAt": "2026-07-22T03:26:11.924Z"
+}

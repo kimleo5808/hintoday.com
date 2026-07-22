@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 867,
+  "date": "2023-11-03",
+  "answer": "ardor",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Great warmth of feeling; fervor; passion.",
+    "nudge": "Spirit; enthusiasm; passion.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Great warmth of feeling; fervor; passion.",
+    "phonetic": "/ˈɑː(ɹ)də(ɹ)/"
+  },
+  "relatedWords": [
+    "elan",
+    "passion",
+    "zeal",
+    "intensity"
+  ],
+  "updatedAt": "2026-07-22T03:37:41.587Z"
+}

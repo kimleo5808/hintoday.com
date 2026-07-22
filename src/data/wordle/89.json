@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 89,
+  "date": "2021-09-16",
+  "answer": "loopy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having loops.",
+    "nudge": "Idiotic, crazy or drunk.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having loops.",
+    "example": "A loopy rollercoaster.",
+    "phonetic": "/ˈluːpi/"
+  },
+  "relatedWords": [
+    "looped"
+  ],
+  "updatedAt": "2026-07-22T04:09:47.559Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 475,
+  "date": "2022-10-07",
+  "answer": "dandy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A man very concerned about his clothes and his appearance.",
+    "nudge": "A yawl, or a small after-sail on a yawl.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A man very concerned about his clothes and his appearance.",
+    "example": "That's all fine and dandy, but how much does it cost?",
+    "phonetic": "/ˈdændi/"
+  },
+  "updatedAt": "2026-07-22T03:53:41.436Z"
+}

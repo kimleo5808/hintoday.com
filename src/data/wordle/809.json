@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 809,
+  "date": "2023-09-06",
+  "answer": "gnash",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sudden snapping of the teeth.",
+    "nudge": "To grind (one's teeth) in pain or in anger.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sudden snapping of the teeth.",
+    "example": "gnashing your teeth",
+    "phonetic": "/næʃ/"
+  },
+  "updatedAt": "2026-07-22T03:40:04.842Z"
+}

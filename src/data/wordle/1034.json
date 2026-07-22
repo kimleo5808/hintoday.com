@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1034,
+  "date": "2024-04-18",
+  "answer": "facet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any one of the flat surfaces cut into a gem.",
+    "nudge": "One among many similar or related, yet still distinct things.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any one of the flat surfaces cut into a gem.",
+    "example": "This facet of the diamond was masterfully cut to enhance its value.",
+    "phonetic": "/ˈfæsɪt/"
+  },
+  "relatedWords": [
+    "aspect"
+  ],
+  "updatedAt": "2026-07-22T03:30:55.823Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 668,
+  "date": "2023-04-18",
+  "answer": "hound",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A dog, particularly a breed with a good sense of smell developed for hunting other animals.",
+    "nudge": "Any canine animal.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A dog, particularly a breed with a good sense of smell developed for hunting other animals.",
+    "example": "He hounded me for weeks, but I was simply unable to pay back his loan.",
+    "phonetic": "/haʊnd/"
+  },
+  "updatedAt": "2026-07-22T03:45:49.279Z"
+}

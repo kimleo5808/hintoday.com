@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 283,
+  "date": "2022-03-29",
+  "answer": "shall",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(modal, auxiliary verb, defective) Used before a verb to indicate the simple future tense in the first person singular or plural.",
+    "nudge": "Used similarly to indicate determination or obligation in the second and third persons singular or plural.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(modal, auxiliary verb, defective) Used before a verb to indicate the simple future tense in the first person singular or plural.",
+    "example": "I hope that we shall win the game.",
+    "phonetic": "/ˈʃæl/"
+  },
+  "updatedAt": "2026-07-22T04:01:37.024Z"
+}

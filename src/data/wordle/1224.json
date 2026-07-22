@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1224,
+  "date": "2024-10-25",
+  "answer": "frown",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A facial expression in which the eyebrows are brought together, and the forehead is wrinkled, usually indicating displeasure, sadness or worry, or less often confusion or concentration.",
+    "nudge": "A facial expression in which the corners of the mouth are pointed down.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A facial expression in which the eyebrows are brought together, and the forehead is wrinkled, usually indicating displeasure, sadness or worry, or less often confusion or concentration.",
+    "example": "She frowned when I told her the news.",
+    "phonetic": "/fɹaʊn/"
+  },
+  "relatedWords": [
+    "scowl"
+  ],
+  "updatedAt": "2026-07-22T03:23:14.746Z"
+}

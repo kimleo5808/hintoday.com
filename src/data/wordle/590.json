@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 590,
+  "date": "2023-01-30",
+  "answer": "crave",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A formal application to a court to make a particular order.",
+    "nudge": "To desire strongly, so as to satisfy an appetite; to long or yearn for.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A formal application to a court to make a particular order.",
+    "example": "to crave after wealth",
+    "phonetic": "/kɹeɪv/"
+  },
+  "updatedAt": "2026-07-22T03:48:59.519Z"
+}

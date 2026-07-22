@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 747,
+  "date": "2023-07-06",
+  "answer": "windy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Accompanied by wind.",
+    "nudge": "Unsheltered and open to the wind.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Fart",
+    "example": "It was a long and windy night.",
+    "phonetic": "/ˈwɪndi/"
+  },
+  "relatedWords": [
+    "blowy",
+    "blustery",
+    "breezy"
+  ],
+  "updatedAt": "2026-07-22T03:42:35.808Z"
+}

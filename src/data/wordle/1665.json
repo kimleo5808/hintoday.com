@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1665,
+  "date": "2026-01-09",
+  "answer": "eight",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The digit/figure 8.",
+    "nudge": "Any of the four cards in a normal deck with the value ___.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The digit/figure 8.",
+    "example": "He works eight hours a day.",
+    "phonetic": "/eɪt/"
+  },
+  "relatedWords": [
+    "8th",
+    "viii",
+    "viiith",
+    "eyot"
+  ],
+  "updatedAt": "2026-07-22T03:05:24.319Z"
+}

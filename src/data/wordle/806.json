@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 806,
+  "date": "2023-09-03",
+  "answer": "await",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A waiting for; ambush.",
+    "nudge": "Watching, watchfulness, suspicious observation.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A waiting for; ambush.",
+    "example": "I await your reply to my letter.",
+    "phonetic": "/əˈwɛɪt/"
+  },
+  "relatedWords": [
+    "service",
+    "anticipate",
+    "listen"
+  ],
+  "updatedAt": "2026-07-22T03:40:12.357Z"
+}

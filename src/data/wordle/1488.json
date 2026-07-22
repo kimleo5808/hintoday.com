@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1488,
+  "date": "2025-07-16",
+  "answer": "nervy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having nerve; bold; brazen.",
+    "nudge": "Feeling nervous, anxious or agitated.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having nerve; bold; brazen.",
+    "phonetic": "/ˈnɜː.vi/"
+  },
+  "updatedAt": "2026-07-22T03:12:37.452Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 542,
+  "date": "2022-12-13",
+  "answer": "spoke",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A support structure that connects the axle or the hub of a wheel to the rim.",
+    "nudge": "A projecting handle of a steering wheel.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A support structure that connects the axle or the hub of a wheel to the rim.",
+    "example": "I was so surprised I couldn't speak.",
+    "phonetic": "/spəʊk/"
+  },
+  "relatedWords": [
+    "articulate",
+    "talk",
+    "verbalize"
+  ],
+  "updatedAt": "2026-07-22T03:50:56.728Z"
+}

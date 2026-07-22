@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 8,
+  "date": "2021-06-27",
+  "answer": "naval",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or relating to a navy.",
+    "nudge": "Of or relating to ships in general.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to a navy.",
+    "example": "naval architect",
+    "phonetic": "/ˈneɪvəl/"
+  },
+  "updatedAt": "2026-07-22T04:13:15.307Z"
+}

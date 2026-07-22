@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 121,
+  "date": "2021-10-18",
+  "answer": "tweed",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A coarse woolen fabric used for clothing.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A coarse woolen fabric used for clothing.",
+    "phonetic": "/twiːd/"
+  },
+  "updatedAt": "2026-07-22T04:08:25.358Z"
+}

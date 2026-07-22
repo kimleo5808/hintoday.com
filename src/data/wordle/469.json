@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 469,
+  "date": "2022-10-01",
+  "answer": "leave",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To have a consequence or remnant.",
+    "nudge": "To depart; to separate from.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To have a consequence or remnant.",
+    "example": "I've been given three weeks' leave by my boss.",
+    "phonetic": "/liːv/"
+  },
+  "relatedWords": [
+    "depart",
+    "forget",
+    "authorisation",
+    "consent"
+  ],
+  "updatedAt": "2026-07-22T03:53:56.077Z"
+}

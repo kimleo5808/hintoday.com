@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 140,
+  "date": "2021-11-06",
+  "answer": "coast",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The edge of the land where it meets an ocean, sea, gulf, bay, or large lake.",
+    "nudge": "The side or edge of something.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The edge of the land where it meets an ocean, sea, gulf, bay, or large lake.",
+    "example": "The rocky coast of Maine has few beaches.",
+    "phonetic": "/kəʊst/"
+  },
+  "updatedAt": "2026-07-22T04:07:36.798Z"
+}

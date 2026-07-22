@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 906,
+  "date": "2023-12-12",
+  "answer": "these",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "pronoun",
+    "theme": "The thing, item, etc. being indicated.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "pronoun",
+    "definition": "The thing, item, etc. being indicated.",
+    "example": "This isn't the item that I ordered.",
+    "phonetic": "/ðiːz/"
+  },
+  "updatedAt": "2026-07-22T03:36:07.025Z"
+}

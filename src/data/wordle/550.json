@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 550,
+  "date": "2022-12-21",
+  "answer": "lunar",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The middle bone of the proximal series of the carpus in the wrist, which is shaped like a half-moon.",
+    "nudge": "An observation of a ___ distance, especially for establishing the longitude of a ship at sea.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The middle bone of the proximal series of the carpus in the wrist, which is shaped like a half-moon.",
+    "example": "lunar observations  a lunar eclipse",
+    "phonetic": "/ˈl(j)uːnə/"
+  },
+  "relatedWords": [
+    "intermedium",
+    "semilunar",
+    "lunarlike",
+    "lunary"
+  ],
+  "updatedAt": "2026-07-22T03:50:37.057Z"
+}

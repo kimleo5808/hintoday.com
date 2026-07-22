@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 258,
+  "date": "2022-03-04",
+  "answer": "ahead",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In or to the front; in advance; onward.",
+    "nudge": "In the direction one is facing or moving.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In or to the front; in advance; onward.",
+    "example": "Just ahead you can see the cliffs.",
+    "phonetic": "/əˈhɛd/"
+  },
+  "updatedAt": "2026-07-22T04:02:39.349Z"
+}

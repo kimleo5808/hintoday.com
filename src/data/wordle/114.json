@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 114,
+  "date": "2021-10-11",
+  "answer": "hyper",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Hyperextension exercise",
+    "nudge": "Energetic; overly diligent",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Hyperextension exercise",
+    "phonetic": "/ˈhaɪpə/"
+  },
+  "updatedAt": "2026-07-22T04:08:42.369Z"
+}

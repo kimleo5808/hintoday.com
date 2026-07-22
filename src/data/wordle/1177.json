@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1177,
+  "date": "2024-09-08",
+  "answer": "drawn",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To move or develop something.",
+    "nudge": "To exert or experience force.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To move or develop something.",
+    "example": "She had to draw upon her experience to solve the problem.",
+    "phonetic": "[dɹɔːn]"
+  },
+  "updatedAt": "2026-07-22T03:25:09.180Z"
+}

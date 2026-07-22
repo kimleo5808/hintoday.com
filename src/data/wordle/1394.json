@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1394,
+  "date": "2025-04-13",
+  "answer": "laugh",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An expression of mirth particular to the human species; the sound heard in ___; laughter.",
+    "nudge": "Something that provokes mirth or scorn.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An expression of mirth particular to the human species; the sound heard in laughing; laughter.",
+    "example": "His deep laughs boomed through the room.",
+    "phonetic": "/laːf/"
+  },
+  "relatedWords": [
+    "cachinnation",
+    "cackle",
+    "chortle",
+    "chuckle"
+  ],
+  "updatedAt": "2026-07-22T03:16:21.308Z"
+}

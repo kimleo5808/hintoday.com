@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 943,
+  "date": "2024-01-18",
+  "answer": "stole",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To take illegally, or without the owner's permission, something owned by someone else.",
+    "nudge": "(of ideas, words, music, a look, credit, etc.) To appropriate without giving credit or acknowledgement.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To take illegally, or without the owner's permission, something owned by someone else.",
+    "example": "Three irreplaceable paintings were stolen from the gallery.",
+    "phonetic": "/ˈstəʊl/"
+  },
+  "relatedWords": [
+    "sneak"
+  ],
+  "updatedAt": "2026-07-22T03:34:37.741Z"
+}

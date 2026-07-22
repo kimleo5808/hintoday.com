@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 384,
+  "date": "2022-07-08",
+  "answer": "voice",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Sound uttered by the mouth, especially by human beings in speech or song; sound thus uttered considered as possessing some special quality or character",
+    "nudge": "Sound made through vibration of the vocal cords; sonant, or intonated, utterance; tone; — distinguished from mere breath sound as heard in whispering and voiceless consonants.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Sound uttered by the mouth, especially by human beings in speech or song; sound thus uttered considered as possessing some special quality or character",
+    "example": "His low voice allowed him to become a bass in the choir.",
+    "phonetic": "/vɔɪs/"
+  },
+  "relatedWords": [
+    "say-so",
+    "steven",
+    "vote",
+    "reard"
+  ],
+  "updatedAt": "2026-07-22T03:57:28.882Z"
+}

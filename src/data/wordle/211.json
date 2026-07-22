@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 211,
+  "date": "2022-01-16",
+  "answer": "solar",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or pertaining to the sun; proceeding from the sun",
+    "nudge": "Born under the predominant influence of the sun.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or pertaining to the sun; proceeding from the sun",
+    "example": "solar influence",
+    "phonetic": "/ˈsəʊlə/"
+  },
+  "relatedWords": [
+    "sunly"
+  ],
+  "updatedAt": "2026-07-22T04:04:39.895Z"
+}

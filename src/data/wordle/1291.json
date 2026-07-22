@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1291,
+  "date": "2024-12-31",
+  "answer": "lemur",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any strepsirrhine primate of the infraorder Lemuriformes, superfamily Lemuroidea, native only to Madagascar and some surrounding islands.",
+    "nudge": "Any of the genus ___, represented by the ring-tailed ___ (___ catta).",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any strepsirrhine primate of the infraorder Lemuriformes, superfamily Lemuroidea, native only to Madagascar and some surrounding islands.",
+    "phonetic": "/ˈliːmə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:20:30.535Z"
+}

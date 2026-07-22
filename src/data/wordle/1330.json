@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1330,
+  "date": "2025-02-08",
+  "answer": "steep",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The ___ side of a mountain etc.; a slope or acclivity.",
+    "nudge": "Of a near-vertical gradient; of a slope, surface, curve, etc. that proceeds upward at an angle near vertical.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The steep side of a mountain etc.; a slope or acclivity.",
+    "example": "a steep hill or mountain; a steep roof; a steep ascent; a steep barometric gradient",
+    "phonetic": "/stiːp/"
+  },
+  "relatedWords": [
+    "brant"
+  ],
+  "updatedAt": "2026-07-22T03:18:54.691Z"
+}

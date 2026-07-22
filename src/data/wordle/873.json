@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 873,
+  "date": "2023-11-09",
+  "answer": "glaze",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The vitreous coating of pottery or porcelain; anything used as a coating or color in ___. See ___ (transitive verb).",
+    "nudge": "A transparent or semi-transparent layer of paint.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The vitreous coating of pottery or porcelain; anything used as a coating or color in glazing. See glaze (transitive verb).",
+    "phonetic": "/ɡleɪz/"
+  },
+  "updatedAt": "2026-07-22T03:37:26.789Z"
+}

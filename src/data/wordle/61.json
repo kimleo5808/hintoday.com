@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 61,
+  "date": "2021-08-19",
+  "answer": "print",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Books and other material created by ___ presses, considered collectively or as a medium.",
+    "nudge": "Clear handwriting, especially, writing without connected letters as in cursive.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Books and other material created by printing presses, considered collectively or as a medium.",
+    "example": "TV and the internet haven't killed print.",
+    "phonetic": "/pɹɪnt/"
+  },
+  "updatedAt": "2026-07-22T04:10:59.247Z"
+}

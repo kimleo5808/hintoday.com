@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1348,
+  "date": "2025-02-26",
+  "answer": "award",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A judgment, sentence, or final decision. Specifically: The decision of arbitrators in a case submitted.",
+    "nudge": "The paper containing the decision of arbitrators; that which is warded.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A judgment, sentence, or final decision. Specifically: The decision of arbitrators in a case submitted.",
+    "example": "the arbitrators awarded damages to the complainant",
+    "phonetic": "/əˈwɔːd/"
+  },
+  "relatedWords": [
+    "crown",
+    "bestow"
+  ],
+  "updatedAt": "2026-07-22T03:18:11.854Z"
+}

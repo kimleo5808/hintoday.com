@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 934,
+  "date": "2024-01-09",
+  "answer": "liner",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone who fits a lining to something.",
+    "nudge": "A removable cover or lining",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone who fits a lining to something.",
+    "example": "1973, A good liner has a pretty shrewd idea of the value of the painting he is treating and usually charges accordingly. — Kyril Bonfiglioli, Don't Point That Thing at Me (Penguin 2001, p. 41)",
+    "phonetic": "/ˈlaɪnə/"
+  },
+  "updatedAt": "2026-07-22T03:34:59.456Z"
+}

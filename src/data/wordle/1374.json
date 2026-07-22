@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1374,
+  "date": "2025-03-24",
+  "answer": "angle",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A figure formed by two rays which start from a common point (a plane ___) or by three planes that intersect (a solid ___).",
+    "nudge": "The measure of such a figure. In the case of a plane ___, this is the ratio (or proportional to the ratio) of the arc length to the radius of a section of a circle cut by the two rays, centered at their common point. In the case of a solid ___, this is the ratio of the surface area to the square of the radius of the section of a sphere.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A figure formed by two rays which start from a common point (a plane angle) or by three planes that intersect (a solid angle).",
+    "example": "the angle between lines A and B",
+    "phonetic": "/ˈæŋ.ɡəl/"
+  },
+  "relatedWords": [
+    "swerve",
+    "corner",
+    "nook",
+    "-gon"
+  ],
+  "updatedAt": "2026-07-22T03:17:09.156Z"
+}

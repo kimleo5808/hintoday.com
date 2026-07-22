@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1349,
+  "date": "2025-02-27",
+  "answer": "lodge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A building for recreational use such as a hunting ___ or a summer cabin.",
+    "nudge": "Short for porter's ___: a building or room near the entrance of an estate or building, especially as a college mailroom.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A building for recreational use such as a hunting lodge or a summer cabin.",
+    "example": "The tribe consists of about two hundred lodges, that is, of about a thousand individuals.",
+    "phonetic": "/lɒdʒ/"
+  },
+  "relatedWords": [
+    "stop"
+  ],
+  "updatedAt": "2026-07-22T03:18:09.595Z"
+}

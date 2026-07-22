@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1061,
+  "date": "2024-05-15",
+  "answer": "pinch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The action of squeezing a small amount of a person's skin and flesh, making it hurt.",
+    "nudge": "A close compression of anything with the fingers.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The action of squeezing a small amount of a person's skin and flesh, making it hurt.",
+    "example": "I gave the leather of the sofa a pinch, gauging the texture.",
+    "phonetic": "/pɪntʃ/"
+  },
+  "updatedAt": "2026-07-22T03:29:49.894Z"
+}

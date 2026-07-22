@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 250,
+  "date": "2022-02-24",
+  "answer": "bloke",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A man, a fellow; an ordinary man, a man on the street.",
+    "nudge": "A man who behaves in a particularly laddish or overtly heterosexual manner.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A man, a fellow; an ordinary man, a man on the street.",
+    "phonetic": "/bləʊk/"
+  },
+  "updatedAt": "2026-07-22T04:02:59.482Z"
+}

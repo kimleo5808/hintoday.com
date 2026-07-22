@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1023,
+  "date": "2024-04-07",
+  "answer": "voila",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "interjection",
+    "theme": "Lo, there it is; see here; ta-da; presto; behold!",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "interjection",
+    "definition": "Lo, there it is; see here; ta-da; presto; behold!"
+  },
+  "updatedAt": "2026-07-22T03:31:23.672Z"
+}

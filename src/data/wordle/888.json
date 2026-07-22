@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 888,
+  "date": "2023-11-24",
+  "answer": "throw",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To change place.",
+    "nudge": "To change in state or status",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To change place.",
+    "example": "What a great throw by the quarterback!",
+    "phonetic": "/θɹəʊ/"
+  },
+  "relatedWords": [
+    "spend",
+    "pledge",
+    "promise",
+    "vow"
+  ],
+  "updatedAt": "2026-07-22T03:36:50.139Z"
+}

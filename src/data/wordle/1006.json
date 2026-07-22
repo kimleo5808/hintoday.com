@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1006,
+  "date": "2024-03-21",
+  "answer": "shade",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Darkness where light, particularly sunlight, is blocked.",
+    "nudge": "Something that blocks light, particularly in a window.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Darkness where light, particularly sunlight, is blocked.",
+    "example": "The old oak tree gave shade in the heat of the day.",
+    "phonetic": "/ʃeɪd/"
+  },
+  "updatedAt": "2026-07-22T03:32:04.803Z"
+}

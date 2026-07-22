@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 498,
+  "date": "2022-10-30",
+  "answer": "waltz",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ballroom dance in 3/4 time.",
+    "nudge": "A piece of music for this dance (or in triple time).",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A ballroom dance in 3/4 time.",
+    "example": "They waltzed for twenty-one hours and seventeen minutes straight, setting a record.",
+    "phonetic": "/wɔːlts/"
+  },
+  "updatedAt": "2026-07-22T03:52:43.604Z"
+}

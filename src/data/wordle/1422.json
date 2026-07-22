@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1422,
+  "date": "2025-05-11",
+  "answer": "dowel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A pin, or block, of wood or metal, fitting into holes in the abutting portions of two pieces, and being partly in one piece and partly in the other, to keep them in their proper relative position.",
+    "nudge": "A wooden rod, as one to make short pins from.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A pin, or block, of wood or metal, fitting into holes in the abutting portions of two pieces, and being partly in one piece and partly in the other, to keep them in their proper relative position.",
+    "example": "A cooper dowels pieces for the head of a cask.",
+    "phonetic": "/ˈdaʊəl/"
+  },
+  "updatedAt": "2026-07-22T03:15:14.911Z"
+}

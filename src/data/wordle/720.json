@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 720,
+  "date": "2023-06-09",
+  "answer": "balsa",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large tree, Ochroma pyramidale, native to tropical America, with wood that is very light in weight.",
+    "nudge": "The wood of this tree.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large tree, Ochroma pyramidale, native to tropical America, with wood that is very light in weight.",
+    "phonetic": "/ˈbæl.sə/"
+  },
+  "updatedAt": "2026-07-22T03:43:42.290Z"
+}

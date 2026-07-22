@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1492,
+  "date": "2025-07-20",
+  "answer": "blank",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small French coin, originally of silver, afterwards of copper, worth 5 deniers; also a silver coin of Henry V current in the parts of France then held by the English, worth about 8 pence .",
+    "nudge": "The white spot in the centre of a target; hence the object to which anything is directed or aimed, the range of such aim .",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small French coin, originally of silver, afterwards of copper, worth 5 deniers; also a silver coin of Henry V current in the parts of France then held by the English, worth about 8 pence .",
+    "example": "the double blank",
+    "phonetic": "/blæŋk/"
+  },
+  "updatedAt": "2026-07-22T03:12:27.655Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1498,
+  "date": "2025-07-26",
+  "answer": "haunt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A place at which one is regularly found; a habitation or hangout.",
+    "nudge": "A feeding place for animals.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A place at which one is regularly found; a habitation or hangout.",
+    "example": "I went back the town I used to live and visited all my old haunts.",
+    "phonetic": "/hænt/"
+  },
+  "relatedWords": [
+    "dwell",
+    "live",
+    "nag"
+  ],
+  "updatedAt": "2026-07-22T03:12:13.492Z"
+}

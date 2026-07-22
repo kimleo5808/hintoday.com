@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 699,
+  "date": "2023-05-19",
+  "answer": "grief",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Suffering, hardship.",
+    "nudge": "Pain of mind arising from misfortune, significant personal loss, bereavement, misconduct of oneself or others, etc.; sorrow; sadness.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Suffering, hardship.",
+    "example": "She was worn out from so much grief.",
+    "phonetic": "/ɡɹiːf/"
+  },
+  "updatedAt": "2026-07-22T03:44:33.307Z"
+}

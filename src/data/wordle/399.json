@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 399,
+  "date": "2022-07-23",
+  "answer": "midge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various small two-winged flies, for example, from the family Chironomidae or non-biting ___, the family Chaoboridae or phantom ___, and the family Ceratopogonidae or biting ___, all belonging to the order Diptera",
+    "nudge": "Any bait or lure designed to resemble a ___",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various small two-winged flies, for example, from the family Chironomidae or non-biting midges, the family Chaoboridae or phantom midges, and the family Ceratopogonidae or biting midges, all belonging to the order Diptera",
+    "phonetic": "/mɪdʒ/"
+  },
+  "updatedAt": "2026-07-22T03:56:52.376Z"
+}

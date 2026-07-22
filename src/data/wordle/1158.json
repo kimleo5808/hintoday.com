@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1158,
+  "date": "2024-08-20",
+  "answer": "delay",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A period of time before an event occurs; the act of ___; procrastination; lingering inactivity.",
+    "nudge": "An audio effects unit that introduces a controlled ___.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A period of time before an event occurs; the act of delaying; procrastination; lingering inactivity.",
+    "example": "the delay before the echo of a sound",
+    "phonetic": "/dɪˈleɪ/"
+  },
+  "relatedWords": [
+    "calm",
+    "moderate",
+    "quell",
+    "cunctation"
+  ],
+  "updatedAt": "2026-07-22T03:25:55.401Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1266,
+  "date": "2024-12-06",
+  "answer": "shove",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An all-in bet.",
+    "nudge": "A forward movement of packed river-ice.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rough push.",
+    "phonetic": "/ʃʌv/"
+  },
+  "updatedAt": "2026-07-22T03:21:31.745Z"
+}

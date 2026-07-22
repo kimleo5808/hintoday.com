@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1396,
+  "date": "2025-04-15",
+  "answer": "ashen",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Made from the wood of the ash-tree.",
+    "nudge": "Of or resembling ashes.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Made from the wood of the ash-tree.",
+    "example": "An ashen bow and quiver of arrows beside.",
+    "phonetic": "/ˈæʃ.ɪn/"
+  },
+  "updatedAt": "2026-07-22T03:16:16.534Z"
+}

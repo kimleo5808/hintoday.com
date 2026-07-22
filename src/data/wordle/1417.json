@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1417,
+  "date": "2025-05-06",
+  "answer": "suite",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A retinue or company of attendants, as of a distinguished personage",
+    "nudge": "A connected series or succession of objects; a number of things used or classed together",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A retinue or company of attendants, as of a distinguished personage",
+    "example": "the ambassador's suite",
+    "phonetic": "/swiːt/"
+  },
+  "updatedAt": "2026-07-22T03:15:26.917Z"
+}

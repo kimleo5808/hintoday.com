@@ -1,0 +1,14 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 42,
+  "date": "2021-07-31",
+  "answer": "sower",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-07-22T04:11:47.438Z"
+}

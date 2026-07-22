@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 335,
+  "date": "2022-05-20",
+  "answer": "gamer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who plays any kind of game.",
+    "nudge": "A person whose hobby is video games.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who plays any kind of game.",
+    "phonetic": "/ˈɡeɪmɚ/"
+  },
+  "relatedWords": [
+    "courageous",
+    "daring",
+    "disposed",
+    "favorable"
+  ],
+  "updatedAt": "2026-07-22T03:59:29.671Z"
+}

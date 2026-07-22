@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1545,
+  "date": "2025-09-11",
+  "answer": "chair",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An item of furniture used to sit on or in, comprising a seat, legs, back, and sometimes arm rests, for use by one person. Compare stool, couch, sofa, settee, loveseat and bench.",
+    "nudge": "The seating position of a particular musician in an orchestra.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An item of furniture used to sit on or in, comprising a seat, legs, back, and sometimes arm rests, for use by one person. Compare stool, couch, sofa, settee, loveseat and bench.",
+    "example": "All I need to weather a snowstorm is hot coffee, a warm fire, a good book and a comfortable chair.",
+    "phonetic": "/t͡ʃɛə(ɹ)/"
+  },
+  "relatedWords": [
+    "officer",
+    "presider",
+    "presiding"
+  ],
+  "updatedAt": "2026-07-22T03:10:21.097Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1166,
+  "date": "2024-08-28",
+  "answer": "lithe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "Slim but not skinny.",
+    "nudge": "Capable of being easily bent; flexible.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To go.",
+    "example": "lithe weather",
+    "phonetic": "/laɪð/"
+  },
+  "relatedWords": [
+    "clement",
+    "gentle",
+    "mellow",
+    "flexible"
+  ],
+  "updatedAt": "2026-07-22T03:25:36.010Z"
+}

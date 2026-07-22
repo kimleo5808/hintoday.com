@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 367,
+  "date": "2022-06-21",
+  "answer": "gloat",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act or instance of ___.",
+    "nudge": "To exhibit a conspicuous (sometimes malevolent) pleasure or sense of self-satisfaction, often at an adversary's misfortune.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act or instance of gloating.",
+    "phonetic": "/ɡləʊt/"
+  },
+  "updatedAt": "2026-07-22T03:58:10.738Z"
+}

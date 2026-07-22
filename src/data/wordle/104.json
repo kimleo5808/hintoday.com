@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 104,
+  "date": "2021-10-01",
+  "answer": "spray",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fine, gentle, dispersed mist of liquid.",
+    "nudge": "A pressurized container; an atomizer.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fine, gentle, dispersed mist of liquid.",
+    "example": "The sailor could feel the spray from the waves.",
+    "phonetic": "/spɹeɪ/"
+  },
+  "updatedAt": "2026-07-22T04:09:10.424Z"
+}

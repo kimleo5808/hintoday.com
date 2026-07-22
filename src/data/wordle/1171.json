@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1171,
+  "date": "2024-09-02",
+  "answer": "camel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A beast of burden, much used in desert areas, of the genus Camelus.",
+    "nudge": "A light brownish color, like that of a ___ (also called ___ brown).",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A beast of burden, much used in desert areas, of the genus Camelus.",
+    "example": "Are you having a giraffe?!",
+    "phonetic": "/ˈkæməl/"
+  },
+  "relatedWords": [
+    "oont",
+    "bubble",
+    "camelopard"
+  ],
+  "updatedAt": "2026-07-22T03:25:23.828Z"
+}

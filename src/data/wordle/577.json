@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 577,
+  "date": "2023-01-17",
+  "answer": "adopt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To take by choice into relationship (a child, heir, friend, citizen, etc.)",
+    "nudge": "To take or receive as one's own what is not so naturally.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To take by choice into relationship (a child, heir, friend, citizen, etc.)",
+    "example": "He adopted a new look in order to fit in with his new workmates.",
+    "phonetic": "/əˈdɒpt/"
+  },
+  "updatedAt": "2026-07-22T03:49:31.270Z"
+}

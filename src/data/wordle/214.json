@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 214,
+  "date": "2022-01-19",
+  "answer": "point",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A discrete division of something.",
+    "nudge": "A sharp extremity.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A discrete division of something.",
+    "example": "point de Venise; Brussels point",
+    "phonetic": "/pɔɪnt/"
+  },
+  "relatedWords": [
+    "spot",
+    "ord",
+    "location",
+    "place"
+  ],
+  "updatedAt": "2026-07-22T04:04:32.749Z"
+}

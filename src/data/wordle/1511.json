@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1511,
+  "date": "2025-08-08",
+  "answer": "imbue",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To wet or stain an object completely with some physical quality.",
+    "nudge": "In general, to act in a way which results in an object becoming completely permeated or impregnated by some quality.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To wet or stain an object completely with some physical quality.",
+    "example": "The shirt was imbued with his scent.",
+    "phonetic": "/ɪmˈbjuː/"
+  },
+  "updatedAt": "2026-07-22T03:11:42.724Z"
+}

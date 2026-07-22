@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1621,
+  "date": "2025-11-26",
+  "answer": "hovel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An open shed for sheltering cattle, or protecting produce, etc., from the weather.",
+    "nudge": "A poor cottage; a small, mean house; a hut.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An open shed for sheltering cattle, or protecting produce, etc., from the weather.",
+    "phonetic": "/ˈhɒvəl/"
+  },
+  "updatedAt": "2026-07-22T03:07:15.071Z"
+}

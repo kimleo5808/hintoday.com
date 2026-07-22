@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1293,
+  "date": "2025-01-02",
+  "answer": "chose",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To pick; to make the choice of; to select.",
+    "nudge": "To decide to act in a certain way.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To pick; to make the choice of; to select.",
+    "example": "I chose a nice ripe apple from the fruit bowl.",
+    "phonetic": "/tʃəʊz/"
+  },
+  "updatedAt": "2026-07-22T03:20:25.671Z"
+}

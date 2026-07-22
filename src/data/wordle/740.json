@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 740,
+  "date": "2023-06-29",
+  "answer": "diner",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who dines.",
+    "nudge": "A dining car in a railroad train.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who dines.",
+    "phonetic": "/ˈdaɪnə(ɹ)/"
+  },
+  "relatedWords": [
+    "pub"
+  ],
+  "updatedAt": "2026-07-22T03:42:54.012Z"
+}

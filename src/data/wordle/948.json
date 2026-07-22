@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 948,
+  "date": "2024-01-23",
+  "answer": "still",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A period of calm or silence.",
+    "nudge": "A photograph, as opposed to movie footage.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A period of calm or silence.",
+    "example": "the still of the night",
+    "phonetic": "/stɪl/"
+  },
+  "relatedWords": [
+    "lull",
+    "quiet",
+    "respite",
+    "rest"
+  ],
+  "updatedAt": "2026-07-22T03:34:25.611Z"
+}

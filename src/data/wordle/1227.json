@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1227,
+  "date": "2024-10-28",
+  "answer": "bawdy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Soiled, dirty.",
+    "nudge": "Obscene; filthy; unchaste.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Soiled, dirty.",
+    "phonetic": "/ˈbɔːdi/"
+  },
+  "updatedAt": "2026-07-22T03:23:07.546Z"
+}

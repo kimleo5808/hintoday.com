@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1464,
+  "date": "2025-06-22",
+  "answer": "thrum",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thrumming sound; a hum or vibration.",
+    "nudge": "A spicy taste; a tang.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thrumming sound; a hum or vibration.",
+    "example": "She watched as he thrummed the guitar strings absently.",
+    "phonetic": "/θɹʌm/"
+  },
+  "updatedAt": "2026-07-22T03:13:34.196Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1841,
+  "date": "2026-07-04",
+  "answer": "pizza",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A baked Italian dish of a thinly rolled bread dough crust typically topped before baking with tomato sauce, cheese and other ingredients such as meat, vegetables or fruit",
+    "nudge": "A single instance of this dish",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A baked Italian dish of a thinly rolled bread dough crust typically topped before baking with tomato sauce, cheese and other ingredients such as meat, vegetables or fruit",
+    "example": "Want to go out for pizza tonight?",
+    "phonetic": "/ˈpiːt.sə/"
+  },
+  "relatedWords": [
+    "pie"
+  ],
+  "updatedAt": "2026-07-22T02:58:25.874Z"
+}

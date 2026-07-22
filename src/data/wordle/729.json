@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 729,
+  "date": "2023-06-18",
+  "answer": "shyly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In a shy manner.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 0,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In a shy manner."
+  },
+  "updatedAt": "2026-07-22T03:43:20.619Z"
+}

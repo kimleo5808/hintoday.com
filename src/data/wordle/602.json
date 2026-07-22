@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 602,
+  "date": "2023-02-11",
+  "answer": "debug",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The action, or a session, of reviewing source code to find and eliminate errors.",
+    "nudge": "To search for and eliminate malfunctioning elements or errors in something, especially a computer program or machinery.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The action, or a session, of reviewing source code to find and eliminate errors.",
+    "phonetic": "/diːˈbʌɡ/"
+  },
+  "relatedWords": [
+    "delouse",
+    "diagnose",
+    "troubleshoot"
+  ],
+  "updatedAt": "2026-07-22T03:48:30.341Z"
+}

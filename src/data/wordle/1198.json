@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1198,
+  "date": "2024-09-29",
+  "answer": "rider",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who rides, often on a horse or a motorcycle.",
+    "nudge": "A provision annexed to a bill under the consideration of a legislature, having little connection with the subject matter of the bill.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who rides, often on a horse or a motorcycle.",
+    "phonetic": "/ˈɹaɪ.də(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:24:17.982Z"
+}

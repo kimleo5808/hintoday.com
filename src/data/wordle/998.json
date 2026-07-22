@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 998,
+  "date": "2024-03-13",
+  "answer": "local",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who lives near a given place.",
+    "nudge": "A branch of a nationwide organization such as a trade union.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who lives near a given place.",
+    "example": "It's easy to tell the locals from the tourists.",
+    "phonetic": "/ˈləʊkl̩/"
+  },
+  "relatedWords": [
+    "stopper",
+    "topical"
+  ],
+  "updatedAt": "2026-07-22T03:32:24.150Z"
+}

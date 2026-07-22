@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 728,
+  "date": "2023-06-17",
+  "answer": "ranch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large plot of land used for raising cattle, sheep or other livestock.",
+    "nudge": "A small farm that cultivates vegetables and/or livestock, especially one in the Southwestern United States.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large plot of land used for raising cattle, sheep or other livestock.",
+    "example": "Formally the widow still ranches, but in fact she leaves all ranching to the foreman.",
+    "phonetic": "/ɹɑːntʃ/"
+  },
+  "updatedAt": "2026-07-22T03:43:23.048Z"
+}

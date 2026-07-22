@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 445,
+  "date": "2022-09-07",
+  "answer": "leery",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Cautious, suspicious, wary, hesitant, or nervous about something; having reservations or concerns.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Cautious, suspicious, wary, hesitant, or nervous about something; having reservations or concerns.",
+    "example": "Since he was bitten by a dog when he was young, he has always been leery of animals.",
+    "phonetic": "/ˈlɪə.ɹi/"
+  },
+  "updatedAt": "2026-07-22T03:54:56.288Z"
+}

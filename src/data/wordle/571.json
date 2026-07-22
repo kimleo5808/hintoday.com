@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 571,
+  "date": "2023-01-11",
+  "answer": "sedan",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An enclosed windowed chair suitable for a single occupant, carried by at least two porters, in equal numbers in front and behind, using wooden rails that passed through metal brackets on the sides of the chair.",
+    "nudge": "An automobile designed in a configuration with separate compartments for engine space, driver/passenger space and luggage space.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An enclosed windowed chair suitable for a single occupant, carried by at least two porters, in equal numbers in front and behind, using wooden rails that passed through metal brackets on the sides of the chair.",
+    "phonetic": "/səˈdæn/"
+  },
+  "relatedWords": [
+    "saloon",
+    "litter"
+  ],
+  "updatedAt": "2026-07-22T03:49:45.791Z"
+}

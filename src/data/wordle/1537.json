@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1537,
+  "date": "2025-09-03",
+  "answer": "fetch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act of ___, of bringing something from a distance.",
+    "nudge": "The object of ___; the source of an attraction; a force, propensity, or quality which attracts.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of fetching, of bringing something from a distance.",
+    "example": "If you put some new tyres on it, and clean it up a bit, the car should fetch about $5,000",
+    "phonetic": "/fɛtʃ/"
+  },
+  "relatedWords": [
+    "contrivance",
+    "dodge"
+  ],
+  "updatedAt": "2026-07-22T03:10:40.608Z"
+}

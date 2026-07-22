@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1687,
+  "date": "2026-01-31",
+  "answer": "allot",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To distribute or apportion by (or as if by) lot.",
+    "nudge": "To assign or designate as a task or for a purpose.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To distribute or apportion by (or as if by) lot.",
+    "phonetic": "/əˈlɒt/"
+  },
+  "updatedAt": "2026-07-22T03:04:31.123Z"
+}

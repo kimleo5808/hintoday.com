@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1527,
+  "date": "2025-08-24",
+  "answer": "spore",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A reproductive particle, usually a single cell, released by a fungus, alga, or plant that may germinate into another.",
+    "nudge": "A thick resistant particle produced by a bacterium or protist to survive in harsh or unfavorable conditions.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A reproductive particle, usually a single cell, released by a fungus, alga, or plant that may germinate into another.",
+    "phonetic": "/spɔː/"
+  },
+  "updatedAt": "2026-07-22T03:11:04.334Z"
+}

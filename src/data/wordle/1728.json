@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1728,
+  "date": "2026-03-13",
+  "answer": "eaten",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To ingest; to be ingested.",
+    "nudge": "To cause (someone) to worry.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To ingest; to be ingested.",
+    "example": "What’s eating you?",
+    "phonetic": "/ˈiːt(ə)n/"
+  },
+  "relatedWords": [
+    "bother",
+    "disturb",
+    "worry",
+    "consume"
+  ],
+  "updatedAt": "2026-07-22T03:02:52.569Z"
+}

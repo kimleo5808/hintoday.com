@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 487,
+  "date": "2022-10-19",
+  "answer": "quirk",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An idiosyncrasy; a slight glitch, mannerism; something unusual about the manner or style of something or someone",
+    "nudge": "An acute angle dividing a molding; a groove that runs lengthwise between the upper part of a moulding and a soffit",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An idiosyncrasy; a slight glitch, mannerism; something unusual about the manner or style of something or someone",
+    "example": "The car steers cleanly, but the gearshift has a few quirks.",
+    "phonetic": "/kwɜːk/"
+  },
+  "updatedAt": "2026-07-22T03:53:10.722Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 687,
+  "date": "2023-05-07",
+  "answer": "ghoul",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(Muslim demonology) A demon said to feed on corpses.",
+    "nudge": "A graverobber.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(Muslim demonology) A demon said to feed on corpses.",
+    "phonetic": "/ɡuːl/"
+  },
+  "updatedAt": "2026-07-22T03:45:03.027Z"
+}

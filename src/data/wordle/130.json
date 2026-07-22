@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 130,
+  "date": "2021-10-27",
+  "answer": "boozy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(of a person) Intoxicated by alcohol.",
+    "nudge": "(of a person) Inclined to consume a significant amount of alcohol.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(of a person) Intoxicated by alcohol.",
+    "example": "We all had hangovers after a boozy weekend in town.",
+    "phonetic": "/ˈbuːzi/"
+  },
+  "relatedWords": [
+    "drunk",
+    "sottish"
+  ],
+  "updatedAt": "2026-07-22T04:08:01.461Z"
+}

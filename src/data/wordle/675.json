@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 675,
+  "date": "2023-04-25",
+  "answer": "joker",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who makes jokes.",
+    "nudge": "A funny person.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who makes jokes.",
+    "example": "Some joker keeps throwing eggs at my windows.",
+    "phonetic": "/ˈdʒəʊkə/"
+  },
+  "relatedWords": [
+    "fool",
+    "jester"
+  ],
+  "updatedAt": "2026-07-22T03:45:32.367Z"
+}

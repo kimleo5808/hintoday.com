@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1254,
+  "date": "2024-11-24",
+  "answer": "twist",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Anything ___, or the act of ___.",
+    "nudge": "The form given in ___.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A twisting force.",
+    "example": "Damascus twist",
+    "phonetic": "/twɪst/"
+  },
+  "updatedAt": "2026-07-22T03:22:01.422Z"
+}

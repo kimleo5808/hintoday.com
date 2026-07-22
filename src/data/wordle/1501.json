@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1501,
+  "date": "2025-07-29",
+  "answer": "omega",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The twenty-fourth letter of the Classical and the Modern Greek alphabet, and the twenty-eighth letter of the Old and the Ancient Greek alphabet, i.e. the last letter of every Greek alphabet. Uppercase version: Ω; lowercase: ω.",
+    "nudge": "(often capitalized) The end; the final, last or ultimate in a sequence.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The twenty-fourth letter of the Classical and the Modern Greek alphabet, and the twenty-eighth letter of the Old and the Ancient Greek alphabet, i.e. the last letter of every Greek alphabet. Uppercase version: Ω; lowercase: ω.",
+    "phonetic": "/ˈəʊmiːɡə/"
+  },
+  "relatedWords": [
+    "elasticity",
+    "lambda"
+  ],
+  "updatedAt": "2026-07-22T03:12:06.576Z"
+}

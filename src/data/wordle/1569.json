@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1569,
+  "date": "2025-10-05",
+  "answer": "plane",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A level or flat surface.",
+    "nudge": "A flat surface extending infinitely in all directions (e.g. horizontal or vertical ___).",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A level or flat surface.",
+    "phonetic": "/pleɪn/"
+  },
+  "updatedAt": "2026-07-22T03:09:24.862Z"
+}

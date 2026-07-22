@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 980,
+  "date": "2024-02-24",
+  "answer": "piper",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A musician who plays a pipe.",
+    "nudge": "A baby pigeon.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A musician who plays a pipe.",
+    "example": "Some ballparks have signs saying \"No pepper games\".",
+    "phonetic": "/ˈpaɪ.pə/"
+  },
+  "relatedWords": [
+    "chick",
+    "squab",
+    "bagpiper"
+  ],
+  "updatedAt": "2026-07-22T03:33:07.862Z"
+}

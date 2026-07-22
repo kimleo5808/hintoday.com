@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 959,
+  "date": "2024-02-03",
+  "answer": "micro",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(gaming slang) micromanagement",
+    "nudge": "(gaming slang) to micromanage",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(gaming slang) micromanagement",
+    "example": "At the micro level he was a good manager. At the macro level he failed.",
+    "phonetic": "/ˈmaɪ.kɹoʊ/"
+  },
+  "relatedWords": [
+    "pc"
+  ],
+  "updatedAt": "2026-07-22T03:33:58.911Z"
+}

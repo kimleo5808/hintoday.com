@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1116,
+  "date": "2024-07-09",
+  "answer": "blare",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Dazzling, often garish, brilliance.",
+    "nudge": "To make a loud sound.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A loud sound.",
+    "example": "I can hardly hear you over the blare of the radio.",
+    "phonetic": "/blɛə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:27:36.116Z"
+}

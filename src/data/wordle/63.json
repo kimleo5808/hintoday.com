@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 63,
+  "date": "2021-08-21",
+  "answer": "drain",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A conduit allowing liquid to flow out of an otherwise contained volume; a plughole (UK)",
+    "nudge": "An access point or conduit for rainwater that ___ directly downstream in a (drainage) basin without going through sewers or water treatment in order to prevent or belay floods.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A conduit allowing liquid to flow out of an otherwise contained volume; a plughole (UK)",
+    "example": "The drain in the kitchen sink is clogged.",
+    "phonetic": "/dɹeɪn/"
+  },
+  "updatedAt": "2026-07-22T04:10:54.170Z"
+}

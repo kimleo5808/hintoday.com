@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 997,
+  "date": "2024-03-12",
+  "answer": "heave",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An effort to raise something, such as a weight or one's own body, or to move something heavy.",
+    "nudge": "An upward motion; a rising; a swell or distention, as of the breast in difficult breathing, of the waves, of the earth in an earthquake, etc.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An effort to raise something, such as a weight or one's own body, or to move something heavy.",
+    "example": "We heaved the chest-of-drawers on to the second-floor landing.",
+    "phonetic": "/hiːv/"
+  },
+  "updatedAt": "2026-07-22T03:32:27.205Z"
+}

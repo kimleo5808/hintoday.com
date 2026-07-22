@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1746,
+  "date": "2026-03-31",
+  "answer": "swamp",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A piece of wet, spongy land; low ground saturated with water; soft, wet ground which may have a growth of certain kinds of trees, but is unfit for agricultural or pastoral purposes.",
+    "nudge": "A type of wetland that stretches for vast distances, and is home to many creatures which have adapted specifically to that environment.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A piece of wet, spongy land; low ground saturated with water; soft, wet ground which may have a growth of certain kinds of trees, but is unfit for agricultural or pastoral purposes.",
+    "example": "The boat was swamped in the storm.",
+    "phonetic": "/swɒmp/"
+  },
+  "updatedAt": "2026-07-22T03:02:09.425Z"
+}

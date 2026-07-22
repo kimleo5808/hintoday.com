@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 385,
+  "date": "2022-07-09",
+  "answer": "stead",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A place, or spot, in general.",
+    "nudge": "A place where a person normally rests; a seat.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A place, or spot, in general.",
+    "phonetic": "/stɛd/"
+  },
+  "updatedAt": "2026-07-22T03:57:26.388Z"
+}

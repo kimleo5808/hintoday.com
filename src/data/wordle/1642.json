@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1642,
+  "date": "2025-12-17",
+  "answer": "grass",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any plant of the family Poaceae, characterized by leaves that arise from nodes in the stem and leaf bases that wrap around the stem, especially those grown as ground cover rather than for grain.",
+    "nudge": "Various plants not in family Poaceae that resemble ___.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any plant of the family Poaceae, characterized by leaves that arise from nodes in the stem and leaf bases that wrap around the stem, especially those grown as ground cover rather than for grain.",
+    "example": "What just happened must remain secret. Don't be a 'grass.",
+    "phonetic": "[ɡɹ̠äːs]"
+  },
+  "relatedWords": [
+    "breakup",
+    "spring",
+    "springtime",
+    "ephemera"
+  ],
+  "updatedAt": "2026-07-22T03:06:20.914Z"
+}

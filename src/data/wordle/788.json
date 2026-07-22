@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 788,
+  "date": "2023-08-16",
+  "answer": "scrub",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who labors hard and lives meanly; a mean fellow.",
+    "nudge": "One who is incompetent or unable to complete easy tasks.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who labors hard and lives meanly; a mean fellow.",
+    "example": "What a scrub! Instead of washing the dishes she put the used food on her face!",
+    "phonetic": "/skɹʌb/"
+  },
+  "relatedWords": [
+    "seek"
+  ],
+  "updatedAt": "2026-07-22T03:40:56.246Z"
+}

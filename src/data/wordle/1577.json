@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1577,
+  "date": "2025-10-13",
+  "answer": "beard",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Facial hair on the chin, cheeks, jaw and neck.",
+    "nudge": "The cluster of small feathers at the base of the beak in some birds.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Facial hair on the chin, cheeks, jaw and neck.",
+    "example": "the beard of grain",
+    "phonetic": "/bɪəd/"
+  },
+  "updatedAt": "2026-07-22T03:09:06.000Z"
+}

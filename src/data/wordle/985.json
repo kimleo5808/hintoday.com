@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 985,
+  "date": "2024-02-29",
+  "answer": "image",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An optical or other representation of a real object; a graphic; a picture.",
+    "nudge": "A mental picture of something not real or not present.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An optical or other representation of a real object; a graphic; a picture.",
+    "example": "The Bible forbids the worship of graven images.",
+    "phonetic": "/ˈɪmɪd͡ʒ/"
+  },
+  "relatedWords": [
+    "idea",
+    "picture",
+    "value",
+    "range"
+  ],
+  "updatedAt": "2026-07-22T03:32:55.837Z"
+}

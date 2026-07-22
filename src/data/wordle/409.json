@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 409,
+  "date": "2022-08-02",
+  "answer": "coyly",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In a coy manner.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In a coy manner.",
+    "phonetic": "/ˈkɔɪli/"
+  },
+  "updatedAt": "2026-07-22T03:56:27.076Z"
+}

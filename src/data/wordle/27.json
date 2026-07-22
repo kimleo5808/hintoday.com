@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 27,
+  "date": "2021-07-16",
+  "answer": "marry",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To enter into the conjugal or connubial state; to take a husband or a wife.",
+    "nudge": "(in passive) To be joined to (someone) as spouse according to law or custom.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To enter into the conjugal or connubial state; to take a husband or a wife.",
+    "example": "Neither of her daughters showed any desire to marry.",
+    "phonetic": "/ˈmæɹɪ/"
+  },
+  "updatedAt": "2026-07-22T04:12:25.733Z"
+}

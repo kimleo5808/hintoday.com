@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 151,
+  "date": "2021-11-17",
+  "answer": "heron",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long-legged, long-necked wading bird of the family Ardeidae.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long-legged, long-necked wading bird of the family Ardeidae.",
+    "phonetic": "/ˈhɛɹən/"
+  },
+  "updatedAt": "2026-07-22T04:07:10.166Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1082,
+  "date": "2024-06-05",
+  "answer": "organ",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A larger part of an organism, composed of tissues that perform similar functions.",
+    "nudge": "(by extension) A body of an organization dedicated to the performing of certain functions.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A larger part of an organism, composed of tissues that perform similar functions.",
+    "example": "bodily organs",
+    "phonetic": "/ˈɔː.ɡən/"
+  },
+  "updatedAt": "2026-07-22T03:28:58.870Z"
+}

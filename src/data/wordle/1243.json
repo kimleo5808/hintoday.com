@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1243,
+  "date": "2024-11-13",
+  "answer": "primp",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To spend time improving one's appearance, often in front of a mirror.",
+    "nudge": "To dress in an affected manner.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To spend time improving one's appearance, often in front of a mirror.",
+    "phonetic": "/pɹɪmp/"
+  },
+  "updatedAt": "2026-07-22T03:22:28.675Z"
+}

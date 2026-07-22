@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 595,
+  "date": "2023-02-04",
+  "answer": "unlit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Not lit"
+  },
+  "updatedAt": "2026-07-22T03:48:47.299Z"
+}

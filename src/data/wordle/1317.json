@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1317,
+  "date": "2025-01-26",
+  "answer": "sunny",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(of weather or a day) Featuring a lot of sunshine.",
+    "nudge": "(of a place) Receiving a lot of sunshine.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sunfish.",
+    "example": "Whilst it may be sunny today, the weather forecast is predicting rain.",
+    "phonetic": "/ˈsʌni/"
+  },
+  "relatedWords": [
+    "bright",
+    "cheerful",
+    "sunlit",
+    "sunshiny"
+  ],
+  "updatedAt": "2026-07-22T03:19:26.356Z"
+}

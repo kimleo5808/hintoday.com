@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 295,
+  "date": "2022-04-10",
+  "answer": "black",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The colour/color perceived in the absence of light, but also when no light is reflected, but rather absorbed.",
+    "nudge": "A ___ dye or pigment.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The colour/color perceived in the absence of light, but also when no light is reflected, but rather absorbed.",
+    "example": "At this point black makes a disastrous move.",
+    "phonetic": "/blak/"
+  },
+  "relatedWords": [
+    "blackball",
+    "blacklist",
+    "blacken",
+    "darken"
+  ],
+  "updatedAt": "2026-07-22T04:01:07.570Z"
+}

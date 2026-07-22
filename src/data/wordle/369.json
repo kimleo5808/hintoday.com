@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 369,
+  "date": "2022-06-23",
+  "answer": "brink",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The edge, margin, or border of a steep place, as of a precipice; a bank or edge.",
+    "nudge": "The edge or border",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The edge, margin, or border of a steep place, as of a precipice; a bank or edge.",
+    "example": "the brink of a river",
+    "phonetic": "/bɹɪŋk/"
+  },
+  "updatedAt": "2026-07-22T03:58:05.804Z"
+}

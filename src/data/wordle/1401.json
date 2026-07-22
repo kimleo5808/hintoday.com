@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1401,
+  "date": "2025-04-20",
+  "answer": "patch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A piece of cloth, or other suitable material, sewed or otherwise fixed upon a garment to repair or strengthen it, especially upon an old garment to cover a hole.",
+    "nudge": "A small piece of anything used to repair damage or a breach; as, a ___ on a kettle, a roof, etc.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A piece of cloth, or other suitable material, sewed or otherwise fixed upon a garment to repair or strengthen it, especially upon an old garment to cover a hole.",
+    "example": "His sleeves had patches on the elbows where different fabric had been sewn on to replace material that had worn away.",
+    "phonetic": "/pætʃ/"
+  },
+  "relatedWords": [
+    "tract",
+    "area",
+    "blotch",
+    "period"
+  ],
+  "updatedAt": "2026-07-22T03:16:04.709Z"
+}

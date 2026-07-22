@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1245,
+  "date": "2024-11-15",
+  "answer": "tacky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of a substance, slightly sticky.",
+    "nudge": "A scrubby, neglected horse.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of a substance, slightly sticky.",
+    "example": "This paint isn't dry yet; it's still a bit tacky.",
+    "phonetic": "/ˈtæki/"
+  },
+  "relatedWords": [
+    "dowdy",
+    "flashy",
+    "garish",
+    "showy"
+  ],
+  "updatedAt": "2026-07-22T03:22:23.904Z"
+}

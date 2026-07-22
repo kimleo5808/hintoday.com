@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1581,
+  "date": "2025-10-17",
+  "answer": "gross",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Twelve dozen = 144.",
+    "nudge": "The total nominal earnings or amount, before taxes, expenses, exceptions or similar are deducted. That which remains after all deductions is called net.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Twelve dozen = 144.",
+    "example": "The movie grossed three million on the first weekend.",
+    "phonetic": "/ɡɹəʊs/"
+  },
+  "relatedWords": [
+    "aggregate",
+    "entire",
+    "overall",
+    "total"
+  ],
+  "updatedAt": "2026-07-22T03:08:56.496Z"
+}

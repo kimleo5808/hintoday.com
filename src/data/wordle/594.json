@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 594,
+  "date": "2023-02-03",
+  "answer": "tasty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having a pleasant or satisfying flavor; delicious.",
+    "nudge": "Having or showing good taste; tasteful.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having a pleasant or satisfying flavor; delicious.",
+    "example": "You could make this tasty meal for breakfast.",
+    "phonetic": "/ˈteɪsti/"
+  },
+  "updatedAt": "2026-07-22T03:48:49.801Z"
+}

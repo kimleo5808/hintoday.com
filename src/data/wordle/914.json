@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 914,
+  "date": "2023-12-20",
+  "answer": "small",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any part of something that is smaller or slimmer than the rest, now usually with anatomical reference to the back.",
+    "nudge": "To make little or less.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any part of something that is smaller or slimmer than the rest, now usually with anatomical reference to the back.",
+    "example": "A small group.",
+    "phonetic": "/smoːl/"
+  },
+  "relatedWords": [
+    "little",
+    "microscopic",
+    "minuscule",
+    "minute"
+  ],
+  "updatedAt": "2026-07-22T03:35:47.796Z"
+}

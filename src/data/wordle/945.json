@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 945,
+  "date": "2024-01-20",
+  "answer": "large",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An old musical note, equal to two longas, four breves, or eight semibreves.",
+    "nudge": "Liberality, generosity.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An old musical note, equal to two longas, four breves, or eight semibreves.",
+    "example": "Getting a car tricked out like that will cost you 50 large.",
+    "phonetic": "/ˈlɑːd͡ʒ/"
+  },
+  "relatedWords": [
+    "big",
+    "enormous",
+    "giant",
+    "gigantic"
+  ],
+  "updatedAt": "2026-07-22T03:34:32.971Z"
+}

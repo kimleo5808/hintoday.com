@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 315,
+  "date": "2022-04-30",
+  "answer": "larva",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An early stage of growth for some insects and amphibians, in which after hatching from their egg, insects are wingless and resemble a caterpillar or grub, and amphibians lack limbs and resemble fish.",
+    "nudge": "An animal in the aforementioned stage.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An early stage of growth for some insects and amphibians, in which after hatching from their egg, insects are wingless and resemble a caterpillar or grub, and amphibians lack limbs and resemble fish.",
+    "phonetic": "/ˈlɑː.və/"
+  },
+  "updatedAt": "2026-07-22T04:00:18.652Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 759,
+  "date": "2023-07-18",
+  "answer": "flyer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which flies, as a bird or insect.",
+    "nudge": "A machine that flies.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which flies, as a bird or insect."
+  },
+  "relatedWords": [
+    "circular",
+    "leaflet",
+    "aviator",
+    "aviatrix"
+  ],
+  "updatedAt": "2026-07-22T03:42:06.613Z"
+}

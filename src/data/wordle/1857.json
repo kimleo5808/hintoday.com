@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1857,
+  "date": "2026-07-20",
+  "answer": "diver",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone who dives, especially as a sport.",
+    "nudge": "Someone who works underwater; a frogman.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone who dives, especially as a sport.",
+    "phonetic": "/ˈdaɪ̯vəɹ/"
+  },
+  "relatedWords": [
+    "urinator"
+  ],
+  "updatedAt": "2026-07-22T02:57:49.768Z"
+}

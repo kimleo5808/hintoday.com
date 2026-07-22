@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1393,
+  "date": "2025-04-12",
+  "answer": "nurse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person (usually a woman) who takes care of other people’s young.",
+    "nudge": "A person trained to provide care for the sick.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wet nurse.",
+    "example": "They hired a nurse to care for their young boy.",
+    "phonetic": "/nɜːs/"
+  },
+  "relatedWords": [
+    "sip",
+    "husband"
+  ],
+  "updatedAt": "2026-07-22T03:16:23.710Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1729,
+  "date": "2026-03-14",
+  "answer": "ankle",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The skeletal joint which connects the foot with the leg; the uppermost portion of the foot and lowermost portion of the leg, which contain this skeletal joint.",
+    "nudge": "To cyclically angle the foot at the ___ while pedaling, to maximize the amount of work applied to the pedal during each revolution.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The skeletal joint which connects the foot with the leg; the uppermost portion of the foot and lowermost portion of the leg, which contain this skeletal joint.",
+    "phonetic": "/ˈæŋ.kəl/"
+  },
+  "updatedAt": "2026-07-22T03:02:50.159Z"
+}

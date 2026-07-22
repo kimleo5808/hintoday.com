@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1762,
+  "date": "2026-04-16",
+  "answer": "cubit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Various former units of length notionally based on the distance from a grown man's elbow to his fingertips, standardized in different places and times at values between 35 and 60 cm.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Various former units of length notionally based on the distance from a grown man's elbow to his fingertips, standardized in different places and times at values between 35 and 60 cm.",
+    "phonetic": "/ˈkjuː.bɪt/"
+  },
+  "relatedWords": [
+    "ulna",
+    "arshin",
+    "dira",
+    "ell"
+  ],
+  "updatedAt": "2026-07-22T03:01:30.620Z"
+}

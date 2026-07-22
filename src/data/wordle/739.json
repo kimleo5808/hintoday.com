@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 739,
+  "date": "2023-06-28",
+  "answer": "tract",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An area or expanse.",
+    "nudge": "A series of connected body organs, as in the digestive ___.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An area or expanse.",
+    "example": "an unexplored tract of sea",
+    "phonetic": "/tɹækt/"
+  },
+  "relatedWords": [
+    "system"
+  ],
+  "updatedAt": "2026-07-22T03:42:56.383Z"
+}

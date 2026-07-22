@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1195,
+  "date": "2024-09-26",
+  "answer": "thank",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An expression of appreciation; a thought.",
+    "nudge": "To express gratitude or appreciation toward.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An expression of appreciation; a thought.",
+    "example": "She thanked him for the lift.",
+    "phonetic": "[θaŋk]"
+  },
+  "updatedAt": "2026-07-22T03:24:25.300Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 331,
+  "date": "2022-05-16",
+  "answer": "delve",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To dig the ground, especially with a shovel.",
+    "nudge": "To search thoroughly and carefully for information, research, dig into, penetrate, fathom, trace out",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To dig the ground, especially with a shovel.",
+    "phonetic": "/dɛlv/"
+  },
+  "relatedWords": [
+    "dig",
+    "investigate",
+    "research"
+  ],
+  "updatedAt": "2026-07-22T03:59:40.193Z"
+}

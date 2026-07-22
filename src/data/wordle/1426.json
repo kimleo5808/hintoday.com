@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1426,
+  "date": "2025-05-15",
+  "answer": "eager",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Sharp; sour; acid.",
+    "nudge": "Sharp; keen; bitter; severe.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Sharp; sour; acid.",
+    "example": "I was eager to show my teacher how much I'd learned over the holidays.",
+    "phonetic": "/ˈiːɡə/"
+  },
+  "relatedWords": [
+    "raring"
+  ],
+  "updatedAt": "2026-07-22T03:15:05.242Z"
+}

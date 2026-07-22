@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 851,
+  "date": "2023-10-18",
+  "answer": "mercy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Relenting; forbearance to cause or allow harm to another.",
+    "nudge": "Forgiveness or compassion, especially toward those less fortunate.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Relenting; forbearance to cause or allow harm to another.",
+    "example": "She took mercy on him and quit embarrassing him.",
+    "phonetic": "/ˈmɜːsi/"
+  },
+  "updatedAt": "2026-07-22T03:38:21.949Z"
+}

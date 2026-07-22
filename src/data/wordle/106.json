@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 106,
+  "date": "2021-10-03",
+  "answer": "fjord",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long, narrow, deep inlet between cliffs.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long, narrow, deep inlet between cliffs.",
+    "phonetic": "/fiˈɔːd/"
+  },
+  "updatedAt": "2026-07-22T04:09:05.588Z"
+}

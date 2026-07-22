@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 954,
+  "date": "2024-01-29",
+  "answer": "leggy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(chiefly of a woman) Having long, attractive legs; long-legged.",
+    "nudge": "(chiefly of a woman) Exposing the bare or pantyhose-clad legs, especially the thighs.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(chiefly of a woman) Having long, attractive legs; long-legged.",
+    "example": "Fred preferred leggy blondes.",
+    "phonetic": "/ˈlɛɡi/"
+  },
+  "updatedAt": "2026-07-22T03:34:11.117Z"
+}

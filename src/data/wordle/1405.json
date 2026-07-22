@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1405,
+  "date": "2025-04-24",
+  "answer": "genie",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A jinn, a being descended from the jann, normally invisible to the human eye, but who may also appear in animal or human form.",
+    "nudge": "A fictional magical being that is typically bound to obey the commands of a mortal possessing its container.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A jinn, a being descended from the jann, normally invisible to the human eye, but who may also appear in animal or human form.",
+    "phonetic": "/ˈdʒiː.ni/"
+  },
+  "updatedAt": "2026-07-22T03:15:55.505Z"
+}

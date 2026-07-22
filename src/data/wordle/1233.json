@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1233,
+  "date": "2024-11-03",
+  "answer": "blaze",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fire, especially a fast-burning fire producing a lot of flames and light.",
+    "nudge": "Intense, direct light accompanied with heat.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fire, especially a fast-burning fire producing a lot of flames and light.",
+    "example": "to seek shelter from the blaze of the sun",
+    "phonetic": "/bleɪz/"
+  },
+  "updatedAt": "2026-07-22T03:22:52.957Z"
+}

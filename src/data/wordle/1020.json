@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1020,
+  "date": "2024-04-04",
+  "answer": "climb",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of getting to somewhere more elevated.",
+    "nudge": "An upwards struggle",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of climbing.",
+    "example": "Prices climbed steeply.",
+    "phonetic": "/klaɪm/"
+  },
+  "relatedWords": [
+    "scale"
+  ],
+  "updatedAt": "2026-07-22T03:31:31.055Z"
+}

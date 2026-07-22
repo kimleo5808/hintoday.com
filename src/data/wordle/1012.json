@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1012,
+  "date": "2024-03-27",
+  "answer": "stung",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To hurt, usually by introducing poison or a sharp point, or both.",
+    "nudge": "(of an insect) To bite.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To hurt, usually by introducing poison or a sharp point, or both.",
+    "example": "Right so came out an adder of a little heathbush, and it stung a knight in the foot.",
+    "phonetic": "/stʌŋ/"
+  },
+  "updatedAt": "2026-07-22T03:31:50.356Z"
+}

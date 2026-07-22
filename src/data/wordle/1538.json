@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1538,
+  "date": "2025-09-04",
+  "answer": "blend",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A mixture of two or more things.",
+    "nudge": "A word formed by combining two other words; a grammatical contamination, portmanteau word.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A mixture of two or more things.",
+    "example": "Our department has a good blend of experienced workers and young promise.",
+    "phonetic": "/blɛnd/"
+  },
+  "relatedWords": [
+    "combination",
+    "mix",
+    "mixture",
+    "frankenword"
+  ],
+  "updatedAt": "2026-07-22T03:10:38.110Z"
+}

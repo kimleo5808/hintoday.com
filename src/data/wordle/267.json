@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 267,
+  "date": "2022-03-13",
+  "answer": "focus",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A point at which reflected or refracted rays of light converge.",
+    "nudge": "A point of a conic at which rays reflected from a curve or surface converge.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A point at which reflected or refracted rays of light converge.",
+    "example": "The heat of sunlight at the focus of a magnifying glass can easily set dry leaves on fire.",
+    "phonetic": "/ˈfəʊ.kəs/"
+  },
+  "updatedAt": "2026-07-22T04:02:17.577Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1125,
+  "date": "2024-07-18",
+  "answer": "nerdy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(of a person) Being or like a nerd.",
+    "nudge": "(of a quality or interest) Of, pertaining to, in the style of, or appealing to nerds.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(of a person) Being or like a nerd.",
+    "example": "That guy is nerdy and weird.",
+    "phonetic": "/nɜː(ɹ)di/"
+  },
+  "relatedWords": [
+    "nerdish"
+  ],
+  "updatedAt": "2026-07-22T03:27:13.746Z"
+}

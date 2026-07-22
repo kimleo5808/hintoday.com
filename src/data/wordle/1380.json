@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1380,
+  "date": "2025-03-30",
+  "answer": "quota",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A proportional part or share; the share or proportion assigned to each in a division.",
+    "nudge": "A prescribed number or percentage that may serve as, for example, a maximum, a minimum, or a goal.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A proportional part or share; the share or proportion assigned to each in a division.",
+    "phonetic": "/ˈkwoʊtə/"
+  },
+  "relatedWords": [
+    "allocation",
+    "allotment",
+    "apportionment",
+    "quotum"
+  ],
+  "updatedAt": "2026-07-22T03:16:54.679Z"
+}

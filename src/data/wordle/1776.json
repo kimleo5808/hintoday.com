@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1776,
+  "date": "2026-04-30",
+  "answer": "crock",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stoneware or earthenware jar or storage container.",
+    "nudge": "A piece of broken pottery, a shard.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stoneware or earthenware jar or storage container.",
+    "example": "old crocks’ home",
+    "phonetic": "/kɹɒk/"
+  },
+  "relatedWords": [
+    "banger"
+  ],
+  "updatedAt": "2026-07-22T03:00:58.593Z"
+}

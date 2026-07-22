@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1207,
+  "date": "2024-10-08",
+  "answer": "joint",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The point where two components of a structure join, but are still able to rotate.",
+    "nudge": "The point where two components of a structure join rigidly.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The point where two components of a structure join, but are still able to rotate.",
+    "example": "This rod is free to swing at the joint with the platform.",
+    "phonetic": "/dʒɔɪnt/"
+  },
+  "relatedWords": [
+    "hinge",
+    "pivot",
+    "mutual",
+    "shared"
+  ],
+  "updatedAt": "2026-07-22T03:23:55.949Z"
+}

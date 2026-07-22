@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1602,
+  "date": "2025-11-07",
+  "answer": "peril",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A situation of serious and immediate danger.",
+    "nudge": "Something that causes, contains, or presents danger.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A situation of serious and immediate danger.",
+    "example": "The perils of the jungle (animals and insects, weather, etc)",
+    "phonetic": "/ˈpɛɹəl/"
+  },
+  "relatedWords": [
+    "danger",
+    "hazard",
+    "jeopardy",
+    "risk"
+  ],
+  "updatedAt": "2026-07-22T03:08:05.917Z"
+}

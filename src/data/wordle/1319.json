@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1319,
+  "date": "2025-01-28",
+  "answer": "fever",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A higher than normal body temperature of a person (or, generally, a mammal), usually caused by disease.",
+    "nudge": "(usually in combination with one or more preceding words) Any of various diseases.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A higher than normal body temperature of a person (or, generally, a mammal), usually caused by disease.",
+    "example": "\"I have a fever. I think I've the flu.\"",
+    "phonetic": "/ˈfiːvə/"
+  },
+  "relatedWords": [
+    "excitation",
+    "excitement",
+    "passion",
+    "pyrexia"
+  ],
+  "updatedAt": "2026-07-22T03:19:21.466Z"
+}

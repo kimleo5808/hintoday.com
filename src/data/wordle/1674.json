@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1674,
+  "date": "2026-01-18",
+  "answer": "sumac",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various shrubs or small trees of the genus Rhus and other genera in Anacardiaceae, particularly the elm-leaved ___, Sicilian ___, or tanner's ___ (Rhus coriaria).",
+    "nudge": "Dried and chopped-up leaves and stems of a plant of the genus Rhus, particularly the tanner's ___ (see sense 1), used for dyeing and tanning leather or for medicinal purposes.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various shrubs or small trees of the genus Rhus and other genera in Anacardiaceae, particularly the elm-leaved sumac, Sicilian sumac, or tanner's sumac (Rhus coriaria).",
+    "phonetic": "/ˈs(j)uːmæk/"
+  },
+  "updatedAt": "2026-07-22T03:05:02.841Z"
+}

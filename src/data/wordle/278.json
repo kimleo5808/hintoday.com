@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 278,
+  "date": "2022-03-24",
+  "answer": "chest",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A box, now usually a large strong box with a secure convex lid.",
+    "nudge": "The place in which public money is kept; a treasury.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A box, now usually a large strong box with a secure convex lid.",
+    "example": "The clothes are kept in a chest.",
+    "phonetic": "/t͡ʃɛst/"
+  },
+  "relatedWords": [
+    "trunk",
+    "breast"
+  ],
+  "updatedAt": "2026-07-22T04:01:49.205Z"
+}

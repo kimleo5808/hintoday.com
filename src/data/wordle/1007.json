@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1007,
+  "date": "2024-03-22",
+  "answer": "decay",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The process or result of being gradually decomposed.",
+    "nudge": "A deterioration of condition; loss of status or fortune.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The process or result of being gradually decomposed.",
+    "example": "The pair loved to take pictures in the decaying hospital on forty-third street.",
+    "phonetic": "/dɪˈkeɪ/"
+  },
+  "updatedAt": "2026-07-22T03:32:02.488Z"
+}

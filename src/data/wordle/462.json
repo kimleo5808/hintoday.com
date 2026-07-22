@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 462,
+  "date": "2022-09-24",
+  "answer": "grate",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A horizontal metal grill through which water, ash, or small objects can fall, while larger objects cannot",
+    "nudge": "A frame or bed, or kind of basket, of iron bars, for holding fuel while burning",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A horizontal metal grill through which water, ash, or small objects can fall, while larger objects cannot",
+    "example": "The grate stopped the sheep from escaping from their field.",
+    "phonetic": "/ɡɹeɪt/"
+  },
+  "relatedWords": [
+    "grill",
+    "gr8",
+    "grt"
+  ],
+  "updatedAt": "2026-07-22T03:54:13.096Z"
+}

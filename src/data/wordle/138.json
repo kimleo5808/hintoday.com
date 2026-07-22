@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 138,
+  "date": "2021-11-04",
+  "answer": "pulpy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having the characteristics of pulp",
+    "nudge": "Having the characteristics of pulp fiction; thus, having a garish focus on sex and violence",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having the characteristics of pulp",
+    "example": "the pulpy texture of overripe fruit"
+  },
+  "updatedAt": "2026-07-22T04:07:41.812Z"
+}

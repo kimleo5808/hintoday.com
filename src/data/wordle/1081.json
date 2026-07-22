@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1081,
+  "date": "2024-06-04",
+  "answer": "groom",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A man who is about to marry.",
+    "nudge": "A person who cares for horses.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A man who is about to marry.",
+    "example": "the groom of the chamber; the groom of the stole",
+    "phonetic": "/ɡɹuːm/"
+  },
+  "relatedWords": [
+    "bridegroom",
+    "ostler"
+  ],
+  "updatedAt": "2026-07-22T03:29:01.262Z"
+}

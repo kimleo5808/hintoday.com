@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 917,
+  "date": "2023-12-23",
+  "answer": "slope",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An area of ground that tends evenly upward or downward.",
+    "nudge": "The degree to which a surface tends upward or downward.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An area of ground that tends evenly upward or downward.",
+    "example": "I had to climb a small slope to get to the site.",
+    "phonetic": "/sləʊp/"
+  },
+  "relatedWords": [
+    "bank",
+    "embankment",
+    "gradient",
+    "hill"
+  ],
+  "updatedAt": "2026-07-22T03:35:40.547Z"
+}

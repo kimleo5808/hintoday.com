@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1042,
+  "date": "2024-04-26",
+  "answer": "vapid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Offering nothing that is stimulating or challenging.",
+    "nudge": "Lifeless, dull, or banal.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Offering nothing that is stimulating or challenging.",
+    "phonetic": "/ˈveɪp.ɪd/"
+  },
+  "updatedAt": "2026-07-22T03:30:36.012Z"
+}

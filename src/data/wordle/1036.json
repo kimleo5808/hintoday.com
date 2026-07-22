@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1036,
+  "date": "2024-04-20",
+  "answer": "lucid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Clear; easily understood",
+    "nudge": "Mentally rational; sane",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lucid dream.",
+    "phonetic": "/ˈl(j)uːsɪd/"
+  },
+  "relatedWords": [
+    "brilliant",
+    "light",
+    "clear",
+    "perspicuous"
+  ],
+  "updatedAt": "2026-07-22T03:30:50.507Z"
+}

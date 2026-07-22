@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1434,
+  "date": "2025-05-23",
+  "answer": "shuck",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The shell or husk, especially of grains (e.g. corn/maize) or nuts (e.g. walnuts).",
+    "nudge": "A fraud; a scam.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The shell or husk, especially of grains (e.g. corn/maize) or nuts (e.g. walnuts).",
+    "example": "Shall we shuck walnuts?",
+    "phonetic": "/ʃʌk/"
+  },
+  "updatedAt": "2026-07-22T03:14:45.826Z"
+}

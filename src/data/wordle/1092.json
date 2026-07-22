@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1092,
+  "date": "2024-06-15",
+  "answer": "proud",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Feeling honoured (by something); feeling happy or satisfied about an event or fact; gratified.",
+    "nudge": "Possessed of a due sense of what one deserves or is worth.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Feeling honoured (by something); feeling happy or satisfied about an event or fact; gratified.",
+    "example": "I am proud of Sivu’s schoolwork.",
+    "phonetic": "/pɹaʊd/"
+  },
+  "updatedAt": "2026-07-22T03:28:34.324Z"
+}

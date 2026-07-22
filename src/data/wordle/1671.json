@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1671,
+  "date": "2026-01-15",
+  "answer": "chasm",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A deep, steep-sided rift, gap or fissure; a gorge or abyss.",
+    "nudge": "(by extension) A large difference of opinion.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A deep, steep-sided rift, gap or fissure; a gorge or abyss.",
+    "phonetic": "/ˈkæz(ə)m/"
+  },
+  "updatedAt": "2026-07-22T03:05:09.908Z"
+}

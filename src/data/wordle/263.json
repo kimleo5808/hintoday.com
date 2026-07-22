@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 263,
+  "date": "2022-03-09",
+  "answer": "month",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A period into which a year is divided, historically based on the phases of the moon.",
+    "nudge": "A period of 30 days, 31 days, or some alternation thereof.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A period into which a year is divided, historically based on the phases of the moon.",
+    "example": "July is my favourite month.",
+    "phonetic": "/mʌnθ/"
+  },
+  "updatedAt": "2026-07-22T04:02:27.305Z"
+}

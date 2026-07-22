@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 337,
+  "date": "2022-05-22",
+  "answer": "money",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A legally or socially binding conceptual contract of entitlement to wealth, void of intrinsic value, payable for all debts and taxes, and regulated in supply.",
+    "nudge": "A generally accepted means of exchange and measure of value.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A legally or socially binding conceptual contract of entitlement to wealth, void of intrinsic value, payable for all debts and taxes, and regulated in supply.",
+    "example": "Before colonial times cowry shells imported from Mauritius were used as money in Western Africa.",
+    "phonetic": "/ˈmʌni/"
+  },
+  "relatedWords": [
+    "bread",
+    "bucks",
+    "cake",
+    "cash"
+  ],
+  "updatedAt": "2026-07-22T03:59:24.728Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 381,
+  "date": "2022-07-05",
+  "answer": "field",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A land area free of woodland, cities, and towns; open country.",
+    "nudge": "A wide, open space that is usually used to grow crops or to hold farm animals.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A land area free of woodland, cities, and towns; open country.",
+    "example": "There are several species of wild flowers growing in this field.",
+    "phonetic": "/fiːld/"
+  },
+  "relatedWords": [
+    "course",
+    "court",
+    "ground",
+    "pitch"
+  ],
+  "updatedAt": "2026-07-22T03:57:36.258Z"
+}

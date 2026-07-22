@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 392,
+  "date": "2022-07-16",
+  "answer": "roomy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Spacious, expansive, comfortable.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A roommate.",
+    "example": "Our new apartment is roomy enough to accommodate all our furniture."
+  },
+  "updatedAt": "2026-07-22T03:57:08.774Z"
+}

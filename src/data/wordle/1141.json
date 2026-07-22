@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1141,
+  "date": "2024-08-03",
+  "answer": "scale",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ladder; a series of steps; a means of ascending.",
+    "nudge": "An ordered, usually numerical sequence used for measurement, means of assigning a magnitude.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A ladder; a series of steps; a means of ascending.",
+    "example": "Please rate your experience on a scale from 1 to 10.",
+    "phonetic": "/skeɪl/"
+  },
+  "relatedWords": [
+    "descale"
+  ],
+  "updatedAt": "2026-07-22T03:26:36.066Z"
+}

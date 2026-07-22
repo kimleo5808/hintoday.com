@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1046,
+  "date": "2024-04-30",
+  "answer": "prowl",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "To rove over, through, or about in a stealthy manner; especially, to search in, as for prey or booty.",
+    "nudge": "To idle; to go about aimlessly.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of prowling.",
+    "example": "I'm going on a midnight prowl.",
+    "phonetic": "/pɹaʊl/"
+  },
+  "updatedAt": "2026-07-22T03:30:26.267Z"
+}

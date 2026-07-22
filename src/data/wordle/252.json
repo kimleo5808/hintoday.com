@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 252,
+  "date": "2022-02-26",
+  "answer": "spill",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A mess of something that has been dropped.",
+    "nudge": "A fall or stumble.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A mess of something that has been dropped.",
+    "example": "The bruise is from a bad spill he had last week.",
+    "phonetic": "/spɪl/"
+  },
+  "updatedAt": "2026-07-22T04:02:54.627Z"
+}

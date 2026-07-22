@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 366,
+  "date": "2022-06-20",
+  "answer": "input",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act or process of putting in; infusion.",
+    "nudge": "That which is put in, as in an amount.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act or process of putting in; infusion.",
+    "example": "The user inputs his date of birth and the computer displays his age.",
+    "phonetic": "/ˈɪnpʊt/"
+  },
+  "updatedAt": "2026-07-22T03:58:13.105Z"
+}

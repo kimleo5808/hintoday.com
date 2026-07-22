@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 57,
+  "date": "2021-08-15",
+  "answer": "stand",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A defensive position or effort.",
+    "nudge": "A resolute, unwavering position; firm opinion; action for a purpose in the face of opposition.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of standing.",
+    "example": "The Commander says we will make our stand here.",
+    "phonetic": "/stænd/"
+  },
+  "updatedAt": "2026-07-22T04:11:09.710Z"
+}

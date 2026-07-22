@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 247,
+  "date": "2022-02-21",
+  "answer": "other",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An ___, another (person, etc), more often rendered as another.",
+    "nudge": "The ___ one; the second of two.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An other, another (person, etc), more often rendered as another.",
+    "example": "I'm afraid little Robbie does not always play well with others.",
+    "phonetic": "/ˈɐðə/"
+  },
+  "relatedWords": [
+    "foreign",
+    "different",
+    "disparate",
+    "dissimilar"
+  ],
+  "updatedAt": "2026-07-22T04:03:07.177Z"
+}

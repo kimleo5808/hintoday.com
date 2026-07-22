@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 205,
+  "date": "2022-01-10",
+  "answer": "query",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A question, an inquiry (US), an enquiry (UK).",
+    "nudge": "A question mark.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A question, an inquiry (US), an enquiry (UK).",
+    "example": "The teacher answered the student’s query concerning biosynthesis.",
+    "phonetic": "/ˈkwɪə.ɹi/"
+  },
+  "updatedAt": "2026-07-22T04:04:54.200Z"
+}

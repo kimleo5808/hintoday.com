@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 691,
+  "date": "2023-05-11",
+  "answer": "broom",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A domestic utensil with fibers bound together at the end of a long handle, used for sweeping.",
+    "nudge": "An implement with which players sweep the ice to make a stone travel further and curl less; a sweeper.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A domestic utensil with fibers bound together at the end of a long handle, used for sweeping.",
+    "phonetic": "/bɹuːm/"
+  },
+  "relatedWords": [
+    "besom"
+  ],
+  "updatedAt": "2026-07-22T03:44:52.577Z"
+}

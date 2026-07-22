@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 477,
+  "date": "2022-10-09",
+  "answer": "howdy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wife, a midwife.",
+    "nudge": "To greet informally, especially by saying \"___\"",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wife, a midwife.",
+    "example": "Howdy folks, and welcome to our ninth annual chili cookoff!",
+    "phonetic": "/ˈhaʊdi/"
+  },
+  "updatedAt": "2026-07-22T03:53:36.506Z"
+}

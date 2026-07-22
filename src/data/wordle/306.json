@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 306,
+  "date": "2022-04-21",
+  "answer": "oxide",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A binary chemical compound of oxygen with another chemical element.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A binary chemical compound of oxygen with another chemical element.",
+    "phonetic": "/ˈɒksaɪd/"
+  },
+  "updatedAt": "2026-07-22T04:00:40.528Z"
+}

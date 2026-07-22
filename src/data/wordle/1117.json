@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1117,
+  "date": "2024-07-10",
+  "answer": "gaunt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Lean, angular and bony",
+    "nudge": "Haggard, drawn and emaciated",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Lean, angular and bony",
+    "phonetic": "/ɡɑːnt/"
+  },
+  "relatedWords": [
+    "scraggy",
+    "scrawny",
+    "skinny"
+  ],
+  "updatedAt": "2026-07-22T03:27:33.743Z"
+}

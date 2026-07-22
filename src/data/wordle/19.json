@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 19,
+  "date": "2021-07-08",
+  "answer": "feign",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make a false show or pretence of; to counterfeit or simulate.",
+    "nudge": "To imagine; to invent; to pretend.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make a false show or pretence of; to counterfeit or simulate.",
+    "example": "The pupil feigned sickness on the day of his exam.",
+    "phonetic": "/feɪn/"
+  },
+  "relatedWords": [
+    "front"
+  ],
+  "updatedAt": "2026-07-22T04:12:46.684Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 108,
+  "date": "2021-10-05",
+  "answer": "kebab",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A dish of pieces of meat, fish, or vegetables roasted on a skewer or spit, especially a doner ___.",
+    "nudge": "A shish ___ or any other food on a skewer.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A dish of pieces of meat, fish, or vegetables roasted on a skewer or spit, especially a doner kebab.",
+    "phonetic": "/kəˈbæb/"
+  },
+  "updatedAt": "2026-07-22T04:08:57.784Z"
+}

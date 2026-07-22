@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 813,
+  "date": "2023-09-10",
+  "answer": "quote",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A quotation; a statement attributed to a person.",
+    "nudge": "A quotation mark.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A quotation; a statement attributed to a person.",
+    "example": "After going over the hefty quotes, the board decided it was cheaper to have the project executed by its own staff.",
+    "phonetic": "/kwəʊt/"
+  },
+  "relatedWords": [
+    "cite"
+  ],
+  "updatedAt": "2026-07-22T03:39:55.181Z"
+}

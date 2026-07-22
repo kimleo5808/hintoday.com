@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 456,
+  "date": "2022-09-18",
+  "answer": "stick",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An elongated piece of wood or similar material, typically put to some use, for example as a wand or baton.",
+    "nudge": "Any roughly cylindrical (or rectangular) unit of a substance.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An elongated piece of wood or similar material, typically put to some use, for example as a wand or baton.",
+    "example": "Sealing wax is available as a cylindrical or rectangular stick.",
+    "phonetic": "/stɪk/"
+  },
+  "relatedWords": [
+    "abide",
+    "cleave",
+    "cling",
+    "agglutinate"
+  ],
+  "updatedAt": "2026-07-22T03:54:28.247Z"
+}

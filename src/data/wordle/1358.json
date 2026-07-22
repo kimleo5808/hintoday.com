@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1358,
+  "date": "2025-03-08",
+  "answer": "navel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The indentation or bump remaining in the abdomen of mammals where the umbilical cord was attached before birth.",
+    "nudge": "The central part or point of anything; the middle.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The indentation or bump remaining in the abdomen of mammals where the umbilical cord was attached before birth.",
+    "phonetic": "/ˈneɪvəl/"
+  },
+  "relatedWords": [
+    "bellybutton",
+    "nave",
+    "umbilicus"
+  ],
+  "updatedAt": "2026-07-22T03:17:48.146Z"
+}

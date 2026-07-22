@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 972,
+  "date": "2024-02-16",
+  "answer": "stash",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A collection, sometimes hidden; a reserve.",
+    "nudge": "A place where drugs are stored.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A collection, sometimes hidden; a reserve.",
+    "example": "They had quite a stash of food saved up for emergencies.",
+    "phonetic": "/stæʃ/"
+  },
+  "updatedAt": "2026-07-22T03:33:27.576Z"
+}

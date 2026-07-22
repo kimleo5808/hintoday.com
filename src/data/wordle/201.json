@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 201,
+  "date": "2022-01-06",
+  "answer": "banal",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Common in a boring way, to the point of being predictable; containing nothing new or fresh.",
+    "nudge": "(history) Relating to a type of feudal jurisdiction or service.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Common in a boring way, to the point of being predictable; containing nothing new or fresh.",
+    "phonetic": "/bəˈnæl/"
+  },
+  "relatedWords": [
+    "everyday",
+    "prosaic"
+  ],
+  "updatedAt": "2026-07-22T04:05:03.968Z"
+}

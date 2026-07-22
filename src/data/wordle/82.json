@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 82,
+  "date": "2021-09-09",
+  "answer": "biome",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any major regional biological community such as that of forest or desert",
+    "nudge": "All the genomes of such a community",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any major regional biological community such as that of forest or desert"
+  },
+  "updatedAt": "2026-07-22T04:10:06.370Z"
+}

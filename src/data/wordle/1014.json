@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1014,
+  "date": "2024-03-29",
+  "answer": "realm",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An abstract sphere of influence, real or imagined.",
+    "nudge": "The domain of a certain abstraction.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An abstract sphere of influence, real or imagined.",
+    "phonetic": "/ɹɛlm/"
+  },
+  "relatedWords": [
+    "field",
+    "province",
+    "country",
+    "kingdom"
+  ],
+  "updatedAt": "2026-07-22T03:31:45.618Z"
+}

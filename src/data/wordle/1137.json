@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1137,
+  "date": "2024-07-30",
+  "answer": "feral",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A domesticated animal that has returned to the wild; an animal, particularly a domesticated animal, living independently of humans.",
+    "nudge": "A contemptible young person, a lout, a person who behaves wildly.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A domesticated animal that has returned to the wild; an animal, particularly a domesticated animal, living independently of humans.",
+    "example": "The story is about a group of ferals which have to explore the ruins of society after the humans die out.",
+    "phonetic": "/ˈfɛɹəl/"
+  },
+  "updatedAt": "2026-07-22T03:26:45.282Z"
+}

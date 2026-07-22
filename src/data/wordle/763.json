@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 763,
+  "date": "2023-07-22",
+  "answer": "froze",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "Especially of a liquid, to become solid due to low temperature.",
+    "nudge": "To lower something's temperature to the point that it freezes or becomes hard.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "Especially of a liquid, to become solid due to low temperature.",
+    "example": "The lake froze solid.",
+    "phonetic": "/ˈfɹəʊz/"
+  },
+  "relatedWords": [
+    "solidify",
+    "halt",
+    "immobilize",
+    "hang"
+  ],
+  "updatedAt": "2026-07-22T03:41:56.821Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 268,
+  "date": "2022-03-14",
+  "answer": "smelt",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any small anadromous fish of the family Osmeridae, found in the Atlantic and Pacific Oceans and in lakes in North America and northern part of Europe.",
+    "nudge": "A fool; a simpleton.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any small anadromous fish of the family Osmeridae, found in the Atlantic and Pacific Oceans and in lakes in North America and northern part of Europe.",
+    "example": "I can smell fresh bread.",
+    "phonetic": "/ˈsmɛlt/"
+  },
+  "relatedWords": [
+    "detect",
+    "sense",
+    "pong",
+    "reek"
+  ],
+  "updatedAt": "2026-07-22T04:02:15.289Z"
+}

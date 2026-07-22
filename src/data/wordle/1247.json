@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1247,
+  "date": "2024-11-17",
+  "answer": "tally",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "interjection",
+    "theme": "Target sighted.",
+    "nudge": "(by extension) One of two books, sheets of paper, etc., on which corresponding accounts were kept.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "interjection",
+    "definition": "Target sighted.",
+    "example": "(Air Traffic Control): Speedbird 123, New York, traffic at two o’clock, seven miles, a Boeing 737, west-bound, at 4000 feet.”",
+    "phonetic": "/ˈtæli/"
+  },
+  "relatedWords": [
+    "tallyho",
+    "enumerate",
+    "number"
+  ],
+  "updatedAt": "2026-07-22T03:22:18.751Z"
+}

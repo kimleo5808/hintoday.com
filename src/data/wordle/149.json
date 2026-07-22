@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 149,
+  "date": "2021-11-15",
+  "answer": "gaudy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One of the large beads in the rosary at which the paternoster is recited.",
+    "nudge": "Very showy or ornamented, now especially when excessive, or in a tasteless or vulgar manner",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One of the large beads in the rosary at which the paternoster is recited.",
+    "phonetic": "/ˈɡɔː.di/"
+  },
+  "relatedWords": [
+    "flashy",
+    "garish",
+    "kitschy",
+    "tawdry"
+  ],
+  "updatedAt": "2026-07-22T04:07:15.004Z"
+}

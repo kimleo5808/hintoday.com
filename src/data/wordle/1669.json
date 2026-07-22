@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1669,
+  "date": "2026-01-13",
+  "answer": "gumbo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A soup or stew made with okra.",
+    "nudge": "A fine silty soil that when wet becomes very thick and heavy.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A soup or stew made with okra."
+  },
+  "relatedWords": [
+    "bhindi",
+    "ladyfinger"
+  ],
+  "updatedAt": "2026-07-22T03:05:14.543Z"
+}

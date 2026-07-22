@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1690,
+  "date": "2026-02-03",
+  "answer": "weigh",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To determine the weight of an object.",
+    "nudge": "Often with \"out\", to measure a certain amount of something by its weight, e.g. for sale.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To determine the weight of an object.",
+    "example": "He weighed out two kilos of oranges for a client.",
+    "phonetic": "/weɪ/"
+  },
+  "updatedAt": "2026-07-22T03:04:24.016Z"
+}

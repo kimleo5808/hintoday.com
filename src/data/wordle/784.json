@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 784,
+  "date": "2023-08-12",
+  "answer": "quick",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Raw or sensitive flesh, especially that underneath finger and toe nails.",
+    "nudge": "Plants used in making a quickset hedge",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Raw or sensitive flesh, especially that underneath finger and toe nails.",
+    "example": "He's a quick runner.",
+    "phonetic": "/kwɪk/"
+  },
+  "relatedWords": [
+    "extant",
+    "live",
+    "vital",
+    "hotheaded"
+  ],
+  "updatedAt": "2026-07-22T03:41:05.885Z"
+}

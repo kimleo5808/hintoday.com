@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 952,
+  "date": "2024-01-27",
+  "answer": "snake",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A legless reptile of the sub-order Serpentes with a long, thin body and a fork-shaped tongue.",
+    "nudge": "A treacherous person.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A legless reptile of the sub-order Serpentes with a long, thin body and a fork-shaped tongue.",
+    "example": "The path snaked through the forest.",
+    "phonetic": "/ˈsneɪk/"
+  },
+  "relatedWords": [
+    "auger",
+    "serpent",
+    "wirepuller",
+    "slither"
+  ],
+  "updatedAt": "2026-07-22T03:34:16.050Z"
+}

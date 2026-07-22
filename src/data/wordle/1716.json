@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1716,
+  "date": "2026-03-01",
+  "answer": "fluke",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A lucky or improbable occurrence, with the implication that the occurrence could not be repeated.",
+    "nudge": "To obtain a successful outcome by pure chance.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lucky or improbable occurrence, with the implication that the occurrence could not be repeated.",
+    "example": "The first goal was just a fluke.",
+    "phonetic": "/fluːk/"
+  },
+  "relatedWords": [
+    "glitch"
+  ],
+  "updatedAt": "2026-07-22T03:03:20.539Z"
+}

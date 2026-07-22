@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 403,
+  "date": "2022-07-27",
+  "answer": "motto",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sentence, phrase, or word, forming part of an heraldic achievement.",
+    "nudge": "A sentence, phrase, or word, prefixed to an essay, discourse, chapter, canto, or the like, suggestive of its subject matter; a short, suggestive expression of a guiding principle; a maxim.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sentence, phrase, or word, forming part of an heraldic achievement.",
+    "phonetic": "/ˈmɒtəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:56:41.900Z"
+}

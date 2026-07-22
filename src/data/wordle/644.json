@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 644,
+  "date": "2023-03-25",
+  "answer": "voter",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone who votes.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone who votes.",
+    "example": "In your opinion, should we allow 16 and 17 year olds to become voters?",
+    "phonetic": "/ˈvəʊtə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:46:47.151Z"
+}

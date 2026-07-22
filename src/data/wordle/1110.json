@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1110,
+  "date": "2024-07-03",
+  "answer": "thigh",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The upper leg of a human, between the hip and the knee.",
+    "nudge": "That part of the leg of vertebrates (or sometimes other animals) which corresponds to the human ___ in position or function; the tibia of a horse, the tarsus of a bird; the third leg-section of an insect.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The upper leg of a human, between the hip and the knee.",
+    "phonetic": "/θaɪ/"
+  },
+  "updatedAt": "2026-07-22T03:27:50.562Z"
+}

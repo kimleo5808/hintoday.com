@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 371,
+  "date": "2022-06-25",
+  "answer": "beady",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Resembling beads; small, round, and gleaming.",
+    "nudge": "(of eyes or a look) Bright and penetrating.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Resembling beads; small, round, and gleaming.",
+    "example": "beady liquor",
+    "phonetic": "/ˈbiːdi/"
+  },
+  "updatedAt": "2026-07-22T03:58:00.950Z"
+}

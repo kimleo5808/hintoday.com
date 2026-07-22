@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 444,
+  "date": "2022-09-06",
+  "answer": "taunt",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A scornful or mocking remark; a jeer or mockery",
+    "nudge": "To make fun of (someone); to goad (a person) into responding, often in an aggressive manner.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A scornful or mocking remark; a jeer or mockery",
+    "example": "a ship with taunt masts",
+    "phonetic": "/tɔːnt/"
+  },
+  "updatedAt": "2026-07-22T03:54:58.760Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1326,
+  "date": "2025-02-04",
+  "answer": "tooth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hard, calcareous structure present in the mouth of many vertebrate animals, generally used for eating.",
+    "nudge": "A sharp projection on the blade of a saw or similar implement.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A hard, calcareous structure present in the mouth of many vertebrate animals, generally used for eating.",
+    "example": "I have a sweet tooth: I love sugary treats.",
+    "phonetic": "/tuːθ/"
+  },
+  "relatedWords": [
+    "appetite",
+    "fondness",
+    "palate",
+    "taste"
+  ],
+  "updatedAt": "2026-07-22T03:19:04.412Z"
+}

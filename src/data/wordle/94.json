@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 94,
+  "date": "2021-09-21",
+  "answer": "labor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Effort expended on a particular task; toil, work.",
+    "nudge": "That which requires hard work for its accomplishment; that which demands effort.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Effort expended on a particular task; toil, work.",
+    "example": "I think we've all got the idea. There's no need to labour the point.",
+    "phonetic": "/ˈleɪ.bɚ/"
+  },
+  "updatedAt": "2026-07-22T04:09:35.254Z"
+}

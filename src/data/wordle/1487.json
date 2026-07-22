@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1487,
+  "date": "2025-07-15",
+  "answer": "foist",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thief or pickpocket.",
+    "nudge": "To introduce or insert surreptitiously or without warrant.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thief or pickpocket.",
+    "phonetic": "/fɔɪst/"
+  },
+  "updatedAt": "2026-07-22T03:12:39.629Z"
+}

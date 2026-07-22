@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 11,
+  "date": "2021-06-30",
+  "answer": "dwarf",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any member of a race of beings from (especially Scandinavian and other Germanic) folklore, usually depicted as having some sort of supernatural powers and being skilled in crafting and metalworking, often as short with long beards, and sometimes as clashing with elves.",
+    "nudge": "A person of short stature, often one whose limbs are disproportionately small in relation to the body as compared with normal adults, usually as the result of a genetic condition.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any member of a race of beings from (especially Scandinavian and other Germanic) folklore, usually depicted as having some sort of supernatural powers and being skilled in crafting and metalworking, often as short with long beards, and sometimes as clashing with elves.",
+    "example": "dwarf honeysuckle",
+    "phonetic": "/dwɔːf/"
+  },
+  "relatedWords": [
+    "midget",
+    "runt",
+    "eclipse",
+    "outdo"
+  ],
+  "updatedAt": "2026-07-22T04:13:07.603Z"
+}

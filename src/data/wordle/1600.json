@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1600,
+  "date": "2025-11-05",
+  "answer": "short",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ version of a garment in a particular size.",
+    "nudge": "A summary account.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A short circuit.",
+    "example": "38 short suits fit me right off the rack.",
+    "phonetic": "/ʃoːt/"
+  },
+  "relatedWords": [
+    "abbreviation",
+    "low",
+    "narrow",
+    "shallow"
+  ],
+  "updatedAt": "2026-07-22T03:08:10.811Z"
+}

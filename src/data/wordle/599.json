@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 599,
+  "date": "2023-02-08",
+  "answer": "flail",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tool used for threshing, consisting of a long handle with a shorter stick attached with a short piece of chain, thong or similar material.",
+    "nudge": "A weapon which has the (usually spherical) striking part attached to the handle with a flexible joint such as a chain.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tool used for threshing, consisting of a long handle with a shorter stick attached with a short piece of chain, thong or similar material.",
+    "example": "He was flailing wildly, but didn't land a blow.",
+    "phonetic": "/fleɪl/"
+  },
+  "relatedWords": [
+    "thrashel",
+    "threshel",
+    "thrash"
+  ],
+  "updatedAt": "2026-07-22T03:48:37.665Z"
+}

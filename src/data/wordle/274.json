@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 274,
+  "date": "2022-03-20",
+  "answer": "renew",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make (something) new again; to restore to freshness or original condition.",
+    "nudge": "To replace (something which has broken etc.); to replenish (something which has been exhausted), to keep up a required supply of.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make (something) new again; to restore to freshness or original condition.",
+    "example": "I'd like to renew these three books.  Did you know that you can renew online?",
+    "phonetic": "/ɹɪˈnjuː/"
+  },
+  "updatedAt": "2026-07-22T04:02:01.008Z"
+}

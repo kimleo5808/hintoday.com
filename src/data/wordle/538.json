@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 538,
+  "date": "2022-12-09",
+  "answer": "braid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sudden movement; a jerk, a wrench.",
+    "nudge": "A weave of three or more strands of fibers, ribbons, cords or hair often for decoration.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sudden movement; a jerk, a wrench.",
+    "phonetic": "/bɹeɪd/"
+  },
+  "updatedAt": "2026-07-22T03:51:06.628Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1070,
+  "date": "2024-05-24",
+  "answer": "glide",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A transitional sound, especially a semivowel.",
+    "nudge": "An attack or preparatory movement made by sliding down the opponent’s blade, keeping it in constant contact.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of gliding.",
+    "phonetic": "/ˈɡlaɪd/"
+  },
+  "relatedWords": [
+    "semiconsonant",
+    "semivowel",
+    "coast",
+    "slide"
+  ],
+  "updatedAt": "2026-07-22T03:29:27.984Z"
+}

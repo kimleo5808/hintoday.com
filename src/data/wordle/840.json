@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 840,
+  "date": "2023-10-07",
+  "answer": "viola",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stringed instrument of the violin family, somewhat larger than a violin, played under the chin, and having a deeper tone.",
+    "nudge": "An organ stop having a similar tone.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stringed instrument of the violin family, somewhat larger than a violin, played under the chin, and having a deeper tone.",
+    "phonetic": "/viˈoʊ.lə/"
+  },
+  "updatedAt": "2026-07-22T03:38:48.855Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 423,
+  "date": "2022-08-16",
+  "answer": "gruel",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thin, watery porridge, formerly eaten primarily by the poor and the ill.",
+    "nudge": "To exhaust; use up; disable; to punish.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thin, watery porridge, formerly eaten primarily by the poor and the ill.",
+    "phonetic": "/ɡɹuː(ə)l/"
+  },
+  "updatedAt": "2026-07-22T03:55:51.747Z"
+}

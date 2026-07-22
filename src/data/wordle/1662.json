@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1662,
+  "date": "2026-01-06",
+  "answer": "oomph",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Strength, power, passion or effectiveness; clout.",
+    "nudge": "A bassy grunting or thudding sound.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Strength, power, passion or effectiveness; clout.",
+    "example": "Use a mild cleanser, but pick something with enough oomph to do the job.",
+    "phonetic": "/umf/"
+  },
+  "relatedWords": [
+    "welly"
+  ],
+  "updatedAt": "2026-07-22T03:05:31.924Z"
+}

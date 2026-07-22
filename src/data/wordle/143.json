@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 143,
+  "date": "2021-11-09",
+  "answer": "fixer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Agent noun of fix; one who, or that which, fixes.",
+    "nudge": "A chemical (sodium thiosulfate) used in photographic development that fixes the image in place, preventing further chemical reactions.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Agent noun of fix; one who, or that which, fixes."
+  },
+  "updatedAt": "2026-07-22T04:07:29.637Z"
+}

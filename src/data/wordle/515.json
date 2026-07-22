@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 515,
+  "date": "2022-11-16",
+  "answer": "baker",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who bakes and sells bread, cakes and similar items.",
+    "nudge": "A portable oven for baking.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who bakes and sells bread, cakes and similar items.",
+    "phonetic": "/ˈbeɪ.kə(ɹ)/"
+  },
+  "relatedWords": [
+    "dougher"
+  ],
+  "updatedAt": "2026-07-22T03:52:02.426Z"
+}

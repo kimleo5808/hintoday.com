@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 351,
+  "date": "2022-06-05",
+  "answer": "depth",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The vertical distance below a surface; the degree to which something is deep",
+    "nudge": "The distance between the front and the back, as the ___ of a drawer or closet",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The vertical distance below a surface; the degree to which something is deep",
+    "example": "Measure the depth of the water in this part of the bay.",
+    "phonetic": "/dɛpθ/"
+  },
+  "relatedWords": [
+    "abyss",
+    "bathos",
+    "bottom",
+    "nadir"
+  ],
+  "updatedAt": "2026-07-22T03:58:49.442Z"
+}

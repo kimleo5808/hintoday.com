@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 946,
+  "date": "2024-01-21",
+  "answer": "north",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One of the four major compass points, specifically 0°, directed toward the ___ Pole, and conventionally upwards on a map, abbreviated as N.",
+    "nudge": "The up or positive direction.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One of the four major compass points, specifically 0°, directed toward the North Pole, and conventionally upwards on a map, abbreviated as N.",
+    "example": "Minnesota is in the north of the USA.",
+    "phonetic": "/noːθ/"
+  },
+  "relatedWords": [
+    "boreal"
+  ],
+  "updatedAt": "2026-07-22T03:34:30.587Z"
+}

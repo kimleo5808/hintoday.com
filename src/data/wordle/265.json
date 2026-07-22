@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 265,
+  "date": "2022-03-11",
+  "answer": "watch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A portable or wearable timepiece.",
+    "nudge": "The act of guarding and observing someone or something.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A portable or wearable timepiece.",
+    "example": "More people today carry a watch on their wrists than in their pockets.",
+    "phonetic": "/wɒt͡ʃ/"
+  },
+  "updatedAt": "2026-07-22T04:02:22.346Z"
+}

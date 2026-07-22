@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 953,
+  "date": "2024-01-28",
+  "answer": "ember",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A glowing piece of coal or wood.",
+    "nudge": "Smoldering ash.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A glowing piece of coal or wood.",
+    "example": "ember days",
+    "phonetic": "/ˈɛm.bəː/"
+  },
+  "updatedAt": "2026-07-22T03:34:13.562Z"
+}

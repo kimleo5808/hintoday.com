@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1622,
+  "date": "2025-11-27",
+  "answer": "remit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Terms of reference; set of responsibilities; scope.",
+    "nudge": "A communication from a superior court to a subordinate court.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Terms of reference; set of responsibilities; scope.",
+    "example": "to remit the performance of an obligation",
+    "phonetic": "/ɹɪˈmɪt/"
+  },
+  "relatedWords": [
+    "brief",
+    "responsibility"
+  ],
+  "updatedAt": "2026-07-22T03:07:12.580Z"
+}

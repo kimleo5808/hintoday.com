@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 833,
+  "date": "2023-09-30",
+  "answer": "daddy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(usually childish) Father.",
+    "nudge": "An informal term of address for a man.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(usually childish) Father.",
+    "example": "Rock 'n' roll is cool, daddy, and you know it!",
+    "phonetic": "/ˈdædi/"
+  },
+  "relatedWords": [
+    "da",
+    "dad",
+    "dadda",
+    "daddio"
+  ],
+  "updatedAt": "2026-07-22T03:39:06.171Z"
+}

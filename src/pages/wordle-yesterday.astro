@@ -1,0 +1,156 @@
+---
+// /wordle-yesterday — yesterday's word revealed, with its word file and
+// difficulty. Targets "wordle yesterday" / "yesterday's wordle answer".
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import WordleHints from '../components/WordleHints.astro';
+import PuzzleCard from '../components/PuzzleCard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, displayWord } from '../lib/wordle';
+
+const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 8);
+const path = '/wordle-yesterday';
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const diff = puzzle ? difficulty(puzzle) : null;
+const word = puzzle ? displayWord(puzzle) : '';
+
+const title = puzzle ? `Yesterday's Wordle Answer #${puzzle.puzzleNumber} — ${longDate} | HinToday` : "Yesterday's Wordle Answer | HinToday";
+const description = puzzle ? `Yesterday's Wordle answer for ${longDate} (puzzle #${puzzle.puzzleNumber}): the word, what it means, and how hard it was.` : "Yesterday's Wordle answer and hints.";
+
+const faq = puzzle ? [
+  { q: "What was yesterday's Wordle answer?", a: `Yesterday's Wordle (#${puzzle.puzzleNumber}, ${longDate}) was ${word} — a ${puzzle.hints.partOfSpeech ?? 'five-letter word'}. Its meaning and difficulty breakdown are shown above.` },
+  { q: "Can I still play yesterday's Wordle?", a: 'The NYT keeps past puzzles in its Wordle Archive for subscribers. If you just want the answer, its meaning, and hints, every past word stays free in our archive.' },
+  { q: "Where is today's Wordle answer?", a: "Today's word, spoiler-safe hints, a letter-by-letter reveal, and a live reset countdown are on our today's Wordle answer page, updated daily." },
+] : [];
+const site = 'https://hintoday.com';
+const articleLd = puzzle && { '@context': 'https://schema.org', '@type': 'Article', headline: `Yesterday's Wordle Answer #${puzzle.puzzleNumber} — ${longDate}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = puzzle && { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Wordle', item: `${site}/wordle/` }, { '@type': 'ListItem', position: 3, name: 'Yesterday', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  {faqLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/wordle/">Wordle</a> <span>›</span> <span class="here">Yesterday</span></nav>
+
+  <article>
+    <header class="hero">
+      <p class="hero-eyebrow">Wordle · Yesterday{puzzle && <> · #{puzzle.puzzleNumber} · {longDate}</>}</p>
+      <h1 class="hero-title">Yesterday's Wordle Answer</h1>
+      <p class="hero-sub">{puzzle ? `The word for ${longDate}, plus what it means and how hard it really was.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href={puzzle ? '#answer' : '/wordle-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the word' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/wordle/archive">Archive</a>
+      </div>
+    </header>
+
+    {puzzle && diff ? (
+      <>
+        <div class="facts" aria-label="Facts">
+          <div class="fact"><span class="fact-k">Category</span><span class="fact-v fact-cap">{puzzle.hints.partOfSpeech ?? '—'}</span></div>
+          <div class="fact"><span class="fact-k">Vowels</span><span class="fact-v">{puzzle.hints.vowels}</span></div>
+          <div class="fact"><span class="fact-k">Starts with</span><span class="fact-v">{puzzle.hints.firstLetter}</span></div>
+          <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+        </div>
+
+        <section class="answer-panel" aria-label="Yesterday's answer">
+          <div class="ap-head"><h2>Yesterday's Word &amp; Hints</h2></div>
+          <p class="ap-lead">The word is shown by default — the hint ladder is here if you'd rather test yourself.</p>
+          <WordleHints puzzle={puzzle} answerOpen={true} />
+        </section>
+
+        <section aria-label="Word file">
+          <h2>The Word, Explained</h2>
+          <div class="wf card">
+            <div class="wf-head">
+              <span class="wf-word">{word}</span>
+              {puzzle.wordFile?.phonetic && <span class="wf-ph">{puzzle.wordFile.phonetic}</span>}
+              {puzzle.wordFile?.partOfSpeech && <span class="wf-pos">{puzzle.wordFile.partOfSpeech}</span>}
+            </div>
+            <p class="wf-def">{puzzle.wordFile?.definition ?? 'A five-letter English word.'}</p>
+            {puzzle.wordFile?.example && <blockquote class="wf-ex">"{puzzle.wordFile.example}"</blockquote>}
+            {puzzle.relatedWords && puzzle.relatedWords.length > 0 && <p class="wf-rel"><strong>Close cousins:</strong> {puzzle.relatedWords.join(', ')}</p>}
+            <p class="wf-diff">{diff.reason}</p>
+          </div>
+        </section>
+
+        <AdSlot label="top" />
+
+        <a class="info-card card today-cta" href="/wordle-answer-today"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Wordle hints, letter-by-letter reveal, and a live countdown →</p></a>
+
+        <section class="recent" aria-label="Recent Wordle answers">
+          <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Wordle answers</h3></div>
+          <ul class="pgrid">
+            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.hints.firstLetter} eyebrow={`Wordle #${p.puzzleNumber}`} title={p.answer.toUpperCase()} sub={[p.hints.partOfSpeech, p.hints.vowels === 1 ? '1 vowel' : `${p.hints.vowels} vowels`].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`} isToday={isToday} accent="#16a34a" /></li>); })}
+          </ul>
+          <div class="recent-more"><a class="btn-viewall" href="/wordle/archive">View all Wordle answers →</a></div>
+        </section>
+
+        <section class="guide faq" aria-label="FAQ"><h2>Yesterday's Wordle FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>
+
+        <nav class="more" aria-label="More Wordle"><ul>
+          <li><a href="/wordle-answer-today">Today's Wordle answer &amp; hints</a></li>
+          <li><a href="/wordle/archive">Browse the full archive (back to #0)</a></li>
+          <li><a href="/wordle/">What is Wordle &amp; how to play</a></li>
+        </ul></nav>
+      </>
+    ) : (
+      <p class="lead"><a href="/wordle-answer-today">Today's Wordle answer</a> · <a href="/wordle/archive">Archive</a></p>
+    )}
+  </article>
+
+  <style>
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.4rem; padding: clamp(1.6rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #16a34a, #15803d); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 56ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #15803d; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; } .fact-cap { font-size: 1.05rem; text-transform: capitalize; }
+    .answer-panel { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: var(--shadow-sm); margin: 0 0 1.4rem; }
+    .ap-head h2 { margin: 0; } .ap-lead { color: var(--muted); font-size: 0.96rem; margin: 0.4rem 0 0; }
+    section { margin: 1.4rem 0; } section > h2 { margin: 0 0 0.6rem; }
+    .wf { padding: 1.3rem 1.4rem; border-left: 5px solid #16a34a; }
+    .wf-head { display: flex; align-items: baseline; gap: 0.7rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
+    .wf-word { font-size: clamp(1.6rem, 4vw, 2rem); font-weight: 800; letter-spacing: 0.12em; }
+    .wf-ph { font-family: var(--font-mono); color: var(--muted); font-size: 0.92rem; }
+    .wf-pos { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #15803d; background: #dcfce7; padding: 0.2rem 0.6rem; border-radius: var(--radius-pill); }
+    .wf-def { font-size: 1.02rem; line-height: 1.6; margin: 0 0 0.6rem; max-width: var(--read); }
+    .wf-ex { margin: 0.6rem 0; padding: 0.5rem 1rem; border-left: 3px solid color-mix(in srgb, #16a34a 40%, var(--line)); color: var(--muted); font-style: italic; }
+    .wf-rel { font-size: 0.92rem; color: var(--muted); margin: 0.4rem 0 0; }
+    .wf-diff { font-size: 0.92rem; color: var(--muted); margin: 0.8rem 0 0; padding-top: 0.7rem; border-top: 1px solid var(--line); }
+    .today-cta { display: block; margin: 1.4rem 0; padding: 1.2rem 1.3rem; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .today-cta:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #16a34a 35%, var(--line)); }
+    .today-cta h3 { margin: 0 0 0.5rem; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .today-cta h3 :global(svg) { color: #16a34a; }
+    .info-p { margin: 0; font-size: 0.96rem; line-height: 1.6; color: var(--muted); }
+    .recent-head { margin-bottom: 0.8rem; }
+    .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .recent-head h3 :global(svg) { color: #16a34a; }
+    .pgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); } .pgrid li { display: flex; }
+    .recent-more { text-align: center; margin-top: 1.5rem; }
+    .btn-viewall { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.95rem; color: #15803d; padding: 0.7rem 1.5rem; border: 1px solid color-mix(in srgb, #16a34a 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); }
+    .btn-viewall:hover { text-decoration: none; background: color-mix(in srgb, #16a34a 8%, var(--card)); transform: translateY(-2px); }
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; } .lead { font-size: 1.05rem; }
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</BaseLayout>

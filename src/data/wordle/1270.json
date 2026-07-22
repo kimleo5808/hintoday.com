@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1270,
+  "date": "2024-12-10",
+  "answer": "patio",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A paved outside area, adjoining a house, used for dining or recreation.",
+    "nudge": "An inner courtyard typical of traditional houses in some regions of Spain.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A paved outside area, adjoining a house, used for dining or recreation.",
+    "phonetic": "/ˈpæti.əʊ/"
+  },
+  "updatedAt": "2026-07-22T03:21:22.180Z"
+}

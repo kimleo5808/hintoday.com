@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1482,
+  "date": "2025-07-10",
+  "answer": "jumpy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Nervous and excited.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Nervous and excited.",
+    "phonetic": "/ˈdʒʌmpi/"
+  },
+  "updatedAt": "2026-07-22T03:12:51.362Z"
+}

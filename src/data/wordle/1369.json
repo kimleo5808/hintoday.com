@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1369,
+  "date": "2025-03-19",
+  "answer": "spark",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small particle of glowing matter, either molten or on fire.",
+    "nudge": "A short or small burst of electrical discharge.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small particle of glowing matter, either molten or on fire.",
+    "phonetic": "/spɑːk/"
+  },
+  "relatedWords": [
+    "beginning",
+    "germ",
+    "glimmer",
+    "ember"
+  ],
+  "updatedAt": "2026-07-22T03:17:21.358Z"
+}

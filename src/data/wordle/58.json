@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 58,
+  "date": "2021-08-16",
+  "answer": "belly",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The abdomen, especially a fat one.",
+    "nudge": "The lower fuselage of an airplane.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The abdomen, especially a fat one.",
+    "example": "the belly of a flask, muscle, violin, sail, or ship",
+    "phonetic": "/bɛli/"
+  },
+  "updatedAt": "2026-07-22T04:11:06.487Z"
+}

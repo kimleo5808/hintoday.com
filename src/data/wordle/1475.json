@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1475,
+  "date": "2025-07-03",
+  "answer": "poppy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any plant of the genus Papaver or the family Papaveraceae, with crumpled, often red, petals and a milky juice having narcotic properties; especially the common ___ or corn ___ (Papaver rhoeas) which has orange-red flowers; the flower of such a plant.",
+    "nudge": "A bright red colour tinted with orange, like that of the common ___ flower.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any plant of the genus Papaver or the family Papaveraceae, with crumpled, often red, petals and a milky juice having narcotic properties; especially the common poppy or corn poppy (Papaver rhoeas) which has orange-red flowers; the flower of such a plant.",
+    "phonetic": "/ˈpɒpi/"
+  },
+  "relatedWords": [
+    "bulging",
+    "pappy",
+    "pop",
+    "pop-pop"
+  ],
+  "updatedAt": "2026-07-22T03:13:07.896Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1824,
+  "date": "2026-06-17",
+  "answer": "token",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something serving as an expression of something else.",
+    "nudge": "A piece of stamped metal or plastic, etc., used as a substitute for money; a voucher that can be exchanged for goods or services.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something serving as an expression of something else.",
+    "example": "According to the Bible, the rainbow is a token of God's covenant with Noah.",
+    "phonetic": "/ˈtəʊkən/"
+  },
+  "relatedWords": [
+    "memento",
+    "souvenir",
+    "miracle",
+    "password"
+  ],
+  "updatedAt": "2026-07-22T02:59:05.703Z"
+}

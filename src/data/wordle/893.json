@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 893,
+  "date": "2023-11-29",
+  "answer": "sushi",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A Japanese dish made of small portions of sticky white rice flavored with vinegar, usually wrapped in seaweed and filled or topped with fish, vegetables or meat.",
+    "nudge": "Raw fish, especially as a Japanese dish.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A Japanese dish made of small portions of sticky white rice flavored with vinegar, usually wrapped in seaweed and filled or topped with fish, vegetables or meat.",
+    "example": "For the vegetarians, she served cucumber sushi.",
+    "phonetic": "/ˈsuʃi/"
+  },
+  "updatedAt": "2026-07-22T03:36:38.084Z"
+}

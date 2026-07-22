@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 803,
+  "date": "2023-08-31",
+  "answer": "bride",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A woman in the context of her own wedding; one who is going to marry or has just been married.",
+    "nudge": "An object ardently loved.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A woman in the context of her own wedding; one who is going to marry or has just been married.",
+    "phonetic": "/bɹaɪd/"
+  },
+  "updatedAt": "2026-07-22T03:40:19.581Z"
+}

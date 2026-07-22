@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1631,
+  "date": "2025-12-06",
+  "answer": "waist",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The part of the body between the pelvis and the stomach.",
+    "nudge": "A part of a piece of clothing that covers the ___.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The part of the body between the pelvis and the stomach.",
+    "phonetic": "/weɪst/"
+  },
+  "updatedAt": "2026-07-22T03:06:49.452Z"
+}

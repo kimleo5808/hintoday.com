@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 663,
+  "date": "2023-04-13",
+  "answer": "carat",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A unit of weight for precious stones and pearls, equivalent to 200 milligrams.",
+    "nudge": "Any of several units of weight, varying from 189 to 212 mg, the weight of a carob seed.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A unit of weight for precious stones and pearls, equivalent to 200 milligrams.",
+    "phonetic": "/ˈkæɹ.ət/"
+  },
+  "updatedAt": "2026-07-22T03:46:01.262Z"
+}

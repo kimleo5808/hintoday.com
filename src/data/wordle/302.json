@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 302,
+  "date": "2022-04-17",
+  "answer": "ample",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Large; great in size, extent, capacity, or bulk; for example spacious, roomy or widely extended.",
+    "nudge": "Fully sufficient; abundant; plenty",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Large; great in size, extent, capacity, or bulk; for example spacious, roomy or widely extended.",
+    "example": "an ample house",
+    "phonetic": "/ˈæm.pəl/"
+  },
+  "relatedWords": [
+    "abundant",
+    "bountiful",
+    "capacious",
+    "copious"
+  ],
+  "updatedAt": "2026-07-22T04:00:50.532Z"
+}

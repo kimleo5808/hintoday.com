@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1196,
+  "date": "2024-09-27",
+  "answer": "faith",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A trust or confidence in the intentions or abilities of a person, object, or ideal from prior empirical evidence.",
+    "nudge": "The process of forming or understanding abstractions, ideas, or beliefs, without empirical evidence, experience or observation.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A trust or confidence in the intentions or abilities of a person, object, or ideal from prior empirical evidence.",
+    "example": "I have faith in the goodness of my fellow man.",
+    "phonetic": "/feɪθ/"
+  },
+  "relatedWords": [
+    "belief",
+    "confidence",
+    "conviction",
+    "trust"
+  ],
+  "updatedAt": "2026-07-22T03:24:22.881Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 630,
+  "date": "2023-03-11",
+  "answer": "email",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A system for transferring messages from one computer to another, usually through a network.",
+    "nudge": "A quantity of messages sent through an ___ system.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A system for transferring messages from one computer to another, usually through a network.",
+    "example": "He sent me his details via email.",
+    "phonetic": "/ˈiːmeɪl/"
+  },
+  "updatedAt": "2026-07-22T03:47:21.530Z"
+}

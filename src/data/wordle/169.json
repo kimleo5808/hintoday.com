@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 169,
+  "date": "2021-12-05",
+  "answer": "usher",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person, in a church, cinema etc., who escorts people to their seats.",
+    "nudge": "A male escort at a wedding.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person, in a church, cinema etc., who escorts people to their seats.",
+    "phonetic": "[ˈaʃ.ə(ɹ)]"
+  },
+  "relatedWords": [
+    "bridesman",
+    "groomsman"
+  ],
+  "updatedAt": "2026-07-22T04:06:26.072Z"
+}

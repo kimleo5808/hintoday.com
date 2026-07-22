@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1473,
+  "date": "2025-07-01",
+  "answer": "moldy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Covered with mold.",
+    "nudge": "Stale or musty.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Covered with mold.",
+    "phonetic": "/ˈmoʊldi/"
+  },
+  "updatedAt": "2026-07-22T03:13:12.698Z"
+}

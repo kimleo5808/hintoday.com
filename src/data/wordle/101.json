@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 101,
+  "date": "2021-09-28",
+  "answer": "salad",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A food made primarily of a mixture of raw or cold ingredients, typically vegetables, usually served with a dressing such as vinegar or mayonnaise.",
+    "nudge": "A raw vegetable of the kind used in ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A food made primarily of a mixture of raw or cold ingredients, typically vegetables, usually served with a dressing such as vinegar or mayonnaise.",
+    "phonetic": "/ˈsæləd/"
+  },
+  "updatedAt": "2026-07-22T04:09:17.634Z"
+}

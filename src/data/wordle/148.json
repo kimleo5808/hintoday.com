@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 148,
+  "date": "2021-11-14",
+  "answer": "pithy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Concise and meaningful.",
+    "nudge": "Of, like, or abounding in pith.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Concise and meaningful.",
+    "phonetic": "/ˈpɪθi/"
+  },
+  "relatedWords": [
+    "concise",
+    "laconic",
+    "succinct",
+    "terse"
+  ],
+  "updatedAt": "2026-07-22T04:07:17.446Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 460,
+  "date": "2022-09-22",
+  "answer": "saint",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person whom a church or another religious group has officially recognised as especially holy or godly; one eminent for piety and virtue.",
+    "nudge": "(by extension) A person with positive qualities; one who does good.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person whom a church or another religious group has officially recognised as especially holy or godly; one eminent for piety and virtue.",
+    "example": "Kateri Tekakwitha was proclaimed a saint.",
+    "phonetic": "/sən(t)/"
+  },
+  "relatedWords": [
+    "hallow"
+  ],
+  "updatedAt": "2026-07-22T03:54:18.481Z"
+}

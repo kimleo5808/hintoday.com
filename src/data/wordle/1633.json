@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1633,
+  "date": "2025-12-08",
+  "answer": "gravy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thick sauce made from the fat or juices that come out from meat or vegetables as they are being cooked.",
+    "nudge": "(Italian-American) Sauce used for pasta.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thick sauce made from the fat or juices that come out from meat or vegetables as they are being cooked.",
+    "example": "The first thousand tickets and the concessions cover the venue and the band. The rest is gravy.",
+    "phonetic": "/ˈɡɹeɪvi/"
+  },
+  "updatedAt": "2026-07-22T03:06:44.473Z"
+}

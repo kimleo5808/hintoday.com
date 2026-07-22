@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 88,
+  "date": "2021-09-15",
+  "answer": "lusty",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Exhibiting lust (in the obsolete sense meaning \"vigor\"); strong, healthy, robust; vigorous; full of sap or vitality.",
+    "nudge": "Hearty, merry, gleesome, enthusiastic, lively, stirring.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Exhibiting lust (in the obsolete sense meaning \"vigor\"); strong, healthy, robust; vigorous; full of sap or vitality.",
+    "phonetic": "/lʌsti/"
+  },
+  "updatedAt": "2026-07-22T04:09:50.000Z"
+}

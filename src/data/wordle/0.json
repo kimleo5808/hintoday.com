@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 0,
+  "date": "2021-06-19",
+  "answer": "cigar",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Tobacco rolled and wrapped with an outer covering of tobacco leaves, intended to be smoked.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Tobacco rolled and wrapped with an outer covering of tobacco leaves, intended to be smoked.",
+    "phonetic": "/sɪˈɡɑː(ɹ)/"
+  },
+  "relatedWords": [
+    "stogie"
+  ],
+  "updatedAt": "2026-07-22T04:13:34.705Z"
+}

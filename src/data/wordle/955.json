@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 955,
+  "date": "2024-01-30",
+  "answer": "expel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To eject or erupt.",
+    "nudge": "To fire (a bullet, arrow etc.).",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To eject or erupt.",
+    "example": "He was expelled from school multiple times.",
+    "phonetic": "/ɪkˈspɛl/"
+  },
+  "relatedWords": [
+    "fordrive"
+  ],
+  "updatedAt": "2026-07-22T03:34:08.654Z"
+}

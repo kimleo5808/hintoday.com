@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 47,
+  "date": "2021-08-05",
+  "answer": "spike",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "In a violin-family instrument, the carved wooden plug which sits in the bottom block of the instrument.",
+    "nudge": "The ___ of a cello or double bass that makes contact with the floor and supports the weight of the instrument.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "In a violin-family instrument, the carved wooden plug which sits in the bottom block of the instrument.",
+    "example": "The trap was lined with spikes.",
+    "phonetic": "/spaɪk/"
+  },
+  "relatedWords": [
+    "button",
+    "endpin",
+    "catkin",
+    "cluster"
+  ],
+  "updatedAt": "2026-07-22T04:11:34.291Z"
+}

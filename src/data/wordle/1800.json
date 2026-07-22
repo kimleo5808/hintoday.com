@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1800,
+  "date": "2026-05-24",
+  "answer": "niece",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A daughter of one’s sibling, brother-in-law, or sister-in-law; either the daughter of one's brother (\"fraternal ___\"), or of one's sister (\"sororal ___\").",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A daughter of one’s sibling, brother-in-law, or sister-in-law; either the daughter of one's brother (\"fraternal niece\"), or of one's sister (\"sororal niece\").",
+    "example": "My niece just celebrated her 15th birthday.",
+    "phonetic": "/niːs/"
+  },
+  "updatedAt": "2026-07-22T03:00:02.011Z"
+}

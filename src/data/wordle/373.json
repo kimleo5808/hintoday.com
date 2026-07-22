@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 373,
+  "date": "2022-06-27",
+  "answer": "retro",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Past fashions or trends.",
+    "nudge": "Of, or relating to, the past, past times, or the way things were.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Past fashions or trends.",
+    "phonetic": "/ˈɹɛ.tɹoʊ/"
+  },
+  "updatedAt": "2026-07-22T03:57:56.111Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1661,
+  "date": "2026-01-05",
+  "answer": "filly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A young female horse.",
+    "nudge": "A young attractive female.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A young female horse.",
+    "example": "Hey, Homer, get a load of the gams on that filly!",
+    "phonetic": "/ˈfɪli/"
+  },
+  "updatedAt": "2026-07-22T03:05:34.344Z"
+}

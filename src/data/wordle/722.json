@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 722,
+  "date": "2023-06-11",
+  "answer": "guard",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who, or thing that, protects or watches over something.",
+    "nudge": "A garda; a police officer.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who, or thing that, protects or watches over something.",
+    "example": "The prison guard unlocked the door of the cell.   After completing the repairs, he replaced the sump guard.",
+    "phonetic": "/ɡɑːd/"
+  },
+  "relatedWords": [
+    "fender",
+    "protection",
+    "quillon"
+  ],
+  "updatedAt": "2026-07-22T03:43:37.561Z"
+}

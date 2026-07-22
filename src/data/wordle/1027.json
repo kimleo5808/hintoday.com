@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1027,
+  "date": "2024-04-11",
+  "answer": "louse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small parasitic wingless insect of the order Psocodea.",
+    "nudge": "(not usually used in plural form) A contemptible person; one who is deceitful or causes harm.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small parasitic wingless insect of the order Psocodea.",
+    "phonetic": "/laʊs/"
+  },
+  "relatedWords": [
+    "maggot",
+    "worm",
+    "cootie",
+    "delouse"
+  ],
+  "updatedAt": "2026-07-22T03:31:14.214Z"
+}

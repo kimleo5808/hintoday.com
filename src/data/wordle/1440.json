@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1440,
+  "date": "2025-05-29",
+  "answer": "quash",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To defeat decisively.",
+    "nudge": "To crush or dash to pieces.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To defeat decisively.",
+    "example": "The army quashed the rebellion.",
+    "phonetic": "/kwɒʃ/"
+  },
+  "updatedAt": "2026-07-22T03:14:31.547Z"
+}

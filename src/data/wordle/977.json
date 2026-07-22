@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 977,
+  "date": "2024-02-21",
+  "answer": "build",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The physique of a human body; constitution or structure of a human body.",
+    "nudge": "Any of various versions of a software product as it is being developed for release to users.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The physique of a human body; constitution or structure of a human body.",
+    "example": "Rugby players are of sturdy build.",
+    "phonetic": "/bɪld/"
+  },
+  "relatedWords": [
+    "create",
+    "base",
+    "found",
+    "ground"
+  ],
+  "updatedAt": "2026-07-22T03:33:15.460Z"
+}

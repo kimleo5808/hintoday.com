@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 118,
+  "date": "2021-10-15",
+  "answer": "belch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sound one makes when ___.",
+    "nudge": "To expel (gas) loudly from the stomach through the mouth.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sound one makes when belching.",
+    "example": "My father used to belch after having a fine meal.",
+    "phonetic": "/ˈbɛltʃ/"
+  },
+  "relatedWords": [
+    "burp"
+  ],
+  "updatedAt": "2026-07-22T04:08:32.478Z"
+}

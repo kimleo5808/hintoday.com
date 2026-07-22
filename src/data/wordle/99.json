@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 99,
+  "date": "2021-09-26",
+  "answer": "moult",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The process of shedding or losing a covering of fur, feathers or skin etc.",
+    "nudge": "The skin or feathers cast off during the process of ___.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The process of shedding or losing a covering of fur, feathers or skin etc.",
+    "example": "Some birds change colour during their winter moult.",
+    "phonetic": "/mɒlt/"
+  },
+  "relatedWords": [
+    "exuvia",
+    "shed",
+    "slough"
+  ],
+  "updatedAt": "2026-07-22T04:09:22.511Z"
+}

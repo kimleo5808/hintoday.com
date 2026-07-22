@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 968,
+  "date": "2024-02-12",
+  "answer": "pasta",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Dough made from wheat and water and sometimes mixed with egg and formed into various shapes; often sold in dried form and typically boiled for eating.",
+    "nudge": "A dish or serving of ___.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Dough made from wheat and water and sometimes mixed with egg and formed into various shapes; often sold in dried form and typically boiled for eating.",
+    "phonetic": "/ˈpɐːstə/"
+  },
+  "updatedAt": "2026-07-22T03:33:37.322Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1002,
+  "date": "2024-03-17",
+  "answer": "snort",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sound made by exhaling or inhaling roughly through the nose.",
+    "nudge": "A dose of a drug to be ___. Here, \"drug\" includes snuff (i.e., pulverized tobacco).",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sound made by exhaling or inhaling roughly through the nose.",
+    "example": "She snorted with laughter.",
+    "phonetic": "/snɔɹt/"
+  },
+  "relatedWords": [
+    "insufflate"
+  ],
+  "updatedAt": "2026-07-22T03:32:14.369Z"
+}

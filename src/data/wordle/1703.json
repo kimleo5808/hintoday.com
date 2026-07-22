@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1703,
+  "date": "2026-02-16",
+  "answer": "roost",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The place where a bird sleeps (usually its nest or a branch).",
+    "nudge": "A group of birds ___ together.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The place where a bird sleeps (usually its nest or a branch).",
+    "phonetic": "/ɹuːst/"
+  },
+  "relatedWords": [
+    "collar",
+    "nick",
+    "pinch"
+  ],
+  "updatedAt": "2026-07-22T03:03:52.870Z"
+}

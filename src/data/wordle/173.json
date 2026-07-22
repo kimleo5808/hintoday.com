@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 173,
+  "date": "2021-12-09",
+  "answer": "rhino",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A rhinoceros.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rhinoceros.",
+    "phonetic": "/ˈɹaɪ.nəʊ/"
+  },
+  "updatedAt": "2026-07-22T04:06:15.403Z"
+}

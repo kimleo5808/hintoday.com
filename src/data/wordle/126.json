@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 126,
+  "date": "2021-10-23",
+  "answer": "abyss",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Hell; the bottomless pit; primeval chaos; a confined subterranean ocean.",
+    "nudge": "(frequently figurative) A bottomless or unfathomed depth, gulf, or chasm; hence, any deep, immeasurable; any void space.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Hell; the bottomless pit; primeval chaos; a confined subterranean ocean.",
+    "phonetic": "/əˈbɪs/"
+  },
+  "relatedWords": [
+    "gulf"
+  ],
+  "updatedAt": "2026-07-22T04:08:12.993Z"
+}

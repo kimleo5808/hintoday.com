@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1021,
+  "date": "2024-04-05",
+  "answer": "wrist",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The complex joint between forearm bones, carpus, and metacarpals where the hand is attached to the arm; the carpus in a narrow sense.",
+    "nudge": "A stud or pin which forms a journal.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The complex joint between forearm bones, carpus, and metacarpals where the hand is attached to the arm; the carpus in a narrow sense.",
+    "phonetic": "/ɹɪst/"
+  },
+  "updatedAt": "2026-07-22T03:31:28.444Z"
+}

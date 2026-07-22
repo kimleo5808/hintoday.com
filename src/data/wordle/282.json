@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 282,
+  "date": "2022-03-28",
+  "answer": "found",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To encounter or discover by accident; to happen upon.",
+    "nudge": "To encounter or discover something being searched for; to locate.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To encounter or discover by accident; to happen upon.",
+    "example": "I found my car keys. They were under the couch.",
+    "phonetic": "/faʊnd/"
+  },
+  "relatedWords": [
+    "establish"
+  ],
+  "updatedAt": "2026-07-22T04:01:39.409Z"
+}

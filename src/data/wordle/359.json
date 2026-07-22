@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 359,
+  "date": "2022-06-13",
+  "answer": "donor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who makes a donation.",
+    "nudge": "A group or molecule that donates either a radical, electrons or a moiety in a chemical reaction. Compare acceptor.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who makes a donation.",
+    "example": "The charity raised $2,000 from various donors.",
+    "phonetic": "/ˈdəʊnə/"
+  },
+  "relatedWords": [
+    "donater",
+    "donator"
+  ],
+  "updatedAt": "2026-07-22T03:58:30.344Z"
+}

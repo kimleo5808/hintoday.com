@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 533,
+  "date": "2022-12-04",
+  "answer": "adore",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To love with one's entire heart and soul; regard with deep respect and affection.",
+    "nudge": "To be very fond of.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To worship.",
+    "example": "It is obvious to everyone that Gerry adores Heather.",
+    "phonetic": "/əˈdɔː/"
+  },
+  "updatedAt": "2026-07-22T03:51:18.668Z"
+}

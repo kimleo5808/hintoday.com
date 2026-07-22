@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 9,
+  "date": "2021-06-28",
+  "answer": "serve",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act of putting the ball or shuttlecock in play in various games.",
+    "nudge": "A portion of food or drink, a ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of putting the ball or shuttlecock in play in various games.",
+    "example": "Whose serve is it?",
+    "phonetic": "/sɜːv/"
+  },
+  "relatedWords": [
+    "service",
+    "attend",
+    "bestand"
+  ],
+  "updatedAt": "2026-07-22T04:13:12.441Z"
+}

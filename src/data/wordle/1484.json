@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1484,
+  "date": "2025-07-12",
+  "answer": "exile",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The state of being banished from one's home or country.",
+    "nudge": "Someone who is banished from their home or country.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The state of being banished from one's home or country.",
+    "example": "He lived in exile.",
+    "phonetic": "/ˈɛkˌsaɪl/"
+  },
+  "relatedWords": [
+    "banishment",
+    "expat",
+    "expatriate",
+    "banish"
+  ],
+  "updatedAt": "2026-07-22T03:12:46.364Z"
+}

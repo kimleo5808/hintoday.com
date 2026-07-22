@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1182,
+  "date": "2024-09-13",
+  "answer": "harsh",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To negatively criticize.",
+    "nudge": "To put a damper on (a mood).",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To negatively criticize.",
+    "example": "Quit harshing me already, I said that I was sorry!",
+    "phonetic": "/hɑːʃ/"
+  },
+  "relatedWords": [
+    "rough"
+  ],
+  "updatedAt": "2026-07-22T03:24:56.866Z"
+}

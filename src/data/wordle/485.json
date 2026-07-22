@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 485,
+  "date": "2022-10-17",
+  "answer": "stein",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A beer mug, usually made of ceramic or glass.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A beer mug, usually made of ceramic or glass.",
+    "phonetic": "/staɪn/"
+  },
+  "updatedAt": "2026-07-22T03:53:15.728Z"
+}

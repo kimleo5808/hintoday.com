@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1469,
+  "date": "2025-06-27",
+  "answer": "plain",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Not unusually beautiful; unattractive.",
+    "nudge": "Plainly; distinctly.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Flat, level.",
+    "example": "Throughout high school she worried that she had a rather plain face.",
+    "phonetic": "/pleɪn/"
+  },
+  "relatedWords": [
+    "frank",
+    "sincere",
+    "consarn",
+    "darned"
+  ],
+  "updatedAt": "2026-07-22T03:13:22.105Z"
+}

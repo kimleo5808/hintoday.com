@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 604,
+  "date": "2023-02-13",
+  "answer": "usage",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The manner or the amount of using; use.",
+    "nudge": "Habit or accepted practice.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The manner or the amount of using; use.",
+    "phonetic": "/ˈjuːsɪd͡ʒ/"
+  },
+  "updatedAt": "2026-07-22T03:48:25.435Z"
+}

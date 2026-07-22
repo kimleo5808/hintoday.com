@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1684,
+  "date": "2026-01-28",
+  "answer": "cruel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To spoil or ruin (one's chance of success)",
+    "nudge": "To violently provoke (a child) in the belief that this will make them more assertive.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To spoil or ruin (one's chance of success)",
+    "example": "The supervisor was very cruel to Josh, as he would always give Josh the hardest, most degrading work he could find.",
+    "phonetic": "/kɹuː(ə)l/"
+  },
+  "relatedWords": [
+    "brutal",
+    "sadistic"
+  ],
+  "updatedAt": "2026-07-22T03:04:38.407Z"
+}

@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 489,
+  "date": "2022-10-21",
+  "answer": "grove",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small forest.",
+    "nudge": "An orchard of fruit trees.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small forest.",
+    "phonetic": "/ɡɹəʊv/"
+  },
+  "relatedWords": [
+    "groove"
+  ],
+  "updatedAt": "2026-07-22T03:53:05.978Z"
+}

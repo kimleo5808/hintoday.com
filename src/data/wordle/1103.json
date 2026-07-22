@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1103,
+  "date": "2024-06-26",
+  "answer": "knead",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of ___ something.",
+    "nudge": "To work and press into a mass, usually with the hands; especially, to work, as by repeated pressure with the knuckles, into a well mixed mass, the materials of bread, cake, etc.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of kneading something.",
+    "phonetic": "/niːd/"
+  },
+  "relatedWords": [
+    "amalgamate"
+  ],
+  "updatedAt": "2026-07-22T03:28:07.380Z"
+}

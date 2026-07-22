@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 40,
+  "date": "2021-07-29",
+  "answer": "adobe",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An unburnt brick dried in the sun.",
+    "nudge": "The earth from which such bricks are made.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An unburnt brick dried in the sun.",
+    "example": "Many people in Texas and New Mexico live in adobe houses.",
+    "phonetic": "/əˈdəʊ.bi/"
+  },
+  "relatedWords": [
+    "mudbrick"
+  ],
+  "updatedAt": "2026-07-22T04:11:52.728Z"
+}

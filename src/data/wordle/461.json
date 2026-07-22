@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 461,
+  "date": "2022-09-23",
+  "answer": "glory",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Great or overwhelming beauty or splendour.",
+    "nudge": "Honour, admiration, or distinction, accorded by common consent to a person or thing; high reputation; renown.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Great or overwhelming beauty or splendour.",
+    "phonetic": "/ˈɡlo(ː)ɹi/"
+  },
+  "relatedWords": [
+    "halo",
+    "anticorona",
+    "fame",
+    "honor"
+  ],
+  "updatedAt": "2026-07-22T03:54:16.105Z"
+}

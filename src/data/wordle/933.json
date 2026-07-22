@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 933,
+  "date": "2024-01-08",
+  "answer": "final",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ examination; a test or examination given at the end of a term or class; the test that concludes a class.",
+    "nudge": "The last round, game or match in a contest, after which the winner is determined.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A final examination; a test or examination given at the end of a term or class; the test that concludes a class.",
+    "example": "final solution;   the final day of a school term",
+    "phonetic": "/ˈfaɪ.nəl/"
+  },
+  "relatedWords": [
+    "dernier",
+    "endly",
+    "terminal"
+  ],
+  "updatedAt": "2026-07-22T03:35:01.948Z"
+}

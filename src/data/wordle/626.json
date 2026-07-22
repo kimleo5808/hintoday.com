@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 626,
+  "date": "2023-03-07",
+  "answer": "horse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of several animals related to Equus ferus caballus.",
+    "nudge": "Equipment with legs.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of several animals related to Equus ferus caballus.",
+    "example": "Alright, mate, got any horse?",
+    "phonetic": "/hɔːs/"
+  },
+  "relatedWords": [
+    "horsie",
+    "nag",
+    "prad",
+    "steed"
+  ],
+  "updatedAt": "2026-07-22T03:47:31.248Z"
+}

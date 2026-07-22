@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 665,
+  "date": "2023-04-15",
+  "answer": "agony",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Extreme pain.",
+    "nudge": "The sufferings of Jesus Christ in the garden of Gethsemane.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Extreme pain.",
+    "phonetic": "/ˈæ.ɡə.niː/"
+  },
+  "relatedWords": [
+    "anguish",
+    "distress",
+    "pang",
+    "suffering"
+  ],
+  "updatedAt": "2026-07-22T03:45:56.426Z"
+}

@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 345,
+  "date": "2022-05-30",
+  "answer": "atoll",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A type of island consisting of a ribbon reef that nearly or entirely surrounds a lagoon and supports, in most cases, one to many islets on the reef platform. ___ have a unique geology, so not all islands with a reef and a lagoon are ___",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A type of island consisting of a ribbon reef that nearly or entirely surrounds a lagoon and supports, in most cases, one to many islets on the reef platform. Atolls have a unique geology, so not all islands with a reef and a lagoon are atolls",
+    "phonetic": "/əˈtɒl/"
+  },
+  "updatedAt": "2026-07-22T03:59:04.324Z"
+}

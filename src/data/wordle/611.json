@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 611,
+  "date": "2023-02-20",
+  "answer": "sweat",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Fluid that exits the body through pores in the skin usually due to physical stress and/or high temperature for the purpose of regulating body temperature and removing certain compounds from the circulation.",
+    "nudge": "The state of one who ___; diaphoresis.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Fluid that exits the body through pores in the skin usually due to physical stress and/or high temperature for the purpose of regulating body temperature and removing certain compounds from the circulation.",
+    "example": "Just thinking about the interview tomorrow puts me into a nervous sweat.",
+    "phonetic": "/swɛt/"
+  },
+  "relatedWords": [
+    "perspiration",
+    "sudor",
+    "fret",
+    "worry"
+  ],
+  "updatedAt": "2026-07-22T03:48:08.133Z"
+}

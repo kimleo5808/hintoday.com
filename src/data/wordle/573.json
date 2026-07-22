@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 573,
+  "date": "2023-01-13",
+  "answer": "human",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ being, whether man, woman or child.",
+    "nudge": "To behave as or become, or to cause to behave as or become, a ___.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A human being, whether man, woman or child.",
+    "example": "Humans share common ancestors with other apes.",
+    "phonetic": "/ˈhjuː.mən/"
+  },
+  "relatedWords": [
+    "man",
+    "mannish",
+    "mennish"
+  ],
+  "updatedAt": "2026-07-22T03:49:40.919Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 528,
+  "date": "2022-11-29",
+  "answer": "undue",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Excessive; going beyond that what is natural or sufficient.",
+    "nudge": "That which ought not to be done; illegal; unjustified.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Excessive; going beyond that what is natural or sufficient.",
+    "example": "To individuals who despise killings in any form, death penalty is undue punishment.",
+    "phonetic": "/ʌnˈdjuː/"
+  },
+  "updatedAt": "2026-07-22T03:51:30.629Z"
+}

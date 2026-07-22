@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1323,
+  "date": "2025-02-01",
+  "answer": "rivet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cylindrical mechanical fastener that attaches multiple parts together by fitting through a hole and deforming the head(s) at either end.",
+    "nudge": "Any fixed point or certain basis.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cylindrical mechanical fastener that attaches multiple parts together by fitting through a hole and deforming the head(s) at either end.",
+    "example": "Terror riveted him to the spot.",
+    "phonetic": "/ˈɹɪvət/"
+  },
+  "updatedAt": "2026-07-22T03:19:11.886Z"
+}

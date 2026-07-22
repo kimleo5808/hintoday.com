@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1149,
+  "date": "2024-08-11",
+  "answer": "scone",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small, rich, pastry or quick bread, sometimes baked on a griddle.",
+    "nudge": "(Utah) Frybread served with honey butter spread on it.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small, rich, pastry or quick bread, sometimes baked on a griddle.",
+    "example": "2004 December 3, \"Sconed by a space rock - and then the headaches started\", The Sydney Morning Herald",
+    "phonetic": "/skɒn/"
+  },
+  "updatedAt": "2026-07-22T03:26:16.725Z"
+}

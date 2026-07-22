@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1808,
+  "date": "2026-06-01",
+  "answer": "chili",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The pungent, spicy fresh or dried fruit of any of several cultivated varieties of capsicum peppers, used in cooking.",
+    "nudge": "Powdered ___ pepper, used as a spice or flavouring in cooking.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The pungent, spicy fresh or dried fruit of any of several cultivated varieties of capsicum peppers, used in cooking.",
+    "phonetic": "/ˈt͡ʃɪli/"
+  },
+  "updatedAt": "2026-07-22T02:59:42.878Z"
+}

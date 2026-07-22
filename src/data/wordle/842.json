@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 842,
+  "date": "2023-10-09",
+  "answer": "truth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "True facts, genuine depiction or statements of reality.",
+    "nudge": "Conformity to fact or reality; correctness, accuracy.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "True facts, genuine depiction or statements of reality.",
+    "example": "The truth is that our leaders knew a lot more than they were letting on.",
+    "phonetic": "/tɹuːθ/"
+  },
+  "updatedAt": "2026-07-22T03:38:43.793Z"
+}

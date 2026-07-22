@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 987,
+  "date": "2024-03-02",
+  "answer": "urban",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Related to the (or any) city.",
+    "nudge": "Characteristic of city life.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Related to the (or any) city.",
+    "phonetic": "/ˈɜːbən/"
+  },
+  "updatedAt": "2026-07-22T03:32:50.918Z"
+}

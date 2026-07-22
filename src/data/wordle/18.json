@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 18,
+  "date": "2021-07-07",
+  "answer": "abate",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(obsolete outside law) To put an end to; to cause to cease.",
+    "nudge": "To become null and void.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Abatement.",
+    "example": "to abate a nuisance",
+    "phonetic": "/əˈbeɪt/"
+  },
+  "relatedWords": [
+    "contract",
+    "decrease",
+    "diminish",
+    "lessen"
+  ],
+  "updatedAt": "2026-07-22T04:12:50.095Z"
+}

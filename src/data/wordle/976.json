@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 976,
+  "date": "2024-02-20",
+  "answer": "match",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A competitive sporting event such as a boxing meet, a baseball game, or a cricket ___.",
+    "nudge": "Any contest or trial of strength or skill, or to determine superiority.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A competitive sporting event such as a boxing meet, a baseball game, or a cricket match.",
+    "example": "My local team are playing in a match against their arch-rivals today.",
+    "phonetic": "/mæt͡ʃ/"
+  },
+  "updatedAt": "2026-07-22T03:33:17.883Z"
+}

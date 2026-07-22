@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1643,
+  "date": "2025-12-18",
+  "answer": "rugby",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(usually uncountable) A form of football in which players can hold or kick an ovoid ball. The ball cannot be handled forwards and points are scored by touching the ball to the ground in the area past their opponent’s territory or kicking the ball between goalposts and over a crossbar.",
+    "nudge": "A loose fitting shirt with a collar, as worn by ___ players.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(usually uncountable) A form of football in which players can hold or kick an ovoid ball. The ball cannot be handled forwards and points are scored by touching the ball to the ground in the area past their opponent’s territory or kicking the ball between goalposts and over a crossbar.",
+    "example": "The scrum is a distinctive element of rugby.",
+    "phonetic": "/ˈɹʌɡbi/"
+  },
+  "updatedAt": "2026-07-22T03:06:18.486Z"
+}

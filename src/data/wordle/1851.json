@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1851,
+  "date": "2026-07-14",
+  "answer": "steak",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Beefsteak, a slice of beef, broiled or cut for broiling.",
+    "nudge": "(by extension) A relatively large, thick slice or slab cut from another animal, a vegetable, etc.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Beefsteak, a slice of beef, broiled or cut for broiling.",
+    "phonetic": "/steɪk/"
+  },
+  "updatedAt": "2026-07-22T02:58:03.181Z"
+}

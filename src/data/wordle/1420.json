@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1420,
+  "date": "2025-05-09",
+  "answer": "tripe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The lining of the large stomach of ruminating animals, when prepared for food.",
+    "nudge": "The entrails; hence, humorously or in contempt, the belly; -- generally used in the plural.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The lining of the large stomach of ruminating animals, when prepared for food.",
+    "phonetic": "/tɹaɪp/"
+  },
+  "updatedAt": "2026-07-22T03:15:19.748Z"
+}

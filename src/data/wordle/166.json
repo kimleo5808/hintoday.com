@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 166,
+  "date": "2021-12-02",
+  "answer": "cheat",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To violate rules in order to gain advantage from a situation.",
+    "nudge": "To be unfaithful to one's spouse or partner.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To violate rules in order to gain advantage from a situation.",
+    "example": "My brother flunked biology because he cheated on his mid-term.",
+    "phonetic": "/tʃiːt/"
+  },
+  "relatedWords": [
+    "belirt",
+    "blench",
+    "lirt",
+    "bs"
+  ],
+  "updatedAt": "2026-07-22T04:06:33.417Z"
+}

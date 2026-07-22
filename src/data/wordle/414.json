@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 414,
+  "date": "2022-08-07",
+  "answer": "smear",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A mark made by ___.",
+    "nudge": "Any of various forms of distortion that make a signal harder to see or hear.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A mark made by smearing.",
+    "example": "This detergent cleans windows without leaving smears.",
+    "phonetic": "/smɪə/"
+  },
+  "relatedWords": [
+    "streak",
+    "coat",
+    "cover",
+    "layer"
+  ],
+  "updatedAt": "2026-07-22T03:56:13.865Z"
+}

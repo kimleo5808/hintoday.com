@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1297,
+  "date": "2025-01-06",
+  "answer": "sprig",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small shoot or twig of a tree or other plant; a spray.",
+    "nudge": "An ornament resembling a small shoot or twig.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small shoot or twig of a tree or other plant; a spray.",
+    "example": "a sprig of laurel or of parsley",
+    "phonetic": "/spɹɪɡ/"
+  },
+  "updatedAt": "2026-07-22T03:20:14.902Z"
+}

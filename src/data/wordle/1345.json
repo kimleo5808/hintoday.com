@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1345,
+  "date": "2025-02-23",
+  "answer": "otter",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An aquatic or marine carnivorous mammal in the subfamily Lutrinae of the family Mustelidae, which also includes weasels, polecats, badgers, and others.",
+    "nudge": "A hairy man with a slender physique, in contrast with a bear, who is more thickset.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An aquatic or marine carnivorous mammal in the subfamily Lutrinae of the family Mustelidae, which also includes weasels, polecats, badgers, and others.",
+    "phonetic": "/ˈɒt.ə/"
+  },
+  "updatedAt": "2026-07-22T03:18:18.600Z"
+}

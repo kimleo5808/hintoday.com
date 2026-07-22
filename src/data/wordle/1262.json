@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1262,
+  "date": "2024-12-02",
+  "answer": "guile",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Astuteness often marked by a certain sense of cunning or artful deception.",
+    "nudge": "Deceptiveness, deceit, fraud, duplicity, dishonesty.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Astuteness often marked by a certain sense of cunning or artful deception.",
+    "phonetic": "/ɡaɪl/"
+  },
+  "updatedAt": "2026-07-22T03:21:41.727Z"
+}

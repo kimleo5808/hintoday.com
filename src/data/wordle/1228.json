@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1228,
+  "date": "2024-10-29",
+  "answer": "tunic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A garment worn over the torso, with or without sleeves, and of various lengths reaching from the hips to the ankles.",
+    "nudge": "Any covering, such as seed coat or the organ that covers a membrane.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A garment worn over the torso, with or without sleeves, and of various lengths reaching from the hips to the ankles.",
+    "phonetic": "/tjuːnɪk/"
+  },
+  "updatedAt": "2026-07-22T03:23:05.118Z"
+}

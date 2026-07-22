@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1429,
+  "date": "2025-05-18",
+  "answer": "livid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having a dark, bluish appearance.",
+    "nudge": "Pale, pallid.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having a dark, bluish appearance.",
+    "phonetic": "/ˈlɪvɪd/"
+  },
+  "updatedAt": "2026-07-22T03:14:57.887Z"
+}

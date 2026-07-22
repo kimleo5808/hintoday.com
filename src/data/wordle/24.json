@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 24,
+  "date": "2021-07-13",
+  "answer": "stool",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A seat, especially for one person and without armrests.",
+    "nudge": "A close-___; a seat used for urination and defecation: a chamber pot, commode, outhouse seat, or toilet.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A seat, especially for one person and without armrests.",
+    "phonetic": "/stuːl/"
+  },
+  "updatedAt": "2026-07-22T04:12:33.970Z"
+}

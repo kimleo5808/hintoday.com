@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 356,
+  "date": "2022-06-10",
+  "answer": "piety",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Reverence and devotion to God.",
+    "nudge": "Similar reverence to one's parents and family or to one's country.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Reverence and devotion to God.",
+    "example": "Colleen's piety led her to make sacrifices that most people would not have made.",
+    "phonetic": "/ˈpaɪ.ɪ.ti/"
+  },
+  "updatedAt": "2026-07-22T03:58:37.378Z"
+}

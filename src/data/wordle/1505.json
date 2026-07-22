@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1505,
+  "date": "2025-08-02",
+  "answer": "daunt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To discourage, intimidate.",
+    "nudge": "To overwhelm.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To discourage, intimidate.",
+    "phonetic": "/dɔːnt/"
+  },
+  "updatedAt": "2026-07-22T03:11:57.166Z"
+}

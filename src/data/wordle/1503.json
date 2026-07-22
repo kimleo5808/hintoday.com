@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1503,
+  "date": "2025-07-31",
+  "answer": "frill",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A strip of pleated fabric or paper used as decoration or trim.",
+    "nudge": "A substance or material on the edge of something, resembling such a strip of fabric.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A strip of pleated fabric or paper used as decoration or trim.",
+    "phonetic": "/fɹɪl/"
+  },
+  "relatedWords": [
+    "flounce",
+    "furbelow",
+    "ruffle"
+  ],
+  "updatedAt": "2026-07-22T03:12:01.954Z"
+}

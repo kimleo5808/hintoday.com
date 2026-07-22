@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1376,
+  "date": "2025-03-26",
+  "answer": "elbow",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The joint between the upper arm and the forearm.",
+    "nudge": "(by extension) Any turn or bend like that of the ___, in a wall, building, coastline, etc.; an angular or jointed part of any structure, such as the raised arm of a chair or sofa, or a short pipe fitting, turning at an angle or bent.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The joint between the upper arm and the forearm.",
+    "example": "the sides of windows, where the jamb makes an elbow with the window back",
+    "phonetic": "/ˈɛl.bəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:17:04.340Z"
+}

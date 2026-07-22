@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 878,
+  "date": "2023-11-14",
+  "answer": "sassy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Bold and spirited, cheeky, impudent, saucy.",
+    "nudge": "Somewhat sexy and provocative.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Bold and spirited, cheeky, impudent, saucy.",
+    "phonetic": "/ˈsasi/"
+  },
+  "updatedAt": "2026-07-22T03:37:14.591Z"
+}

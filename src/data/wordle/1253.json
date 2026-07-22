@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1253,
+  "date": "2024-11-23",
+  "answer": "jelly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An explosive mixture of nitroglycerine and nitrate absorbed onto a base of wood pulp.",
+    "nudge": "A dessert made by boiling gelatine, sugar and some flavouring (often derived from fruit) and allowing it to set, known as \"jello\" in North America.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An explosive mixture of nitroglycerine and nitrate absorbed onto a base of wood pulp.",
+    "example": "calf's-foot jelly",
+    "phonetic": "/ˈd͡ʒɛl.i/"
+  },
+  "relatedWords": [
+    "jell-o",
+    "jello",
+    "jam",
+    "marmalade"
+  ],
+  "updatedAt": "2026-07-22T03:22:04.026Z"
+}

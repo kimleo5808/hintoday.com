@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 188,
+  "date": "2021-12-24",
+  "answer": "weary",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make or to become ___.",
+    "nudge": "Having the strength exhausted by toil or exertion; tired; fatigued.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make or to become weary.",
+    "example": "A weary traveller knocked at the door.",
+    "phonetic": "/ˈwiːɹi/"
+  },
+  "updatedAt": "2026-07-22T04:05:36.067Z"
+}

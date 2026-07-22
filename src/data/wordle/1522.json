@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1522,
+  "date": "2025-08-19",
+  "answer": "rowdy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A boisterous person; a brawler.",
+    "nudge": "Loud and disorderly; riotous; boisterous.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A boisterous person; a brawler.",
+    "phonetic": "/ˈɹaʊdi/"
+  },
+  "relatedWords": [
+    "brawler",
+    "ruffian",
+    "disorderly",
+    "unruly"
+  ],
+  "updatedAt": "2026-07-22T03:11:16.024Z"
+}

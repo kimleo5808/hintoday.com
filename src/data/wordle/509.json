@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 509,
+  "date": "2022-11-10",
+  "answer": "unite",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A British gold coin worth 20 shillings, first produced during the reign of King James I, and bearing a legend indicating the king's intention of ___ the kingdoms of England and Scotland.",
+    "nudge": "To bring together as one.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A British gold coin worth 20 shillings, first produced during the reign of King James I, and bearing a legend indicating the king's intention of uniting the kingdoms of England and Scotland.",
+    "example": "I hope this song can unite people from all different cultures.",
+    "phonetic": "/juˈnaɪt/"
+  },
+  "relatedWords": [
+    "bewed",
+    "join"
+  ],
+  "updatedAt": "2026-07-22T03:52:16.868Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1353,
+  "date": "2025-03-03",
+  "answer": "spear",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long stick with a sharp tip used as a weapon for throwing or thrusting, or anything used to make a thrusting motion.",
+    "nudge": "A soldier armed with such a weapon; a spearman.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long stick with a sharp tip used as a weapon for throwing or thrusting, or anything used to make a thrusting motion.",
+    "example": "asparagus and broccoli spears",
+    "phonetic": "/spɪɹ/"
+  },
+  "updatedAt": "2026-07-22T03:18:00.297Z"
+}

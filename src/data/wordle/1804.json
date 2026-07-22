@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1804,
+  "date": "2026-05-28",
+  "answer": "divot",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A torn-up piece of turf, especially by a golf club in making a stroke or by a horse's hoof.",
+    "nudge": "A disruption in an otherwise smooth contour.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A torn-up piece of turf, especially by a golf club in making a stroke or by a horse's hoof.",
+    "phonetic": "/ˈdɪvət/"
+  },
+  "updatedAt": "2026-07-22T02:59:52.343Z"
+}

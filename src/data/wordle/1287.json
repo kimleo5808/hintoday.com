@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1287,
+  "date": "2024-12-27",
+  "answer": "grain",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The harvested seeds of various grass food crops eg: wheat, corn, barley.",
+    "nudge": "Similar seeds from any food crop, e.g., buckwheat, amaranth, quinoa.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The harvested seeds of various grass food crops eg: wheat, corn, barley.",
+    "example": "We stored a thousand tons of grain for the winter.",
+    "phonetic": "/ɡɹeɪn/"
+  },
+  "updatedAt": "2026-07-22T03:20:40.265Z"
+}

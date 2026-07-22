@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 880,
+  "date": "2023-11-16",
+  "answer": "trust",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Confidence in or reliance on some person or quality.",
+    "nudge": "Dependence upon something in the future; hope.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Confidence in or reliance on some person or quality.",
+    "example": "He needs to regain her trust if he is ever going to win her back.",
+    "phonetic": "/trʊst/"
+  },
+  "relatedWords": [
+    "belief",
+    "confidence",
+    "expectation",
+    "faith"
+  ],
+  "updatedAt": "2026-07-22T03:37:09.800Z"
+}

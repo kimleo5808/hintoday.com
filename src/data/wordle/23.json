@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 23,
+  "date": "2021-07-12",
+  "answer": "crust",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A more solid, dense or hard layer on a surface or boundary.",
+    "nudge": "The external, hardened layer of certain foodstuffs, including most types of bread, fried meat, etc.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A more solid, dense or hard layer on a surface or boundary.",
+    "example": "You've got a lot of crust standing there saying that.",
+    "phonetic": "/kɹʌst/"
+  },
+  "relatedWords": [
+    "income",
+    "livelihood",
+    "crustcore",
+    "stenchcore"
+  ],
+  "updatedAt": "2026-07-22T04:12:36.285Z"
+}

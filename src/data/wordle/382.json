@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 382,
+  "date": "2022-07-06",
+  "answer": "fluff",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Anything light, soft or fuzzy, especially fur, hair, feathers.",
+    "nudge": "Anything inconsequential or superficial.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Anything light, soft or fuzzy, especially fur, hair, feathers.",
+    "example": "That article was basically a bunch of fluff. It didn't say anything substantive.",
+    "phonetic": "/flʌf/"
+  },
+  "relatedWords": [
+    "blooper",
+    "blunder",
+    "boo-boo",
+    "defect"
+  ],
+  "updatedAt": "2026-07-22T03:57:33.625Z"
+}

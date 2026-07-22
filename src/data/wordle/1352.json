@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1352,
+  "date": "2025-03-02",
+  "answer": "deity",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A supernatural divine being; a god or goddess.",
+    "nudge": "The state, position, or fact of being a god or God. [from 14th c.]",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A supernatural divine being; a god or goddess.",
+    "phonetic": "/ˈdeɪ.ɪ.tɪ/"
+  },
+  "relatedWords": [
+    "godhead",
+    "godhood",
+    "godliness",
+    "godship"
+  ],
+  "updatedAt": "2026-07-22T03:18:02.629Z"
+}

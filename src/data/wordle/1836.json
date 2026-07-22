@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1836,
+  "date": "2026-06-29",
+  "answer": "crude",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any substance in its natural state.",
+    "nudge": "In a natural, untreated state.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any substance in its natural state.",
+    "example": "crude oil",
+    "phonetic": "/kɹʉd/"
+  },
+  "relatedWords": [
+    "raw",
+    "blunt",
+    "immature",
+    "unripe"
+  ],
+  "updatedAt": "2026-07-22T02:58:37.371Z"
+}

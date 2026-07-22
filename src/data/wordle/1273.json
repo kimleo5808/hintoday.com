@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1273,
+  "date": "2024-12-13",
+  "answer": "boxer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A participant (fighter) in a boxing match.",
+    "nudge": "A breed of stocky, medium-sized, short-haired dog with a square-jawed muzzle.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A participant (fighter) in a boxing match.",
+    "example": "You can tell she's a boxer by looking at her nose.",
+    "phonetic": "/ˈbɒksə/"
+  },
+  "relatedWords": [
+    "pugilist"
+  ],
+  "updatedAt": "2026-07-22T03:21:14.955Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 206,
+  "date": "2022-01-11",
+  "answer": "drink",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To consume (a liquid) through the mouth.",
+    "nudge": "(metonymic) To consume the liquid contained within (a bottle, glass, etc.).",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To consume (a liquid) through the mouth.",
+    "example": "He drank the water I gave him.",
+    "phonetic": "/dɹɪŋk/"
+  },
+  "relatedWords": [
+    "gulp",
+    "imbibe",
+    "quaff",
+    "sip"
+  ],
+  "updatedAt": "2026-07-22T04:04:51.943Z"
+}

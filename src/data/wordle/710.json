@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 710,
+  "date": "2023-05-30",
+  "answer": "kneel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To rest on one's bent knees, sometimes only one; to move to such a position.",
+    "nudge": "To rest on (one's) knees",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To rest on one's bent knees, sometimes only one; to move to such a position.",
+    "example": "She knelt the doll to fit it into the box.",
+    "phonetic": "/niːl/"
+  },
+  "updatedAt": "2026-07-22T03:44:06.347Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1772,
+  "date": "2026-04-26",
+  "answer": "gloss",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A surface shine or luster/lustre",
+    "nudge": "A superficially or deceptively attractive appearance",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A surface shine or luster/lustre",
+    "phonetic": "/ɡlɑs/"
+  },
+  "relatedWords": [
+    "façade",
+    "front",
+    "veneer",
+    "brilliance"
+  ],
+  "updatedAt": "2026-07-22T03:01:07.895Z"
+}

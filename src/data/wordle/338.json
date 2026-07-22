@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 338,
+  "date": "2022-05-23",
+  "answer": "hinge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A jointed or flexible device that allows the pivoting of a door etc.",
+    "nudge": "A naturally occurring joint resembling such hardware in form or action, as in the shell of a bivalve.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A jointed or flexible device that allows the pivoting of a door etc.",
+    "example": "This argument was the hinge on which the question turned.",
+    "phonetic": "/ˈhɪndʒ/"
+  },
+  "relatedWords": [
+    "har",
+    "quartile"
+  ],
+  "updatedAt": "2026-07-22T03:59:22.364Z"
+}

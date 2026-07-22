@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1302,
+  "date": "2025-01-11",
+  "answer": "dingy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Drab; shabby; dirty; squalid",
+    "nudge": "A small open boat, propelled by oars or paddles, carried as a tender, lifeboat, or pleasure craft on a ship.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Drab; shabby; dirty; squalid",
+    "phonetic": "/ˈdɪn.dʒi/"
+  },
+  "relatedWords": [
+    "dismal",
+    "drab",
+    "dreary",
+    "gloomy"
+  ],
+  "updatedAt": "2026-07-22T03:20:02.718Z"
+}

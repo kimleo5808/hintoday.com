@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 464,
+  "date": "2022-09-26",
+  "answer": "brisk",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(often with \"up\") To make or become lively; to enliven; to animate.",
+    "nudge": "Full of liveliness and activity; characterized by quickness of motion or action",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(often with \"up\") To make or become lively; to enliven; to animate.",
+    "example": "We took a brisk walk yesterday.",
+    "phonetic": "/bɹɪsk/"
+  },
+  "relatedWords": [
+    "lively",
+    "quick",
+    "spirited"
+  ],
+  "updatedAt": "2026-07-22T03:54:08.283Z"
+}

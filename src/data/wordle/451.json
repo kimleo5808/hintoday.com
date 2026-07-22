@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 451,
+  "date": "2022-09-13",
+  "answer": "alpha",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The name of the first letter of the Greek alphabet (Α,  α), followed by beta. In the Latin alphabet it is the predecessor to A.",
+    "nudge": "The name of the symbols Α and α used in science and mathematics, often interchangeable with the symbols when used as a prefix.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The name of the first letter of the Greek alphabet (Α,  α), followed by beta. In the Latin alphabet it is the predecessor to A.",
+    "example": "I will attempt to make an alpha particle (\"α-particle\") with the Large Hadron Collider.",
+    "phonetic": "/ˈælfə/"
+  },
+  "updatedAt": "2026-07-22T03:54:40.673Z"
+}

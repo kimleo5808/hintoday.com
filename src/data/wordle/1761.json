@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1761,
+  "date": "2026-04-15",
+  "answer": "begun",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To start, to initiate or take the first step into something.",
+    "nudge": "To be in the first stage of some situation",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To start, to initiate or take the first step into something.",
+    "example": "I began playing the piano at the age of five.   Now that everyone is here, we should begin the presentation.",
+    "phonetic": "/bɪˈɡʌn/"
+  },
+  "relatedWords": [
+    "commence",
+    "initiate",
+    "start"
+  ],
+  "updatedAt": "2026-07-22T03:01:32.982Z"
+}

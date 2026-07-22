@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 163,
+  "date": "2021-11-29",
+  "answer": "prove",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To proofread.",
+    "nudge": "To make resistant, especially to water.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To proofread.",
+    "example": "I will prove that my method is more effective than yours.",
+    "phonetic": "/pɹuːv/"
+  },
+  "updatedAt": "2026-07-22T04:06:40.736Z"
+}

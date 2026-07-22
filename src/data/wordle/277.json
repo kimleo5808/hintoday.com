@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 277,
+  "date": "2022-03-23",
+  "answer": "purge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An evacuation of the bowels or a vomiting.",
+    "nudge": "A cleansing of pipes.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of purging.",
+    "example": "Stalin liked to ensure that his purges were not reversible.",
+    "phonetic": "/pɜːdʒ/"
+  },
+  "updatedAt": "2026-07-22T04:01:51.609Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 316,
+  "date": "2022-05-01",
+  "answer": "forgo",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To let pass, to leave alone, to let go.",
+    "nudge": "To do without, to abandon, to renounce.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To let pass, to leave alone, to let go.",
+    "example": "I wouldn't forgo something, unless I'm convinced that it's detrimental in some way or another.",
+    "phonetic": "/fɔːˈɡəʊ/"
+  },
+  "updatedAt": "2026-07-22T04:00:15.760Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 479,
+  "date": "2022-10-11",
+  "answer": "valid",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Well grounded or justifiable, pertinent.",
+    "nudge": "Acceptable, proper or correct; in accordance with the rules.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Well grounded or justifiable, pertinent.",
+    "example": "I will believe him as soon as he offers a valid answer.",
+    "phonetic": "/ˈvælɪd/"
+  },
+  "updatedAt": "2026-07-22T03:53:31.379Z"
+}

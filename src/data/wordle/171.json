@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 171,
+  "date": "2021-12-07",
+  "answer": "triad",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A grouping of three.",
+    "nudge": "A word of three syllables.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A grouping of three.",
+    "phonetic": "/ˈtɹaɪ.æd/"
+  },
+  "relatedWords": [
+    "threesome",
+    "trine",
+    "trinity",
+    "trio"
+  ],
+  "updatedAt": "2026-07-22T04:06:20.189Z"
+}

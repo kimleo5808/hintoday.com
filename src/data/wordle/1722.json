@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1722,
+  "date": "2026-03-07",
+  "answer": "vogue",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The prevailing fashion or style.",
+    "nudge": "Popularity or a current craze.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The prevailing fashion or style.",
+    "example": "Miniskirts were the vogue in the '60s.",
+    "phonetic": "/vəʊɡ/"
+  },
+  "updatedAt": "2026-07-22T03:03:06.737Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1799,
+  "date": "2026-05-23",
+  "answer": "chuck",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Meat from the shoulder of a cow or other animal.",
+    "nudge": "A mechanical device that holds an object firmly in place, for example holding a drill bit in a high-speed rotating drill or grinder.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Meat from the shoulder of a cow or other animal.",
+    "example": "Are you all right, chuck?",
+    "phonetic": "/tʃʌk/"
+  },
+  "relatedWords": [
+    "groundhog",
+    "land-beaver",
+    "moonack",
+    "chuckie"
+  ],
+  "updatedAt": "2026-07-22T03:00:04.448Z"
+}

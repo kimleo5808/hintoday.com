@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1059,
+  "date": "2024-05-13",
+  "answer": "cumin",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The flowering plant Cuminum cyminum, in the family Apiaceae.",
+    "nudge": "Its aromatic long seed, used as a spice, notably in Indian, Middle Eastern, and Mexican cookery.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The flowering plant Cuminum cyminum, in the family Apiaceae.",
+    "example": "Cumin is native to the region from the eastern Mediterranean to India.",
+    "phonetic": "/ˈkjuːmɪn/"
+  },
+  "updatedAt": "2026-07-22T03:29:54.683Z"
+}

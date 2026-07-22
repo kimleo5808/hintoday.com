@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 31,
+  "date": "2021-07-20",
+  "answer": "floss",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thread used to clean the gaps between the teeth.",
+    "nudge": "Raw silk fibres.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thread used to clean the gaps between the teeth.",
+    "example": "embroidery floss",
+    "phonetic": "/flɑs/"
+  },
+  "updatedAt": "2026-07-22T04:12:15.088Z"
+}

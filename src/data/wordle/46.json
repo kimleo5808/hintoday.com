@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 46,
+  "date": "2021-08-04",
+  "answer": "cluck",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sound made by a hen, especially when brooding, or calling her chicks.",
+    "nudge": "Any sound similar to this.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sound made by a hen, especially when brooding, or calling her chicks.",
+    "example": "My mother clucked her tongue in disapproval.",
+    "phonetic": "/klʌk/"
+  },
+  "updatedAt": "2026-07-22T04:11:36.659Z"
+}

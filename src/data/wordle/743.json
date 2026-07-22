@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 743,
+  "date": "2023-07-02",
+  "answer": "mossy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Covered in or overgrown with moss.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Mosquito",
+    "phonetic": "/ˈmɒsi/"
+  },
+  "relatedWords": [
+    "moss-grown"
+  ],
+  "updatedAt": "2026-07-22T03:42:46.812Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 736,
+  "date": "2023-06-25",
+  "answer": "rodeo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A gathering of cattle to be branded.",
+    "nudge": "A North American sport involving skills with horses, cows and other livestock.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A gathering of cattle to be branded.",
+    "phonetic": "/ɹoʊ.ˈdeɪ.oʊ/"
+  },
+  "updatedAt": "2026-07-22T03:43:03.640Z"
+}

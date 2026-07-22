@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 355,
+  "date": "2022-06-09",
+  "answer": "girth",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A band passed under the belly of an animal, which holds a saddle or a harness saddle in place.",
+    "nudge": "The part of an animal around which the ___ fits.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A band passed under the belly of an animal, which holds a saddle or a harness saddle in place.",
+    "phonetic": "/ɡɜːθ/"
+  },
+  "relatedWords": [
+    "cinch",
+    "circumference"
+  ],
+  "updatedAt": "2026-07-22T03:58:39.671Z"
+}

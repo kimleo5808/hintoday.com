@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1413,
+  "date": "2025-05-02",
+  "answer": "whose",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "pronoun",
+    "theme": "(interrogative) That or those of whom or belonging to whom.",
+    "nudge": "(relative) That or those of whom or belonging to whom.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "pronoun",
+    "definition": "(interrogative) That or those of whom or belonging to whom.",
+    "example": "Several people have lost their suitcases. Whose have you found?",
+    "phonetic": "/huːz/"
+  },
+  "updatedAt": "2026-07-22T03:15:36.527Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 221,
+  "date": "2022-01-26",
+  "answer": "whack",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Bad (not good), inauthentic, of an inferior quality, contemptible, lacking integrity, lame, or strange.",
+    "nudge": "Crazy, mad, insane.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Egregious.",
+    "example": "Every record they ever made was straight-up wack.",
+    "phonetic": "/wæk/"
+  },
+  "updatedAt": "2026-07-22T04:04:11.437Z"
+}

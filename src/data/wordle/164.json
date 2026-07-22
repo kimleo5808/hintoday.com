@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 164,
+  "date": "2021-11-30",
+  "answer": "bring",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(ditransitive) To transport toward somebody/somewhere.",
+    "nudge": "To supply or contribute.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(ditransitive) To transport toward somebody/somewhere.",
+    "example": "Waiter, please bring me a single malt whiskey.",
+    "phonetic": "/ˈbɹɪŋ/"
+  },
+  "updatedAt": "2026-07-22T04:06:38.315Z"
+}

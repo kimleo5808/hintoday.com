@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 191,
+  "date": "2021-12-27",
+  "answer": "ferry",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ship used to transport people, smaller vehicles and goods from one port to another, usually on a regular schedule.",
+    "nudge": "A place where passengers are transported across water in such a ship.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A ship used to transport people, smaller vehicles and goods from one port to another, usually on a regular schedule.",
+    "example": "Trucks plowed through the water to ferry flood victims to safety.",
+    "phonetic": "/ˈfɛɹɪ/"
+  },
+  "updatedAt": "2026-07-22T04:05:28.682Z"
+}

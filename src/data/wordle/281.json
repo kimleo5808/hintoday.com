@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 281,
+  "date": "2022-03-27",
+  "answer": "nymph",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(Greek, Roman) Any female nature spirit associated with water, forests, grotto, wind, etc.",
+    "nudge": "A young girl, especially one who is attractive, beautiful or graceful.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 0,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(Greek, Roman) Any female nature spirit associated with water, forests, grotto, wind, etc.",
+    "phonetic": "/ˈnɪmf/"
+  },
+  "relatedWords": [
+    "instar",
+    "naiad",
+    "lolita",
+    "nymphet"
+  ],
+  "updatedAt": "2026-07-22T04:01:41.906Z"
+}

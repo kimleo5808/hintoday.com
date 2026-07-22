@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1559,
+  "date": "2025-09-25",
+  "answer": "drape",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A curtain; a drapery.",
+    "nudge": "The way in which fabric falls or hangs.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A curtain; a drapery.",
+    "example": "to drape a bust, a building, etc.",
+    "phonetic": "/dɹeɪp/"
+  },
+  "updatedAt": "2026-07-22T03:09:48.065Z"
+}

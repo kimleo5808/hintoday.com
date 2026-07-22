@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1605,
+  "date": "2025-11-10",
+  "answer": "tabby",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A kind of waved silk, usually called watered silk, manufactured like taffeta, but thicker and stronger. The watering is given to it by calendering.",
+    "nudge": "A mixture of lime with shells, gravel, or stones, in equal proportions, with an equal proportion of water. When dry, this becomes as hard as rock.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A kind of waved silk, usually called watered silk, manufactured like taffeta, but thicker and stronger. The watering is given to it by calendering.",
+    "example": "a tabby waistcoat",
+    "phonetic": "/ˈtæb.i/"
+  },
+  "updatedAt": "2026-07-22T03:07:58.378Z"
+}

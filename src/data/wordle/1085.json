@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1085,
+  "date": "2024-06-08",
+  "answer": "hence",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "From here, from this place, away",
+    "nudge": "From the living or from this world",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "From here, from this place, away",
+    "example": "Get thee hence, Satan!",
+    "phonetic": "/ˈhɛns/"
+  },
+  "relatedWords": [
+    "consequently",
+    "herefrom"
+  ],
+  "updatedAt": "2026-07-22T03:28:51.527Z"
+}

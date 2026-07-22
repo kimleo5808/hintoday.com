@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 930,
+  "date": "2024-01-05",
+  "answer": "lunge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sudden forward movement, especially with a sword.",
+    "nudge": "A long rope or flat web line, more commonly referred to as a ___ line, approximately 20–30 feet long, attached to the bridle, ___ cavesson, or halter of a horse and used to control the animal while ___.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sudden forward movement, especially with a sword.",
+    "example": "I lunged at the police officer and made a grab for her gun.",
+    "phonetic": "/lʌndʒ/"
+  },
+  "updatedAt": "2026-07-22T03:35:09.358Z"
+}

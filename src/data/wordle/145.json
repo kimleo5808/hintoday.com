@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 145,
+  "date": "2021-11-11",
+  "answer": "rogue",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A scoundrel, rascal or unprincipled, deceitful, and unreliable person.",
+    "nudge": "A mischievous scamp.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A scoundrel, rascal or unprincipled, deceitful, and unreliable person.",
+    "phonetic": "/ˈɹəʊ̯ɡ/"
+  },
+  "updatedAt": "2026-07-22T04:07:24.629Z"
+}

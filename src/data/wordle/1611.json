@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1611,
+  "date": "2025-11-16",
+  "answer": "wield",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To command, rule over; to possess or own.",
+    "nudge": "To control, to guide or manage.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To command, rule over; to possess or own.",
+    "phonetic": "/wiːld/"
+  },
+  "updatedAt": "2026-07-22T03:07:43.142Z"
+}

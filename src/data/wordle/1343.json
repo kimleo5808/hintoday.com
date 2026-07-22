@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1343,
+  "date": "2025-02-21",
+  "answer": "clove",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A very pungent aromatic spice, the unexpanded flower bud of the ___ tree.",
+    "nudge": "A ___ tree, of the species Syzygium aromaticum (syn. Caryophyllus aromaticus), native to the Moluccas (Indonesian islands), which produces the spice.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A very pungent aromatic spice, the unexpanded flower bud of the clove tree.",
+    "example": "The wings cleaved the foggy air.",
+    "phonetic": "/kləʊv/"
+  },
+  "updatedAt": "2026-07-22T03:18:23.420Z"
+}

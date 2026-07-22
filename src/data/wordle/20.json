@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 20,
+  "date": "2021-07-09",
+  "answer": "major",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A military rank between captain and lieutenant colonel.",
+    "nudge": "The main area of study of a student working toward a degree at a college or university.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A military rank between captain and lieutenant colonel.",
+    "example": "He used to be a major in the army.",
+    "phonetic": "/ˈmeɪ.dʒə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T04:12:44.330Z"
+}

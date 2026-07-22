@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 341,
+  "date": "2022-05-26",
+  "answer": "asset",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something or someone of any value; any portion of one's property or effects so considered.",
+    "nudge": "Any component, model, process or framework of value that can be leveraged or reused.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something or someone of any value; any portion of one's property or effects so considered.",
+    "example": "These shares are a valuable asset.",
+    "phonetic": "/ˈæsɪt/"
+  },
+  "updatedAt": "2026-07-22T03:59:14.920Z"
+}

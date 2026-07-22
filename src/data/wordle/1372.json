@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1372,
+  "date": "2025-03-22",
+  "answer": "amble",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An unhurried leisurely walk or stroll.",
+    "nudge": "An easy gait, especially that of a horse.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An unhurried leisurely walk or stroll.",
+    "phonetic": "/ˈæm.bəl/"
+  },
+  "relatedWords": [
+    "saunter"
+  ],
+  "updatedAt": "2026-07-22T03:17:14.054Z"
+}

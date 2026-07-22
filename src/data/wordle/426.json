@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 426,
+  "date": "2022-08-19",
+  "answer": "shrug",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A lifting of the shoulders to signal indifference or a casual lack of knowledge.",
+    "nudge": "A cropped, cardigan-like garment with short or long sleeves, typically knitted.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lifting of the shoulders to signal indifference or a casual lack of knowledge.",
+    "example": "He dismissed my comment with a shrug.",
+    "phonetic": "/ʃɹʌɡ/"
+  },
+  "updatedAt": "2026-07-22T03:55:43.485Z"
+}

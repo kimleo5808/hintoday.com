@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1721,
+  "date": "2026-03-06",
+  "answer": "gunky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Greasy, messy or dirty.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Greasy, messy or dirty."
+  },
+  "updatedAt": "2026-07-22T03:03:08.983Z"
+}

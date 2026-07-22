@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 632,
+  "date": "2023-03-13",
+  "answer": "blame",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Culpability for something negative or undesirable.",
+    "nudge": "Responsibility for something meriting censure.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Censure.",
+    "example": "Blame came from all directions.",
+    "phonetic": "/bleɪm/"
+  },
+  "relatedWords": [
+    "reproach",
+    "shend",
+    "upbraid"
+  ],
+  "updatedAt": "2026-07-22T03:47:16.501Z"
+}

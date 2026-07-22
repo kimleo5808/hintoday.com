@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1508,
+  "date": "2025-08-05",
+  "answer": "stork",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large wading bird with long legs and a long beak of the family Ciconiidae.",
+    "nudge": "(children's folklore) The mythical bringer of babies to families, or good news.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large wading bird with long legs and a long beak of the family Ciconiidae.",
+    "phonetic": "/stɔːk/"
+  },
+  "updatedAt": "2026-07-22T03:11:49.919Z"
+}

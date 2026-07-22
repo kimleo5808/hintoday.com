@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 719,
+  "date": "2023-06-08",
+  "answer": "crumb",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small piece which breaks off from baked food (such as cake, biscuit or bread).",
+    "nudge": "A small piece of other material, such as rubber.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small piece which breaks off from baked food (such as cake, biscuit or bread).",
+    "example": "The pigeons were happily pecking at crumbs of bread on the ground.",
+    "phonetic": "/kɹʌm/"
+  },
+  "relatedWords": [
+    "crumbling"
+  ],
+  "updatedAt": "2026-07-22T03:43:44.730Z"
+}

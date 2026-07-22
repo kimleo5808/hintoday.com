@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1399,
+  "date": "2025-04-18",
+  "answer": "dirge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A mournful poem or piece of music composed or performed as a memorial to a dead person.",
+    "nudge": "A song or piece of music that is considered too slow, bland or boring.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A mournful poem or piece of music composed or performed as a memorial to a dead person.",
+    "phonetic": "/dɜːdʒ/"
+  },
+  "relatedWords": [
+    "coronach",
+    "elegy",
+    "lament",
+    "requiem"
+  ],
+  "updatedAt": "2026-07-22T03:16:09.402Z"
+}

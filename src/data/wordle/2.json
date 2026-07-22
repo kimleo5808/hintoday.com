@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2,
+  "date": "2021-06-21",
+  "answer": "sissy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An effeminate boy or man.",
+    "nudge": "A timid, unassertive or cowardly person.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An effeminate boy or man.",
+    "phonetic": "/ˈsɪsi/"
+  },
+  "relatedWords": [
+    "cot-quean",
+    "janegirl",
+    "sis",
+    "milquetoast"
+  ],
+  "updatedAt": "2026-07-22T04:13:30.042Z"
+}

@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 397,
+  "date": "2022-07-21",
+  "answer": "aphid",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Sapsucking pest insect of the superfamily Aphidoidea; an aphidian.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Sapsucking pest insect of the superfamily Aphidoidea; an aphidian.",
+    "phonetic": "/ˈeɪ.fɪd/"
+  },
+  "updatedAt": "2026-07-22T03:56:56.787Z"
+}

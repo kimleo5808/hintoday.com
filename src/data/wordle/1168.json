@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1168,
+  "date": "2024-08-30",
+  "answer": "knave",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A boy; especially, a boy servant.",
+    "nudge": "Any male servant; a menial.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A boy; especially, a boy servant.",
+    "phonetic": "/neɪv/"
+  },
+  "relatedWords": [
+    "rogue",
+    "villain"
+  ],
+  "updatedAt": "2026-07-22T03:25:31.212Z"
+}

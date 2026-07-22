@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 225,
+  "date": "2022-01-30",
+  "answer": "wrung",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To squeeze or twist (something) tightly so that liquid is forced out. See also wring out.",
+    "nudge": "To extract (a liquid) from something wet, especially cloth, by squeezing and twisting it.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To squeeze or twist (something) tightly so that liquid is forced out. See also wring out.",
+    "example": "I didn’t have a towel so I just wrung my hair dry.",
+    "phonetic": "/ˈɹʌŋ/"
+  },
+  "relatedWords": [
+    "distort",
+    "pervert",
+    "twist",
+    "wrest"
+  ],
+  "updatedAt": "2026-07-22T04:04:02.015Z"
+}

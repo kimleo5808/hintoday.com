@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1409,
+  "date": "2025-04-28",
+  "answer": "dummy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A silent person; a person who does not talk.",
+    "nudge": "An unintelligent person.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A silent person; a person who does not talk.",
+    "example": "Don't be such a dummy!",
+    "phonetic": "/ˈdʌmi/"
+  },
+  "relatedWords": [
+    "dumbie",
+    "juke",
+    "mannequin",
+    "marionette"
+  ],
+  "updatedAt": "2026-07-22T03:15:46.017Z"
+}

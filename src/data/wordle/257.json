@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 257,
+  "date": "2022-03-03",
+  "answer": "mourn",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Sorrow, grief.",
+    "nudge": "A ring fitted upon the head of a lance to prevent wounding an adversary in tilting.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Sorrow, grief.",
+    "phonetic": "/mɔːn/"
+  },
+  "updatedAt": "2026-07-22T04:02:42.335Z"
+}

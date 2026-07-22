@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 394,
+  "date": "2022-07-18",
+  "answer": "flock",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large number of birds, especially those gathered together for the purpose of migration.",
+    "nudge": "A large number of animals, especially sheep or goats kept together.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large number of birds, especially those gathered together for the purpose of migration.",
+    "example": "People flocked to the cinema to see the new film.",
+    "phonetic": "/flɒk/"
+  },
+  "relatedWords": [
+    "bunch",
+    "gaggle",
+    "horde",
+    "host"
+  ],
+  "updatedAt": "2026-07-22T03:57:03.937Z"
+}

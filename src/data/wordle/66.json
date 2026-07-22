@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 66,
+  "date": "2021-08-24",
+  "answer": "panel",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A (usually) rectangular section of a surface, or of a covering or of a wall, fence etc.",
+    "nudge": "A group of people gathered to judge, interview, discuss etc. as on a television or radio broadcast for example.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A (usually) rectangular section of a surface, or of a covering or of a wall, fence etc.",
+    "example": "Behind the picture was a panel on the wall.",
+    "phonetic": "/ˈpænəl/"
+  },
+  "updatedAt": "2026-07-22T04:10:45.655Z"
+}

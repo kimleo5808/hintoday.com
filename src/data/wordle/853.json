@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 853,
+  "date": "2023-10-20",
+  "answer": "occur",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To happen or take place.",
+    "nudge": "To present or offer itself.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To happen or take place.",
+    "example": "The liftoff will occur in exactly twelve seconds.",
+    "phonetic": "/əˈkɜː/"
+  },
+  "relatedWords": [
+    "belimp",
+    "betide",
+    "betime",
+    "happen"
+  ],
+  "updatedAt": "2026-07-22T03:38:17.173Z"
+}

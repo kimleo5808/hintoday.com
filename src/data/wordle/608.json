@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 608,
+  "date": "2023-02-17",
+  "answer": "cache",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A store of things that may be required in the future, which can be retrieved rapidly, protected or hidden in some way.",
+    "nudge": "A fast temporary storage where recently or frequently used information is stored to avoid having to reload it from a slower storage medium.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A store of things that may be required in the future, which can be retrieved rapidly, protected or hidden in some way.",
+    "example": "Members of the 29-man Discovery team laid down food caches to allow the polar team to travel light, hopping from food cache to food cache on their return journey.",
+    "phonetic": "/kæɪʃ/"
+  },
+  "updatedAt": "2026-07-22T03:48:15.298Z"
+}

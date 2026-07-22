@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1197,
+  "date": "2024-09-28",
+  "answer": "brain",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The control center of the central nervous system of an animal located in the skull which is responsible for perception, cognition, attention, memory, emotion, and action.",
+    "nudge": "An intelligent person.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The control center of the central nervous system of an animal located in the skull which is responsible for perception, cognition, attention, memory, emotion, and action.",
+    "example": "She was a total brain.",
+    "phonetic": "/bɹeɪn/"
+  },
+  "relatedWords": [
+    "harns"
+  ],
+  "updatedAt": "2026-07-22T03:24:20.430Z"
+}

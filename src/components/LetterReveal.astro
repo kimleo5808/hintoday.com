@@ -1,0 +1,42 @@
+---
+// Letter-by-letter reveal: five outlined slots, each a native <details> you tap
+// to flip — a half-spoiler middle ground between hints and the full answer.
+// Letters live in the HTML (crawlable, site rule) and are only visually hidden.
+// Deliberately NOT the NYT tile look: outlined cards + green letterforms, no
+// solid green/yellow/gray fill grid (trade-dress line, see spec §2).
+interface Props {
+  word: string;
+}
+const { word } = Astro.props;
+const letters = [...word.toUpperCase()];
+---
+
+<div class="lr" aria-label="Reveal the answer one letter at a time">
+  <p class="lr-lead">Still stuck? Flip the answer one letter at a time:</p>
+  <div class="lr-slots">
+    {letters.map((c, i) => (
+      <details class="lr-slot">
+        <summary aria-label={`Reveal letter ${i + 1} of 5`}><span class="lr-q" aria-hidden="true">?</span></summary>
+        <span class="lr-letter">{c}</span>
+      </details>
+    ))}
+  </div>
+</div>
+
+<style>
+  .lr { margin: 1.2rem 0 0; }
+  .lr-lead { font-size: 0.92rem; color: var(--muted); margin: 0 0 0.6rem; }
+  .lr-slots { display: flex; gap: 0.55rem; flex-wrap: wrap; }
+  .lr-slot { position: relative; width: clamp(48px, 13vw, 60px); aspect-ratio: 1; border: 2px dashed color-mix(in srgb, #16a34a 45%, var(--line)); border-radius: 12px; background: var(--card); transition: border-color 0.15s ease, transform 0.15s ease; }
+  .lr-slot:not([open]):hover { border-color: #16a34a; transform: translateY(-2px); }
+  .lr-slot summary { list-style: none; cursor: pointer; position: absolute; inset: 0; display: grid; place-items: center; }
+  .lr-slot summary::-webkit-details-marker { display: none; }
+  .lr-slot summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 12px; }
+  .lr-q { font-weight: 800; font-size: 1.3rem; color: var(--muted); opacity: 0.7; }
+  .lr-slot[open] { border-style: solid; border-color: #16a34a; background: color-mix(in srgb, #16a34a 7%, var(--card)); }
+  .lr-slot[open] summary { pointer-events: none; }
+  .lr-slot[open] .lr-q { display: none; }
+  .lr-letter { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 800; font-size: clamp(1.4rem, 4vw, 1.8rem); color: #15803d; animation: lr-pop 0.28s cubic-bezier(0.2, 0.8, 0.2, 1.2); }
+  @keyframes lr-pop { 0% { opacity: 0; transform: scale(0.6) rotate(-6deg); } 100% { opacity: 1; transform: scale(1) rotate(0); } }
+  @media (prefers-reduced-motion: reduce) { .lr-letter { animation: none; } .lr-slot:not([open]):hover { transform: none; } }
+</style>

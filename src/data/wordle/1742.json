@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1742,
+  "date": "2026-03-27",
+  "answer": "ivory",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The hard white form of dentin which forms the tusks of elephants, walruses and other animals.",
+    "nudge": "A creamy white color, the color of ___.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The hard white form of dentin which forms the tusks of elephants, walruses and other animals.",
+    "phonetic": "/ˈaɪvəɹi/"
+  },
+  "updatedAt": "2026-07-22T03:02:18.737Z"
+}

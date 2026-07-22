@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1088,
+  "date": "2024-06-11",
+  "answer": "swung",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To rotate about an off-centre fixed point.",
+    "nudge": "To ride on a swing.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To rotate about an off-centre fixed point.",
+    "example": "The plant swung in the breeze.",
+    "phonetic": "/ˈswʌŋ/"
+  },
+  "updatedAt": "2026-07-22T03:28:44.183Z"
+}

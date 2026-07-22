@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1271,
+  "date": "2024-12-11",
+  "answer": "plumb",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A little mass of lead, or the like, attached to a line, and used by builders, etc., to indicate a vertical direction.",
+    "nudge": "A weight on the end of a long line, used by sailors to determine the depth of water.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A little mass of lead, or the like, attached to a line, and used by builders, etc., to indicate a vertical direction.",
+    "example": "It hit him plumb in the middle of his face.",
+    "phonetic": "/plʌm/"
+  },
+  "relatedWords": [
+    "plummet",
+    "perpendicular",
+    "ume",
+    "plumtree"
+  ],
+  "updatedAt": "2026-07-22T03:21:19.758Z"
+}

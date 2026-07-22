@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 471,
+  "date": "2022-10-03",
+  "answer": "sting",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bump left on the skin after having been stung.",
+    "nudge": "A bite by an insect.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bump left on the skin after having been stung.",
+    "example": "Right so came out an adder of a little heathbush, and it stung a knight in the foot.",
+    "phonetic": "/stɪŋ/"
+  },
+  "relatedWords": [
+    "stinger"
+  ],
+  "updatedAt": "2026-07-22T03:53:51.115Z"
+}

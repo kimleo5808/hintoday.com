@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1221,
+  "date": "2024-10-22",
+  "answer": "shout",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A loud burst of voice or voices; a violent and sudden outcry, especially that of a multitude expressing joy, triumph, exultation, anger, or animated courage.",
+    "nudge": "A round of drinks in a pub; the turn to pay the shot or scot; an act of paying for a round of drinks.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A loud burst of voice or voices; a violent and sudden outcry, especially that of a multitude expressing joy, triumph, exultation, anger, or animated courage.",
+    "example": "Next up the new single from Beyoncé, but first a shout to Barry Bloggins and his wife Belinda...",
+    "phonetic": "/ʃaʊt/"
+  },
+  "updatedAt": "2026-07-22T03:23:22.085Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 635,
+  "date": "2023-03-16",
+  "answer": "cider",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An alcoholic, often sparkling (carbonated) beverage made from fermented apples; hard ___; apple ___",
+    "nudge": "A non-alcoholic still beverage consisting of the juice of early-harvest apples, usually unfiltered and still containing pulp; apple ___; sweet ___ (without pulp such a beverage is called apple juice).",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An alcoholic, often sparkling (carbonated) beverage made from fermented apples; hard cider; apple cider",
+    "example": "She liked an aged cider. He liked a harder cider.",
+    "phonetic": "/ˈsaɪ̯.də/"
+  },
+  "updatedAt": "2026-07-22T03:47:08.930Z"
+}

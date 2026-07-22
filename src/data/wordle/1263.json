@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1263,
+  "date": "2024-12-03",
+  "answer": "shaky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Shaking or trembling.",
+    "nudge": "Nervous, anxious.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Shaking or trembling.",
+    "example": "a shaky hand",
+    "phonetic": "/ˈʃeɪki/"
+  },
+  "relatedWords": [
+    "precarious",
+    "rickety",
+    "tottering",
+    "unsafe"
+  ],
+  "updatedAt": "2026-07-22T03:21:39.216Z"
+}

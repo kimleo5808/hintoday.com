@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 872,
+  "date": "2023-11-08",
+  "answer": "ninja",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An adult male human.",
+    "nudge": "(collective) All human males collectively: mankind.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An adult male human.",
+    "example": "The show is especially popular with middle-aged men.",
+    "phonetic": "/ˈnɪndʒə/"
+  },
+  "relatedWords": [
+    "male",
+    "omi",
+    "human",
+    "person"
+  ],
+  "updatedAt": "2026-07-22T03:37:29.227Z"
+}

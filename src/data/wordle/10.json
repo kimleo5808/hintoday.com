@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 10,
+  "date": "2021-06-29",
+  "answer": "heath",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tract of level uncultivated land with sandy soil and scrubby vegetation; heathland.",
+    "nudge": "Any small evergreen shrub of the family Ericaceae.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tract of level uncultivated land with sandy soil and scrubby vegetation; heathland.",
+    "phonetic": "/hiːθ/"
+  },
+  "relatedWords": [
+    "heather"
+  ],
+  "updatedAt": "2026-07-22T04:13:10.030Z"
+}

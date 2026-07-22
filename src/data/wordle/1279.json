@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1279,
+  "date": "2024-12-19",
+  "answer": "stray",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any domestic animal that has no enclosure, or its proper place and company, and wanders at large, or is lost; an estray.",
+    "nudge": "One who is lost, either literally or metaphorically.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any domestic animal that has no enclosure, or its proper place and company, and wanders at large, or is lost; an estray.",
+    "example": "The alley is full of stray cats rummaging through the garbage.",
+    "phonetic": "/stɹeɪ/"
+  },
+  "relatedWords": [
+    "deviate",
+    "err"
+  ],
+  "updatedAt": "2026-07-22T03:21:00.165Z"
+}

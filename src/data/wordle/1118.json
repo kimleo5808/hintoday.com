@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1118,
+  "date": "2024-07-11",
+  "answer": "cameo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A piece of jewelry, etc., carved in relief.",
+    "nudge": "A single very brief appearance, especially by a prominent celebrity in a movie or song.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A piece of jewelry, etc., carved in relief.",
+    "example": "Famous comic book writer Stan Lee had a cameo in the Spider-Man movie. He was on screen for perhaps ten seconds, but aficionados distinctly remember him.",
+    "phonetic": "/ˈkæm.iː.əʊ/"
+  },
+  "updatedAt": "2026-07-22T03:27:30.730Z"
+}

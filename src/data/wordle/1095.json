@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1095,
+  "date": "2024-06-18",
+  "answer": "cover",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Area or situation which screens a person or thing from view.",
+    "nudge": "The front and back of a book, magazine, CD package, etc.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lid.",
+    "example": "The soldiers took cover behind a ruined building.",
+    "phonetic": "/ˈkʌvə/"
+  },
+  "relatedWords": [
+    "impregnate"
+  ],
+  "updatedAt": "2026-07-22T03:28:27.072Z"
+}

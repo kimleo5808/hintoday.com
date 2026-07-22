@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 706,
+  "date": "2023-05-26",
+  "answer": "swine",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(plural ___) A pig (the animal).",
+    "nudge": "A contemptible person (plural ___).",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(plural swine) A pig (the animal).",
+    "example": "That old car is a swine to manoeuvre.",
+    "phonetic": "/swaɪn/"
+  },
+  "relatedWords": [
+    "bitch",
+    "cow",
+    "ingot"
+  ],
+  "updatedAt": "2026-07-22T03:44:16.170Z"
+}

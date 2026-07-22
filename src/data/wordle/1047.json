@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1047,
+  "date": "2024-05-01",
+  "answer": "diary",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A daily log of experiences, especially those of the writer.",
+    "nudge": "A personal organizer or appointment ___.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A daily log of experiences, especially those of the writer.",
+    "example": "They kept separate diaries. His was on paper and her diary was on her computer's hard drive.",
+    "phonetic": "/ˈdaɪəɹi/"
+  },
+  "relatedWords": [
+    "daybook",
+    "journal"
+  ],
+  "updatedAt": "2026-07-22T03:30:23.893Z"
+}

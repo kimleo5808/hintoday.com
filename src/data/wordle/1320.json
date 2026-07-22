@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1320,
+  "date": "2025-01-29",
+  "answer": "udder",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An organ formed of the mammary glands of female quadruped mammals, particularly ruminants such as cattle, goats, sheep and deer.",
+    "nudge": "(impolite) A woman's breast.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An organ formed of the mammary glands of female quadruped mammals, particularly ruminants such as cattle, goats, sheep and deer.",
+    "phonetic": "/ˈʌdə/"
+  },
+  "updatedAt": "2026-07-22T03:19:18.983Z"
+}

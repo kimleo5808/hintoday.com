@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 438,
+  "date": "2022-08-31",
+  "answer": "prize",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which is taken from another; something captured; a thing seized by force, stratagem, or superior power.",
+    "nudge": "Anything captured by a belligerent using the rights of war; especially, property captured at sea in virtue of the rights of war, as a vessel.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which is taken from another; something captured; a thing seized by force, stratagem, or superior power.",
+    "example": "a prize vegetable",
+    "phonetic": "/pɹaɪz/"
+  },
+  "relatedWords": [
+    "prise"
+  ],
+  "updatedAt": "2026-07-22T03:55:14.133Z"
+}

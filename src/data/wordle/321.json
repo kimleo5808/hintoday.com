@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 321,
+  "date": "2022-05-06",
+  "answer": "badge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A distinctive mark, token, sign, emblem or cognizance, worn on one's clothing, as an insignia of some rank, or of the membership of an organization.",
+    "nudge": "A small nameplate, identifying the wearer, and often giving additional information.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A distinctive mark, token, sign, emblem or cognizance, worn on one's clothing, as an insignia of some rank, or of the membership of an organization.",
+    "example": "the badge of a society; the badge of a policeman",
+    "phonetic": "/bædʒ/"
+  },
+  "updatedAt": "2026-07-22T04:00:04.042Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1536,
+  "date": "2025-09-02",
+  "answer": "might",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Power, strength, force or influence held by a person or group.",
+    "nudge": "Physical strength or force.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Power, strength, force or influence held by a person or group.",
+    "example": "He pushed with all his might, but still it would not move.",
+    "phonetic": "/maɪt/"
+  },
+  "relatedWords": [
+    "can",
+    "could"
+  ],
+  "updatedAt": "2026-07-22T03:10:42.947Z"
+}

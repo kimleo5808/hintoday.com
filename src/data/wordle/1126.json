@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1126,
+  "date": "2024-07-19",
+  "answer": "refer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To direct the attention of.",
+    "nudge": "To submit to (another person or group) for consideration; to send or direct elsewhere.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To direct the attention of.",
+    "phonetic": "/ɹɪˈfɜː/"
+  },
+  "relatedWords": [
+    "delegate",
+    "direct"
+  ],
+  "updatedAt": "2026-07-22T03:27:11.378Z"
+}

@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 95,
+  "date": "2021-09-22",
+  "answer": "islet",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small island",
+    "nudge": "An isolated piece of tissue that has a specific function",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small island",
+    "phonetic": "/ˈaɪ.lət/"
+  },
+  "relatedWords": [
+    "eyot"
+  ],
+  "updatedAt": "2026-07-22T04:09:32.811Z"
+}

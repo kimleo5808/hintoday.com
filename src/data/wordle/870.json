@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 870,
+  "date": "2023-11-06",
+  "answer": "trade",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Buying and selling of goods and services on a market.",
+    "nudge": "A particular instance of buying or selling.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Buying and selling of goods and services on a market.",
+    "example": "I did no trades with them once the rumors started.",
+    "phonetic": "/tɹeɪd/"
+  },
+  "relatedWords": [
+    "barter",
+    "deal",
+    "business",
+    "commerce"
+  ],
+  "updatedAt": "2026-07-22T03:37:34.137Z"
+}

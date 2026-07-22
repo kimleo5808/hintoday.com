@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1249,
+  "date": "2024-11-19",
+  "answer": "going",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(chiefly of a machine) To work or function (properly); to move or perform (as required).",
+    "nudge": "To start; to begin (an action or process).",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To move:",
+    "example": "The engine just won't go anymore.",
+    "phonetic": "/ˈɡəʊɪŋ/"
+  },
+  "relatedWords": [
+    "become",
+    "turn",
+    "cross",
+    "draw"
+  ],
+  "updatedAt": "2026-07-22T03:22:13.941Z"
+}

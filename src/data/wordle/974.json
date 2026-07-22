@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 974,
+  "date": "2024-02-18",
+  "answer": "ridge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The back of any animal; especially the upper or projecting part of the back of a quadruped.",
+    "nudge": "Any extended protuberance; a projecting line or strip.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The back of any animal; especially the upper or projecting part of the back of a quadruped.",
+    "example": "The plough threw up ridges of earth between the furrows.",
+    "phonetic": "/ɹɪdʒ/"
+  },
+  "updatedAt": "2026-07-22T03:33:22.685Z"
+}

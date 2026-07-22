@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 742,
+  "date": "2023-07-01",
+  "answer": "bleep",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A brief high-pitched sound, as from some electronic device.",
+    "nudge": "Something named by an explicit noun in the original, unedited version of the containing sentence.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A brief high-pitched sound, as from some electronic device.",
+    "example": "What the bleep are you doing?"
+  },
+  "relatedWords": [
+    "blip"
+  ],
+  "updatedAt": "2026-07-22T03:42:49.251Z"
+}

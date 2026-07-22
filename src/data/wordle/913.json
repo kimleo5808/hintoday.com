@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 913,
+  "date": "2023-12-19",
+  "answer": "table",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Furniture with a top surface to accommodate a variety of uses.",
+    "nudge": "A two-dimensional presentation of data.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Furniture with a top surface to accommodate a variety of uses.",
+    "example": "to table fines",
+    "phonetic": "/ˈteɪbəl/"
+  },
+  "relatedWords": [
+    "grid",
+    "vector"
+  ],
+  "updatedAt": "2026-07-22T03:35:50.173Z"
+}

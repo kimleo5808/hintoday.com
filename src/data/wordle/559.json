@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 559,
+  "date": "2022-12-30",
+  "answer": "molar",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A back tooth having a broad surface used for grinding one's food.",
+    "nudge": "Of or relating to the ___ teeth, or to grinding.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A back tooth having a broad surface used for grinding one's food.",
+    "phonetic": "/ˈmoʊlɚ/"
+  },
+  "relatedWords": [
+    "cheektooth",
+    "grinder",
+    "wangtooth"
+  ],
+  "updatedAt": "2026-07-22T03:50:15.281Z"
+}

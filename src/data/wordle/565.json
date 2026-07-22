@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 565,
+  "date": "2023-01-05",
+  "answer": "sleek",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which makes smooth; varnish.",
+    "nudge": "To make smooth or glossy; to polish or cause to be attractive.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which makes smooth; varnish.",
+    "example": "sleek hair",
+    "phonetic": "/sliːk/"
+  },
+  "relatedWords": [
+    "civilized",
+    "classy",
+    "elegant",
+    "graceful"
+  ],
+  "updatedAt": "2026-07-22T03:50:00.680Z"
+}

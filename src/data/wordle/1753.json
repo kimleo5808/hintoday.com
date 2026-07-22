@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1753,
+  "date": "2026-04-07",
+  "answer": "dense",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Having relatively high density.",
+    "nudge": "Compact; crowded together.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thicket.",
+    "phonetic": "/dɛns/"
+  },
+  "relatedWords": [
+    "abstruse",
+    "difficult",
+    "hard",
+    "incomprehensible"
+  ],
+  "updatedAt": "2026-07-22T03:01:51.821Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1225,
+  "date": "2024-10-26",
+  "answer": "wreak",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To cause something harmful; to afflict; to inflict; to harm or injury; to let out something harmful; .",
+    "nudge": "To chasten, or chastise/chastize, or castigate, or punish, or smite.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To cause something harmful; to afflict; to inflict; to harm or injury; to let out something harmful; .",
+    "example": "She wreaked her anger on his car.",
+    "phonetic": "/ɹik/"
+  },
+  "updatedAt": "2026-07-22T03:23:12.314Z"
+}

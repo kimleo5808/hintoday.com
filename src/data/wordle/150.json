@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 150,
+  "date": "2021-11-16",
+  "answer": "chill",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A moderate, but uncomfortable and penetrating coldness.",
+    "nudge": "A sudden penetrating sense of cold, especially one that causes a brief trembling nerve response through the body; the trembling response itself; often associated with illness: fevers and ___, or susceptibility to illness.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A moderate, but uncomfortable and penetrating coldness.",
+    "example": "There was a chill in the air.",
+    "phonetic": "/tʃɪl/"
+  },
+  "updatedAt": "2026-07-22T04:07:12.571Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 404,
+  "date": "2022-07-28",
+  "answer": "stomp",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A deliberate heavy footfall; a stamp.",
+    "nudge": "A dance having a heavy, rhythmic step.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A deliberate heavy footfall; a stamp.",
+    "example": "She obliterated the cockroach with one stomp.",
+    "phonetic": "/stɒmp/"
+  },
+  "relatedWords": [
+    "crush"
+  ],
+  "updatedAt": "2026-07-22T03:56:39.339Z"
+}

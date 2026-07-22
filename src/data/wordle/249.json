@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 249,
+  "date": "2022-02-23",
+  "answer": "trove",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A treasure ___; a collection of treasure.",
+    "nudge": "A collection of things.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A treasure trove; a collection of treasure.",
+    "phonetic": "/tɹəʊv/"
+  },
+  "updatedAt": "2026-07-22T04:03:01.872Z"
+}

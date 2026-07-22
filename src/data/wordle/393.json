@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 393,
+  "date": "2022-07-17",
+  "answer": "wacky",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Zany; eccentric",
+    "nudge": "A soft, earthy, dark-coloured rock or clay derived from the alteration of basalt.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Zany; eccentric",
+    "phonetic": "/ˈwæk.iː/"
+  },
+  "relatedWords": [
+    "eccentric",
+    "zany"
+  ],
+  "updatedAt": "2026-07-22T03:57:06.330Z"
+}

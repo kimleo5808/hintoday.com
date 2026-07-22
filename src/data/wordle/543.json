@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 543,
+  "date": "2022-12-14",
+  "answer": "usual",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The typical state of something, or something that is typical.",
+    "nudge": "A specific good or service (e.g. a drink) that someone typically orders.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The typical state of something, or something that is typical.",
+    "example": "I'll just have the usual.",
+    "phonetic": "/ˈjuːʒʊəl/"
+  },
+  "relatedWords": [
+    "common",
+    "normal",
+    "ordinary",
+    "plain"
+  ],
+  "updatedAt": "2026-07-22T03:50:54.278Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 640,
+  "date": "2023-03-21",
+  "answer": "tough",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who obtains things by force; a thug or bully.",
+    "nudge": "Strong and resilient; sturdy.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who obtains things by force; a thug or bully.",
+    "example": "They were doing fine until they encountered a bunch of toughs from the opposition.",
+    "phonetic": "/tʌf/"
+  },
+  "updatedAt": "2026-07-22T03:46:56.888Z"
+}

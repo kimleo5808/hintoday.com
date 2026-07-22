@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 212,
+  "date": "2022-01-17",
+  "answer": "shire",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Physical area administered by a sheriff.",
+    "nudge": "Former administrative area of Britain; a county.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Physical area administered by a sheriff.",
+    "example": "Yorkshire is the largest shire in England.",
+    "phonetic": "/ʃaɪə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T04:04:37.406Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 700,
+  "date": "2023-05-20",
+  "answer": "flask",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A narrow-necked vessel of metal or glass, used for various purposes; as of sheet metal, to carry gunpowder in; or of wrought iron, to contain quicksilver; or of glass, to heat water in, etc.",
+    "nudge": "A container used to discreetly carry a small amount of a hard alcoholic beverage; a pocket ___.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A narrow-necked vessel of metal or glass, used for various purposes; as of sheet metal, to carry gunpowder in; or of wrought iron, to contain quicksilver; or of glass, to heat water in, etc.",
+    "phonetic": "/flæsk/"
+  },
+  "updatedAt": "2026-07-22T03:44:30.817Z"
+}

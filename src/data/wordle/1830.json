@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1830,
+  "date": "2026-06-23",
+  "answer": "curry",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One of a family of dishes originating from South Asian cuisine, flavoured by a spiced sauce.",
+    "nudge": "A spiced sauce or relish, especially one flavoured with ___ powder.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One of a family of dishes originating from South Asian cuisine, flavoured by a spiced sauce.",
+    "example": "Michelangelo personally quarried marble from the world-famous quarry at Carrara.",
+    "phonetic": "/ˈkʌ.ɹi/"
+  },
+  "relatedWords": [
+    "delf",
+    "mark",
+    "prey",
+    "target"
+  ],
+  "updatedAt": "2026-07-22T02:58:51.565Z"
+}

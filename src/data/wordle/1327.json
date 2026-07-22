@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1327,
+  "date": "2025-02-05",
+  "answer": "pedal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A lever operated by one's foot that is used to control or power a machine or mechanism, such as a bicycle or piano",
+    "nudge": "A foot or footlike part.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lever operated by one's foot that is used to control or power a machine or mechanism, such as a bicycle or piano",
+    "example": "A piano usually has two or three pedals."
+  },
+  "updatedAt": "2026-07-22T03:19:02.030Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 979,
+  "date": "2024-02-23",
+  "answer": "apart",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(Used after a noun or in the predicate) Exceptional, distinct.",
+    "nudge": "Having been taken ___; disassembled, in pieces.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(Used after a noun or in the predicate) Exceptional, distinct.",
+    "example": "a world apart",
+    "phonetic": "/əˈpɑː(ɹ)t/"
+  },
+  "relatedWords": [
+    "independently",
+    "separately",
+    "asunder"
+  ],
+  "updatedAt": "2026-07-22T03:33:10.681Z"
+}

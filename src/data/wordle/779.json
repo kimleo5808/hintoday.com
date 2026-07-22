@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 779,
+  "date": "2023-08-07",
+  "answer": "brook",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To use; enjoy; have the full employment of.",
+    "nudge": "To earn; deserve.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To use; enjoy; have the full employment of.",
+    "example": "I will not brook any disobedience.   I will brook no refusal.   I will brook no impertinence.",
+    "phonetic": "/bɹʊk/"
+  },
+  "relatedWords": [
+    "apply",
+    "employ",
+    "utilize",
+    "beck"
+  ],
+  "updatedAt": "2026-07-22T03:41:17.977Z"
+}

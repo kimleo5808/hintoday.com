@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 77,
+  "date": "2021-09-04",
+  "answer": "totem",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any natural object or living creature that serves as an emblem of a tribe, clan or family.",
+    "nudge": "The representation of such object or creature.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any natural object or living creature that serves as an emblem of a tribe, clan or family.",
+    "phonetic": "/ˈtəʊtəm/"
+  },
+  "updatedAt": "2026-07-22T04:10:18.455Z"
+}

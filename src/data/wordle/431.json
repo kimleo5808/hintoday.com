@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 431,
+  "date": "2022-08-24",
+  "answer": "needy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "In need; poor.",
+    "nudge": "Desiring constant affirmation; lacking self-confidence.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "In need; poor.",
+    "example": "Needy people want to give too, but have few material goods to offer.",
+    "phonetic": "/ˈniːdi/"
+  },
+  "updatedAt": "2026-07-22T03:55:31.003Z"
+}

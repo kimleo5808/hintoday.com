@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 756,
+  "date": "2023-07-15",
+  "answer": "crone",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An archetypal figure, a Wise Woman.",
+    "nudge": "An ugly, evil-looking, or frightening old woman; a hag.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An old woman.",
+    "phonetic": "/kɹəʊn/"
+  },
+  "updatedAt": "2026-07-22T03:42:13.919Z"
+}

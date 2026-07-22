@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 109,
+  "date": "2021-10-06",
+  "answer": "guild",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group or association mainly of tradespeople made up of merchants, craftspeople, or artisans for mutual aid, particularly in the Middle Ages.",
+    "nudge": "A corporation.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group or association mainly of tradespeople made up of merchants, craftspeople, or artisans for mutual aid, particularly in the Middle Ages.",
+    "phonetic": "/ɡɪld/"
+  },
+  "relatedWords": [
+    "hanse",
+    "union"
+  ],
+  "updatedAt": "2026-07-22T04:08:55.155Z"
+}

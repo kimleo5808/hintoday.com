@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 305,
+  "date": "2022-04-20",
+  "answer": "cargo",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Freight carried by a ship, aircraft, or motor vehicle.",
+    "nudge": "(Papua New Guinea) Western material goods.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Freight carried by a ship, aircraft, or motor vehicle.",
+    "phonetic": "/ˈkɑːɡəʊ/"
+  },
+  "updatedAt": "2026-07-22T04:00:42.790Z"
+}

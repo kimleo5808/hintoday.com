@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1300,
+  "date": "2025-01-09",
+  "answer": "wafer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A light, thin, flat biscuit/cookie.",
+    "nudge": "(christianity) A thin disk of consecrated unleavened bread used in communion.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A light, thin, flat biscuit/cookie.",
+    "phonetic": "/ˈweɪfə/"
+  },
+  "relatedWords": [
+    "host"
+  ],
+  "updatedAt": "2026-07-22T03:20:07.529Z"
+}

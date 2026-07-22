@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 666,
+  "date": "2023-04-16",
+  "answer": "dwelt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To live; to reside.",
+    "nudge": "To linger (on) a particular thought, idea etc.; to remain fixated (on).",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To live; to reside.",
+    "phonetic": "/ˈdwɛlt/"
+  },
+  "updatedAt": "2026-07-22T03:45:54.116Z"
+}

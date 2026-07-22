@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 868,
+  "date": "2023-11-04",
+  "answer": "mania",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Violent derangement of mind; madness; insanity.",
+    "nudge": "Excessive or unreasonable desire; insane passion affecting one or many people; fanaticism.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Violent derangement of mind; madness; insanity.",
+    "phonetic": "/ˈmeɪ.ni.ə/"
+  },
+  "updatedAt": "2026-07-22T03:37:39.129Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 132,
+  "date": "2021-10-29",
+  "answer": "world",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(with \"the\") Human collective existence; existence in general.",
+    "nudge": "The Universe.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(with \"the\") Human collective existence; existence in general.",
+    "example": "There will always be lovers, till the world’s end.",
+    "phonetic": "/wɝld/"
+  },
+  "relatedWords": [
+    "planet",
+    "circle",
+    "earth",
+    "globe"
+  ],
+  "updatedAt": "2026-07-22T04:07:56.659Z"
+}

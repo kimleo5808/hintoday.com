@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 329,
+  "date": "2022-05-14",
+  "answer": "metal",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(heading) Chemical elements or alloys, and the mines where their ores come from.",
+    "nudge": "A light tincture used in a coat of arms, specifically argent and or.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(heading) Chemical elements or alloys, and the mines where their ores come from.",
+    "example": "We have American Airlines tickets, but it's on British Airways metal.",
+    "phonetic": "/ˈmɛtəl/"
+  },
+  "updatedAt": "2026-07-22T03:59:45.054Z"
+}

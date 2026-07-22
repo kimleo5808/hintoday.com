@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1135,
+  "date": "2024-07-28",
+  "answer": "smock",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A type of undergarment worn by women; a shift or slip.",
+    "nudge": "A blouse; a ___ frock.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A type of undergarment worn by women; a shift or slip.",
+    "phonetic": "/smɒk/"
+  },
+  "updatedAt": "2026-07-22T03:26:49.873Z"
+}

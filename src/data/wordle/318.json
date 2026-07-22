@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 318,
+  "date": "2022-05-03",
+  "answer": "hairy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of a person, having a lot of hair on the body.",
+    "nudge": "Of an animal, having a lot of fur.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of a person, having a lot of hair on the body.",
+    "example": "a hairy man",
+    "phonetic": "/ˈhɛəɹi/"
+  },
+  "relatedWords": [
+    "furry",
+    "hirsute",
+    "hairful"
+  ],
+  "updatedAt": "2026-07-22T04:00:10.999Z"
+}

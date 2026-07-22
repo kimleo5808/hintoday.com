@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1458,
+  "date": "2025-06-16",
+  "answer": "petty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(usually in the plural) A little schoolboy, either in grade or size.",
+    "nudge": "A class or school for young schoolboys.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(usually in the plural) A little schoolboy, either in grade or size.",
+    "example": "a petty fault",
+    "phonetic": "/ˈpɛti/"
+  },
+  "relatedWords": [
+    "abc",
+    "grudgeful",
+    "grudging"
+  ],
+  "updatedAt": "2026-07-22T03:13:48.872Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1540,
+  "date": "2025-09-06",
+  "answer": "bulge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something sticking out from a surface; a swelling, protuberant part; a bending outward, especially when caused by pressure.",
+    "nudge": "The bilge or protuberant part of a cask.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something sticking out from a surface; a swelling, protuberant part; a bending outward, especially when caused by pressure.",
+    "example": "a bulge in a wall",
+    "phonetic": "/bʌldʒ/"
+  },
+  "updatedAt": "2026-07-22T03:10:33.240Z"
+}

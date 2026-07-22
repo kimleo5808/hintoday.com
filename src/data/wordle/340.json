@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 340,
+  "date": "2022-05-25",
+  "answer": "vouch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Warrant; attestation.",
+    "nudge": "To take responsibility for; to express confidence in; to witness; to obtest.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Warrant; attestation.",
+    "example": "I can vouch that the match took place.",
+    "phonetic": "/ˈvaʊtʃ/"
+  },
+  "relatedWords": [
+    "affirm",
+    "attest",
+    "avouch"
+  ],
+  "updatedAt": "2026-07-22T03:59:17.389Z"
+}

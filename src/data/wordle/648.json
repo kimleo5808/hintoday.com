@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 648,
+  "date": "2023-03-29",
+  "answer": "beset",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To surround or hem in.",
+    "nudge": "(sometimes figurative) To attack or assail, especially from all sides.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To surround or hem in.",
+    "phonetic": "/bɪˈsɛt/"
+  },
+  "updatedAt": "2026-07-22T03:46:37.470Z"
+}

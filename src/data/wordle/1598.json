@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1598,
+  "date": "2025-11-03",
+  "answer": "awoke",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To become conscious after having slept.",
+    "nudge": "To cause (somebody) to stop sleeping.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To become conscious after having slept.",
+    "phonetic": "/əˈwəʊk/"
+  },
+  "relatedWords": [
+    "awaken",
+    "cry"
+  ],
+  "updatedAt": "2026-07-22T03:08:15.743Z"
+}

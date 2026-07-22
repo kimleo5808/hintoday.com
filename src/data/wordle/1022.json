@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1022,
+  "date": "2024-04-06",
+  "answer": "finch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any bird of the family Fringillidae, seed-eating passerine birds, native chiefly to the Northern Hemisphere and usually having a conical beak.",
+    "nudge": "To hunt for ___, to go ___.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any bird of the family Fringillidae, seed-eating passerine birds, native chiefly to the Northern Hemisphere and usually having a conical beak.",
+    "phonetic": "/fɪntʃ/"
+  },
+  "updatedAt": "2026-07-22T03:31:26.000Z"
+}

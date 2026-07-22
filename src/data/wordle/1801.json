@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1801,
+  "date": "2026-05-25",
+  "answer": "visit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A single act of ___.",
+    "nudge": "A meeting with a doctor at their surgery or the doctor's at one's home.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A single act of visiting.",
+    "phonetic": "/ˈvɪzɪt/"
+  },
+  "updatedAt": "2026-07-22T02:59:59.513Z"
+}

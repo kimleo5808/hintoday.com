@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1613,
+  "date": "2025-11-18",
+  "answer": "opine",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To have or express an opinion; to state as an opinion; to suppose, consider (that).",
+    "nudge": "To give one's formal opinion (on or upon something).",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To have or express an opinion; to state as an opinion; to suppose, consider (that).",
+    "example": "\"Your decisions,\" she opined, \"have been unfailingly disastrous for this company.\"",
+    "phonetic": "/ə(ʊ)ˈpaɪn/"
+  },
+  "updatedAt": "2026-07-22T03:07:36.619Z"
+}

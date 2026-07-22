@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1714,
+  "date": "2026-02-27",
+  "answer": "dizzy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make ___, to bewilder.",
+    "nudge": "Having a sensation of whirling, with a tendency to fall; giddy; feeling unbalanced or lightheaded.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make dizzy, to bewilder.",
+    "example": "I stood up too fast and felt dizzy.",
+    "phonetic": "/ˈdɪzi/"
+  },
+  "updatedAt": "2026-07-22T03:03:25.510Z"
+}

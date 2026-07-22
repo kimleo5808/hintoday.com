@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 660,
+  "date": "2023-04-10",
+  "answer": "under",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Being lower; being beneath something.",
+    "nudge": "___ anesthesia, especially general anesthesia; sedated.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Being lower; being beneath something.",
+    "example": "Ensure the patient is sufficiently under.",
+    "phonetic": "/ˈʊndə/"
+  },
+  "relatedWords": [
+    "below",
+    "beneath",
+    "underneath"
+  ],
+  "updatedAt": "2026-07-22T03:46:08.461Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 376,
+  "date": "2022-06-30",
+  "answer": "hutch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cage for keeping rabbits, guinea pigs, etc.",
+    "nudge": "A piece of furniture in which items may be displayed.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cage for keeping rabbits, guinea pigs, etc.",
+    "phonetic": "/hʌtʃ/"
+  },
+  "updatedAt": "2026-07-22T03:57:48.495Z"
+}

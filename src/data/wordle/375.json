@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 375,
+  "date": "2022-06-29",
+  "answer": "gawky",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An awkward, ungainly person.",
+    "nudge": "Awkward, ungainly; lacking grace or dexterity in movement",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An awkward, ungainly person.",
+    "phonetic": "/ˈɡɔːki/"
+  },
+  "relatedWords": [
+    "gauche",
+    "ungraceful"
+  ],
+  "updatedAt": "2026-07-22T03:57:50.879Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 75,
+  "date": "2021-09-02",
+  "answer": "delta",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The fourth letter of the modern Greek alphabet Δ, δ.",
+    "nudge": "A landform at the mouth of a river where it empties into a body of water.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The fourth letter of the modern Greek alphabet Δ, δ.",
+    "example": "Nile Delta",
+    "phonetic": "/ˈdɛltə/"
+  },
+  "relatedWords": [
+    "garrison"
+  ],
+  "updatedAt": "2026-07-22T04:10:23.267Z"
+}

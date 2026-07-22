@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1828,
+  "date": "2026-06-21",
+  "answer": "alibi",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The plea or mode of defense under which a person on trial for a crime proves or attempts to prove being in another place when the alleged act was committed",
+    "nudge": "To provide an ___ for.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The plea or mode of defense under which a person on trial for a crime proves or attempts to prove being in another place when the alleged act was committed",
+    "example": "to prove an alibi",
+    "phonetic": "/ˈæl.ə.baɪ/"
+  },
+  "updatedAt": "2026-07-22T02:58:56.349Z"
+}

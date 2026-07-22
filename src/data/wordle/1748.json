@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1748,
+  "date": "2026-04-02",
+  "answer": "sober",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(often with up) To make or become ___.",
+    "nudge": "(often with up) To overcome or lose a state of intoxication.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(often with up) To make or become sober.",
+    "example": "It took him hours to sober up.",
+    "phonetic": "/ˈsəʊ.bə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:02:04.676Z"
+}

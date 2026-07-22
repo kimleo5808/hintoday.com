@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 725,
+  "date": "2023-06-14",
+  "answer": "crime",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A specific act committed in violation of the law.",
+    "nudge": "Any great sin or wickedness; iniquity.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A specific act committed in violation of the law.",
+    "example": "Crime doesn’t pay.",
+    "phonetic": "/kɹaɪm/"
+  },
+  "relatedWords": [
+    "criminality",
+    "delinquency"
+  ],
+  "updatedAt": "2026-07-22T03:43:30.261Z"
+}

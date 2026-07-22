@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1038,
+  "date": "2024-04-22",
+  "answer": "laser",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A device that produces a monochromatic, coherent beam of light.",
+    "nudge": "A beam of light produced by such a device; a ___ beam.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A device that produces a monochromatic, coherent beam of light.",
+    "phonetic": "/ˈleɪz.ə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:30:45.663Z"
+}

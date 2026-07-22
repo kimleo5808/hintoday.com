@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 105,
+  "date": "2021-10-02",
+  "answer": "essay",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(authorship) A written composition of moderate length, exploring a particular issue or subject.",
+    "nudge": "A test, experiment; an assay.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(authorship) A written composition of moderate length, exploring a particular issue or subject.",
+    "phonetic": "/ˈɛˌseɪ/"
+  },
+  "updatedAt": "2026-07-22T04:09:07.905Z"
+}

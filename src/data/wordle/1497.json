@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1497,
+  "date": "2025-07-25",
+  "answer": "gofer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A worker who runs errands; an errand boy.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A worker who runs errands; an errand boy.",
+    "phonetic": "/ˈɡoʊfɚ/"
+  },
+  "relatedWords": [
+    "dogsbody"
+  ],
+  "updatedAt": "2026-07-22T03:12:15.782Z"
+}

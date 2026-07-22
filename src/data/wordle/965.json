@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 965,
+  "date": "2024-02-09",
+  "answer": "stiff",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An average person, usually male, of no particular distinction, skill, or education, often a working ___ or lucky ___.",
+    "nudge": "A person who is deceived, as a mark or pigeon in a swindle.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An average person, usually male, of no particular distinction, skill, or education, often a working stiff or lucky stiff.",
+    "example": "A Working Stiff's Manifesto: A Memoir of Thirty Jobs I Quit, Nine That Fired Me, and Three I Can't Remember was published in 2003.",
+    "phonetic": "/stɪf/"
+  },
+  "updatedAt": "2026-07-22T03:33:44.573Z"
+}

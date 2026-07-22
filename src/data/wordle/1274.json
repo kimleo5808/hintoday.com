@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1274,
+  "date": "2024-12-14",
+  "answer": "drool",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Saliva trickling from the mouth.",
+    "nudge": "To secrete saliva, especially in anticipation of food.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Saliva trickling from the mouth.",
+    "example": "The alien beast drooled slime.",
+    "phonetic": "/dɹuːl/"
+  },
+  "relatedWords": [
+    "drivel",
+    "slaver",
+    "slobber"
+  ],
+  "updatedAt": "2026-07-22T03:21:12.623Z"
+}

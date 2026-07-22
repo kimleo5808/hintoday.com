@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 682,
+  "date": "2023-05-02",
+  "answer": "sulky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A low two-wheeled cart, used in harness racing.",
+    "nudge": "Any carriage seating only the driver.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A low two-wheeled cart, used in harness racing.",
+    "example": "the sulky child"
+  },
+  "relatedWords": [
+    "morose",
+    "sullen"
+  ],
+  "updatedAt": "2026-07-22T03:45:15.247Z"
+}

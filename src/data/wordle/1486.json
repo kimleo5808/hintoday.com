@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1486,
+  "date": "2025-07-14",
+  "answer": "undid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To reverse the effects of an action.",
+    "nudge": "To impoverish or ruin, as in reputation; to cause the downfall of.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To reverse the effects of an action.",
+    "example": "Fortunately, we can undo most of the damage to the system by the war.",
+    "phonetic": "/ʌnˈdɪd/"
+  },
+  "relatedWords": [
+    "cancel",
+    "reverse",
+    "unbuckle",
+    "unbutton"
+  ],
+  "updatedAt": "2026-07-22T03:12:41.816Z"
+}

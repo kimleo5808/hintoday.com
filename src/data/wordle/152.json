@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 152,
+  "date": "2021-11-18",
+  "answer": "vodka",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A clear distilled alcoholic liquor made from grain mash.",
+    "nudge": "A serving of the above beverage.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A clear distilled alcoholic liquor made from grain mash.",
+    "phonetic": "/ˈvɑdkə/"
+  },
+  "updatedAt": "2026-07-22T04:07:07.159Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1465,
+  "date": "2025-06-23",
+  "answer": "oddly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In a peculiar manner; strangely; unusually.",
+    "nudge": "In a manner measured by an odd number.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In a peculiar manner; strangely; unusually.",
+    "example": "For December, it was oddly warm."
+  },
+  "relatedWords": [
+    "curiously",
+    "queerly"
+  ],
+  "updatedAt": "2026-07-22T03:13:31.716Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 374,
+  "date": "2022-06-28",
+  "answer": "droll",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A funny person; a buffoon, a wag.",
+    "nudge": "To jest, to joke.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A funny person; a buffoon, a wag.",
+    "phonetic": "/dɹəʊl/"
+  },
+  "updatedAt": "2026-07-22T03:57:53.615Z"
+}

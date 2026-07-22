@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 427,
+  "date": "2022-08-20",
+  "answer": "treat",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An entertainment, outing, food, drink, or other indulgence provided by someone for the enjoyment of others.",
+    "nudge": "An unexpected gift, event etc., which provides great pleasure.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An entertainment, outing, food, drink, or other indulgence provided by someone for the enjoyment of others.",
+    "example": "Here are some healthy Halloween treats for ghouls and witches of all ages.",
+    "phonetic": "/tɹiːt/"
+  },
+  "relatedWords": [
+    "leech",
+    "behandle"
+  ],
+  "updatedAt": "2026-07-22T03:55:40.873Z"
+}

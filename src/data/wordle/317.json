@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 317,
+  "date": "2022-05-02",
+  "answer": "story",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sequence of real or fictional events; or, an account of such a sequence.",
+    "nudge": "A lie, fiction.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sequence of real or fictional events; or, an account of such a sequence.",
+    "example": "The book tells the story of two roommates.",
+    "phonetic": "/ˈstɔː.ɹi/"
+  },
+  "relatedWords": [
+    "tome",
+    "lie",
+    "narrative",
+    "serial"
+  ],
+  "updatedAt": "2026-07-22T04:00:13.433Z"
+}

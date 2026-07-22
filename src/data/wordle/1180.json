@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1180,
+  "date": "2024-09-11",
+  "answer": "aisle",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wing of a building, notably in a church separated from the nave proper by piers.",
+    "nudge": "A clear path through rows of seating.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wing of a building, notably in a church separated from the nave proper by piers.",
+    "example": "Do you want to seat window or aisle?",
+    "phonetic": "/aɪ̯l/"
+  },
+  "relatedWords": [
+    "isle"
+  ],
+  "updatedAt": "2026-07-22T03:25:01.682Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 957,
+  "date": "2024-02-01",
+  "answer": "alive",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having life; living; not dead",
+    "nudge": "In a state of action; in force or operation; existent",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having life; living; not dead",
+    "example": "As long as the plant is alive, he will continue to water it.",
+    "phonetic": "/əˈlaɪv/"
+  },
+  "relatedWords": [
+    "extant",
+    "vital",
+    "existing",
+    "ever"
+  ],
+  "updatedAt": "2026-07-22T03:34:03.780Z"
+}

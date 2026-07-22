@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 459,
+  "date": "2022-09-21",
+  "answer": "recap",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tire that has had new tread glued on.",
+    "nudge": "To seal (something) again with a cap.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tire that has had new tread glued on.",
+    "phonetic": "/ɹiːˈkæp/"
+  },
+  "relatedWords": [
+    "summarisation",
+    "summarization",
+    "summary",
+    "summing-up"
+  ],
+  "updatedAt": "2026-07-22T03:54:20.935Z"
+}

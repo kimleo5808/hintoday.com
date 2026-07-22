@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 639,
+  "date": "2023-03-20",
+  "answer": "glove",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An item of clothing other than a mitten, covering all or part of the hand and fingers, but usually allowing independent movement of the fingers.",
+    "nudge": "A baseball mitt.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An item of clothing other than a mitten, covering all or part of the hand and fingers, but usually allowing independent movement of the fingers.",
+    "example": "I wore gloves to keep my hands warm.",
+    "phonetic": "/ɡlʌv/"
+  },
+  "updatedAt": "2026-07-22T03:46:59.247Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 365,
+  "date": "2022-06-19",
+  "answer": "loser",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who loses; one who fails to win or thrive.",
+    "nudge": "Something of poor quality.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who loses; one who fails to win or thrive.",
+    "example": "He was always a good loser.",
+    "phonetic": "/luzɚ/"
+  },
+  "relatedWords": [
+    "crumb",
+    "losel",
+    "louse",
+    "failure"
+  ],
+  "updatedAt": "2026-07-22T03:58:15.455Z"
+}

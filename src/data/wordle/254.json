@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 254,
+  "date": "2022-02-28",
+  "answer": "choke",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A control on a carburetor to adjust the air/fuel mixture when the engine is cold.",
+    "nudge": "In wrestling, karate (etc.), a type of hold that can result in strangulation.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A control on a carburetor to adjust the air/fuel mixture when the engine is cold.",
+    "example": "Ever since he choked on a bone, he has refused to eat fish.",
+    "phonetic": "/t͡ʃəʊk/"
+  },
+  "relatedWords": [
+    "asphyxiate",
+    "strangle",
+    "suffocate",
+    "throttle"
+  ],
+  "updatedAt": "2026-07-22T04:02:49.877Z"
+}

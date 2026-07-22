@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1173,
+  "date": "2024-09-04",
+  "answer": "stern",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having a hardness and severity of nature or manner.",
+    "nudge": "Grim and forbidding in appearance.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having a hardness and severity of nature or manner.",
+    "phonetic": "/stɜːn/"
+  },
+  "relatedWords": [
+    "poop"
+  ],
+  "updatedAt": "2026-07-22T03:25:18.992Z"
+}

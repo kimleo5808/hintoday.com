@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1170,
+  "date": "2024-09-01",
+  "answer": "mushy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Resembling or having the consistency of mush; semiliquid, pasty, or granular.",
+    "nudge": "Soft; squishy.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Resembling or having the consistency of mush; semiliquid, pasty, or granular.",
+    "example": "I don't especially like mushy oatmeal.",
+    "phonetic": "/ˈmʊʃi/"
+  },
+  "updatedAt": "2026-07-22T03:25:26.345Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1706,
+  "date": "2026-02-19",
+  "answer": "hoist",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ device, such as pulley or crane.",
+    "nudge": "The act of ___; a lift.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A hoisting device, such as pulley or crane.",
+    "example": "Give me a hoist over that wall.",
+    "phonetic": "/hɔɪst/"
+  },
+  "updatedAt": "2026-07-22T03:03:45.539Z"
+}

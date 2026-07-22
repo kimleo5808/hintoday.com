@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 714,
+  "date": "2023-06-03",
+  "answer": "nanny",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A child's nurse.",
+    "nudge": "A grandmother.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A child's nurse.",
+    "phonetic": "/ˈnæni/"
+  },
+  "relatedWords": [
+    "housemother"
+  ],
+  "updatedAt": "2026-07-22T03:43:56.773Z"
+}

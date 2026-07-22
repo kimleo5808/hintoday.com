@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 80,
+  "date": "2021-09-07",
+  "answer": "shrub",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A woody plant smaller than a tree, and usually with several stems from the same base.",
+    "nudge": "To lop; to prune.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A woody plant smaller than a tree, and usually with several stems from the same base.",
+    "phonetic": "/ʃɹʌb/"
+  },
+  "relatedWords": [
+    "bush"
+  ],
+  "updatedAt": "2026-07-22T04:10:11.459Z"
+}

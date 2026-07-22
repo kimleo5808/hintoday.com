@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1735,
+  "date": "2026-03-20",
+  "answer": "oasis",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A spring of fresh water, surrounded by a fertile region of vegetation, in a desert.",
+    "nudge": "A quiet, peaceful place or situation separated from surrounding noise or bustle.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A spring of fresh water, surrounded by a fertile region of vegetation, in a desert.",
+    "example": "The park was an oasis in the middle of the busy city.",
+    "phonetic": "/əʊˈeɪsəs/"
+  },
+  "relatedWords": [
+    "island",
+    "refuge"
+  ],
+  "updatedAt": "2026-07-22T03:02:35.420Z"
+}

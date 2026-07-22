@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 233,
+  "date": "2022-02-07",
+  "answer": "elder",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An older person or an older member, usually a leader, of some community.",
+    "nudge": "One who is older than another.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An older person or an older member, usually a leader, of some community.",
+    "example": "We were presented to the village elder.",
+    "phonetic": "/ˈeldə/"
+  },
+  "relatedWords": [
+    "eld",
+    "mzee",
+    "senior",
+    "antecessor"
+  ],
+  "updatedAt": "2026-07-22T04:03:42.621Z"
+}

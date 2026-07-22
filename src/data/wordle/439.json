@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 439,
+  "date": "2022-09-01",
+  "answer": "fungi",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any member of the kingdom ___; a eukaryotic organism typically having chitin cell walls but no chlorophyll or plastids. ___ may be unicellular or multicellular.",
+    "nudge": "A spongy, abnormal excrescence, such as excessive granulation tissue formed in a wound.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any member of the kingdom Fungi; a eukaryotic organism typically having chitin cell walls but no chlorophyll or plastids. Fungi may be unicellular or multicellular.",
+    "phonetic": "/ˈfʌn.dʒaɪ/"
+  },
+  "relatedWords": [
+    "quelbe",
+    "scratch"
+  ],
+  "updatedAt": "2026-07-22T03:55:11.676Z"
+}

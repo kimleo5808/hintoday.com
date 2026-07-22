@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 216,
+  "date": "2022-01-21",
+  "answer": "prick",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small hole or perforation, caused by piercing.",
+    "nudge": "An indentation or small mark made with a pointed object.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small hole or perforation, caused by piercing.",
+    "example": "I felt a sharp prick as the nurse took a sample of blood.",
+    "phonetic": "/pɹɪk/"
+  },
+  "updatedAt": "2026-07-22T04:04:28.126Z"
+}

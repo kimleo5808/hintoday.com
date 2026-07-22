@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 854,
+  "date": "2023-10-21",
+  "answer": "smirk",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An uneven, often crooked smile that is insolent, self-satisfied or scornful",
+    "nudge": "A forced or affected smile; a simper",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An uneven, often crooked smile that is insolent, self-satisfied or scornful",
+    "phonetic": "/smɜːk/"
+  },
+  "relatedWords": [
+    "simper"
+  ],
+  "updatedAt": "2026-07-22T03:38:14.859Z"
+}

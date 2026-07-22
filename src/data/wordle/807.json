@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 807,
+  "date": "2023-09-04",
+  "answer": "giddy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make dizzy or unsteady.",
+    "nudge": "To reel; to whirl.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make dizzy or unsteady.",
+    "example": "The man became giddy upon standing up so fast.",
+    "phonetic": "/ɡɪdi/"
+  },
+  "relatedWords": [
+    "dizzy"
+  ],
+  "updatedAt": "2026-07-22T03:40:09.803Z"
+}

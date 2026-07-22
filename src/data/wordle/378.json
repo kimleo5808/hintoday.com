@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 378,
+  "date": "2022-07-02",
+  "answer": "egret",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various wading birds of the genera Egretta or Ardea that includes herons, many of which are white or buff, and several of which develop fine plumes during the breeding season.",
+    "nudge": "A plume or tuft of feathers worn as a part of a headdress, or anything imitating such an ornament.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various wading birds of the genera Egretta or Ardea that includes herons, many of which are white or buff, and several of which develop fine plumes during the breeding season.",
+    "phonetic": "/ˈi.ɡɹɪt/"
+  },
+  "relatedWords": [
+    "aigrette"
+  ],
+  "updatedAt": "2026-07-22T03:57:43.610Z"
+}

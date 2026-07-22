@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 442,
+  "date": "2022-09-04",
+  "answer": "inter",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To bury in a grave.",
+    "nudge": "To confine, as in a prison.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To bury in a grave.",
+    "phonetic": "/ɪnˈtɜː(ɹ)/"
+  },
+  "relatedWords": [
+    "bury",
+    "entomb",
+    "inearth",
+    "inhume"
+  ],
+  "updatedAt": "2026-07-22T03:55:03.638Z"
+}

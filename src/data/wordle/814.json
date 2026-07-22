@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 814,
+  "date": "2023-09-11",
+  "answer": "older",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+    "nudge": "Having been used and thus no longer new or unused.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+    "example": "an old abandoned building;  an old friend",
+    "phonetic": "/ˈəʊldə/"
+  },
+  "relatedWords": [
+    "erstwhile",
+    "ex-",
+    "former",
+    "one-time"
+  ],
+  "updatedAt": "2026-07-22T03:39:52.826Z"
+}

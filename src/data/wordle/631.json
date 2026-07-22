@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 631,
+  "date": "2023-03-12",
+  "answer": "birth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The process of childbearing; the beginning of life.",
+    "nudge": "An instance of childbirth.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The process of childbearing; the beginning of life.",
+    "example": "Intersex babies account for roughly one per cent of all births.",
+    "phonetic": "/bɜːθ/"
+  },
+  "relatedWords": [
+    "biological",
+    "blood",
+    "consanguineous"
+  ],
+  "updatedAt": "2026-07-22T03:47:19.013Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 894,
+  "date": "2023-11-30",
+  "answer": "resin",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A viscous hydrocarbon secretion of many plants, particularly coniferous trees.",
+    "nudge": "Any of various yellowish viscous liquids or soft solids of plant origin; used in lacquers, varnishes and many other applications; chemically they are mostly hydrocarbons, often polycyclic.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A viscous hydrocarbon secretion of many plants, particularly coniferous trees.",
+    "phonetic": "/ˈɹɛzɪn/"
+  },
+  "updatedAt": "2026-07-22T03:36:35.713Z"
+}

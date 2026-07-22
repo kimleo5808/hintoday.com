@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1720,
+  "date": "2026-03-05",
+  "answer": "sheep",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A woolly ruminant of the genus Ovis.",
+    "nudge": "A timid, shy person who is easily led by others.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A woolly ruminant of the genus Ovis.",
+    "phonetic": "/ʃiːp/"
+  },
+  "updatedAt": "2026-07-22T03:03:11.294Z"
+}

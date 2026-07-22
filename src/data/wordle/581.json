@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 581,
+  "date": "2023-01-21",
+  "answer": "blurb",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A short description of a book, film, or other work, written and used for promotional purposes.",
+    "nudge": "To write or quote in a ___.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A short description of a book, film, or other work, written and used for promotional purposes.",
+    "phonetic": "/blɝ(ː)b/"
+  },
+  "updatedAt": "2026-07-22T03:49:21.367Z"
+}

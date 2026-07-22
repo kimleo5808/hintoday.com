@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1202,
+  "date": "2024-10-03",
+  "answer": "wagon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A four-wheeled cart for hauling loads.",
+    "nudge": "A four-wheeled child's riding toy, pulled or steered by a long handle attached to the front.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A four-wheeled cart for hauling loads.",
+    "phonetic": "/ˈwæɡ(ə)n/"
+  },
+  "updatedAt": "2026-07-22T03:24:08.132Z"
+}

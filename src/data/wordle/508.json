@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 508,
+  "date": "2022-11-09",
+  "answer": "rainy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Pouring with rain; wet; showery",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Pouring with rain; wet; showery",
+    "example": "Due to the rainy weather, we decided not to play in the park.",
+    "phonetic": "/ˈɹeɪni/"
+  },
+  "updatedAt": "2026-07-22T03:52:19.280Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 519,
+  "date": "2022-11-20",
+  "answer": "brave",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A Native American warrior.",
+    "nudge": "A man daring beyond discretion; a bully.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A Native American warrior.",
+    "example": "After braving tricks on the high-dive, he braved a jump off the first diving platform.",
+    "phonetic": "/bɹeɪv/"
+  },
+  "relatedWords": [
+    "bold",
+    "daring",
+    "doughty",
+    "orped"
+  ],
+  "updatedAt": "2026-07-22T03:51:52.676Z"
+}

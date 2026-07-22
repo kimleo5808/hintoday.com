@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 84,
+  "date": "2021-09-11",
+  "answer": "start",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The beginning of an activity.",
+    "nudge": "A sudden involuntary movement.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The beginning of an activity.",
+    "example": "The movie was entertaining from start to finish.",
+    "phonetic": "/stɑːt/"
+  },
+  "updatedAt": "2026-07-22T04:10:01.665Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1635,
+  "date": "2025-12-10",
+  "answer": "erase",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The operation of deleting data.",
+    "nudge": "To remove markings or information",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The operation of deleting data.",
+    "example": "I erased that note because it was wrong.",
+    "phonetic": "/ɪˈɹeɪz/"
+  },
+  "updatedAt": "2026-07-22T03:06:38.255Z"
+}

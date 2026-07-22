@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 92,
+  "date": "2021-09-19",
+  "answer": "lying",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To rest in a horizontal position on a surface.",
+    "nudge": "To be placed or situated.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To rest in a horizontal position on a surface.",
+    "example": "The book lies on the table;  the snow lies on the roof;  he lies in his coffin",
+    "phonetic": "/ˈlaɪ.ɪŋ/"
+  },
+  "relatedWords": [
+    "prevaricate"
+  ],
+  "updatedAt": "2026-07-22T04:09:40.118Z"
+}

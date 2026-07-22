@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1704,
+  "date": "2026-02-17",
+  "answer": "squad",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group of people organized for some common purpose, usually of about ten members.",
+    "nudge": "One's friend group, taken collectively; one's peeps.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group of people organized for some common purpose, usually of about ten members.",
+    "example": "We squad on the fifth of the month.",
+    "phonetic": "/ˈskwɒd/"
+  },
+  "updatedAt": "2026-07-22T03:03:50.375Z"
+}

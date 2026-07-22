@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 597,
+  "date": "2023-02-06",
+  "answer": "ninth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The person or thing in the ___ position.",
+    "nudge": "One of nine equal parts of a whole.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The person or thing in the ninth position.",
+    "phonetic": "/naɪnθ/"
+  },
+  "relatedWords": [
+    "9th",
+    "ix",
+    "ixth"
+  ],
+  "updatedAt": "2026-07-22T03:48:42.414Z"
+}

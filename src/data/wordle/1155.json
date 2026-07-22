@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1155,
+  "date": "2024-08-17",
+  "answer": "storm",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any disturbed state of the atmosphere, especially as affecting the earth's surface, and strongly implying destructive or unpleasant weather.",
+    "nudge": "A violent agitation of human society; a civil, political, or domestic commotion; violent outbreak.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any disturbed state of the atmosphere, especially as affecting the earth's surface, and strongly implying destructive or unpleasant weather.",
+    "example": "The proposed reforms have led to a political storm.",
+    "phonetic": "/stɔːm/"
+  },
+  "updatedAt": "2026-07-22T03:26:02.463Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1382,
+  "date": "2025-04-01",
+  "answer": "jewel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A precious or semi-precious stone; gem, gemstone.",
+    "nudge": "A valuable object used for personal ornamentation, especially one made of precious metals and stones; a piece of jewellery.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A precious or semi-precious stone; gem, gemstone.",
+    "example": "Galveston was the jewel of Texas prior to the hurricane.",
+    "phonetic": "/dʒul/"
+  },
+  "updatedAt": "2026-07-22T03:16:49.886Z"
+}

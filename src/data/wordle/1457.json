@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1457,
+  "date": "2025-06-15",
+  "answer": "quail",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To waste away; to fade, to wither",
+    "nudge": "To daunt or frighten (someone)",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To waste away; to fade, to wither",
+    "phonetic": "/ˈkweɪl/"
+  },
+  "updatedAt": "2026-07-22T03:13:51.242Z"
+}

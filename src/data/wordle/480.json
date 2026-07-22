@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 480,
+  "date": "2022-10-12",
+  "answer": "ionic",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of, relating to, or containing ions",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of, relating to, or containing ions",
+    "phonetic": "/aɪˈɒnɪk/"
+  },
+  "updatedAt": "2026-07-22T03:53:28.139Z"
+}

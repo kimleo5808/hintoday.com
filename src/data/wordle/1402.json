@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1402,
+  "date": "2025-04-21",
+  "answer": "spate",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A river flood; an overflow or inundation.",
+    "nudge": "(by extension) A sudden rush or increase.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A river flood; an overflow or inundation.",
+    "phonetic": "/speɪt/"
+  },
+  "updatedAt": "2026-07-22T03:16:02.476Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1054,
+  "date": "2024-05-08",
+  "answer": "pious",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or pertaining to piety, exhibiting piety, devout, godfearing.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or pertaining to piety, exhibiting piety, devout, godfearing.",
+    "phonetic": "/ˈpaɪəs/"
+  },
+  "relatedWords": [
+    "devout",
+    "dutiful",
+    "godly",
+    "religious"
+  ],
+  "updatedAt": "2026-07-22T03:30:06.929Z"
+}

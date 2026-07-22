@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 885,
+  "date": "2023-11-21",
+  "answer": "piano",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A percussive keyboard musical instrument, usually ranging over seven octaves, with white and black colored keys, played by pressing these keys, causing hammers to strike strings",
+    "nudge": "In extended use; quiet, subdued",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A percussive keyboard musical instrument, usually ranging over seven octaves, with white and black colored keys, played by pressing these keys, causing hammers to strike strings",
+    "example": "He can play \"Happy Birthday\" on the piano.",
+    "phonetic": "/piˈænoʊ/"
+  },
+  "relatedWords": [
+    "pianoforte"
+  ],
+  "updatedAt": "2026-07-22T03:36:57.531Z"
+}

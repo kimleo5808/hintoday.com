@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1153,
+  "date": "2024-08-15",
+  "answer": "acorn",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The fruit of the oak, being an oval nut growing in a woody cup or cupule.",
+    "nudge": "A cone-shaped piece of wood on the point of the spindle above the vane, on the mast-head.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The fruit of the oak, being an oval nut growing in a woody cup or cupule.",
+    "phonetic": "/ˈeɪ.kɔːn/"
+  },
+  "updatedAt": "2026-07-22T03:26:07.162Z"
+}

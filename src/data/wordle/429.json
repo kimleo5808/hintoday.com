@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 429,
+  "date": "2022-08-22",
+  "answer": "merit",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A claim to commendation or a reward.",
+    "nudge": "A mark or token of approbation or to recognize excellence.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A claim to commendation or a reward.",
+    "example": "For her good performance in the examination, her teacher gave her ten merits.",
+    "phonetic": "/ˈmɛɹət/"
+  },
+  "relatedWords": [
+    "excellence",
+    "value",
+    "worth"
+  ],
+  "updatedAt": "2026-07-22T03:55:35.961Z"
+}

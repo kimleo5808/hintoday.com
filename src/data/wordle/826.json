@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 826,
+  "date": "2023-09-23",
+  "answer": "carol",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small closet or enclosure built against a window on the inner side, to sit in for study.",
+    "nudge": "Hence, a partially partitioned space for studying or reading, often in a library.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small closet or enclosure built against a window on the inner side, to sit in for study.",
+    "example": "He was busy writing his report in a small library carrel."
+  },
+  "updatedAt": "2026-07-22T03:39:23.369Z"
+}

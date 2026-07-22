@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 772,
+  "date": "2023-07-31",
+  "answer": "style",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Senses relating to a thin, pointed object.",
+    "nudge": "(by extension from sense 1.1) A particular manner of expression in writing or speech, especially one regarded as good.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Senses relating to a thin, pointed object.",
+    "phonetic": "/staɪl/"
+  },
+  "relatedWords": [
+    "designate",
+    "dub",
+    "name"
+  ],
+  "updatedAt": "2026-07-22T03:41:34.885Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1324,
+  "date": "2025-02-02",
+  "answer": "chore",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A task, especially a difficult, unpleasant, or routine one.",
+    "nudge": "A choir or chorus.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A task, especially a difficult, unpleasant, or routine one.",
+    "example": "Washing dishes is a chore, but we cannot just stop eating.",
+    "phonetic": "/tʃɔː/"
+  },
+  "relatedWords": [
+    "steal",
+    "thieve",
+    "twoc"
+  ],
+  "updatedAt": "2026-07-22T03:19:09.417Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1535,
+  "date": "2025-09-01",
+  "answer": "least",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something of the smallest possible extent; an indivisible unit.",
+    "nudge": "Used for forming superlatives of adjectives, especially those that do not form the superlative by adding -est.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something of the smallest possible extent; an indivisible unit.",
+    "example": "It was the least surprising thing.",
+    "phonetic": "/list/"
+  },
+  "updatedAt": "2026-07-22T03:10:45.228Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 97,
+  "date": "2021-09-24",
+  "answer": "forge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Furnace or hearth where metals are heated prior to hammering them into shape.",
+    "nudge": "Workshop in which metals are shaped by heating and hammering them.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Furnace or hearth where metals are heated prior to hammering them into shape.",
+    "example": "The politician's recent actions are an effort to forge a relationship with undecided voters.",
+    "phonetic": "/fɔːd͡ʒ/"
+  },
+  "updatedAt": "2026-07-22T04:09:27.353Z"
+}

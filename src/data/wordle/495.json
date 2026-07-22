@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 495,
+  "date": "2022-10-27",
+  "answer": "carry",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A manner of transporting or lifting something; the grip or position in which something is carried.",
+    "nudge": "A tract of land over which boats or goods are carried between two bodies of navigable water; a portage.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A manner of transporting or lifting something; the grip or position in which something is carried.",
+    "example": "Adjust your carry from time to time so that you don't tire too quickly.",
+    "phonetic": "/ˈkæ.ɹi/"
+  },
+  "relatedWords": [
+    "adopt",
+    "bear",
+    "move",
+    "transport"
+  ],
+  "updatedAt": "2026-07-22T03:52:51.257Z"
+}

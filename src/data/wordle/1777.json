@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1777,
+  "date": "2026-05-01",
+  "answer": "plume",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A feather of a bird, especially a large or showy one used as a decoration.",
+    "nudge": "A cluster of feathers worn as an ornament, especially on a helmet; a hackle.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A feather of a bird, especially a large or showy one used as a decoration.",
+    "example": "He plumes himself on his skill.",
+    "phonetic": "/ˈpljuːm/"
+  },
+  "relatedWords": [
+    "feather",
+    "fledge",
+    "unplume"
+  ],
+  "updatedAt": "2026-07-22T03:00:56.275Z"
+}

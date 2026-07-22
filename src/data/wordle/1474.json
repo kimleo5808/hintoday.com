@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1474,
+  "date": "2025-07-02",
+  "answer": "incur",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To bring upon oneself or expose oneself to, especially something inconvenient, harmful, or onerous; to become liable or subject to",
+    "nudge": "To enter or pass into",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To bring upon oneself or expose oneself to, especially something inconvenient, harmful, or onerous; to become liable or subject to",
+    "phonetic": "/ɪnˈkəː/"
+  },
+  "relatedWords": [
+    "contract",
+    "encounter",
+    "occasion"
+  ],
+  "updatedAt": "2026-07-22T03:13:10.357Z"
+}

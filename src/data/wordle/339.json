@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 339,
+  "date": "2022-05-24",
+  "answer": "album",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A book specially designed to keep photographs, stamps, or autographs.",
+    "nudge": "A collection, especially of literary items",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A book specially designed to keep photographs, stamps, or autographs.",
+    "phonetic": "/ˈælbəm/"
+  },
+  "relatedWords": [
+    "lp",
+    "disc",
+    "disk",
+    "long-playing"
+  ],
+  "updatedAt": "2026-07-22T03:59:19.839Z"
+}

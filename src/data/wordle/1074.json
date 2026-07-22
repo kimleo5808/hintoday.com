@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1074,
+  "date": "2024-05-28",
+  "answer": "minus",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A negative quantity.",
+    "nudge": "A downside or disadvantage.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The minus sign (−).",
+    "example": "a minus number",
+    "phonetic": "/ˈmaɪnəs/"
+  },
+  "relatedWords": [
+    "defect",
+    "deficiency",
+    "drawback",
+    "flaw"
+  ],
+  "updatedAt": "2026-07-22T03:29:18.226Z"
+}

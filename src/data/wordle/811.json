@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 811,
+  "date": "2023-09-08",
+  "answer": "rouse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sounding of a bugle in the morning after reveille, to signal that soldiers are to rise from bed, often the ___.",
+    "nudge": "To wake (someone) or be awoken from sleep, or from apathy.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An arousal.",
+    "example": "to rouse the faculties, passions, or emotions",
+    "phonetic": "/ˈɹaʊz/"
+  },
+  "updatedAt": "2026-07-22T03:40:00.032Z"
+}

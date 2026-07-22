@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1829,
+  "date": "2026-06-22",
+  "answer": "ovate",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Shaped like an egg.",
+    "nudge": "(of leaves) With the broadest extremity near the base.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Shaped like an egg.",
+    "phonetic": "/ˈəʊveɪt/"
+  },
+  "relatedWords": [
+    "egg-shaped",
+    "ovoid"
+  ],
+  "updatedAt": "2026-07-22T02:58:53.964Z"
+}

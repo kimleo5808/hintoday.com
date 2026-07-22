@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1055,
+  "date": "2024-05-09",
+  "answer": "jerky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Characterized by physical jerking.",
+    "nudge": "Having the behavior of a jerk (unpleasant person).",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Characterized by physical jerking.",
+    "phonetic": "/ˈdʒɝki/"
+  },
+  "relatedWords": [
+    "jerk"
+  ],
+  "updatedAt": "2026-07-22T03:30:04.480Z"
+}

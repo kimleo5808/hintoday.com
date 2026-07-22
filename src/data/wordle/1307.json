@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1307,
+  "date": "2025-01-16",
+  "answer": "flint",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hard, fine-grained quartz that fractures conchoidally and generates sparks when struck.",
+    "nudge": "A piece of ___, such as a gunflint, used to produce a spark by striking it with a firestriker.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A hard, fine-grained quartz that fractures conchoidally and generates sparks when struck.",
+    "phonetic": "/flɪnt/"
+  },
+  "updatedAt": "2026-07-22T03:19:50.610Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1084,
+  "date": "2024-06-07",
+  "answer": "melon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various plants of the family Cucurbitaceae grown for food, generally not including the cucumber.",
+    "nudge": "The fruit of such plants.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various plants of the family Cucurbitaceae grown for food, generally not including the cucumber.",
+    "phonetic": "/ˈmɛlən/"
+  },
+  "updatedAt": "2026-07-22T03:28:54.048Z"
+}

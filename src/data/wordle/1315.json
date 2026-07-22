@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1315,
+  "date": "2025-01-24",
+  "answer": "crepe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A flat round pancake-like pastry from Lower Brittany, made with wheat.",
+    "nudge": "A soft thin light fabric with a crinkled surface.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A flat round pancake-like pastry from Lower Brittany, made with wheat.",
+    "example": "The policeman wore crepe-soled shoes.",
+    "phonetic": "/kɹɛp/"
+  },
+  "relatedWords": [
+    "crape"
+  ],
+  "updatedAt": "2026-07-22T03:19:31.432Z"
+}

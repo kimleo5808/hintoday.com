@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 580,
+  "date": "2023-01-20",
+  "answer": "alter",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To change the form or structure of.",
+    "nudge": "To become different.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To change the form or structure of.",
+    "phonetic": "/ˈɑl.tɚ/"
+  },
+  "updatedAt": "2026-07-22T03:49:23.885Z"
+}

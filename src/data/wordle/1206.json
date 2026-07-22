@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1206,
+  "date": "2024-10-07",
+  "answer": "flour",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Powder obtained by grinding or milling cereal grains, especially wheat, or other foodstuffs such as soybeans and potatoes, and used to bake bread, cakes, and pastry.",
+    "nudge": "The food made by grinding and bolting cleaned wheat (not durum or red durum) until it meets specified levels of fineness, dryness and freedom from bran and germ, also containing any of certain enzymes, ascorbic acid and certain bleaching agents.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Powder obtained by grinding or milling cereal grains, especially wheat, or other foodstuffs such as soybeans and potatoes, and used to bake bread, cakes, and pastry.",
+    "example": "mustard flour",
+    "phonetic": "/ˈflaʊə/"
+  },
+  "relatedWords": [
+    "smeddum",
+    "cream",
+    "prime",
+    "head"
+  ],
+  "updatedAt": "2026-07-22T03:23:58.442Z"
+}

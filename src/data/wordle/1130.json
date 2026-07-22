@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1130,
+  "date": "2024-07-23",
+  "answer": "prong",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thin, pointed, projecting part, as of an antler or a fork or similar tool. A tine.",
+    "nudge": "A branch; a fork.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thin, pointed, projecting part, as of an antler or a fork or similar tool. A tine.",
+    "example": "a pitchfork with four prongs",
+    "phonetic": "/pɹɒŋ/"
+  },
+  "updatedAt": "2026-07-22T03:27:01.730Z"
+}

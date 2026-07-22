@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 918,
+  "date": "2023-12-24",
+  "answer": "grace",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Charming, pleasing qualities.",
+    "nudge": "A short prayer of thanks before or after a meal.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Charming, pleasing qualities.",
+    "example": "The Princess brought grace to an otherwise dull and boring party.",
+    "phonetic": "/ɡɹeɪs/"
+  },
+  "relatedWords": [
+    "mense"
+  ],
+  "updatedAt": "2026-07-22T03:35:38.244Z"
+}

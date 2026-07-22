@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1143,
+  "date": "2024-08-05",
+  "answer": "ensue",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To follow (a leader, inclination etc.).",
+    "nudge": "To follow (in time), to be subsequent to.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To follow (a leader, inclination etc.).",
+    "example": "Give three freshmen six bottles of wine, and hilarity will ensue.",
+    "phonetic": "/ɛnˈsjʉː/"
+  },
+  "relatedWords": [
+    "follow",
+    "pursue",
+    "arise"
+  ],
+  "updatedAt": "2026-07-22T03:26:31.174Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1222,
+  "date": "2024-10-23",
+  "answer": "goofy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Silly, quirky",
+    "nudge": "One who rides with the right foot forward.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Silly, quirky",
+    "phonetic": "/ɡuːfi/"
+  },
+  "updatedAt": "2026-07-22T03:23:19.629Z"
+}

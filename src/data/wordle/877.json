@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 877,
+  "date": "2023-11-13",
+  "answer": "green",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having ___ as its color.",
+    "nudge": "(of people) Sickly, unwell.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having green as its color.",
+    "example": "The former flag of Libya is fully green.",
+    "phonetic": "/ɡɹiːn/"
+  },
+  "relatedWords": [
+    "verdant",
+    "vert",
+    "raw",
+    "unprocessed"
+  ],
+  "updatedAt": "2026-07-22T03:37:17.050Z"
+}

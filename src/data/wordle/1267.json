@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1267,
+  "date": "2024-12-07",
+  "answer": "hilly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(of a landscape) Abundant in hills; having many hills.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(of a landscape) Abundant in hills; having many hills.",
+    "phonetic": "/ˈhɪli/"
+  },
+  "updatedAt": "2026-07-22T03:21:29.417Z"
+}

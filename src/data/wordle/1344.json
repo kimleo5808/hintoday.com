@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1344,
+  "date": "2025-02-22",
+  "answer": "cream",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The butterfat/milkfat part of milk which rises to the top; this part when separated from the remainder.",
+    "nudge": "A yellowish white colour; the colour of ___.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The butterfat/milkfat part of milk which rises to the top; this part when separated from the remainder.",
+    "example": "Take 100 ml of cream and 50 grams of sugar…",
+    "phonetic": "/kɹiːm/"
+  },
+  "relatedWords": [
+    "ream"
+  ],
+  "updatedAt": "2026-07-22T03:18:20.960Z"
+}

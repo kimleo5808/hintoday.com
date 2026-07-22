@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1336,
+  "date": "2025-02-14",
+  "answer": "ditty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A short verse or tune.",
+    "nudge": "A saying or utterance, especially one that is short and frequently repeated.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A short verse or tune.",
+    "example": "The Acme mattress ditty has been stuck in my head all day.",
+    "phonetic": "/ˈdɪti/"
+  },
+  "updatedAt": "2026-07-22T03:18:40.230Z"
+}

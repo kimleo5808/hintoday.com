@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 522,
+  "date": "2022-11-23",
+  "answer": "drive",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Motivation to do or achieve something; ability coupled with ambition.",
+    "nudge": "Violent or rapid motion; a rushing onward or away; especially, a forced or hurried dispatch of business.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Motivation to do or achieve something; ability coupled with ambition.",
+    "example": "Crassus had wealth and wit, but Pompey had drive and Caesar as much again.",
+    "phonetic": "/dɹaɪv/"
+  },
+  "relatedWords": [
+    "approach",
+    "driveway",
+    "engine",
+    "mechanism"
+  ],
+  "updatedAt": "2026-07-22T03:51:45.384Z"
+}

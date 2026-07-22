@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1446,
+  "date": "2025-06-04",
+  "answer": "cease",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Cessation; extinction (see without ___).",
+    "nudge": "To stop doing (something).",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Cessation; extinction (see without cease).",
+    "example": "And with that, his twitching ceased.",
+    "phonetic": "/siːs/"
+  },
+  "relatedWords": [
+    "desert",
+    "lack",
+    "discontinue",
+    "hold"
+  ],
+  "updatedAt": "2026-07-22T03:14:17.293Z"
+}

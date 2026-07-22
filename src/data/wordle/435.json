@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 435,
+  "date": "2022-08-28",
+  "answer": "gauze",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thin fabric with a loose, open weave.",
+    "nudge": "A similar bleached cotton fabric used as a surgical dressing.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thin fabric with a loose, open weave.",
+    "phonetic": "/ɡɔːz/"
+  },
+  "updatedAt": "2026-07-22T03:55:21.393Z"
+}

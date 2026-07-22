@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 131,
+  "date": "2021-10-28",
+  "answer": "erode",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To wear away by abrasion, corrosion or chemical reaction.",
+    "nudge": "To destroy gradually by an ongoing process.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To wear away by abrasion, corrosion or chemical reaction.",
+    "example": "to erode a person's trust",
+    "phonetic": "/ɪˈɹoʊd/"
+  },
+  "updatedAt": "2026-07-22T04:07:59.047Z"
+}

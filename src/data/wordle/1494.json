@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1494,
+  "date": "2025-07-22",
+  "answer": "burnt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To cause to be consumed by fire.",
+    "nudge": "To be consumed by fire, or in flames.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To cause to be consumed by fire.",
+    "example": "He burned his manuscript in the fireplace.",
+    "phonetic": "/ˈbɜːnt/"
+  },
+  "updatedAt": "2026-07-22T03:12:22.942Z"
+}

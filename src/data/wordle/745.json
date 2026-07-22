@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 745,
+  "date": "2023-07-04",
+  "answer": "irate",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Extremely angry; wrathful; enraged.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Extremely angry; wrathful; enraged.",
+    "phonetic": "/aɪˈɹeɪt/"
+  },
+  "relatedWords": [
+    "furious",
+    "infuriated",
+    "sore"
+  ],
+  "updatedAt": "2026-07-22T03:42:40.981Z"
+}

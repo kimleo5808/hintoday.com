@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 465,
+  "date": "2022-09-27",
+  "answer": "soggy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Soaked with moisture or other liquid.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Soaked with moisture or other liquid.",
+    "phonetic": "/ˈsɒɡi/"
+  },
+  "relatedWords": [
+    "drenched",
+    "saturated",
+    "sodden"
+  ],
+  "updatedAt": "2026-07-22T03:54:05.759Z"
+}

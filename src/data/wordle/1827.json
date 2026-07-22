@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1827,
+  "date": "2026-06-20",
+  "answer": "drake",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A mayfly used as fishing bait.",
+    "nudge": "A small piece of artillery.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A male duck.",
+    "phonetic": "/dɹeɪk/"
+  },
+  "updatedAt": "2026-07-22T02:58:58.634Z"
+}

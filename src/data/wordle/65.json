@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 65,
+  "date": "2021-08-23",
+  "answer": "stout",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A dark and strong malt brew made with toasted grain.",
+    "nudge": "An obese person.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A dark and strong malt brew made with toasted grain.",
+    "example": "Stout is darker, stronger and sweeter than porter beer.",
+    "phonetic": "/stʌʊt/"
+  },
+  "relatedWords": [
+    "thickset",
+    "corpulent",
+    "fat",
+    "arrogant"
+  ],
+  "updatedAt": "2026-07-22T04:10:49.057Z"
+}

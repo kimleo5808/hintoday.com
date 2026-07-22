@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1132,
+  "date": "2024-07-25",
+  "answer": "porch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A covered and enclosed entrance to a building, whether taken from the interior, and forming a sort of vestibule within the main wall, or projecting without and with a separate roof.",
+    "nudge": "A portico; a covered walk.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A covered and enclosed entrance to a building, whether taken from the interior, and forming a sort of vestibule within the main wall, or projecting without and with a separate roof.",
+    "phonetic": "/pɔːtʃ/"
+  },
+  "updatedAt": "2026-07-22T03:26:57.096Z"
+}

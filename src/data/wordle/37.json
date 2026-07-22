@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 37,
+  "date": "2021-07-26",
+  "answer": "whelp",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A young offspring of a canid (ursid, felid, pinniped), especially of a dog or a wolf, the young of a bear or similar mammal (lion, tiger, seal); a pup, wolf cub.",
+    "nudge": "An insolent youth; a mere child.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A young offspring of a canid (ursid, felid, pinniped), especially of a dog or a wolf, the young of a bear or similar mammal (lion, tiger, seal); a pup, wolf cub.",
+    "example": "The bitch whelped.",
+    "phonetic": "/wɛlp/"
+  },
+  "updatedAt": "2026-07-22T04:12:00.266Z"
+}

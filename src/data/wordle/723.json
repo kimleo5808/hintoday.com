@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 723,
+  "date": "2023-06-12",
+  "answer": "wrong",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something that is immoral or not good.",
+    "nudge": "An instance of ___ someone (sometimes with possessive to indicate the wrongdoer).",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something that is immoral or not good.",
+    "example": "Injustice is a heinous wrong.",
+    "phonetic": "/ɹɒŋ/"
+  },
+  "relatedWords": [
+    "wrength",
+    "detrimental",
+    "false",
+    "faulty"
+  ],
+  "updatedAt": "2026-07-22T03:43:35.144Z"
+}

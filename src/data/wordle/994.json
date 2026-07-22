@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 994,
+  "date": "2024-03-09",
+  "answer": "cheer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cheerful attitude; happiness; a good, happy, or positive mood.",
+    "nudge": "That which promotes good spirits or cheerfulness; provisions prepared for a feast; entertainment.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cheerful attitude; happiness; a good, happy, or positive mood.",
+    "example": "a table loaded with good cheer",
+    "phonetic": "/t͡ʃɪə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:32:34.228Z"
+}

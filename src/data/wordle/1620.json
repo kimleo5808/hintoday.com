@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1620,
+  "date": "2025-11-25",
+  "answer": "plead",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To present (an argument or a plea), especially in a legal case.",
+    "nudge": "To beg, beseech, or implore.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To present (an argument or a plea), especially in a legal case.",
+    "example": "The defendant has decided to plead not guilty."
+  },
+  "updatedAt": "2026-07-22T03:07:17.554Z"
+}

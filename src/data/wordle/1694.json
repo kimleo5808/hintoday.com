@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1694,
+  "date": "2026-02-07",
+  "answer": "bleat",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The characteristic cry of a sheep or a goat.",
+    "nudge": "Of a sheep or goat, to make its characteristic cry; of a human, to mimic this sound.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The characteristic cry of a sheep or a goat.",
+    "example": "The last thing we need is to hear them bleating to us about organizational problems.",
+    "phonetic": "/ˈbliːt/"
+  },
+  "relatedWords": [
+    "baa",
+    "baaing",
+    "kvetch",
+    "moan"
+  ],
+  "updatedAt": "2026-07-22T03:04:14.467Z"
+}

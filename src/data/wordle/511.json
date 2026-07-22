@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 511,
+  "date": "2022-11-12",
+  "answer": "valet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A man's personal male attendant, responsible for his clothes and appearance.",
+    "nudge": "A hotel employee performing such duties for guests.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A man's personal male attendant, responsible for his clothes and appearance.",
+    "phonetic": "/ˈvæleɪ/"
+  },
+  "relatedWords": [
+    "butler"
+  ],
+  "updatedAt": "2026-07-22T03:52:12.011Z"
+}

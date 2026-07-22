@@ -1,0 +1,14 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 349,
+  "date": "2022-06-03",
+  "answer": "phase",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-07-22T03:58:54.471Z"
+}

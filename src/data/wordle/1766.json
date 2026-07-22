@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1766,
+  "date": "2026-04-20",
+  "answer": "weave",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A type or way of ___.",
+    "nudge": "Human or artificial hair worn to alter one's appearance, either to supplement or to cover the natural hair.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A type or way of weaving.",
+    "example": "That rug has a very tight weave.",
+    "phonetic": "/wiːv/"
+  },
+  "updatedAt": "2026-07-22T03:01:21.520Z"
+}

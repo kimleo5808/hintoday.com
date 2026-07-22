@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 159,
+  "date": "2021-11-25",
+  "answer": "wrote",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To form letters, words or symbols on a surface in order to communicate.",
+    "nudge": "To be the author of (a book, article, poem, etc.).",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To form letters, words or symbols on a surface in order to communicate.",
+    "example": "The pupil wrote his name on the paper.",
+    "phonetic": "/ɹəʊt/"
+  },
+  "relatedWords": [
+    "author",
+    "pen",
+    "save",
+    "store"
+  ],
+  "updatedAt": "2026-07-22T04:06:50.567Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 400,
+  "date": "2022-07-24",
+  "answer": "power",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Ability to do or undergo something.",
+    "nudge": "(social) Ability to coerce, influence or control.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Ability to do or undergo something.",
+    "example": "the mechanical powers",
+    "phonetic": "/ˈpaʊ.ə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:56:50.087Z"
+}

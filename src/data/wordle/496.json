@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 496,
+  "date": "2022-10-28",
+  "answer": "sneak",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who ___; one who moves stealthily to acquire an item or information.",
+    "nudge": "A cheat; a con artist.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who sneaks; one who moves stealthily to acquire an item or information.",
+    "example": "My little brother is such a sneak; yesterday I caught him trying to look through my diary.",
+    "phonetic": "/sniːk/"
+  },
+  "relatedWords": [
+    "trickster",
+    "grass",
+    "snitch",
+    "skulk"
+  ],
+  "updatedAt": "2026-07-22T03:52:48.790Z"
+}

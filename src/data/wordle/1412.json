@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1412,
+  "date": "2025-05-01",
+  "answer": "adept",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One fully skilled or well versed in anything; a proficient",
+    "nudge": "Well skilled; completely versed; thoroughly proficient",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One fully skilled or well versed in anything; a proficient",
+    "example": "adepts in philosophy",
+    "phonetic": "/əˈdɛpt/"
+  },
+  "updatedAt": "2026-07-22T03:15:38.822Z"
+}

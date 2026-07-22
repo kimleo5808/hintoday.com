@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 781,
+  "date": "2023-08-09",
+  "answer": "lover",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who loves and cares for another person in a romantic way; a sweetheart, love, soulmate, boyfriend, girlfriend or spouse.",
+    "nudge": "A sexual partner, especially one with whom someone is having an affair.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who loves and cares for another person in a romantic way; a sweetheart, love, soulmate, boyfriend, girlfriend or spouse.",
+    "example": "a lover of fine wines",
+    "phonetic": "/ˈlʌvə/"
+  },
+  "relatedWords": [
+    "love",
+    "spouse",
+    "sweetheart",
+    "connoisseur"
+  ],
+  "updatedAt": "2026-07-22T03:41:13.273Z"
+}

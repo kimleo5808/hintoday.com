@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 120,
+  "date": "2021-10-17",
+  "answer": "pilot",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who steers a ship, a helmsman.",
+    "nudge": "A person who knows well the depths and currents of a harbor or coastal area, who is hired by a vessel to help navigate the harbor or coast.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who steers a ship, a helmsman.",
+    "example": "We would like to run a pilot in your facility before rolling out the program citywide.",
+    "phonetic": "/ˈpaɪlət/"
+  },
+  "updatedAt": "2026-07-22T04:08:27.742Z"
+}

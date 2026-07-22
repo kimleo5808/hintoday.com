@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 312,
+  "date": "2022-04-27",
+  "answer": "shown",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To display, to have somebody see (something).",
+    "nudge": "To bestow; to confer.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To display, to have somebody see (something).",
+    "example": "All he had to show for four years of attendance at college was a framed piece of paper.",
+    "phonetic": "/ˈʃəʊn/"
+  },
+  "relatedWords": [
+    "display",
+    "exhibit",
+    "indicate",
+    "reveal"
+  ],
+  "updatedAt": "2026-07-22T04:00:25.982Z"
+}

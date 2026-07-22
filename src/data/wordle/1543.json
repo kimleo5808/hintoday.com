@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1543,
+  "date": "2025-09-09",
+  "answer": "trick",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something designed to fool or swindle.",
+    "nudge": "A single element of a magician's (or any variety entertainer's) act; a magic ___.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something designed to fool or swindle.",
+    "example": "It was just a trick to say that the house was underpriced.",
+    "phonetic": "/tɹɪk/"
+  },
+  "relatedWords": [
+    "john",
+    "shift",
+    "illusion",
+    "artifice"
+  ],
+  "updatedAt": "2026-07-22T03:10:26.059Z"
+}

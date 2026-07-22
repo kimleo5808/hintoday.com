@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 196,
+  "date": "2022-01-01",
+  "answer": "rebus",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A kind of word puzzle which uses pictures to represent words or parts of words.",
+    "nudge": "A pictorial suggestion on a coat of arms of the name of the person to whom it belongs.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A kind of word puzzle which uses pictures to represent words or parts of words.",
+    "phonetic": "/ˈɹiːbəs/"
+  },
+  "relatedWords": [
+    "dingbat"
+  ],
+  "updatedAt": "2026-07-22T04:05:16.092Z"
+}

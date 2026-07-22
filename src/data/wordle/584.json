@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 584,
+  "date": "2023-01-24",
+  "answer": "count",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of ___ or tallying a quantity.",
+    "nudge": "The result of a tally that reveals the number of items in a set; a quantity ___.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of counting or tallying a quantity.",
+    "example": "Give the chairs a quick count to check if we have enough.",
+    "phonetic": "/kaʊnt/"
+  },
+  "relatedWords": [
+    "enumerate",
+    "number",
+    "earl",
+    "comte"
+  ],
+  "updatedAt": "2026-07-22T03:49:14.059Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1571,
+  "date": "2025-10-07",
+  "answer": "nylon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Originally, the DuPont company trade name for polyamide, a copolymer whose molecules consist of alternating diamine and dicarboxylic acid monomers bonded together; now generically used for this type of polymer.",
+    "nudge": "(in the plural) A stocking originally fabricated from ___; also used generically for any long, sheer stocking worn on a woman's legs.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Originally, the DuPont company trade name for polyamide, a copolymer whose molecules consist of alternating diamine and dicarboxylic acid monomers bonded together; now generically used for this type of polymer.",
+    "example": "I tore a hole in my nylons while walking home through the woods.",
+    "phonetic": "/ˈnaɪlɒn/"
+  },
+  "updatedAt": "2026-07-22T03:09:20.152Z"
+}

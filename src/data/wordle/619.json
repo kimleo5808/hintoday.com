@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 619,
+  "date": "2023-02-28",
+  "answer": "polka",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A lively dance originating in Bohemia.",
+    "nudge": "The music for this dance.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lively dance originating in Bohemia.",
+    "phonetic": "/ˈpɒl.kə/"
+  },
+  "updatedAt": "2026-07-22T03:47:48.505Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 718,
+  "date": "2023-06-07",
+  "answer": "hater",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who hates.",
+    "nudge": "One who expresses unfounded or inappropriate hatred or dislike, particularly if motivated by envy.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who hates.",
+    "phonetic": "/ˈheɪtə(ɹ)/"
+  },
+  "relatedWords": [
+    "despiser"
+  ],
+  "updatedAt": "2026-07-22T03:43:47.132Z"
+}

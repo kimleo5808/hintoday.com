@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 470,
+  "date": "2022-10-02",
+  "answer": "twine",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A twist; a convolution.",
+    "nudge": "A strong thread composed of two or three smaller threads or strands twisted together, and used for various purposes, as for binding small parcels, making nets, and the like; a small cord or string.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A twist; a convolution.",
+    "example": "Many plants twine.",
+    "phonetic": "/twaɪn/"
+  },
+  "updatedAt": "2026-07-22T03:53:53.596Z"
+}

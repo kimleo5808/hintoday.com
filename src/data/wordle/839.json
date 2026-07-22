@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 839,
+  "date": "2023-10-06",
+  "answer": "chime",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A musical instrument producing a sound when struck, similar to a bell (e.g. a tubular metal bar) or actually a bell. Often used in the plural to refer to the set: the ___.",
+    "nudge": "An individual ringing component of such a set.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A musical instrument producing a sound when struck, similar to a bell (e.g. a tubular metal bar) or actually a bell. Often used in the plural to refer to the set: the chimes.",
+    "example": "Hugo was a chime player in the school orchestra.",
+    "phonetic": "/ˈtʃaɪm/"
+  },
+  "relatedWords": [
+    "alarm",
+    "bell",
+    "buzz",
+    "buzzer"
+  ],
+  "updatedAt": "2026-07-22T03:38:51.327Z"
+}

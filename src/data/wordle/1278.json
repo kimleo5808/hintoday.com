@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1278,
+  "date": "2024-12-18",
+  "answer": "hefty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Heavy, strong, vigorous, mighty, impressive.",
+    "nudge": "Strong; bulky.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Heavy, strong, vigorous, mighty, impressive.",
+    "example": "He can throw a hefty punch.",
+    "phonetic": "/ˈhɛfti/"
+  },
+  "updatedAt": "2026-07-22T03:21:02.715Z"
+}

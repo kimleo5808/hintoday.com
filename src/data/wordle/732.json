@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 732,
+  "date": "2023-06-21",
+  "answer": "crane",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any bird of the family Gruidae, large birds with long legs and a long neck which is extended during flight.",
+    "nudge": "Ardea herodias, the great blue heron.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any bird of the family Gruidae, large birds with long legs and a long neck which is extended during flight.",
+    "phonetic": "/kɹeɪn/"
+  },
+  "updatedAt": "2026-07-22T03:43:13.328Z"
+}

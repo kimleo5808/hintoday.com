@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 897,
+  "date": "2023-12-03",
+  "answer": "adapt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make suitable; to make to correspond; to fit or suit",
+    "nudge": "To fit by alteration; to modify or remodel for a different purpose; to adjust",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make suitable; to make to correspond; to fit or suit",
+    "example": "to adapt a story for the stage",
+    "phonetic": "/əˈdæpt/"
+  },
+  "relatedWords": [
+    "proportion"
+  ],
+  "updatedAt": "2026-07-22T03:36:28.696Z"
+}

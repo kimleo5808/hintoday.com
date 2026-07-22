@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1480,
+  "date": "2025-07-08",
+  "answer": "dread",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Great fear in view of impending evil; fearful apprehension of danger; anticipatory terror.",
+    "nudge": "Reverential or respectful fear; awe.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Great fear in view of impending evil; fearful apprehension of danger; anticipatory terror.",
+    "example": "my visit to the doctor is filling me with dread",
+    "phonetic": "/dɹɛd/"
+  },
+  "updatedAt": "2026-07-22T03:12:56.146Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 734,
+  "date": "2023-06-23",
+  "answer": "covet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To wish for with eagerness; to desire possession of, often enviously.",
+    "nudge": "To long for inordinately or unlawfully; to hanker after (something forbidden).",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To wish for with eagerness; to desire possession of, often enviously.",
+    "phonetic": "/ˈkʌvɪt/"
+  },
+  "updatedAt": "2026-07-22T03:43:08.592Z"
+}

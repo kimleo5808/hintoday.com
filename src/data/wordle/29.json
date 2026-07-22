@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 29,
+  "date": "2021-07-18",
+  "answer": "batty",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Mad, crazy, silly.",
+    "nudge": "Belonging to, or resembling, a bat (mammal).",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Mad, crazy, silly.",
+    "phonetic": "/ˈbæti/"
+  },
+  "updatedAt": "2026-07-22T04:12:20.674Z"
+}

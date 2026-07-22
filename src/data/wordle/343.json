@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 343,
+  "date": "2022-05-28",
+  "answer": "crept",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To move slowly with the abdomen close to the ground.",
+    "nudge": "Of plants, to grow across a surface rather than upwards.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To move slowly with the abdomen close to the ground.",
+    "phonetic": "/ˈkɹɛpt/"
+  },
+  "relatedWords": [
+    "crawl"
+  ],
+  "updatedAt": "2026-07-22T03:59:09.906Z"
+}

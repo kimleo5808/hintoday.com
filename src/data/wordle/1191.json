@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1191,
+  "date": "2024-09-22",
+  "answer": "teach",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To show (someone) the way; to guide, conduct; to point, indicate.",
+    "nudge": "(ditransitive) To pass on knowledge to.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To show (someone) the way; to guide, conduct; to point, indicate.",
+    "example": "‘The bliss is there’, mumbled the old man and taught to Heaven.",
+    "phonetic": "/tiːt͡ʃ/"
+  },
+  "relatedWords": [
+    "educate",
+    "instruct"
+  ],
+  "updatedAt": "2026-07-22T03:24:34.959Z"
+}

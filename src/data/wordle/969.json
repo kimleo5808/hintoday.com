@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 969,
+  "date": "2024-02-13",
+  "answer": "scram",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "Leave in a hurry, go away.",
+    "nudge": "The emergency shutdown device of a nuclear reactor, originally specifically by insertion of one or more safety control rods.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "Leave in a hurry, go away.",
+    "example": "What are you kids doing on my lawn? Scram!",
+    "phonetic": "/skɹæm/"
+  },
+  "updatedAt": "2026-07-22T03:33:34.949Z"
+}

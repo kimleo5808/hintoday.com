@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 744,
+  "date": "2023-07-03",
+  "answer": "hotel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large town house or mansion; a grand private residence, especially in France.",
+    "nudge": "An establishment that provides accommodation and other services for paying guests; normally larger than a guesthouse, and often one of a chain.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large town house or mansion; a grand private residence, especially in France.",
+    "phonetic": "/(h)əʊˈtɛl/"
+  },
+  "updatedAt": "2026-07-22T03:42:43.400Z"
+}

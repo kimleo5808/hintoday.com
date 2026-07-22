@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 157,
+  "date": "2021-11-23",
+  "answer": "perch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of the three species of spiny-finned freshwater fish in the genus Perca.",
+    "nudge": "Any of the about 200 related species of fish in the taxonomic family Percidae, especially:",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of the three species of spiny-finned freshwater fish in the genus Perca.",
+    "example": "The macaw was perched on Jim's shoulder.",
+    "phonetic": "/pɜːtʃ/"
+  },
+  "updatedAt": "2026-07-22T04:06:55.334Z"
+}

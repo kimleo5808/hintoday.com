@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 554,
+  "date": "2022-12-25",
+  "answer": "extra",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something additional, such as an item above and beyond the ordinary school curriculum, or added to the usual charge on a bill.",
+    "nudge": "An ___ edition of a newspaper, which is printed outside of the normal printing cycle.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something additional, such as an item above and beyond the ordinary school curriculum, or added to the usual charge on a bill.",
+    "example": "Extra, extra! Read all about it!",
+    "phonetic": "/ˈɛkstɹə/"
+  },
+  "relatedWords": [
+    "addition",
+    "supplement",
+    "sundry"
+  ],
+  "updatedAt": "2026-07-22T03:50:27.274Z"
+}

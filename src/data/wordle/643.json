@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 643,
+  "date": "2023-03-24",
+  "answer": "grout",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thin mortar used to fill the gaps between tiles and cavities in masonry.",
+    "nudge": "Coarse meal; groats.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thin mortar used to fill the gaps between tiles and cavities in masonry.",
+    "example": "I spent the whole afternoon grouting the kitchen floor.",
+    "phonetic": "/ɡɹʌut/"
+  },
+  "updatedAt": "2026-07-22T03:46:49.731Z"
+}

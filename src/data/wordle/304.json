@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 304,
+  "date": "2022-04-19",
+  "answer": "foyer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A lobby, corridor, or waiting room, used in a hotel, theater, etc.",
+    "nudge": "The crucible or basin in a furnace which receives the molten metal.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lobby, corridor, or waiting room, used in a hotel, theater, etc.",
+    "example": "We had a drink in the foyer waiting for the play to start.",
+    "phonetic": "/ˈfoɪɘ/"
+  },
+  "updatedAt": "2026-07-22T04:00:45.300Z"
+}

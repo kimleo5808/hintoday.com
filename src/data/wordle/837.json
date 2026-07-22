@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 837,
+  "date": "2023-10-04",
+  "answer": "spurt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A brief gush, as of liquid ___ from an orifice or a cut/wound.",
+    "nudge": "Ejaculation of semen.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A brief gush, as of liquid spurting from an orifice or a cut/wound.",
+    "example": "a spurt of water; a spurt of blood",
+    "phonetic": "/spɜː(r)t/"
+  },
+  "relatedWords": [
+    "spout"
+  ],
+  "updatedAt": "2026-07-22T03:38:56.277Z"
+}

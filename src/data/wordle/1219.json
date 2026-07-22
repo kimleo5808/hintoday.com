@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1219,
+  "date": "2024-10-20",
+  "answer": "dicey",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Fraught with danger.",
+    "nudge": "Of uncertain, risky outcome.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Fraught with danger.",
+    "phonetic": "/ˈdaɪsi/"
+  },
+  "relatedWords": [
+    "chancy",
+    "iffy"
+  ],
+  "updatedAt": "2026-07-22T03:23:27.047Z"
+}

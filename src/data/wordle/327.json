@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 327,
+  "date": "2022-05-12",
+  "answer": "slung",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To throw with a circular or arcing motion.",
+    "nudge": "To throw with a sling.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To throw with a circular or arcing motion.",
+    "phonetic": "/ˈslʌŋ/"
+  },
+  "updatedAt": "2026-07-22T03:59:49.863Z"
+}

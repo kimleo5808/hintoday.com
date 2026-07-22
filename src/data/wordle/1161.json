@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1161,
+  "date": "2024-08-23",
+  "answer": "leech",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An aquatic blood-sucking annelid of class Hirudinea, especially Hirudo medicinalis.",
+    "nudge": "A person who derives profit from others in a parasitic fashion.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An aquatic blood-sucking annelid of class Hirudinea, especially Hirudo medicinalis.",
+    "example": "Bert leeched hundreds of files from the BBS, but never uploaded anything in return.",
+    "phonetic": "/liːtʃ/"
+  },
+  "relatedWords": [
+    "bloodsucker",
+    "parasite",
+    "sponger",
+    "vampire"
+  ],
+  "updatedAt": "2026-07-22T03:25:48.148Z"
+}

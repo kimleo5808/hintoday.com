@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 797,
+  "date": "2023-08-25",
+  "answer": "ocean",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One of the large bodies of water separating the continents.",
+    "nudge": "Water belonging to an ___.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One of the large bodies of water separating the continents.",
+    "example": "The island is surrounded by ocean",
+    "phonetic": "/ˈəʊ.ʃən/"
+  },
+  "relatedWords": [
+    "ogin"
+  ],
+  "updatedAt": "2026-07-22T03:40:34.294Z"
+}

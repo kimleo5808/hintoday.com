@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1733,
+  "date": "2026-03-18",
+  "answer": "amply",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In an ample manner.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In an ample manner.",
+    "phonetic": "/ˈæmp.li/"
+  },
+  "updatedAt": "2026-07-22T03:02:40.258Z"
+}

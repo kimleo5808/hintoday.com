@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 215,
+  "date": "2022-01-20",
+  "answer": "robot",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A machine built to carry out some complex task or group of tasks by physically moving, especially one which can be programmed.",
+    "nudge": "An intelligent mechanical being designed to look like a human or other creature, and usually made from metal.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A machine built to carry out some complex task or group of tasks by physically moving, especially one which can be programmed.",
+    "phonetic": "/ˈɹoʊbət/"
+  },
+  "updatedAt": "2026-07-22T04:04:30.473Z"
+}

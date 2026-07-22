@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 241,
+  "date": "2022-02-15",
+  "answer": "aroma",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A smell; especially a pleasant spicy or fragrant one.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A smell; especially a pleasant spicy or fragrant one.",
+    "example": "I love the aroma of cinnamon.",
+    "phonetic": "/əˈɹəʊmə/"
+  },
+  "relatedWords": [
+    "fragrance",
+    "nosegay",
+    "scent"
+  ],
+  "updatedAt": "2026-07-22T04:03:22.755Z"
+}

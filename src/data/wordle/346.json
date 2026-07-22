@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 346,
+  "date": "2022-05-31",
+  "answer": "manor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A landed estate.",
+    "nudge": "The main house of such an estate or a similar residence; a mansion.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A landed estate.",
+    "example": "2012, July 30, Shekhar Bhatia, \"My East End manor is now as smart as Notting Hill\", The Evening Standard",
+    "phonetic": "/ˈmænə/"
+  },
+  "updatedAt": "2026-07-22T03:59:01.848Z"
+}

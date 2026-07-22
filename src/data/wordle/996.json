@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 996,
+  "date": "2024-03-11",
+  "answer": "pesky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Annoying, troublesome, irritating (usually of an animal or child).",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Annoying, troublesome, irritating (usually of an animal or child).",
+    "phonetic": "/ˈpɛski/"
+  },
+  "updatedAt": "2026-07-22T03:32:29.505Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 596,
+  "date": "2023-02-05",
+  "answer": "dance",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sequence of rhythmic steps or movements usually performed to music, for pleasure or as a form of social interaction.",
+    "nudge": "A social gathering where ___ is the main activity.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sequence of rhythmic steps or movements usually performed to music, for pleasure or as a form of social interaction.",
+    "example": "So how much longer are we gonna do this dance?",
+    "phonetic": "[dæːns]"
+  },
+  "updatedAt": "2026-07-22T03:48:44.855Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 659,
+  "date": "2023-04-09",
+  "answer": "snafu",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ridiculously chaotic situation.",
+    "nudge": "A major glitch or breakdown.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A ridiculously chaotic situation."
+  },
+  "updatedAt": "2026-07-22T03:46:10.981Z"
+}

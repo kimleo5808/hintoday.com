@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1471,
+  "date": "2025-06-29",
+  "answer": "witty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Wise, having good judgement.",
+    "nudge": "Possessing a strong intellect or intellectual capacity; intelligent, skilful, ingenious.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Wise, having good judgement.",
+    "example": "His speech was both witty and informative.",
+    "phonetic": "/ˈwɪti/"
+  },
+  "relatedWords": [
+    "facetious",
+    "humorous",
+    "jocose",
+    "jocular"
+  ],
+  "updatedAt": "2026-07-22T03:13:17.396Z"
+}

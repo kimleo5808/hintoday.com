@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 638,
+  "date": "2023-03-19",
+  "answer": "credo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A belief system.",
+    "nudge": "The liturgical creed (usually the Nicene Creed), or a musical arrangement of it for use in church services.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A belief system.",
+    "example": "Credo III is so beautiful!",
+    "phonetic": "/ˈkɹidoʊ/"
+  },
+  "updatedAt": "2026-07-22T03:47:01.664Z"
+}

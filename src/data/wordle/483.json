@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 483,
+  "date": "2022-10-15",
+  "answer": "catch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of seizing or capturing.",
+    "nudge": "The act of ___ an object in motion, especially a ball.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of seizing or capturing.",
+    "example": "The catch of the perpetrator was the product of a year of police work.",
+    "phonetic": "/kæt͡ʃ/"
+  },
+  "relatedWords": [
+    "beau",
+    "conquest",
+    "find",
+    "prize"
+  ],
+  "updatedAt": "2026-07-22T03:53:20.630Z"
+}

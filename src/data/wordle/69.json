@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 69,
+  "date": "2021-08-27",
+  "answer": "offal",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The internal organs of an animal, used as animal food.",
+    "nudge": "A by-product of the grain milling process, which may include bran, husks, etc.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The internal organs of an animal, used as animal food.",
+    "phonetic": "/ˈɑfl̩/"
+  },
+  "updatedAt": "2026-07-22T04:10:38.603Z"
+}

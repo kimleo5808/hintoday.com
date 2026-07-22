@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1783,
+  "date": "2026-05-07",
+  "answer": "budge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To yield in one’s opinions or beliefs.",
+    "nudge": "(Minnesota, Wisconsin, Iowa) To cut or butt (in line); to join the front or middle rather than the back of a queue.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To move.",
+    "example": "I’ve been pushing this rock as hard as I can, but it won’t budge an inch.",
+    "phonetic": "/bʌdʒ/"
+  },
+  "relatedWords": [
+    "shift"
+  ],
+  "updatedAt": "2026-07-22T03:00:41.998Z"
+}

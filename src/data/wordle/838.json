@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 838,
+  "date": "2023-10-05",
+  "answer": "bunch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group of similar things, either growing together, or in a cluster or clump, usually fastened together.",
+    "nudge": "The peloton; the main group of riders formed during a race.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group of similar things, either growing together, or in a cluster or clump, usually fastened together.",
+    "example": "a bunch of grapes;  a bunch of bananas;  a bunch of keys;  a bunch of yobs on a street corner",
+    "phonetic": "/ˈbʌntʃ/"
+  },
+  "relatedWords": [
+    "cluster",
+    "group",
+    "circle",
+    "gang"
+  ],
+  "updatedAt": "2026-07-22T03:38:53.817Z"
+}

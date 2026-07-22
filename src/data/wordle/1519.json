@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1519,
+  "date": "2025-08-16",
+  "answer": "matte",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A decorative border around a picture used to inset and center the contents of a frame.",
+    "nudge": "A background, often painted or created with computers",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A decorative border around a picture used to inset and center the contents of a frame.",
+    "example": "The image is a perfect square of 8 cm (with white matte border the total dimensions are 14 cm tall by 11 cm wide).",
+    "phonetic": "/mæt/"
+  },
+  "relatedWords": [
+    "mat",
+    "passe-partout",
+    "matt"
+  ],
+  "updatedAt": "2026-07-22T03:11:23.226Z"
+}

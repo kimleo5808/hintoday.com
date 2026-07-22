@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1285,
+  "date": "2024-12-25",
+  "answer": "share",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A portion of something, especially a portion given or allotted to someone.",
+    "nudge": "A financial instrument that shows that one owns a part of a company that provides the benefit of limited liability.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A portion of something, especially a portion given or allotted to someone.",
+    "example": "Upload media from the browser or directly to the file share.",
+    "phonetic": "/ʃɛə/"
+  },
+  "updatedAt": "2026-07-22T03:20:45.255Z"
+}

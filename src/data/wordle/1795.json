@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1795,
+  "date": "2026-05-19",
+  "answer": "dusty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Covered with dust.",
+    "nudge": "Powdery and resembling dust.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Covered with dust.",
+    "phonetic": "/ˈdʌsti/"
+  },
+  "relatedWords": [
+    "dust-ridden"
+  ],
+  "updatedAt": "2026-07-22T03:00:13.834Z"
+}

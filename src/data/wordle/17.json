@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 17,
+  "date": "2021-07-06",
+  "answer": "bench",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long seat with or without a back, found for example in parks and schools.",
+    "nudge": "The people who decide on the verdict; the judiciary.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long seat with or without a back, found for example in parks and schools.",
+    "example": "They sat on a park bench and tossed bread crumbs to the ducks and pigeons.",
+    "phonetic": "/bɛntʃ/"
+  },
+  "relatedWords": [
+    "sideline"
+  ],
+  "updatedAt": "2026-07-22T04:12:53.365Z"
+}

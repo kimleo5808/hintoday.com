@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1127,
+  "date": "2024-07-20",
+  "answer": "shaft",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The entire body of a long weapon, such as an arrow.",
+    "nudge": "The long, narrow, central body of a spear, arrow, or javelin.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The entire body of a long weapon, such as an arrow.",
+    "example": "Her hand slipped off the javelin's shaft towards the spearpoint and that's why her score was lowered.",
+    "phonetic": "/ʃɑːft/"
+  },
+  "relatedWords": [
+    "rachis",
+    "mineshaft",
+    "stail",
+    "stale"
+  ],
+  "updatedAt": "2026-07-22T03:27:08.969Z"
+}

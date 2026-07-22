@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1408,
+  "date": "2025-04-27",
+  "answer": "weedy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Abounding with weeds.",
+    "nudge": "Of, relating to or resembling weeds.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Abounding with weeds.",
+    "example": "a weedy garden",
+    "phonetic": "/ˈwiːdi/"
+  },
+  "relatedWords": [
+    "feeble",
+    "scraggy",
+    "ungainly",
+    "weedlike"
+  ],
+  "updatedAt": "2026-07-22T03:15:48.398Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1512,
+  "date": "2025-08-09",
+  "answer": "nasal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A medicine that operates through the nose; an errhine.",
+    "nudge": "A vowel or consonant (such as [m] or [n]) articulated with air flowing through the nose.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A medicine that operates through the nose; an errhine.",
+    "example": "a nasal utterance.",
+    "phonetic": "/ˈneɪzəl/"
+  },
+  "relatedWords": [
+    "nosely",
+    "nosey"
+  ],
+  "updatedAt": "2026-07-22T03:11:40.215Z"
+}

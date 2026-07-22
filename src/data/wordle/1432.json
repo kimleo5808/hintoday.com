@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1432,
+  "date": "2025-05-21",
+  "answer": "alarm",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A summons to arms, as on the approach of an enemy.",
+    "nudge": "Any sound or information intended to give notice of approaching danger; a warning sound to arouse attention; a warning of danger.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A summons to arms, as on the approach of an enemy.",
+    "example": "The clock radio is a friendlier version of the cold alarm by the bedside.",
+    "phonetic": "/əˈlɑːm/"
+  },
+  "updatedAt": "2026-07-22T03:14:50.649Z"
+}

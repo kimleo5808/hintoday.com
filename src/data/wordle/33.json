@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 33,
+  "date": "2021-07-22",
+  "answer": "croak",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A faint, harsh sound made in the throat.",
+    "nudge": "The cry of a frog or toad. (see also ribbit)",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A faint, harsh sound made in the throat.",
+    "example": "He'd seen my face, so I had to croak him.",
+    "phonetic": "/kɹəʊk/"
+  },
+  "updatedAt": "2026-07-22T04:12:09.219Z"
+}

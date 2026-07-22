@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1723,
+  "date": "2026-03-08",
+  "answer": "lobby",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An entryway or reception area; vestibule; passageway; corridor.",
+    "nudge": "That part of a hall of legislation not appropriated to the official use of the assembly.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An entryway or reception area; vestibule; passageway; corridor.",
+    "example": "I had to wait in the lobby for hours before seeing the doctor.",
+    "phonetic": "/lɒbi/"
+  },
+  "updatedAt": "2026-07-22T03:03:04.509Z"
+}

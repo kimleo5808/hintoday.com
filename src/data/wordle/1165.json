@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1165,
+  "date": "2024-08-27",
+  "answer": "crown",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A royal, imperial or princely headdress; a diadem.",
+    "nudge": "A wreath or band for the head, especially one given as reward of victory or a mark of honor.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A royal, imperial or princely headdress; a diadem.",
+    "example": "the martyr's crown",
+    "phonetic": "/kɹaʊn/"
+  },
+  "relatedWords": [
+    "award",
+    "garland",
+    "honor",
+    "prize"
+  ],
+  "updatedAt": "2026-07-22T03:25:38.553Z"
+}

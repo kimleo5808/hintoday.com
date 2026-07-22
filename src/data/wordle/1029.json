@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1029,
+  "date": "2024-04-13",
+  "answer": "steel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An artificial metal produced from iron, harder and more elastic than elemental iron; used figuratively as a symbol of hardness.",
+    "nudge": "Any item made of this metal, particularly including:",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An artificial metal produced from iron, harder and more elastic than elemental iron; used figuratively as a symbol of hardness.",
+    "phonetic": "/stiːl/"
+  },
+  "updatedAt": "2026-07-22T03:31:09.380Z"
+}

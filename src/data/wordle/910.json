@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 910,
+  "date": "2023-12-16",
+  "answer": "globe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any spherical (or nearly spherical) object.",
+    "nudge": "The planet Earth.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any spherical (or nearly spherical) object.",
+    "example": "the globe of the eye; the globe of a lamp",
+    "phonetic": "/ɡloːb/"
+  },
+  "relatedWords": [
+    "earth",
+    "terra",
+    "world"
+  ],
+  "updatedAt": "2026-07-22T03:35:57.199Z"
+}

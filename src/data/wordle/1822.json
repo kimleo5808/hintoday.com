@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1822,
+  "date": "2026-06-15",
+  "answer": "broil",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Food prepared by ___.",
+    "nudge": "To cook by direct, radiant heat.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Food prepared by broiling.",
+    "example": "come to broils",
+    "phonetic": "/bɹɔɪl/"
+  },
+  "relatedWords": [
+    "grill",
+    "skirmish"
+  ],
+  "updatedAt": "2026-07-22T02:59:10.441Z"
+}

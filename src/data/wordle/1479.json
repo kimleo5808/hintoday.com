@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1479,
+  "date": "2025-07-07",
+  "answer": "stilt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Either of two poles with footrests that allow someone to stand or walk above the ground; used mostly by entertainers.",
+    "nudge": "A tall pillar or post used to support some structure; often above water.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Either of two poles with footrests that allow someone to stand or walk above the ground; used mostly by entertainers.",
+    "phonetic": "/stɪlt/"
+  },
+  "updatedAt": "2026-07-22T03:12:58.419Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 628,
+  "date": "2023-03-09",
+  "answer": "where",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The place in which something happens.",
+    "nudge": "Interrogative adverb, used in either a direct or indirect question: at what place; to what place; what place.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The place in which something happens.",
+    "example": "A good article will cover the who, the what, the when, the where, the why and the how.",
+    "phonetic": "/wɛə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:47:26.431Z"
+}

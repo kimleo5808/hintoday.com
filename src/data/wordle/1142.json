@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1142,
+  "date": "2024-08-04",
+  "answer": "lower",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Situated close to, or even below, the ground or another normal reference plane; not high or lofty.",
+    "nudge": "Of less than normal height; below the average or normal level from which elevation is measured.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Situated close to, or even below, the ground or another normal reference plane; not high or lofty.",
+    "example": "a low wall  a low shelf",
+    "phonetic": "/ˈləʊə/"
+  },
+  "relatedWords": [
+    "blue",
+    "depressed",
+    "down",
+    "gloomy"
+  ],
+  "updatedAt": "2026-07-22T03:26:33.609Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1101,
+  "date": "2024-06-24",
+  "answer": "dolly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A contrivance for stirring:",
+    "nudge": "A tool with an indented head for shaping the head of a rivet.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A doll.",
+    "phonetic": "/ˈdɒli/"
+  },
+  "updatedAt": "2026-07-22T03:28:12.241Z"
+}

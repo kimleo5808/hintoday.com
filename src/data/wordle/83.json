@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 83,
+  "date": "2021-09-10",
+  "answer": "lapel",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Each of the two triangular pieces of cloth on the front of a jacket or coat that are folded back below the throat, leaving a triangular opening between.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Each of the two triangular pieces of cloth on the front of a jacket or coat that are folded back below the throat, leaving a triangular opening between.",
+    "phonetic": "/ləˈpɛl/"
+  },
+  "updatedAt": "2026-07-22T04:10:04.008Z"
+}

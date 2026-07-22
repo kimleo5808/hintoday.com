@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 547,
+  "date": "2022-12-18",
+  "answer": "taper",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A slender wax candle; a small lighted wax candle",
+    "nudge": "(by extension) a small light.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A slender wax candle; a small lighted wax candle",
+    "example": "The legs of the table had a slight taper to them.",
+    "phonetic": "/ˈteɪpə/"
+  },
+  "relatedWords": [
+    "narrow"
+  ],
+  "updatedAt": "2026-07-22T03:50:44.365Z"
+}

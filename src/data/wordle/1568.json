@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1568,
+  "date": "2025-10-04",
+  "answer": "relay",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A new set of hounds.",
+    "nudge": "A new set of horses kept along a specific route so that they can replace animals that are tired.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A new set of hounds.",
+    "example": "Can you relay this message to John?",
+    "phonetic": "/ˌɹiːˈleɪ/"
+  },
+  "relatedWords": [
+    "convey"
+  ],
+  "updatedAt": "2026-07-22T03:09:27.368Z"
+}

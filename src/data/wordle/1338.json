@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1338,
+  "date": "2025-02-16",
+  "answer": "suave",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Charming, confident and elegant.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Sweet talk.",
+    "phonetic": "/swɑːv/"
+  },
+  "updatedAt": "2026-07-22T03:18:35.415Z"
+}

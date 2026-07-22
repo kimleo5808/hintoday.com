@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 210,
+  "date": "2022-01-15",
+  "answer": "panic",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Overpowering fright, often affecting groups of people or animals.",
+    "nudge": "Rapid reduction in asset prices due to broad efforts to raise cash in anticipation of continuing decline in asset prices.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Overpowering fright, often affecting groups of people or animals.",
+    "phonetic": "/ˈpænɪk/"
+  },
+  "relatedWords": [
+    "panicgrass"
+  ],
+  "updatedAt": "2026-07-22T04:04:42.336Z"
+}

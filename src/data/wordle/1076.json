@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1076,
+  "date": "2024-05-30",
+  "answer": "gummy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sheep that is losing or has lost its teeth.",
+    "nudge": "Showing the gums.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sheep that is losing or has lost its teeth.",
+    "example": "a gummy grin",
+    "phonetic": "/ˈɡʌmi/"
+  },
+  "relatedWords": [
+    "gluey",
+    "gooey",
+    "sticky",
+    "tacky"
+  ],
+  "updatedAt": "2026-07-22T03:29:13.562Z"
+}

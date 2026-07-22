@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1624,
+  "date": "2025-11-29",
+  "answer": "gruff",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To speak gruffly.",
+    "nudge": "Having a rough, surly, and harsh demeanor and nature.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To speak gruffly.",
+    "phonetic": "/ɡɹʌf/"
+  },
+  "updatedAt": "2026-07-22T03:07:07.428Z"
+}

@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 25,
+  "date": "2021-07-14",
+  "answer": "colon",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The punctuation mark \":\".",
+    "nudge": "The triangular ___ (especially in context of not being able to type the actual triangular ___).",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The punctuation mark \":\".",
+    "phonetic": "/ˈkəʊ.lɒn/"
+  },
+  "relatedWords": [
+    "colon-point"
+  ],
+  "updatedAt": "2026-07-22T04:12:31.548Z"
+}

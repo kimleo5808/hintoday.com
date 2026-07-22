@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 778,
+  "date": "2023-08-06",
+  "answer": "polyp",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An abnormal growth protruding from a mucous membrane",
+    "nudge": "A cylindrical coelenterate, such as the hydra, having a mouth surrounded with tentacles",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An abnormal growth protruding from a mucous membrane"
+  },
+  "updatedAt": "2026-07-22T03:41:20.342Z"
+}

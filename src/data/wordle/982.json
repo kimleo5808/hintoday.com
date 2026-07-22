@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 982,
+  "date": "2024-02-26",
+  "answer": "often",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Frequently, many times.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Frequent.",
+    "example": "I often walk to work when the weather is nice.",
+    "phonetic": "/ˈɑf(t)ən/"
+  },
+  "relatedWords": [
+    "frequently",
+    "usually"
+  ],
+  "updatedAt": "2026-07-22T03:33:02.977Z"
+}

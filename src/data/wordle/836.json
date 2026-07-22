@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 836,
+  "date": "2023-10-03",
+  "answer": "while",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An uncertain duration of time, a period of time.",
+    "nudge": "To pass (time) idly.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An uncertain duration of time, a period of time.",
+    "example": "He lectured for quite a long while.",
+    "phonetic": "/waɪl/"
+  },
+  "relatedWords": [
+    "spell",
+    "linger",
+    "idle",
+    "laze"
+  ],
+  "updatedAt": "2026-07-22T03:38:58.722Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 433,
+  "date": "2022-08-26",
+  "answer": "irony",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A statement that, when taken in context, may actually mean something different from, or the opposite of, what is written literally; the use of words expressing something other than their literal intention, often in a humorous context.",
+    "nudge": "Dramatic ___: a theatrical effect in which the meaning of a situation, or some incongruity in the plot, is understood by the audience, but not by the characters in the play.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A statement that, when taken in context, may actually mean something different from, or the opposite of, what is written literally; the use of words expressing something other than their literal intention, often in a humorous context.",
+    "example": "The food had an irony taste to it.",
+    "phonetic": "/ˈaɪə.ɹən.i/"
+  },
+  "relatedWords": [
+    "ferric",
+    "ferrous"
+  ],
+  "updatedAt": "2026-07-22T03:55:26.175Z"
+}

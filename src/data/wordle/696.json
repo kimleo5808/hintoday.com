@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 696,
+  "date": "2023-05-16",
+  "answer": "latte",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A drink of coffee made from espresso and steamed milk, generally topped with foam.",
+    "nudge": "A similar drink, where the espresso is replaced with some other flavoring ingredient such as chai, maté or matcha (green tea).",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A drink of coffee made from espresso and steamed milk, generally topped with foam.",
+    "phonetic": "/ˈlæ.teɪ/"
+  },
+  "updatedAt": "2026-07-22T03:44:40.509Z"
+}

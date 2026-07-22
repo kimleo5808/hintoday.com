@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 746,
+  "date": "2023-07-05",
+  "answer": "venom",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A poison carried by an animal, usually injected into an enemy or prey by biting or stinging.",
+    "nudge": "Feeling or speech marked by spite or malice; vitriol.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A poison carried by an animal, usually injected into an enemy or prey by biting or stinging.",
+    "phonetic": "/ˈvɛnəm/"
+  },
+  "relatedWords": [
+    "atter"
+  ],
+  "updatedAt": "2026-07-22T03:42:38.532Z"
+}

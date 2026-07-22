@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1518,
+  "date": "2025-08-15",
+  "answer": "level",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tool for finding whether a surface is ___, or for creating a horizontal or vertical line of reference.",
+    "nudge": "A distance relative to a given reference elevation.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tool for finding whether a surface is level, or for creating a horizontal or vertical line of reference.",
+    "example": "Hand me the level so I can tell if this is correctly installed.",
+    "phonetic": "/ˈlɛv.əl/"
+  },
+  "relatedWords": [
+    "stage",
+    "world",
+    "zone"
+  ],
+  "updatedAt": "2026-07-22T03:11:25.713Z"
+}

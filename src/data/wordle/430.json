@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 430,
+  "date": "2022-08-23",
+  "answer": "woven",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To form something by passing lengths or strands of material over and under one another.",
+    "nudge": "To spin a cocoon or a web.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To form something by passing lengths or strands of material over and under one another.",
+    "example": "This loom weaves yarn into sweaters.",
+    "phonetic": "/ˈwəʊvən/"
+  },
+  "updatedAt": "2026-07-22T03:55:33.476Z"
+}

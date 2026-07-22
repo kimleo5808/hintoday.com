@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1788,
+  "date": "2026-05-12",
+  "answer": "clock",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An instrument used to measure or keep track of time; a non-portable timepiece.",
+    "nudge": "The odometer of a motor vehicle.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An instrument used to measure or keep track of time; a non-portable timepiece.",
+    "example": "This car has over 300,000 miles on the clock.",
+    "phonetic": "/klɒk/"
+  },
+  "relatedWords": [
+    "timepiece",
+    "odometer",
+    "slug",
+    "smack"
+  ],
+  "updatedAt": "2026-07-22T03:00:30.105Z"
+}

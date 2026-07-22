@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1309,
+  "date": "2025-01-18",
+  "answer": "silly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A term of address.",
+    "nudge": "Laughable or amusing through foolishness or a foolish appearance.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A silly person.",
+    "phonetic": "/ˈsɪli/"
+  },
+  "relatedWords": [
+    "charming"
+  ],
+  "updatedAt": "2026-07-22T03:19:45.771Z"
+}

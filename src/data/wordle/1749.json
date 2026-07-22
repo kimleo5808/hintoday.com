@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1749,
+  "date": "2026-04-03",
+  "answer": "singe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A burning of the surface; a slight burn.",
+    "nudge": "To burn slightly.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A burning of the surface; a slight burn.",
+    "phonetic": "/sɪnd͡ʒ/"
+  },
+  "relatedWords": [
+    "scorch"
+  ],
+  "updatedAt": "2026-07-22T03:02:02.221Z"
+}

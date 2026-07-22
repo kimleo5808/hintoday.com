@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1050,
+  "date": "2024-05-04",
+  "answer": "value",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The quality (positive or negative) that renders something desirable or valuable.",
+    "nudge": "The degree of importance given to something.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The quality (positive or negative) that renders something desirable or valuable.",
+    "example": "The Shakespearean Shylock is of dubious value in the modern world.",
+    "phonetic": "/ˈvæljuː/"
+  },
+  "relatedWords": [
+    "valence",
+    "worth",
+    "appreciate",
+    "assess"
+  ],
+  "updatedAt": "2026-07-22T03:30:16.618Z"
+}

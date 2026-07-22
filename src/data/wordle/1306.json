@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1306,
+  "date": "2025-01-15",
+  "answer": "knack",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A readiness in performance; aptness at doing something.",
+    "nudge": "A petty contrivance; a toy.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A readiness in performance; aptness at doing something.",
+    "phonetic": "/næk/"
+  },
+  "relatedWords": [
+    "device",
+    "trick",
+    "dexterity",
+    "facility"
+  ],
+  "updatedAt": "2026-07-22T03:19:53.037Z"
+}

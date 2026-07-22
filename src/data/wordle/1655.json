@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1655,
+  "date": "2025-12-30",
+  "answer": "decor",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The style of decoration of a room or building.",
+    "nudge": "A stage setting; scenery; set; backdrop.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The style of decoration of a room or building.",
+    "example": "Her living room had a lush Persian-style decor.",
+    "phonetic": "/ˈdeɪkɔː(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:05:49.136Z"
+}

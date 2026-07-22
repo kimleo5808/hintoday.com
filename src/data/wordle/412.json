@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 412,
+  "date": "2022-08-05",
+  "answer": "buggy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small horse-drawn cart.",
+    "nudge": "A small motor vehicle, such as a dune ___.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small horse-drawn cart.",
+    "example": "This software is so buggy that I don't know how anyone can use it!",
+    "phonetic": "/bʌ.ɡi/"
+  },
+  "relatedWords": [
+    "stroller"
+  ],
+  "updatedAt": "2026-07-22T03:56:18.743Z"
+}

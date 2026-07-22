@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 320,
+  "date": "2022-05-05",
+  "answer": "homer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Various former units of volume, particularly:",
+    "nudge": "A former Hebrew unit of dry volume, about equal to 230 L or 6 1/2 US bushels.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Various former units of volume, particularly:",
+    "example": "The first baseman hit a homer to lead off the ninth.",
+    "phonetic": "/ˈhəʊmə/"
+  },
+  "relatedWords": [
+    "omer",
+    "cor",
+    "kor",
+    "jack"
+  ],
+  "updatedAt": "2026-07-22T04:00:06.345Z"
+}

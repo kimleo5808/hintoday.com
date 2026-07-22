@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1858,
+  "date": "2026-07-21",
+  "answer": "shill",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person paid to endorse a product favourably, while pretending to be impartial.",
+    "nudge": "An accomplice at a confidence trick during an auction or gambling game.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person paid to endorse a product favourably, while pretending to be impartial.",
+    "phonetic": "/ʃɪl/"
+  },
+  "relatedWords": [
+    "shillaber"
+  ],
+  "updatedAt": "2026-07-22T02:57:47.461Z"
+}

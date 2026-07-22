@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 186,
+  "date": "2021-12-22",
+  "answer": "craze",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Craziness; insanity.",
+    "nudge": "A strong habitual desire or fancy.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Craziness; insanity.",
+    "phonetic": "/kɹeɪz/"
+  },
+  "updatedAt": "2026-07-22T04:05:42.082Z"
+}

@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 424,
+  "date": "2022-08-17",
+  "answer": "twice",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "(usually with \"as\", of a specified quality) Doubled in quantity, intensity, or degree.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "Two times.",
+    "phonetic": "/twaɪs/"
+  },
+  "updatedAt": "2026-07-22T03:55:48.378Z"
+}

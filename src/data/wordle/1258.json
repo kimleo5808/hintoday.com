@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1258,
+  "date": "2024-11-28",
+  "answer": "chock",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any object used as a wedge or filler, especially when placed behind a wheel to prevent it from rolling.",
+    "nudge": "Any fitting or fixture used to restrict movement, especially movement of a line; traditionally was a fixture near a bulwark with two horns pointing towards each other, with a gap between where the line can be inserted.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any object used as a wedge or filler, especially when placed behind a wheel to prevent it from rolling.",
+    "phonetic": "/tʃɒk/"
+  },
+  "updatedAt": "2026-07-22T03:21:51.487Z"
+}

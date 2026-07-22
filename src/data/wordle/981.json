@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 981,
+  "date": "2024-02-25",
+  "answer": "smith",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A craftsperson who works metal into desired forms using a hammer and other tools, sometimes heating the metal to make it more workable, especially a blacksmith.",
+    "nudge": "(by extension) One who makes anything; wright.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A craftsperson who works metal into desired forms using a hammer and other tools, sometimes heating the metal to make it more workable, especially a blacksmith.",
+    "phonetic": "/smɪθ/"
+  },
+  "relatedWords": [
+    "metalsmith"
+  ],
+  "updatedAt": "2026-07-22T03:33:05.351Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1075,
+  "date": "2024-05-29",
+  "answer": "papal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having to do with the pope or the papacy.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having to do with the pope or the papacy.",
+    "phonetic": "/ˈpeɪpəl/"
+  },
+  "updatedAt": "2026-07-22T03:29:15.955Z"
+}

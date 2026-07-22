@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1597,
+  "date": "2025-11-02",
+  "answer": "rabid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A human or animal infected with rabies.",
+    "nudge": "Someone who is fanatical in opinion.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A human or animal infected with rabies.",
+    "example": "a rabid socialist",
+    "phonetic": "/ˈɹeɪbɪd/"
+  },
+  "updatedAt": "2026-07-22T03:08:18.065Z"
+}

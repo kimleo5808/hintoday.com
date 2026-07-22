@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 6,
+  "date": "2021-06-25",
+  "answer": "focal",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Belonging to, concerning, or located at a focus",
+    "nudge": "Limited to a small area",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Belonging to, concerning, or located at a focus",
+    "phonetic": "/ˈfəʊ.kl̩/"
+  },
+  "updatedAt": "2026-07-22T04:13:20.292Z"
+}

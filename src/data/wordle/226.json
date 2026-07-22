@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 226,
+  "date": "2022-01-31",
+  "answer": "light",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Visible electromagnetic radiation. The human eye can typically detect radiation (___) in the wavelength range of about 400 to 750 nanometers. Nearby shorter and longer wavelength ranges, although not visible, are commonly called ultraviolet and infrared ___.",
+    "nudge": "A source of illumination.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Visible electromagnetic radiation. The human eye can typically detect radiation (light) in the wavelength range of about 400 to 750 nanometers. Nearby shorter and longer wavelength ranges, although not visible, are commonly called ultraviolet and infrared light.",
+    "example": "As you can see, this spacious dining-room gets a lot of light in the mornings.",
+    "phonetic": "/lʌɪt/"
+  },
+  "relatedWords": [
+    "conflagrate",
+    "ignite",
+    "kindle",
+    "illuminate"
+  ],
+  "updatedAt": "2026-07-22T04:03:59.705Z"
+}

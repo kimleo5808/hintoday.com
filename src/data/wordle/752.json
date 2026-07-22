@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 752,
+  "date": "2023-07-11",
+  "answer": "earth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "proper noun",
+    "theme": "The third planet of the Solar System; the world upon which humans live.",
+    "nudge": "The personification of the ___ or ___, as a fertile woman or goddess.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "proper noun",
+    "definition": "The third planet of the Solar System; the world upon which humans live.",
+    "example": "This is good earth for growing potatoes.",
+    "phonetic": "/ɜːθ/"
+  },
+  "relatedWords": [
+    "terra",
+    "globe",
+    "world",
+    "midgard"
+  ],
+  "updatedAt": "2026-07-22T03:42:23.902Z"
+}

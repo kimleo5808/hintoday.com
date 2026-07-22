@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1377,
+  "date": "2025-03-27",
+  "answer": "sheet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thin bed cloth used as a covering for a mattress or as a layer over the sleeper.",
+    "nudge": "A piece of paper, usually rectangular, that has been prepared for writing, artwork, drafting, wrapping, manufacture of packaging (boxes, envelopes, etc.), and for other uses. The word does not include scraps and irregular small pieces destined to be recycled, used for stuffing or cushioning or paper mache, etc.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thin bed cloth used as a covering for a mattress or as a layer over the sleeper.",
+    "example": "Use the sheets in the hall closet to make the bed.",
+    "phonetic": "/ʃiːt/"
+  },
+  "relatedWords": [
+    "blanket",
+    "coat",
+    "coating",
+    "layer"
+  ],
+  "updatedAt": "2026-07-22T03:17:01.877Z"
+}

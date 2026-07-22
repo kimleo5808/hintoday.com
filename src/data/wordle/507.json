@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 507,
+  "date": "2022-11-08",
+  "answer": "spell",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Words or a formula supposed to have magical powers.",
+    "nudge": "A magical effect or influence induced by an incantation or formula.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Words or a formula supposed to have magical powers.",
+    "example": "He cast a spell to cure warts.",
+    "phonetic": "/spɛl/"
+  },
+  "relatedWords": [
+    "cantrip",
+    "incantation",
+    "comprise",
+    "forebode"
+  ],
+  "updatedAt": "2026-07-22T03:52:21.663Z"
+}

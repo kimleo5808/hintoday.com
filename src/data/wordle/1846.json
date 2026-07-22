@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1846,
+  "date": "2026-07-09",
+  "answer": "amend",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(usually in the plural) An act of righting a wrong; compensation.",
+    "nudge": "To make better; improve.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(usually in the plural) An act of righting a wrong; compensation.",
+    "phonetic": "/əˈmɛnd/"
+  },
+  "relatedWords": [
+    "ameliorate",
+    "correct",
+    "improve"
+  ],
+  "updatedAt": "2026-07-22T02:58:14.416Z"
+}

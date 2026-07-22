@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1443,
+  "date": "2025-06-01",
+  "answer": "rough",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The unmowed part of a golf course.",
+    "nudge": "A rude fellow; a coarse bully; a rowdy.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The unmowed part of a golf course.",
+    "example": "Rough in the shape first, then polish the details.",
+    "phonetic": "/ɹʌf/"
+  },
+  "updatedAt": "2026-07-22T03:14:24.562Z"
+}

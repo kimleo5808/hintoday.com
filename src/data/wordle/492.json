@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 492,
+  "date": "2022-10-24",
+  "answer": "fault",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A defect; something that detracts from perfection.",
+    "nudge": "A mistake or error.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A defect; something that detracts from perfection.",
+    "example": "No! This is my fault, not yours.",
+    "phonetic": "/fɒlt/"
+  },
+  "updatedAt": "2026-07-22T03:52:58.716Z"
+}

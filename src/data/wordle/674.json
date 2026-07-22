@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 674,
+  "date": "2023-04-24",
+  "answer": "ditto",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which was stated before, the aforesaid, the above, the same, likewise.",
+    "nudge": "A duplicate or copy of a document, particularly one created by a spirit duplicator.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which was stated before, the aforesaid, the above, the same, likewise.",
+    "example": "Please run off twenty-four dittos of this assignment, for my students.",
+    "phonetic": "/ˈdɪtəʊ/"
+  },
+  "relatedWords": [
+    "do.",
+    "ape",
+    "echo"
+  ],
+  "updatedAt": "2026-07-22T03:45:34.853Z"
+}

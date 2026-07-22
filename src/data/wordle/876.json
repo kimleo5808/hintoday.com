@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 876,
+  "date": "2023-11-12",
+  "answer": "meant",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To convey (a meaning).",
+    "nudge": "To have conviction in (something said or expressed); to be sincere in (what one says).",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To intend.",
+    "example": "Does she really mean what she said to him last night?",
+    "phonetic": "/ˈmɛnt/"
+  },
+  "relatedWords": [
+    "cause",
+    "convey",
+    "indicate",
+    "signify"
+  ],
+  "updatedAt": "2026-07-22T03:37:19.519Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1648,
+  "date": "2025-12-23",
+  "answer": "glint",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A short flash of light.",
+    "nudge": "To flash or gleam briefly.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A short flash of light.",
+    "example": "I saw the glint of metal as he raised the gun.",
+    "phonetic": "/ɡlɪnt/"
+  },
+  "updatedAt": "2026-07-22T03:06:06.302Z"
+}

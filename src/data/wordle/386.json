@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 386,
+  "date": "2022-07-10",
+  "answer": "berth",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fixed bunk for sleeping (in caravans, trains, etc).",
+    "nudge": "Room for maneuvering or safety. (Often used in the phrase a wide ___.)",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fixed bunk for sleeping (in caravans, trains, etc).",
+    "phonetic": "/bɜːθ/"
+  },
+  "updatedAt": "2026-07-22T03:57:23.921Z"
+}

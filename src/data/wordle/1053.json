@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1053,
+  "date": "2024-05-07",
+  "answer": "musty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having a stale odor.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having a stale odor.",
+    "phonetic": "[ˈmʌstɪ]"
+  },
+  "updatedAt": "2026-07-22T03:30:09.327Z"
+}

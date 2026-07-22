@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 289,
+  "date": "2022-04-04",
+  "answer": "shawl",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A square or rectangular piece of cloth worn as a covering for the head, neck, and shoulders, typically by women.",
+    "nudge": "A fold of wrinkled flesh under the lips and neck of a bloodhound, used in scenting.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A square or rectangular piece of cloth worn as a covering for the head, neck, and shoulders, typically by women.",
+    "example": "She wears her shawl when it's cold outside."
+  },
+  "updatedAt": "2026-07-22T04:01:21.625Z"
+}

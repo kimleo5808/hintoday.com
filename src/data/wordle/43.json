@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 43,
+  "date": "2021-08-01",
+  "answer": "repay",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To pay back.",
+    "example": "I finally repaid my student loans, just before sending my kids to college.",
+    "phonetic": "/ɹiˈpeɪ/"
+  },
+  "updatedAt": "2026-07-22T04:11:45.068Z"
+}

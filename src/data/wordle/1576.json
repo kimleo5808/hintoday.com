@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1576,
+  "date": "2025-10-12",
+  "answer": "wound",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An injury, such as a cut, stab, or tear, to a (usually external) part of the body.",
+    "nudge": "A hurt to a person's feelings, reputation, prospects, etc.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An injury, such as a cut, stab, or tear, to a (usually external) part of the body.",
+    "example": "It took a long time to get over the wound of that insult.",
+    "phonetic": "/wuːnd/"
+  },
+  "relatedWords": [
+    "injury",
+    "lesion",
+    "insult",
+    "slight"
+  ],
+  "updatedAt": "2026-07-22T03:09:08.369Z"
+}

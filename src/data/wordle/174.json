@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 174,
+  "date": "2021-12-10",
+  "answer": "viral",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A video, image or text spread by \"word of mouth\" on the internet or by e-mail for humorous, political or marketing purposes.",
+    "nudge": "Of or relating to a biological virus.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A video, image or text spread by \"word of mouth\" on the internet or by e-mail for humorous, political or marketing purposes.",
+    "example": "viral DNA",
+    "phonetic": "/ˈvaɪɹəl/"
+  },
+  "updatedAt": "2026-07-22T04:06:12.944Z"
+}

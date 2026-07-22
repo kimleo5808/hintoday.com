@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 264,
+  "date": "2022-03-10",
+  "answer": "lapse",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A temporary failure; a slip.",
+    "nudge": "A decline or fall in standards.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A temporary failure; a slip.",
+    "phonetic": "/læps/"
+  },
+  "relatedWords": [
+    "between-time",
+    "gap",
+    "blooper",
+    "gaffe"
+  ],
+  "updatedAt": "2026-07-22T04:02:24.885Z"
+}

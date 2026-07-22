@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1441,
+  "date": "2025-05-30",
+  "answer": "idiom",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A manner of speaking, a mode of expression peculiar to a language, person, or group of people.",
+    "nudge": "A language or language variety; specifically, a restricted dialect used in a given historical period, context etc.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A manner of speaking, a mode of expression peculiar to a language, person, or group of people.",
+    "phonetic": "/ˈɪdɪəm/"
+  },
+  "relatedWords": [
+    "dialect",
+    "language",
+    "languoid",
+    "lect"
+  ],
+  "updatedAt": "2026-07-22T03:14:29.158Z"
+}

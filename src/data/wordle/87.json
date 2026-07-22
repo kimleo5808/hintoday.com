@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 87,
+  "date": "2021-09-14",
+  "answer": "golem",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A humanoid creature made from clay, animated by magic.",
+    "nudge": "(by extension) A humanoid creature made from any previously inanimate matter, such as wood or stone, animated by magic.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A humanoid creature made from clay, animated by magic.",
+    "phonetic": "/ˈɡɒləm/"
+  },
+  "updatedAt": "2026-07-22T04:09:52.409Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 760,
+  "date": "2023-07-19",
+  "answer": "tonic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A substance with medicinal properties intended to restore or invigorate.",
+    "nudge": "(Massachusetts) Any of various carbonated, non-alcoholic beverages; soda pop.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A substance with medicinal properties intended to restore or invigorate.",
+    "example": "We used to brew a tonic from a particular kind of root.",
+    "phonetic": "/ˈtɒnɪk/"
+  },
+  "updatedAt": "2026-07-22T03:42:03.993Z"
+}

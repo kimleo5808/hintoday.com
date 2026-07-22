@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1333,
+  "date": "2025-02-11",
+  "answer": "score",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The total number of goals, points, runs, etc. earned by a participant in a game.",
+    "nudge": "The number of points accrued by each of the participants in a game, expressed as a ratio or a series of numbers.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The total number of goals, points, runs, etc. earned by a participant in a game.",
+    "example": "The player with the highest score is the winner.",
+    "phonetic": "/skɔː/"
+  },
+  "relatedWords": [
+    "earn",
+    "obtain",
+    "groove",
+    "notch"
+  ],
+  "updatedAt": "2026-07-22T03:18:47.429Z"
+}

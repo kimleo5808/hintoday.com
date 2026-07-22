@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1240,
+  "date": "2024-11-10",
+  "answer": "inner",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A duvet, excluding the cover.",
+    "nudge": "A forward who plays in or near the center of the field.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An inner part.",
+    "example": "inner door;  inner room;  inner sanctum;  inner surface",
+    "phonetic": "/ˈɪnə/"
+  },
+  "relatedWords": [
+    "interior",
+    "internal"
+  ],
+  "updatedAt": "2026-07-22T03:22:35.813Z"
+}

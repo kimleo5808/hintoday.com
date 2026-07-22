@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 301,
+  "date": "2022-04-16",
+  "answer": "cheek",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The soft skin on each side of the face, below the eyes; the outer surface of the sides of the oral cavity.",
+    "nudge": "(usually in the plural) The lower part of the buttocks that is often exposed beneath very brief underwear, swimwear, or extremely short shorts.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The soft skin on each side of the face, below the eyes; the outer surface of the sides of the oral cavity.",
+    "example": "You’ve got some cheek, asking me for money!",
+    "phonetic": "/tʃiːk/"
+  },
+  "relatedWords": [
+    "arsecheek",
+    "asscheek",
+    "gena",
+    "chutzpah"
+  ],
+  "updatedAt": "2026-07-22T04:00:53.034Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1010,
+  "date": "2024-03-25",
+  "answer": "sally",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any tree that looks like a willow",
+    "nudge": "An object made from the above trees' wood",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A willow",
+    "example": "Flocks of these birds stir up flying insects, which can then be picked off in quick sallies.",
+    "phonetic": "/ˈsæli/"
+  },
+  "relatedWords": [
+    "salvo"
+  ],
+  "updatedAt": "2026-07-22T03:31:55.201Z"
+}

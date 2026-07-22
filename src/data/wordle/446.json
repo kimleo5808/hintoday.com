@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 446,
+  "date": "2022-09-08",
+  "answer": "class",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group, collection, category or set sharing characteristics or attributes.",
+    "nudge": "A social grouping, based on job, wealth, etc. In Britain, society is commonly split into three main ___; upper ___, middle ___ and working ___.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group, collection, category or set sharing characteristics or attributes.",
+    "example": "Often used to imply membership of a large class.",
+    "phonetic": "/klas/"
+  },
+  "updatedAt": "2026-07-22T03:54:53.842Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 387,
+  "date": "2022-07-11",
+  "answer": "madam",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A polite form of address for a woman or lady.",
+    "nudge": "The mistress of a household.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A polite form of address for a woman or lady.",
+    "example": "Later, Mrs Grey was sitting in her favourite tea shop. “Would madam like the usual cream cakes and patisserie with her tea?” the waitress asked.",
+    "phonetic": "/ˈmæd.əm/"
+  },
+  "relatedWords": [
+    "dame",
+    "lady",
+    "matron",
+    "mistress"
+  ],
+  "updatedAt": "2026-07-22T03:57:21.389Z"
+}

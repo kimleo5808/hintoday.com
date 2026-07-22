@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 601,
+  "date": "2023-02-10",
+  "answer": "heady",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Intoxicating or stupefying.",
+    "nudge": "Tending to upset the mind or senses.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Intoxicating or stupefying.",
+    "example": "The cocktail was a heady mixture of spirits.",
+    "phonetic": "/ˈhɛdi/"
+  },
+  "updatedAt": "2026-07-22T03:48:32.713Z"
+}

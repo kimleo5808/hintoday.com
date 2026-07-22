@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 690,
+  "date": "2023-05-10",
+  "answer": "ethic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A set of principles of right and wrong behaviour guiding, or representative of, a specific culture, society, group, or individual.",
+    "nudge": "The morality of an action.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A set of principles of right and wrong behaviour guiding, or representative of, a specific culture, society, group, or individual.",
+    "example": "I think the golden rule is a great ethic.",
+    "phonetic": "/ˈɛθɪk/"
+  },
+  "updatedAt": "2026-07-22T03:44:54.918Z"
+}

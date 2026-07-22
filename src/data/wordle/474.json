@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 474,
+  "date": "2022-10-06",
+  "answer": "sloth",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Laziness; slowness in the mindset; disinclination to action or labour.",
+    "nudge": "A herbivorous, arboreal South American mammal of the families Megalonychidae and Bradypodidae, noted for its slowness and inactivity.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Laziness; slowness in the mindset; disinclination to action or labour.",
+    "phonetic": "/slɑθ/"
+  },
+  "updatedAt": "2026-07-22T03:53:43.807Z"
+}

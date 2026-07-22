@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 72,
+  "date": "2021-08-30",
+  "answer": "swirl",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A whirling eddy.",
+    "nudge": "A twist or coil of something.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A whirling eddy.",
+    "example": "I swirled my brush around in the paint.",
+    "phonetic": "/swɜːl/"
+  },
+  "updatedAt": "2026-07-22T04:10:30.561Z"
+}

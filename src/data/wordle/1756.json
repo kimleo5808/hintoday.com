@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1756,
+  "date": "2026-04-10",
+  "answer": "carom",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(cue sports, especially billiards) A shot in which the ball struck with the cue comes in contact with two or more balls on the table; a hitting of two or more balls with the player's ball.",
+    "nudge": "A billiard-like Indian game in which players take turns flicking checker-like pieces into one of four goals on the corners of a (one meter by one meter square) board.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(cue sports, especially billiards) A shot in which the ball struck with the cue comes in contact with two or more balls on the table; a hitting of two or more balls with the player's ball.",
+    "phonetic": "/ˈkæɹəm/"
+  },
+  "relatedWords": [
+    "cannon"
+  ],
+  "updatedAt": "2026-07-22T03:01:44.738Z"
+}

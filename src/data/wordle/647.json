@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 647,
+  "date": "2023-03-28",
+  "answer": "hurry",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Rushed action.",
+    "nudge": "An incidence of a defensive player forcing the quarterback to act faster than the quarterback was prepared to, resulting in a failed offensive play.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Rushed action.",
+    "example": "Why are you in such a big hurry?",
+    "phonetic": "/ˈhʌ.ɹi/"
+  },
+  "updatedAt": "2026-07-22T03:46:39.849Z"
+}

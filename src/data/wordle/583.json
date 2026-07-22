@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 583,
+  "date": "2023-01-23",
+  "answer": "elude",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To evade, or escape from someone or something, especially by using cunning or skill",
+    "nudge": "To shake off a pursuer; to give someone the slip",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To evade, or escape from someone or something, especially by using cunning or skill",
+    "phonetic": "/ɪˈluːd/"
+  },
+  "updatedAt": "2026-07-22T03:49:16.508Z"
+}

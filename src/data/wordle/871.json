@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 871,
+  "date": "2023-11-07",
+  "answer": "limit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A restriction; a bound beyond which one may not go.",
+    "nudge": "A value to which a sequence converges. Equivalently, the common value of the upper ___ and the lower ___ of a sequence: if the upper and lower ___ are different, then the sequence has no ___ (i.e., does not converge).",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A restriction; a bound beyond which one may not go.",
+    "example": "There are several existing limits to executive power.",
+    "phonetic": "/ˈlɪmt/"
+  },
+  "relatedWords": [
+    "bound",
+    "boundary",
+    "limitation",
+    "restriction"
+  ],
+  "updatedAt": "2026-07-22T03:37:31.601Z"
+}

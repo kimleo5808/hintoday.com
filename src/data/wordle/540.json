@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 540,
+  "date": "2022-12-11",
+  "answer": "naive",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ person; a greenhorn.",
+    "nudge": "Lacking worldly experience, wisdom, or judgement; unsophisticated.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A naive person; a greenhorn.",
+    "phonetic": "/naɪˈiːv/"
+  },
+  "updatedAt": "2026-07-22T03:51:01.623Z"
+}

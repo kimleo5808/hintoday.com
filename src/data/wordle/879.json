@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 879,
+  "date": "2023-11-15",
+  "answer": "sight",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(in the singular) The ability to see.",
+    "nudge": "The act of seeing; perception of objects by the eye; view.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(in the singular) The ability to see.",
+    "example": "He is losing his sight and now can barely read.",
+    "phonetic": "/saɪt/"
+  },
+  "relatedWords": [
+    "sense",
+    "vision",
+    "scope",
+    "view"
+  ],
+  "updatedAt": "2026-07-22T03:37:12.151Z"
+}

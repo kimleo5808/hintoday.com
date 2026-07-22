@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1373,
+  "date": "2025-03-23",
+  "answer": "dopey",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Stupid, silly.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Stupid, silly.",
+    "phonetic": "/ˈdəʊpi/"
+  },
+  "updatedAt": "2026-07-22T03:17:11.577Z"
+}

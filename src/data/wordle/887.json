@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 887,
+  "date": "2023-11-23",
+  "answer": "queen",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A female monarch. Example: ___ Victoria.",
+    "nudge": "The wife or widow of a king.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A female monarch. Example: Queen Victoria.",
+    "phonetic": "/kwiːn/"
+  },
+  "relatedWords": [
+    "bitch",
+    "cowgirl",
+    "girl",
+    "lady"
+  ],
+  "updatedAt": "2026-07-22T03:36:52.515Z"
+}

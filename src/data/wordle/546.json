@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 546,
+  "date": "2022-12-17",
+  "answer": "chord",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A harmonic set of three or more notes that is heard as if sounding simultaneously.",
+    "nudge": "A straight line between two points of a curve.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A harmonic set of three or more notes that is heard as if sounding simultaneously.",
+    "example": "This note chords with that one.",
+    "phonetic": "/kɔː(ɹ)d/"
+  },
+  "updatedAt": "2026-07-22T03:50:46.860Z"
+}

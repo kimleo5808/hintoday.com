@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 672,
+  "date": "2023-04-22",
+  "answer": "broke",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To separate into two or more pieces, to fracture or crack, by a process that cannot easily be reversed for reassembly.",
+    "nudge": "To divide (something, often money) into smaller units.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To separate into two or more pieces, to fracture or crack, by a process that cannot easily be reversed for reassembly.",
+    "example": "If the vase falls to the floor, it might break.",
+    "phonetic": "/bɹəʊk/"
+  },
+  "relatedWords": [
+    "crack",
+    "fracture",
+    "burst",
+    "bust"
+  ],
+  "updatedAt": "2026-07-22T03:45:39.648Z"
+}

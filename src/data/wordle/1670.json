@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1670,
+  "date": "2026-01-14",
+  "answer": "avoid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To try not to meet or communicate with (a person); to shun",
+    "nudge": "To keep away from; to keep clear of; to stay away from",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To try not to meet or communicate with (a person); to shun",
+    "example": "I try to avoid the company of gamblers.",
+    "phonetic": "/əˈvɔɪd/"
+  },
+  "updatedAt": "2026-07-22T03:05:12.218Z"
+}

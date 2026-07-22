@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 124,
+  "date": "2021-10-21",
+  "answer": "enema",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An injection of fluid into the large intestine by way of the rectum, usually for medical purposes.",
+    "nudge": "The fluid so injected.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An injection of fluid into the large intestine by way of the rectum, usually for medical purposes.",
+    "phonetic": "/ˈɛn.ə.mə/"
+  },
+  "relatedWords": [
+    "clyster"
+  ],
+  "updatedAt": "2026-07-22T04:08:17.910Z"
+}

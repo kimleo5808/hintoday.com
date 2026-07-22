@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 825,
+  "date": "2023-09-22",
+  "answer": "brush",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An implement consisting of multiple more or less flexible bristles or other filaments attached to a handle, used for any of various purposes including cleaning, painting, and arranging hair.",
+    "nudge": "The act of ___ something.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An implement consisting of multiple more or less flexible bristles or other filaments attached to a handle, used for any of various purposes including cleaning, painting, and arranging hair.",
+    "example": "She gave her hair a quick brush.",
+    "phonetic": "/bɹʌʃ/"
+  },
+  "relatedWords": [
+    "corposant"
+  ],
+  "updatedAt": "2026-07-22T03:39:25.745Z"
+}

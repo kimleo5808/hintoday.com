@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 694,
+  "date": "2023-05-14",
+  "answer": "scarf",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long, often knitted, garment worn around the neck.",
+    "nudge": "A neckcloth or cravat.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long, often knitted, garment worn around the neck.",
+    "example": "You sure scarfed that pizza.",
+    "phonetic": "/skɑːf/"
+  },
+  "relatedWords": [
+    "muffler"
+  ],
+  "updatedAt": "2026-07-22T03:44:45.509Z"
+}

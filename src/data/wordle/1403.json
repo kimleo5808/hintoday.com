@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1403,
+  "date": "2025-04-22",
+  "answer": "artsy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(sometimes derogatory) Inclined towards the arts; arty.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(sometimes derogatory) Inclined towards the arts; arty.",
+    "phonetic": "/ˈɑɹtsi/"
+  },
+  "updatedAt": "2026-07-22T03:16:00.237Z"
+}

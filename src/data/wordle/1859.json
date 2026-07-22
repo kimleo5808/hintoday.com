@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1859,
+  "date": "2026-07-22",
+  "answer": "lorry",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A motor vehicle for transporting goods, and in some cases people; a truck.",
+    "nudge": "A barrow or truck for shifting baggage, as at railway stations.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A motor vehicle for transporting goods, and in some cases people; a truck.",
+    "phonetic": "/ˈlɒɹi/"
+  },
+  "relatedWords": [
+    "hauler",
+    "rig",
+    "truck"
+  ],
+  "updatedAt": "2026-07-22T02:57:43.438Z"
+}

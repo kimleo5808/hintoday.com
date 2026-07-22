@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1697,
+  "date": "2026-02-10",
+  "answer": "scene",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The location of an event that attracts attention.",
+    "nudge": "The decorations; furnishings and backgrounds of a stage, representing the place in which the action of a play is set",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The location of an event that attracts attention.",
+    "example": "the scene of the crime",
+    "phonetic": "/siːn/"
+  },
+  "updatedAt": "2026-07-22T03:04:07.535Z"
+}

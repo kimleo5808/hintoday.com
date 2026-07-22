@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1459,
+  "date": "2025-06-17",
+  "answer": "prank",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A practical joke or mischievous trick.",
+    "nudge": "An evil deed; a malicious trick, an act of cruel deception.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A practical joke or mischievous trick.",
+    "example": "He pulled a gruesome prank on his sister.",
+    "phonetic": "/pɹæŋk/"
+  },
+  "updatedAt": "2026-07-22T03:13:46.406Z"
+}

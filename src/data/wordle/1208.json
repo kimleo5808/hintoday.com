@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1208,
+  "date": "2024-10-09",
+  "answer": "mommy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(usually childish) Mother.",
+    "nudge": "To treat someone like a mother would; to mother someone.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(usually childish) Mother.",
+    "example": "She is the mommiest of mommies."
+  },
+  "relatedWords": [
+    "ma",
+    "mama",
+    "mamma",
+    "mom"
+  ],
+  "updatedAt": "2026-07-22T03:23:53.584Z"
+}

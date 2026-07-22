@@ -1,0 +1,310 @@
+---
+// Wordle MONEY page — spoiler-safe hints, letter-by-letter reveal, and the
+// differentiators no competitor ships together: a real word file (definition,
+// etymology, usage), a transparent difficulty model, and a full archive back to
+// #0. Green motif (outline styling only — never the NYT tile grid, spec §2/§6).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import Countdown from '../components/Countdown.astro';
+import AdSlot from '../components/AdSlot.astro';
+import WordleHints from '../components/WordleHints.astro';
+import PuzzleCard from '../components/PuzzleCard.astro';
+import FigDifficulty from '../components/FigDifficulty.astro';
+import { getToday, getYesterday, allPuzzles, formatLongDate, formatShortDate, difficulty, displayWord } from '../lib/wordle';
+
+const puzzle = getToday();
+const yesterday = getYesterday();
+const recent = allPuzzles().slice(0, 8);
+const n = puzzle.puzzleNumber;
+const longDate = formatLongDate(puzzle.date);
+const updated = formatShortDate(puzzle.updatedAt);
+const diff = difficulty(puzzle);
+const word = displayWord(puzzle);
+const wf = puzzle.wordFile;
+const { hints } = puzzle;
+
+const path = '/wordle-answer-today';
+const title = `Wordle Answer Today #${n} – Hints & Solution | HinToday`;
+const description = `Today's Wordle answer and hints for ${longDate} (puzzle #${n}): spoiler-safe clues, a letter-by-letter reveal, what the word means, and how hard it really is.`;
+
+const faq = [
+  { q: `What is the Wordle answer today?`, a: `Today's Wordle (#${n}, ${longDate}) is a ${hints.letters}-letter ${hints.partOfSpeech ?? 'word'} starting with ${hints.firstLetter}. Take a hint first, flip it letter by letter, or open the "Reveal the word" box above.` },
+  { q: 'Is Wordle the same as Worldle?', a: 'No. Wordle (no second L) is the five-letter word game; Worldle is the geography game where you guess a country from its outline. This page covers the word game — our Worldle answer page covers the country game.' },
+  { q: 'Is the Wordle answer the same for everyone?', a: 'Yes. Since the move to the NYT servers, every player worldwide gets the same word each day. The puzzle rolls over at midnight in your local time zone, so your "today" depends on where you are.' },
+  { q: 'What time does Wordle reset?', a: 'Wordle resets at midnight local time on your device — not at a single global hour. The countdown on this page tracks your own midnight.' },
+  { q: 'What is Wordle hard mode?', a: 'Hard mode (in the game\'s settings) forces every revealed hint to be reused: green letters must stay in place and yellow letters must appear in later guesses. Same answer, fewer escape routes.' },
+  { q: 'Who picks the Wordle answers?', a: `Wordle is published by The New York Times, and each day's word is chosen from a curated list by the puzzle's editor${puzzle.editor ? ` — today's puzzle is credited to ${puzzle.editor}` : ''}. Obscure or offensive words are filtered out, but tricky ones still slip through.` },
+  { q: 'Where can I see past Wordle answers?', a: `Our archive lists every Wordle answer back to puzzle #0 ("CIGAR", June 19, 2021), each with its own hints and word file — over ${Math.floor(n / 100) * 100} puzzles and counting.` },
+];
+
+const site = 'https://hintoday.com';
+const articleLd = { '@context': 'https://schema.org', '@type': 'Article', headline: `Wordle Answer Today #${n} – ${longDate}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Wordle', item: `${site}/wordle/` }, { '@type': 'ListItem', position: 3, name: 'Answer Today', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path} keywords="wordle answer today, todays wordle answer, wordle hint today, wordle answer, wordle #Number answer, past wordle answers">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span> <a href="/wordle/">Wordle</a> <span>›</span> <span class="here">Answer Today</span>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="hero-eyebrow">Wordle · #{n} · {longDate}</p>
+      <h1 class="hero-title">Wordle Answer Today <span class="hero-num">#{n}</span></h1>
+      <p class="hero-date">Updated {updated} · new word every day at local midnight</p>
+      <p class="hero-sub">Spoiler-safe <strong>hints</strong> first, a letter-by-letter reveal when you're close — then today's <strong>answer</strong>, what it means, and why it's tricky.</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#answer"><Icon name="unlock" size={18} /> Jump to the answer</a>
+        <a class="btn-hero-ghost" href="#hints">Start with hints →</a>
+      </div>
+    </header>
+
+    <p class="authority">Wordle is the five-letter <strong>word</strong> game — if you're after the country-outline game, that's <a href="/worldle-answer-today">Worldle (with an L)</a>.</p>
+
+    <div class="facts" aria-label="Spoiler-free facts">
+      <div class="fact"><span class="fact-k">Category</span><span class="fact-v fact-cap">{hints.partOfSpeech ?? '—'}</span></div>
+      <div class="fact"><span class="fact-k">Vowels</span><span class="fact-v">{hints.vowels}</span></div>
+      <div class="fact"><span class="fact-k">Starts with</span><span class="fact-v">{hints.firstLetter}</span></div>
+      <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+    </div>
+
+    <section class="answer-panel" aria-label="Today's hints and answer">
+      <div class="ap-head"><h2 id="hints">Today's Wordle Hints &amp; Answer</h2></div>
+      <p class="ap-lead">Open the hints one at a time, flip single letters, or jump straight to the word.</p>
+      <WordleHints puzzle={puzzle} />
+    </section>
+
+    <!-- ⭐ Word file (the differentiator) -->
+    <section class="wf-wrap" aria-label="Today's word explained">
+      <h2>Today's Word, Explained</h2>
+      <p class="lead-p">Not just what the answer is — what <strong>{word}</strong> actually means.</p>
+      <div class="wf card">
+        <div class="wf-head">
+          <span class="wf-word">{word}</span>
+          {wf?.phonetic && <span class="wf-ph">{wf.phonetic}</span>}
+          {wf?.partOfSpeech && <span class="wf-pos">{wf.partOfSpeech}</span>}
+        </div>
+        <p class="wf-def">{wf?.definition ?? `A five-letter English word — today's dictionary entry is thin, but the hints above cover everything you need.`}</p>
+        {wf?.example && <blockquote class="wf-ex">"{wf.example}"</blockquote>}
+        {wf?.origin && <p class="wf-origin"><strong>Origin:</strong> {wf.origin}</p>}
+        {puzzle.relatedWords && puzzle.relatedWords.length > 0 && (
+          <p class="wf-rel"><strong>Close cousins:</strong> {puzzle.relatedWords.join(', ')}</p>
+        )}
+        {puzzle.editor && <p class="wf-editor">Today's puzzle is credited to NYT Games editor {puzzle.editor}.</p>}
+      </div>
+    </section>
+
+    <!-- ⭐ Transparent difficulty -->
+    <section class="diff-wrap" aria-label="How hard is today's Wordle">
+      <h2>How Hard Is Today's Wordle?</h2>
+      <p class="lead-p">{diff.reason}</p>
+      <div class="diff-grid">
+        <div class="card diff-meter">
+          <FigDifficulty score={diff.score} label={diff.label} />
+        </div>
+        <div class="card diff-parts">
+          {[
+            { k: 'Letter rarity', v: diff.parts.rarity, note: 'how unusual its letters are' },
+            { k: 'Repeated letters', v: diff.parts.repeats, note: 'doubles punish unique-letter guessing' },
+            { k: 'Vowel scarcity', v: diff.parts.vowels, note: 'fewer vowels, slower starts' },
+          ].map((p) => (
+            <div class="dp-row">
+              <span class="dp-k">{p.k}</span>
+              <span class="dp-bar" role="img" aria-label={`${p.k}: ${p.v} out of 10`}><span class="dp-fill" style={`width:${p.v * 10}%`} /></span>
+              <span class="dp-note">{p.note}</span>
+            </div>
+          ))}
+          <p class="dp-method">Scored 1–10 from the answer itself — letter rarity (50%), repeats (30%), vowel scarcity (20%). Same formula every day, so scores are comparable across puzzles.</p>
+        </div>
+      </div>
+    </section>
+
+    <AdSlot label="top" />
+
+    {yesterday && (
+      <a class="yday-card card" href="/wordle-yesterday">
+        <span class="yc-flag">{yesterday.hints.firstLetter}</span>
+        <div class="yc-body">
+          <span class="yc-kicker">Yesterday · Wordle #{yesterday.puzzleNumber}</span>
+          <span class="yc-name">{yesterday.answer.toUpperCase()}</span>
+          <span class="yc-meta">{formatLongDate(yesterday.date)} · see its hints &amp; word file</span>
+        </div>
+        <span class="yc-arrow" aria-hidden="true">→</span>
+      </a>
+    )}
+
+    <section class="recent" aria-label="Recent Wordle answers">
+      <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Wordle answers</h3></div>
+      <ul class="pgrid">
+        {recent.map((p, i) => (
+          <li><PuzzleCard flag={p.hints.firstLetter} eyebrow={`Wordle #${p.puzzleNumber}`} title={p.answer.toUpperCase()} sub={[p.hints.partOfSpeech, p.hints.vowels === 1 ? '1 vowel' : `${p.hints.vowels} vowels`].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`} isToday={i === 0} accent="#16a34a" /></li>
+        ))}
+      </ul>
+      <div class="recent-more"><a class="btn-viewall" href="/wordle/archive">View all Wordle answers →</a></div>
+    </section>
+
+    <section class="cd-wrap" aria-label="Next puzzle">
+      <h2>When Does Wordle Reset?</h2>
+      <p class="lead-p">Wordle rolls over at <strong>your local midnight</strong> — there's no single global reset hour. Here's the countdown to puzzle #{n + 1}.</p>
+      <Countdown game="Wordle" nextN={n + 1} />
+    </section>
+
+    <div class="divider" role="presentation"><span>Wordle guide</span></div>
+
+    <section class="guide" aria-label="How to play">
+      <h2>How to Play Wordle</h2>
+      <p>Wordle gives you six tries to find a five-letter word. After each guess, every letter is graded: correct and in the right spot, in the word but misplaced, or not in the word at all. That feedback is the whole game — each guess should squeeze the most information out of the letters you haven't tried yet.</p>
+      <h3>Reading the feedback</h3>
+      <p>A confirmed letter locks a position; a misplaced letter tells you it belongs somewhere else, which is often more useful. And an eliminated letter is quietly powerful: ruling out four common letters can shrink the candidate list from hundreds of words to a handful.</p>
+      <h3>Hard mode</h3>
+      <p>In hard mode, revealed hints must be reused — confirmed letters stay put and misplaced ones must appear again. It stops the classic trick of "burning" a guess on five fresh letters, which makes days with repeated letters (like today's {hints.hasRepeat ? word : 'trickier answers'}) noticeably harder.</p>
+    </section>
+
+    <section class="guide" aria-label="Starting words and strategy">
+      <h2>Best Wordle Starting Words &amp; Strategy</h2>
+      <p>The best openers pack five common, distinct letters into likely positions. Statistically strong choices include <strong>CRANE</strong>, <strong>SLATE</strong>, <strong>TRACE</strong>, and <strong>ADIEU</strong> — the first three probe common consonant frames, while ADIEU tests four vowels at once.</p>
+      <h3>The two-guess opening</h3>
+      <p>Pair your opener with a second word that covers fresh letters — SLATE then CORNY checks ten distinct letters, including nearly every high-frequency consonant. Two guesses in, you'll usually have three or four confirmed or misplaced letters to build from.</p>
+      <h3>Mind the repeats</h3>
+      <p>Roughly one answer in six contains a repeated letter, and it's the single most common reason a streak dies. If your greens and yellows only account for four distinct letters by guess four, deliberately test a double — words like SILLY, MOSSY, or LORRY exist to break exactly that assumption.</p>
+      <h3>Endgame: burn a guess on purpose</h3>
+      <p>Stuck on a pattern like _IGHT with too many candidates (LIGHT, MIGHT, NIGHT, FIGHT…)? Outside hard mode, spend one guess on a word holding several of those leading letters — FLMNW-style probes turn a coin-flip finish into a certainty.</p>
+    </section>
+
+    <section class="guide" aria-label="Common mistakes">
+      <h2>Common Wordle Mistakes to Avoid</h2>
+      <ul class="tips">
+        <li><strong>Assuming five unique letters.</strong> Doubles like the {hints.hasRepeat ? `repeated letter in today's ${word}` : 'RR in LORRY'} sink more streaks than rare letters do.</li>
+        <li><strong>Reusing eliminated letters.</strong> Before each guess, scan your grays — replaying a dead letter wastes a sixth of the game.</li>
+        <li><strong>Forgetting British spellings and words.</strong> The NYT list happily plays LORRY, FAVOR-style variants, and other words one side of the Atlantic finds odd.</li>
+        <li><strong>Chasing greens too early.</strong> Guesses two and three are for information, not victory. Locking one green while learning nothing else is a slow way to lose.</li>
+        <li><strong>Mixing it up with Worldle.</strong> Five-letter words live here; country outlines live on our <a href="/worldle-answer-today">Worldle page</a>.</li>
+      </ul>
+    </section>
+
+    <section class="guide faq" aria-label="FAQ">
+      <h2>Wordle Answer FAQ</h2>
+      <div class="faq-list">
+        {faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}
+      </div>
+    </section>
+
+    <footer class="byline">
+      <p><strong>HinToday Puzzle Desk</strong> — we publish daily Wordle hints and answers with a real word file and a transparent difficulty score behind each one, sourced from the official NYT puzzle. Updated {updated}.</p>
+      <p class="legal">Wordle is a trademark of The New York Times Company. HinToday is an independent hints &amp; answers resource and is not affiliated with, endorsed by, or sponsored by the NYT.</p>
+    </footer>
+
+    <nav class="more" aria-label="More Wordle">
+      <ul>
+        {yesterday && <li><a href="/wordle-yesterday">Yesterday's Wordle answer</a></li>}
+        <li><a href="/wordle/archive">Browse every past Wordle answer (back to #0)</a></li>
+        <li><a href="/wordle/">What is Wordle &amp; how to play</a></li>
+        <li><a href="/contexto-answer-today">Today's Contexto answer</a></li>
+        <li><a href="/worldle-answer-today">Today's Worldle answer (the country game)</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .hero-eyebrow, .hero-title, .hero-date, .hero-sub, .hero-cta { animation: ht-fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .hero-eyebrow { animation-delay: 0.05s; } .hero-title { animation-delay: 0.12s; } .hero-date { animation-delay: 0.2s; } .hero-sub { animation-delay: 0.27s; } .hero-cta { animation-delay: 0.34s; }
+
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+
+    /* Wordle green motif */
+    .hero { margin: 0.8rem 0 1rem; padding: clamp(1.6rem, 4vw, 2.6rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #16a34a, #15803d); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.74rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.7rem; padding-bottom: 0.5rem; display: inline-block; border-bottom: 2px solid transparent; border-image: linear-gradient(90deg, #bbf7d0, #4ade80, #22c55e) 1; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-num { color: #bbf7d0; }
+    .hero-date { font-family: var(--font-mono); font-size: 0.86rem; opacity: 0.9; margin: 0 0 1rem; }
+    .hero-sub { font-size: 1.05rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 56ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #15803d; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+
+    .authority { font-size: 0.82rem; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.6rem 0.9rem; margin: 0 0 1.4rem; }
+
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; } .fact-cap { font-size: 1.05rem; text-transform: capitalize; }
+
+    .answer-panel { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: var(--shadow-sm); margin: 0 0 1.4rem; }
+    .ap-head h2 { margin: 0; } .ap-lead { color: var(--muted); font-size: 0.96rem; margin: 0.4rem 0 0; }
+
+    .lead-p { color: var(--muted); font-size: 0.96rem; margin: 0 0 0.9rem; }
+
+    /* Word file */
+    .wf-wrap { margin: 1.4rem 0; } .wf-wrap h2 { margin: 0 0 0.3rem; }
+    .wf { padding: 1.3rem 1.4rem; border-left: 5px solid #16a34a; }
+    .wf-head { display: flex; align-items: baseline; gap: 0.7rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
+    .wf-word { font-size: clamp(1.6rem, 4vw, 2rem); font-weight: 800; letter-spacing: 0.12em; }
+    .wf-ph { font-family: var(--font-mono); color: var(--muted); font-size: 0.92rem; }
+    .wf-pos { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #15803d; background: #dcfce7; padding: 0.2rem 0.6rem; border-radius: var(--radius-pill); }
+    .wf-def { font-size: 1.02rem; line-height: 1.6; margin: 0 0 0.6rem; max-width: var(--read); }
+    .wf-ex { margin: 0.6rem 0; padding: 0.5rem 1rem; border-left: 3px solid color-mix(in srgb, #16a34a 40%, var(--line)); color: var(--muted); font-style: italic; }
+    .wf-origin, .wf-rel { font-size: 0.92rem; color: var(--muted); margin: 0.4rem 0 0; max-width: var(--read); }
+    .wf-editor { font-size: 0.8rem; color: var(--muted); margin: 0.8rem 0 0; padding-top: 0.7rem; border-top: 1px solid var(--line); }
+
+    /* Difficulty */
+    .diff-wrap { margin: 1.6rem 0; } .diff-wrap h2 { margin: 0 0 0.3rem; }
+    .diff-grid { display: grid; grid-template-columns: minmax(230px, 1fr) 1.6fr; gap: 1rem; align-items: stretch; }
+    .diff-meter { padding: 1.1rem 1.3rem; display: grid; place-content: center; }
+    .diff-parts { padding: 1.1rem 1.3rem; }
+    .dp-row { display: grid; grid-template-columns: 130px 1fr; gap: 0.2rem 0.8rem; align-items: center; margin-bottom: 0.55rem; }
+    .dp-k { font-size: 0.8rem; font-weight: 700; }
+    .dp-bar { height: 9px; border-radius: 5px; background: var(--bg-soft); border: 1px solid var(--line); overflow: hidden; display: block; }
+    .dp-fill { display: block; height: 100%; border-radius: 5px; background: linear-gradient(90deg, #4ade80, #16a34a); }
+    .dp-note { grid-column: 2; font-size: 0.74rem; color: var(--muted); }
+    .dp-method { font-size: 0.8rem; color: var(--muted); margin: 0.8rem 0 0; padding-top: 0.7rem; border-top: 1px solid var(--line); }
+
+    .yday-card { display: flex; align-items: center; gap: 1rem; padding: 1.1rem 1.3rem; margin: 1.4rem 0; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .yday-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #16a34a 35%, var(--line)); }
+    .yc-flag { width: 52px; height: 52px; flex: 0 0 auto; display: grid; place-items: center; font-size: 1.5rem; font-weight: 800; color: #15803d; background: #dcfce7; border-radius: 14px; }
+    .yc-body { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; }
+    .yc-kicker { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .yc-name { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.06em; }
+    .yc-meta { font-size: 0.9rem; color: var(--muted); }
+    .yc-arrow { margin-left: auto; font-size: 1.3rem; color: #16a34a; flex: 0 0 auto; }
+
+    .recent { margin: 1.4rem 0; } .recent-head { margin-bottom: 0.8rem; }
+    .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .recent-head h3 :global(svg) { color: #16a34a; }
+    .pgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); } .pgrid li { display: flex; }
+    .recent-more { text-align: center; margin-top: 1.5rem; }
+    .btn-viewall { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.95rem; color: #15803d; padding: 0.7rem 1.5rem; border: 1px solid color-mix(in srgb, #16a34a 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); }
+    .btn-viewall:hover { text-decoration: none; background: color-mix(in srgb, #16a34a 8%, var(--card)); transform: translateY(-2px); }
+
+    .cd-wrap { margin: 2rem 0; } .cd-wrap h2 { margin-bottom: 0.3rem; }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #bbf7d0, #4ade80, #22c55e, #16a34a); opacity: 0.6; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); } .guide h3 { margin: 1.2rem 0 0.3rem; } .guide p { font-size: 1rem; line-height: 1.65; max-width: var(--read); }
+    .tips { padding-left: 1.2rem; } .tips li { margin: 0.45rem 0; font-size: 1rem; line-height: 1.55; max-width: var(--read); }
+
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+
+    .byline { margin-top: 2rem; padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg-soft); }
+    .byline p { margin: 0; font-size: 0.9rem; color: var(--muted); max-width: var(--read); }
+    .byline .legal { margin-top: 0.5rem; font-size: 0.78rem; }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
+
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } .diff-grid { grid-template-columns: 1fr; } .dp-row { grid-template-columns: 110px 1fr; } }
+  </style>
+</BaseLayout>

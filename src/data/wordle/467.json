@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 467,
+  "date": "2022-09-29",
+  "answer": "scald",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A burn, or injury to the skin or flesh, by hot liquid or steam.",
+    "nudge": "To burn with hot liquid.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A burn, or injury to the skin or flesh, by hot liquid or steam.",
+    "example": "to scald the hand",
+    "phonetic": "/skɒld/"
+  },
+  "relatedWords": [
+    "contemptible",
+    "miserable",
+    "trashy",
+    "roynish"
+  ],
+  "updatedAt": "2026-07-22T03:54:01.066Z"
+}

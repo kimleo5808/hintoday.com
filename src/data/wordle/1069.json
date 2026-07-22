@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1069,
+  "date": "2024-05-23",
+  "answer": "swish",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A short rustling, hissing or whistling sound, often made by friction.",
+    "nudge": "A hissing, sweeping movement through the air, as of an animal's tail.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A short rustling, hissing or whistling sound, often made by friction.",
+    "example": "The cane swishes.",
+    "phonetic": "/swɪʃ/"
+  },
+  "updatedAt": "2026-07-22T03:29:30.390Z"
+}

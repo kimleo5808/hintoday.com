@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1614,
+  "date": "2025-11-19",
+  "answer": "maker",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone who makes; a person or thing that makes or produces something.",
+    "nudge": "(usually capitalized and preceded by the) God.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone who makes; a person or thing that makes or produces something.",
+    "phonetic": "/ˈmeɪk.ə/"
+  },
+  "updatedAt": "2026-07-22T03:07:33.950Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 757,
+  "date": "2023-07-16",
+  "answer": "topaz",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A silicate mineral of aluminium and fluorine, usually tinted by impurities.",
+    "nudge": "An often clear, yellowish-brown gemstone cut from this.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A silicate mineral of aluminium and fluorine, usually tinted by impurities.",
+    "phonetic": "/ˈtəʊpæz/"
+  },
+  "updatedAt": "2026-07-22T03:42:11.428Z"
+}

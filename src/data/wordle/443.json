@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 443,
+  "date": "2022-09-05",
+  "answer": "whoop",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A loud, eager cry, usually of joy.",
+    "nudge": "A gasp, characteristic of ___ cough.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A loud, eager cry, usually of joy.",
+    "phonetic": "/huːp/"
+  },
+  "updatedAt": "2026-07-22T03:55:01.234Z"
+}

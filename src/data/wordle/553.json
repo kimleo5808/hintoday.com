@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 553,
+  "date": "2022-12-24",
+  "answer": "poise",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A state of balance, equilibrium or stability.",
+    "nudge": "Composure; freedom from embarrassment or affectation.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A state of balance, equilibrium or stability.",
+    "example": "I poised the crowbar in my hand, and waited.",
+    "phonetic": "/pɔɪz/"
+  },
+  "updatedAt": "2026-07-22T03:50:29.712Z"
+}

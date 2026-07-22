@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1747,
+  "date": "2026-04-01",
+  "answer": "fizzy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A non-alcoholic carbonated beverage.",
+    "nudge": "(of a liquid) Containing bubbles.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A non-alcoholic carbonated beverage.",
+    "phonetic": "/ˈfɪzi/"
+  },
+  "relatedWords": [
+    "carbonated",
+    "sparkling"
+  ],
+  "updatedAt": "2026-07-22T03:02:07.059Z"
+}

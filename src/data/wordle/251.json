@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 251,
+  "date": "2022-02-25",
+  "answer": "vivid",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A felt-tipped permanent marker.",
+    "nudge": "(of perception) Clear, detailed or powerful.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A felt-tipped permanent marker.",
+    "phonetic": "/ˈvɪvɪd/"
+  },
+  "updatedAt": "2026-07-22T04:02:57.031Z"
+}

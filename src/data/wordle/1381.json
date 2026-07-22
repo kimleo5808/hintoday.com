@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1381,
+  "date": "2025-03-31",
+  "answer": "booty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A form of prize which, when a ship was captured at sea, could be distributed at once.",
+    "nudge": "Plunder taken from an enemy in time of war, or seized by piracy.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A form of prize which, when a ship was captured at sea, could be distributed at once.",
+    "example": "You got a big ol' booty.",
+    "phonetic": "/ˈbuːti/"
+  },
+  "updatedAt": "2026-07-22T03:16:52.230Z"
+}

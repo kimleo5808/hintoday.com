@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 562,
+  "date": "2023-01-02",
+  "answer": "skirt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An article of clothing, usually worn by women and girls, that hangs from the waist and covers the lower part of the body.",
+    "nudge": "The part of a dress or robe, etc., that hangs below the waist.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An article of clothing, usually worn by women and girls, that hangs from the waist and covers the lower part of the body.",
+    "example": "The plain was skirted by rows of trees.",
+    "phonetic": "/skɜːt/"
+  },
+  "updatedAt": "2026-07-22T03:50:07.972Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1607,
+  "date": "2025-11-12",
+  "answer": "deuce",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A card with two pips, one of four in a standard deck of playing cards.",
+    "nudge": "A side of a die with two spots.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A card with two pips, one of four in a standard deck of playing cards.",
+    "phonetic": "/djuːs/"
+  },
+  "updatedAt": "2026-07-22T03:07:53.411Z"
+}

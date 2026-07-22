@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 709,
+  "date": "2023-05-29",
+  "answer": "mouse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any small rodent of the genus Mus.",
+    "nudge": "A member of the many small rodent and marsupial species resembling such a rodent.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any small rodent of the genus Mus.",
+    "example": "Captain Higgins moused the hook with a bit of marline to prevent the block beckets from falling out under slack."
+  },
+  "updatedAt": "2026-07-22T03:44:08.817Z"
+}

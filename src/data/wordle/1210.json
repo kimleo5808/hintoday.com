@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1210,
+  "date": "2024-10-11",
+  "answer": "gusty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(of wind) Blowing in gusts; blustery; tempestuous.",
+    "nudge": "(by extension, metaphoric) Characterized by or occurring in instances of sudden strong expression",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(of wind) Blowing in gusts; blustery; tempestuous.",
+    "phonetic": "/ˈɡʌs.ti/"
+  },
+  "updatedAt": "2026-07-22T03:23:48.747Z"
+}

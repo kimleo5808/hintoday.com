@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 468,
+  "date": "2022-09-30",
+  "answer": "scorn",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Contempt or disdain.",
+    "nudge": "A display of disdain; a slight.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Contempt or disdain.",
+    "example": "He scorned her romantic advances.",
+    "phonetic": "/skɔːn/"
+  },
+  "relatedWords": [
+    "deride",
+    "mock",
+    "ridicule",
+    "scoff"
+  ],
+  "updatedAt": "2026-07-22T03:53:58.604Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 253,
+  "date": "2022-02-27",
+  "answer": "chant",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Type of singing done generally without instruments and harmony.",
+    "nudge": "A short and simple melody, divided into two parts by double bars, to which unmetrical psalms, etc., are sung or recited. It is the most ancient form of choral music.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Type of singing done generally without instruments and harmony.",
+    "example": "The football fans chanted insults at the referee.",
+    "phonetic": "/tʃænt/"
+  },
+  "updatedAt": "2026-07-22T04:02:52.241Z"
+}

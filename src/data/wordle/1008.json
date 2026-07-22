@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1008,
+  "date": "2024-03-23",
+  "answer": "risen",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To move, or appear to move, physically upwards relative to the ground.",
+    "nudge": "To increase in value or standing.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To move, or appear to move, physically upwards relative to the ground.",
+    "example": "to rise a hill",
+    "phonetic": "/ˈɹɪzən/"
+  },
+  "relatedWords": [
+    "arise",
+    "climb",
+    "increase"
+  ],
+  "updatedAt": "2026-07-22T03:31:59.992Z"
+}

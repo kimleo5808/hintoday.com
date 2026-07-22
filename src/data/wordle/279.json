@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 279,
+  "date": "2022-03-25",
+  "answer": "depot",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A storage facility, in particular, a warehouse.",
+    "nudge": "A bus station or railway station.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A storage facility, in particular, a warehouse.",
+    "phonetic": "/ˈdepɐʉ/"
+  },
+  "updatedAt": "2026-07-22T04:01:46.780Z"
+}

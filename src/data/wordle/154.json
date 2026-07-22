@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 154,
+  "date": "2021-11-20",
+  "answer": "surer",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Physically secure and certain, non-failing, reliable.",
+    "nudge": "Certain in one's knowledge or belief.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Physically secure and certain, non-failing, reliable.",
+    "example": "This investment is a sure thing.   The bailiff had a sure grip on the prisoner's arm."
+  },
+  "relatedWords": [
+    "certain",
+    "failsafe",
+    "reliable",
+    "sicker"
+  ],
+  "updatedAt": "2026-07-22T04:07:02.389Z"
+}

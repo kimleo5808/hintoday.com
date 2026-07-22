@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 41,
+  "date": "2021-07-30",
+  "answer": "crazy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An insane or eccentric person; a crackpot.",
+    "nudge": "Eccentric behaviour; lunacy.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An insane or eccentric person; a crackpot.",
+    "example": "His ideas were both frightening and crazy.",
+    "phonetic": "/ˈkɹeɪzi/"
+  },
+  "relatedWords": [
+    "lunatic",
+    "nutso",
+    "psychopath",
+    "deranged"
+  ],
+  "updatedAt": "2026-07-22T04:11:50.350Z"
+}

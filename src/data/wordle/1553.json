@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1553,
+  "date": "2025-09-19",
+  "answer": "later",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Near the end of a period of time.",
+    "nudge": "Specifically, near the end of the day.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Near the end of a period of time.",
+    "example": "It was late in the evening when we finally arrived.",
+    "phonetic": "/ˈleɪtə/"
+  },
+  "relatedWords": [
+    "erenow",
+    "freshly",
+    "belatedly",
+    "afterwards"
+  ],
+  "updatedAt": "2026-07-22T03:10:01.675Z"
+}

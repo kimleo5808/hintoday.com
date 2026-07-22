@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1156,
+  "date": "2024-08-18",
+  "answer": "lanky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Tall, slim, and rather ungraceful or awkward.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Tall, slim, and rather ungraceful or awkward.",
+    "phonetic": "/ˈlæŋk.i/"
+  },
+  "relatedWords": [
+    "gangly"
+  ],
+  "updatedAt": "2026-07-22T03:26:00.046Z"
+}

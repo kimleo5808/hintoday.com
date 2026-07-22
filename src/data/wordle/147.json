@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 147,
+  "date": "2021-11-13",
+  "answer": "smart",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To hurt or sting.",
+    "nudge": "To cause a ___ or sting in.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To hurt or sting.",
+    "example": "After being hit with a pitch, the batter exclaimed \"Ouch, my arm smarts!\"",
+    "phonetic": "/smɑːt/"
+  },
+  "relatedWords": [
+    "attractive",
+    "chic",
+    "dapper",
+    "handsome"
+  ],
+  "updatedAt": "2026-07-22T04:07:19.865Z"
+}

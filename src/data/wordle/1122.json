@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1122,
+  "date": "2024-07-15",
+  "answer": "swoon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An infatuation.",
+    "nudge": "To faint, to lose consciousness.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A faint.",
+    "example": "The girls swooned at the picture of their favorite actor.",
+    "phonetic": "/swuːn/"
+  },
+  "relatedWords": [
+    "faint"
+  ],
+  "updatedAt": "2026-07-22T03:27:21.180Z"
+}

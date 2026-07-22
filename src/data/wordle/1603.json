@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1603,
+  "date": "2025-11-08",
+  "answer": "arise",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To come up from a lower to a higher position.",
+    "nudge": "To come up from one's bed or place of repose; to get up.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To come up from a lower to a higher position.",
+    "example": "to arise from a kneeling posture",
+    "phonetic": "/əˈɹaɪz/"
+  },
+  "relatedWords": [
+    "rise",
+    "spring",
+    "awaken",
+    "occur"
+  ],
+  "updatedAt": "2026-07-22T03:08:03.428Z"
+}

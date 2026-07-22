@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 764,
+  "date": "2023-07-23",
+  "answer": "whale",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of several species of large sea mammals of the infraorder Cetacea.",
+    "nudge": "Something, or someone, that is very large.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of several species of large sea mammals of the infraorder Cetacea.",
+    "phonetic": "/weɪl/"
+  },
+  "updatedAt": "2026-07-22T03:41:54.407Z"
+}

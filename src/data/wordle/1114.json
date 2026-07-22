@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1114,
+  "date": "2024-07-07",
+  "answer": "canon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A generally accepted principle; a rule.",
+    "nudge": "A group of literary works that are generally accepted as representing a field.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A generally accepted principle; a rule.",
+    "example": "The trial must proceed according to the canons of law.",
+    "phonetic": "/ˈkæn.ən/"
+  },
+  "updatedAt": "2026-07-22T03:27:40.972Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 786,
+  "date": "2023-08-14",
+  "answer": "snaky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Resembling or relating to snakes.",
+    "nudge": "Windy; winding; twisty; sinuous, wavy.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Resembling or relating to snakes.",
+    "example": "Walking through the snaky passages I was soon completely lost."
+  },
+  "updatedAt": "2026-07-22T03:41:00.942Z"
+}

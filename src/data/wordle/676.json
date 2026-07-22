@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 676,
+  "date": "2023-04-26",
+  "answer": "metro",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An underground railway.",
+    "nudge": "A train that runs on such an underground railway.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An underground railway.",
+    "phonetic": "/ˈmɛtɹəʊ/"
+  },
+  "relatedWords": [
+    "tube",
+    "railway",
+    "subway",
+    "underground"
+  ],
+  "updatedAt": "2026-07-22T03:45:30.054Z"
+}

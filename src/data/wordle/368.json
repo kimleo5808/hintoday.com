@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 368,
+  "date": "2022-06-22",
+  "answer": "awful",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Exceedingly great; usually applied intensively.",
+    "nudge": "Causing fear or horror; appalling, terrible.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Very bad.",
+    "example": "My socks smell awful.",
+    "phonetic": "/ˈɔːfəl/"
+  },
+  "updatedAt": "2026-07-22T03:58:08.260Z"
+}

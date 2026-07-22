@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 452,
+  "date": "2022-09-14",
+  "answer": "thyme",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any plant of the labiate genus Thymus, such as the garden ___, Thymus vulgaris, a warm, pungent aromatic, that is much used to give a relish to seasoning and soups.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any plant of the labiate genus Thymus, such as the garden thyme, Thymus vulgaris, a warm, pungent aromatic, that is much used to give a relish to seasoning and soups.",
+    "phonetic": "/taɪm/"
+  },
+  "updatedAt": "2026-07-22T03:54:38.221Z"
+}

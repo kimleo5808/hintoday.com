@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1039,
+  "date": "2024-04-23",
+  "answer": "rover",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(usually in the plural) A randomly selected target.",
+    "nudge": "One who roves, a wanderer, a nomad.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(usually in the plural) A randomly selected target.",
+    "example": "She is a rover and dislikes any sort of ties, physical or emotional.",
+    "phonetic": "/ˈɹəʊvə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:30:43.258Z"
+}

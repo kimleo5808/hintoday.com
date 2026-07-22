@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 534,
+  "date": "2022-12-05",
+  "answer": "woken",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(often followed by up) To stop sleeping.",
+    "nudge": "(often followed by up) To make somebody stop sleeping; to rouse from sleep.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(often followed by up) To stop sleeping.",
+    "example": "I woke up at four o'clock this morning.",
+    "phonetic": "/ˈwəʊkən/"
+  },
+  "updatedAt": "2026-07-22T03:51:16.299Z"
+}

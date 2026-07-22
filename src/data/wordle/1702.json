@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1702,
+  "date": "2026-02-15",
+  "answer": "skull",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The main bones of the head considered as a unit; including the cranium, facial bones, and mandible.",
+    "nudge": "A symbol for death; death's-head",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The main bones of the head considered as a unit; including the cranium, facial bones, and mandible.",
+    "example": "The divers encountered a huge school of mackerel.",
+    "phonetic": "/skʌl/"
+  },
+  "relatedWords": [
+    "brainpan",
+    "harnpan",
+    "shoal"
+  ],
+  "updatedAt": "2026-07-22T03:03:55.283Z"
+}

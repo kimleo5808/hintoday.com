@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 680,
+  "date": "2023-04-30",
+  "answer": "plaza",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A town's public square.",
+    "nudge": "An open area used for gathering in a city, often having small trees and sitting benches.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A town's public square.",
+    "phonetic": "/ˈplæzə/"
+  },
+  "relatedWords": [
+    "square"
+  ],
+  "updatedAt": "2026-07-22T03:45:20.459Z"
+}

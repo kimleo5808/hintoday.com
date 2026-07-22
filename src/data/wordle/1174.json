@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1174,
+  "date": "2024-09-05",
+  "answer": "widen",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To become wide or wider.",
+    "nudge": "To make wide or wider.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To become wide or wider.",
+    "example": "His eyes widened as her negligee fell to the floor.",
+    "phonetic": "/ˈwaɪdən/"
+  },
+  "updatedAt": "2026-07-22T03:25:16.613Z"
+}

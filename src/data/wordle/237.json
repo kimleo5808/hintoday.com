@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 237,
+  "date": "2022-02-11",
+  "answer": "ulcer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An open sore of the skin, eyes or mucous membrane, often caused by an initial abrasion and generally maintained by an inflammation and/or an infection.",
+    "nudge": "Anything that festers and corrupts like an open sore; a vice in character.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An open sore of the skin, eyes or mucous membrane, often caused by an initial abrasion and generally maintained by an inflammation and/or an infection.",
+    "phonetic": "/ʌlsə/"
+  },
+  "updatedAt": "2026-07-22T04:03:32.555Z"
+}

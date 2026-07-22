@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1009,
+  "date": "2024-03-24",
+  "answer": "towel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cloth used for wiping, especially one used for drying anything wet, as a person after a bath.",
+    "nudge": "To dry by using a ___.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cloth used for wiping, especially one used for drying anything wet, as a person after a bath.",
+    "example": "He got out of the shower and toweled himself dry.",
+    "phonetic": "/taʊl/"
+  },
+  "updatedAt": "2026-07-22T03:31:57.597Z"
+}

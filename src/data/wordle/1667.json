@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1667,
+  "date": "2026-01-11",
+  "answer": "quark",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "In the Standard Model, an elementary subatomic particle that forms matter. They combine to form hadrons, such as protons and neutrons.",
+    "nudge": "(X Window System) An integer that uniquely identifies a text string.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "In the Standard Model, an elementary subatomic particle that forms matter. They combine to form hadrons, such as protons and neutrons.",
+    "phonetic": "/kwɑːk/"
+  },
+  "updatedAt": "2026-07-22T03:05:19.474Z"
+}

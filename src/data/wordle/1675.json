@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1675,
+  "date": "2026-01-19",
+  "answer": "waxen",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "To apply wax to (something, such as a shoe, a floor, a car, or an apple), usually to make it shiny.",
+    "nudge": "To remove hair at the roots from (a part of the body) by coating the skin with a film of wax that is then pulled away sharply.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Grown.",
+    "example": "a waxen tablet"
+  },
+  "relatedWords": [
+    "polish",
+    "whack",
+    "buff",
+    "burnish"
+  ],
+  "updatedAt": "2026-07-22T03:05:00.456Z"
+}

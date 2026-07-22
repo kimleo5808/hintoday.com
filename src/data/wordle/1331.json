@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1331,
+  "date": "2025-02-09",
+  "answer": "bonus",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something extra that is good; an added benefit.",
+    "nudge": "An extra sum given as a premium, e.g. to an employee or to a shareholder.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something extra that is good; an added benefit.",
+    "example": "The employee of the week receives a bonus for his excellent work.",
+    "phonetic": "/ˈbəʊ.nəs/"
+  },
+  "updatedAt": "2026-07-22T03:18:52.284Z"
+}

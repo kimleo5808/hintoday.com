@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 22,
+  "date": "2021-07-11",
+  "answer": "fresh",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A rush of water, along a river or onto the land; a flood.",
+    "nudge": "A stream or spring of ___ water.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rush of water, along a river or onto the land; a flood.",
+    "example": "He followed the fresh hoofprints to find the deer.",
+    "phonetic": "/fɹɛʃ/"
+  },
+  "relatedWords": [
+    "cool",
+    "fashionable",
+    "rested"
+  ],
+  "updatedAt": "2026-07-22T04:12:38.709Z"
+}

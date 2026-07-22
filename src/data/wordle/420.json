@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 420,
+  "date": "2022-08-13",
+  "answer": "hunky",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Exhibiting strong, masculine beauty.",
+    "nudge": "Shaped like a hunk, or piece; chunky.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Exhibiting strong, masculine beauty.",
+    "phonetic": "/ˈhʌŋki/"
+  },
+  "updatedAt": "2026-07-22T03:55:59.122Z"
+}

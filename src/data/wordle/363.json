@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 363,
+  "date": "2022-06-17",
+  "answer": "blown",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To produce an air current.",
+    "nudge": "To propel by an air current.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To produce an air current.",
+    "example": "Blow the dust off that book and open it up.",
+    "phonetic": "/bləʊn/"
+  },
+  "updatedAt": "2026-07-22T03:58:20.584Z"
+}

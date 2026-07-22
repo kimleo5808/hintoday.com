@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1491,
+  "date": "2025-07-19",
+  "answer": "sword",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long-bladed weapon with a hilt, and usually a pommel and cross-guard, which is designed to stab, slash, and/or hack.",
+    "nudge": "A suit in the minor arcana in tarot.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long-bladed weapon with a hilt, and usually a pommel and cross-guard, which is designed to stab, slash, and/or hack.",
+    "phonetic": "/sɔːd/"
+  },
+  "updatedAt": "2026-07-22T03:12:30.091Z"
+}

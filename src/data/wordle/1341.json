@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1341,
+  "date": "2025-02-19",
+  "answer": "madly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In a mad manner; without reason or understanding; wildly.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In a mad manner; without reason or understanding; wildly.",
+    "example": "I'm madly in love with you.",
+    "phonetic": "/ˈmædli/"
+  },
+  "updatedAt": "2026-07-22T03:18:28.259Z"
+}

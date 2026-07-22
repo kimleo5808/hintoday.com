@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1431,
+  "date": "2025-05-20",
+  "answer": "borne",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To carry or convey, literally or figuratively.",
+    "nudge": "To support, sustain, or endure.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To carry or convey, literally or figuratively.",
+    "example": "Judging from the look on his face, he wasn't bearing good news.",
+    "phonetic": "/bɔːn/"
+  },
+  "relatedWords": [
+    "brook",
+    "endure"
+  ],
+  "updatedAt": "2026-07-22T03:14:53.125Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1574,
+  "date": "2025-10-10",
+  "answer": "lever",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(except in generalized senses below) A crowbar.",
+    "nudge": "A rigid piece which is capable of turning about one point, or axis (the fulcrum), and in which are two or more other points where forces are applied; — used for transmitting and modifying force and motion.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(except in generalized senses below) A crowbar.",
+    "example": "With great effort and a big crowbar I managed to lever the beam off the floor.",
+    "phonetic": "/ˈliː.vɚ/"
+  },
+  "updatedAt": "2026-07-22T03:09:13.183Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 207,
+  "date": "2022-01-12",
+  "answer": "favor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A kind or helpful deed; an instance of voluntarily assisting (someone).",
+    "nudge": "Goodwill; benevolent regard.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A kind or helpful deed; an instance of voluntarily assisting (someone).",
+    "example": "He did me a favor when he took the time to drive me home.",
+    "phonetic": "/ˈfeɪvə/"
+  },
+  "relatedWords": [
+    "aid",
+    "help",
+    "token"
+  ],
+  "updatedAt": "2026-07-22T04:04:49.534Z"
+}

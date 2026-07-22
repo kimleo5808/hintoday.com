@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 962,
+  "date": "2024-02-06",
+  "answer": "which",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "pronoun",
+    "theme": "(interrogative) What one or ones (of those mentioned or implied).",
+    "nudge": "The/Any ones that; whichever.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "pronoun",
+    "definition": "(interrogative) What one or ones (of those mentioned or implied).",
+    "example": "By now, you must surely know which is which.",
+    "phonetic": "/wɪt͡ʃ/"
+  },
+  "updatedAt": "2026-07-22T03:33:51.629Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 688,
+  "date": "2023-05-08",
+  "answer": "aglow",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(sometimes figurative) glowing; radiant",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(sometimes figurative) glowing; radiant",
+    "phonetic": "/əˈɡloʊ/"
+  },
+  "updatedAt": "2026-07-22T03:45:00.465Z"
+}

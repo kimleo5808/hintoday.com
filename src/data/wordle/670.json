@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 670,
+  "date": "2023-04-20",
+  "answer": "plate",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A slightly curved but almost flat dish from which food is served or eaten.",
+    "nudge": "Such dishes collectively.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A slightly curved but almost flat dish from which food is served or eaten.",
+    "example": "I filled my plate from the bountiful table.",
+    "phonetic": "/pleɪt/"
+  },
+  "updatedAt": "2026-07-22T03:45:44.497Z"
+}

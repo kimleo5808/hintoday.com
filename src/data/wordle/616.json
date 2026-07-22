@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 616,
+  "date": "2023-02-25",
+  "answer": "fifty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A banknote or coin with a denomination of 50.",
+    "nudge": "A batsman's score of at least 50 runs and less than 100 runs.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A banknote or coin with a denomination of 50.",
+    "example": "Do you want small bills or are fifties OK?",
+    "phonetic": "/ˈfɪfti/"
+  },
+  "relatedWords": [
+    "50",
+    "l"
+  ],
+  "updatedAt": "2026-07-22T03:47:55.960Z"
+}

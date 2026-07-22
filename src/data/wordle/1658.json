@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1658,
+  "date": "2026-01-02",
+  "answer": "proof",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An effort, process, or operation designed to establish or discover a fact or truth; an act of testing; a test; a trial.",
+    "nudge": "The degree of evidence which convinces the mind of any truth or fact, and produces belief; a test by facts or arguments which induce, or tend to induce, certainty of the judgment; conclusive evidence; demonstration.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An effort, process, or operation designed to establish or discover a fact or truth; an act of testing; a test; a trial.",
+    "example": "a proof load; a proof charge",
+    "phonetic": "/pɹʉːf/"
+  },
+  "updatedAt": "2026-07-22T03:05:41.657Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 372,
+  "date": "2022-06-26",
+  "answer": "rusty",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Marked or corroded by rust.",
+    "nudge": "Of the rust color, reddish or reddish-brown.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Marked or corroded by rust.",
+    "example": "rusty bacon",
+    "phonetic": "/ˈɹʌsti/"
+  },
+  "updatedAt": "2026-07-22T03:57:58.469Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1686,
+  "date": "2026-01-30",
+  "answer": "jumbo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An especially large or powerful person, animal, or thing.",
+    "nudge": "A platform-mounted machine for drilling rock.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An especially large or powerful person, animal, or thing.",
+    "phonetic": "/ˈd͡ʒʌmbəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:04:33.639Z"
+}

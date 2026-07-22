@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 48,
+  "date": "2021-08-06",
+  "answer": "mimic",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who practices mimicry, or mime.",
+    "nudge": "An imitation.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who practices mimicry, or mime.",
+    "phonetic": "/ˈmɪm.ɪk/"
+  },
+  "updatedAt": "2026-07-22T04:11:31.864Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 165,
+  "date": "2021-12-01",
+  "answer": "solve",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(chiefly law enforcement) A solution; an explanation.",
+    "nudge": "To find an answer or solution to a problem or question; to work out.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(chiefly law enforcement) A solution; an explanation.",
+    "phonetic": "/sɒlv/"
+  },
+  "updatedAt": "2026-07-22T04:06:35.863Z"
+}

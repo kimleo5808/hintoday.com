@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 572,
+  "date": "2023-01-12",
+  "answer": "leapt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To pass over by a leap or jump.",
+    "nudge": "To copulate with (a female beast); to cover.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To jump.",
+    "example": "to leap a wall or a ditch",
+    "phonetic": "/lɛpt/"
+  },
+  "relatedWords": [
+    "bound",
+    "hop",
+    "jump",
+    "spring"
+  ],
+  "updatedAt": "2026-07-22T03:49:43.284Z"
+}

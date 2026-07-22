@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1640,
+  "date": "2025-12-15",
+  "answer": "dodgy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Evasive and shifty",
+    "nudge": "Unsound and unreliable",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Evasive and shifty",
+    "example": "Asked why, a spokesman gave a dodgy answer about legal ramifications.",
+    "phonetic": "/ˈdɒdʒ.i/"
+  },
+  "relatedWords": [
+    "dodge",
+    "chancy",
+    "risky",
+    "flaky"
+  ],
+  "updatedAt": "2026-07-22T03:06:25.825Z"
+}

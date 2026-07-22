@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1855,
+  "date": "2026-07-18",
+  "answer": "booth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small stall for the display and sale of goods.",
+    "nudge": "An enclosure just big enough to accommodate one standing person.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small stall for the display and sale of goods.",
+    "phonetic": "/buːð/"
+  },
+  "updatedAt": "2026-07-22T02:57:54.210Z"
+}

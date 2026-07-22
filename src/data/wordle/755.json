@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 755,
+  "date": "2023-07-14",
+  "answer": "fiend",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A devil or demon; a malignant or diabolical being; an evil spirit.",
+    "nudge": "A very evil person.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A devil or demon; a malignant or diabolical being; an evil spirit.",
+    "example": "Religion teaches us to love everybody, be one fiend or friend.",
+    "phonetic": "/fiːnd/"
+  },
+  "relatedWords": [
+    "monster"
+  ],
+  "updatedAt": "2026-07-22T03:42:16.396Z"
+}

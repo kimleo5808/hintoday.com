@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 310,
+  "date": "2022-04-25",
+  "answer": "askew",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Turned or twisted to one side.",
+    "nudge": "Untoward, unfavourable.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Turned or twisted to one side.",
+    "example": "He wore his hat askew",
+    "phonetic": "/əˈskjuː/"
+  },
+  "updatedAt": "2026-07-22T04:00:30.559Z"
+}

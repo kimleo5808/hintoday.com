@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 299,
+  "date": "2022-04-14",
+  "answer": "mince",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Finely chopped meat.",
+    "nudge": "Finely chopped mixed fruit used in Christmas pies; mincemeat.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Finely chopped meat.",
+    "example": "During Christmas time my dad loves to eat mince pies.",
+    "phonetic": "/mɪns/"
+  },
+  "relatedWords": [
+    "extenuate",
+    "palliate",
+    "weaken"
+  ],
+  "updatedAt": "2026-07-22T04:00:58.081Z"
+}

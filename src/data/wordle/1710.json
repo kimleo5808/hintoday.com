@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1710,
+  "date": "2026-02-23",
+  "answer": "attic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The space, often unfinished and with sloped walls, directly below the roof in the uppermost part of a house or other building, generally used for storage or habitation.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The space, often unfinished and with sloped walls, directly below the roof in the uppermost part of a house or other building, generally used for storage or habitation.",
+    "example": "We went up to the attic to look for the boxes containing our childhood keepsakes.",
+    "phonetic": "/ˈætɪk/"
+  },
+  "updatedAt": "2026-07-22T03:03:35.701Z"
+}

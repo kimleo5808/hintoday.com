@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 56,
+  "date": "2021-08-14",
+  "answer": "first",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The person or thing in the ___ position.",
+    "nudge": "The ___ gear of an engine.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The person or thing in the first position.",
+    "example": "He was the first to complete the course.",
+    "phonetic": "/fɪrst/"
+  },
+  "updatedAt": "2026-07-22T04:11:12.181Z"
+}

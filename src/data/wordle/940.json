@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 940,
+  "date": "2024-01-15",
+  "answer": "lunch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A light meal usually eaten around midday, notably when not as main meal of the day.",
+    "nudge": "A break in play between the first and second sessions.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A light meal usually eaten around midday, notably when not as main meal of the day.",
+    "example": "After the funeral there was a lunch for those who didn't go to the cemetery.",
+    "phonetic": "/lʌnt͡ʃ/"
+  },
+  "relatedWords": [
+    "luncheon",
+    "nones"
+  ],
+  "updatedAt": "2026-07-22T03:34:45.037Z"
+}

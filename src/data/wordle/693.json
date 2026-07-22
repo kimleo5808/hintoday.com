@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 693,
+  "date": "2023-05-13",
+  "answer": "acrid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Sharp and harsh, or bitter and not to the taste.",
+    "nudge": "Causing heat and irritation.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Sharp and harsh, or bitter and not to the taste.",
+    "example": "Sodium polyacrylate is an acrid salt.",
+    "phonetic": "/ˈæk.ɹɪd/"
+  },
+  "relatedWords": [
+    "acerbic",
+    "acrimonious",
+    "pungent",
+    "corrosive"
+  ],
+  "updatedAt": "2026-07-22T03:44:47.894Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 417,
+  "date": "2022-08-10",
+  "answer": "cling",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Fruit (especially peach) whose flesh adheres strongly to the pit.",
+    "nudge": "Adherence; attachment; devotion",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Fruit (especially peach) whose flesh adheres strongly to the pit.",
+    "example": "Seaweed clung to the anchor.",
+    "phonetic": "/ˈklɪŋ/"
+  },
+  "relatedWords": [
+    "cleave",
+    "stick",
+    "clinch",
+    "grip"
+  ],
+  "updatedAt": "2026-07-22T03:56:06.384Z"
+}

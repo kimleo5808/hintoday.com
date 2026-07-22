@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 922,
+  "date": "2023-12-28",
+  "answer": "learn",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of ___ something",
+    "nudge": "To acquire, or attempt to acquire knowledge or an ability to do something.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of learning something",
+    "example": "learn from one's mistakes",
+    "phonetic": "/lɜːn/"
+  },
+  "relatedWords": [
+    "study"
+  ],
+  "updatedAt": "2026-07-22T03:35:28.579Z"
+}

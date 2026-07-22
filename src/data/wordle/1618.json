@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1618,
+  "date": "2025-11-23",
+  "answer": "bunny",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A rabbit, especially a juvenile.",
+    "nudge": "A ___ girl: a nightclub waitress who wears a costume having rabbit ears and tail.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rabbit, especially a juvenile.",
+    "example": "Let’s start on the bunny slope.",
+    "phonetic": "/ˈbʌni/"
+  },
+  "relatedWords": [
+    "nursery",
+    "bunlike"
+  ],
+  "updatedAt": "2026-07-22T03:07:22.871Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 762,
+  "date": "2023-07-21",
+  "answer": "burly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(usually of a man) Large, well-built, and muscular.",
+    "nudge": "(East End of London) Great, amazing, unbelievable.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(usually of a man) Large, well-built, and muscular.",
+    "example": "He’s a big, burly rugby player who works as a landscape gardener.",
+    "phonetic": "/ˈbɜːli/"
+  },
+  "updatedAt": "2026-07-22T03:41:59.165Z"
+}

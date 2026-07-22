@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1625,
+  "date": "2025-11-30",
+  "answer": "muggy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(Of the weather, air, etc) humid, or hot and humid.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(Of the weather, air, etc) humid, or hot and humid.",
+    "example": "muggy straw",
+    "phonetic": "/ˈmʌɡi/"
+  },
+  "relatedWords": [
+    "close",
+    "oppressive",
+    "sticky",
+    "sultry"
+  ],
+  "updatedAt": "2026-07-22T03:07:04.930Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 832,
+  "date": "2023-09-29",
+  "answer": "azure",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A blue colour on a coat of arms, represented in engraving by horizontal parallel lines.",
+    "nudge": "The clear blue colour of the sky; also, a pigment or dye of this colour.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A blue colour on a coat of arms, represented in engraving by horizontal parallel lines.",
+    "phonetic": "/æˈzjʊə/"
+  },
+  "relatedWords": [
+    "cerulean"
+  ],
+  "updatedAt": "2026-07-22T03:39:08.608Z"
+}

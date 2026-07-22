@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 296,
+  "date": "2022-04-11",
+  "answer": "squad",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group of people organized for some common purpose, usually of about ten members.",
+    "nudge": "One's friend group, taken collectively; one's peeps.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group of people organized for some common purpose, usually of about ten members.",
+    "example": "We squad on the fifth of the month.",
+    "phonetic": "/ˈskwɒd/"
+  },
+  "updatedAt": "2026-07-22T04:01:05.232Z"
+}

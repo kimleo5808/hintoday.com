@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 863,
+  "date": "2023-10-30",
+  "answer": "grail",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The object of an extended or difficult quest.http//www.merriam-webster.com/dictionary/___",
+    "nudge": "A book of offices in the Roman Catholic Church; a gradual.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The Holy Grail.",
+    "example": "Becoming an astronaut was his grail.",
+    "phonetic": "/ɡɹeɪɫ/"
+  },
+  "updatedAt": "2026-07-22T03:37:51.269Z"
+}

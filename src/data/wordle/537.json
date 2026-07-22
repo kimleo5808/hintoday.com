@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 537,
+  "date": "2022-12-08",
+  "answer": "infer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To introduce (something) as a reasoned conclusion; to conclude by reasoning or deduction, as from premises or evidence.",
+    "nudge": "To lead to (something) as a consequence; to imply. (Now often considered incorrect, especially with a person as subject.)",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To introduce (something) as a reasoned conclusion; to conclude by reasoning or deduction, as from premises or evidence.",
+    "phonetic": "/ɪnˈfɜː/"
+  },
+  "relatedWords": [
+    "assume",
+    "conclude",
+    "construe",
+    "deduce"
+  ],
+  "updatedAt": "2026-07-22T03:51:08.995Z"
+}

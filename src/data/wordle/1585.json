@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1585,
+  "date": "2025-10-21",
+  "answer": "detox",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Detoxification, especially of the body from alcohol or illegal, addictive drugs.",
+    "nudge": "A detoxification unit.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Detoxification, especially of the body from alcohol or illegal, addictive drugs.",
+    "phonetic": "/ˈdiːtɒks/"
+  },
+  "updatedAt": "2026-07-22T03:08:46.847Z"
+}

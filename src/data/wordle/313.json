@@ -1,0 +1,14 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 313,
+  "date": "2022-04-28",
+  "answer": "zesty",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "Z",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-07-22T04:00:23.522Z"
+}

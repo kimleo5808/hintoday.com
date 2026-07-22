@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1383,
+  "date": "2025-04-02",
+  "answer": "curse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A supernatural detriment or hindrance; a bane.",
+    "nudge": "A prayer or imprecation that harm may befall someone.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A supernatural detriment or hindrance; a bane.",
+    "phonetic": "/kɜːs/"
+  },
+  "relatedWords": [
+    "swear"
+  ],
+  "updatedAt": "2026-07-22T03:16:47.495Z"
+}

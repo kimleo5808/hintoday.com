@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1856,
+  "date": "2026-07-19",
+  "answer": "churn",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A vessel used for ___, especially for producing butter.",
+    "nudge": "Customer attrition; the phenomenon or rate of customers leaving a company.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A vessel used for churning, especially for producing butter.",
+    "example": "a butter churn",
+    "phonetic": "/tʃɜː(ɹ)n/"
+  },
+  "updatedAt": "2026-07-22T02:57:52.000Z"
+}

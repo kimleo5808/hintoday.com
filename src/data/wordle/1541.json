@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1541,
+  "date": "2025-09-07",
+  "answer": "tenor",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A musical range or section higher than bass and lower than alto.",
+    "nudge": "A person, instrument or group that performs in the ___ (higher than bass and lower than alto) range.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A musical range or section higher than bass and lower than alto.",
+    "example": "He has a tenor voice.",
+    "phonetic": "/tɛnə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:10:30.844Z"
+}

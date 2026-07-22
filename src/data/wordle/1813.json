@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1813,
+  "date": "2026-06-06",
+  "answer": "morph",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(grammar) A physical form representing some morpheme in language. It is a recurrent distinctive sound or sequence of sounds.",
+    "nudge": "An allomorph: one of a set of realizations that a morpheme can have in different contexts.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(grammar) A physical form representing some morpheme in language. It is a recurrent distinctive sound or sequence of sounds.",
+    "phonetic": "/mɔː(ɹ)f/"
+  },
+  "updatedAt": "2026-07-22T02:59:31.243Z"
+}

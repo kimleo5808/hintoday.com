@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 419,
+  "date": "2022-08-12",
+  "answer": "label",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small ticket or sign giving information about something to which it is attached or intended to be attached.",
+    "nudge": "A name given to something or someone to categorise them as part of a particular social group.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small ticket or sign giving information about something to which it is attached or intended to be attached.",
+    "example": "Although the label priced this poster at three pounds, I got it for two.",
+    "phonetic": "/ˈleɪbəl/"
+  },
+  "relatedWords": [
+    "category",
+    "pigeonhole",
+    "lambel",
+    "sign"
+  ],
+  "updatedAt": "2026-07-22T03:56:01.620Z"
+}

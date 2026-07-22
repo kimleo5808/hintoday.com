@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 491,
+  "date": "2022-10-23",
+  "answer": "mummy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An embalmed human or animal corpse wrapped in linen bandages for burial, especially as practised by the ancient Egyptians and some Native American tribes.",
+    "nudge": "(by extension) A reanimated embalmed human corpse, as a typical character in horror films.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An embalmed human or animal corpse wrapped in linen bandages for burial, especially as practised by the ancient Egyptians and some Native American tribes.",
+    "phonetic": "/ˈmʌmi/"
+  },
+  "updatedAt": "2026-07-22T03:53:01.127Z"
+}

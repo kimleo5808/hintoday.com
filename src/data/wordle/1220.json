@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1220,
+  "date": "2024-10-21",
+  "answer": "spoon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An implement for eating or serving; a scooped utensil whose long handle is straight, in contrast to a ladle.",
+    "nudge": "An implement for stirring food while being prepared; a wooden ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An implement for eating or serving; a scooped utensil whose long handle is straight, in contrast to a ladle.",
+    "example": "Sarah spooned some apple sauce onto her plate.",
+    "phonetic": "/spuːn/"
+  },
+  "updatedAt": "2026-07-22T03:23:24.539Z"
+}

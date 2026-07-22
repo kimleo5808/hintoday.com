@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 861,
+  "date": "2023-10-28",
+  "answer": "mason",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bricklayer, one whose occupation is to build with stone or brick",
+    "nudge": "One who prepares stone for building purposes.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bricklayer, one whose occupation is to build with stone or brick",
+    "example": "to mason in a kettle or boiler",
+    "phonetic": "/ˈmeɪsən/"
+  },
+  "updatedAt": "2026-07-22T03:37:56.099Z"
+}

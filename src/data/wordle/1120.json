@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1120,
+  "date": "2024-07-13",
+  "answer": "enact",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Purpose; determination",
+    "nudge": "To make (a bill) into law",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Purpose; determination"
+  },
+  "updatedAt": "2026-07-22T03:27:26.089Z"
+}

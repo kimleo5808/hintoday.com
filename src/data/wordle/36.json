@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 36,
+  "date": "2021-07-25",
+  "answer": "unfed",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A mosquito that has not had a blood meal.",
+    "nudge": "Unsupported.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A mosquito that has not had a blood meal.",
+    "example": "The captured mosquitos were divided into feds and unfeds."
+  },
+  "updatedAt": "2026-07-22T04:12:02.551Z"
+}

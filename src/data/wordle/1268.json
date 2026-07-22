@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1268,
+  "date": "2024-12-08",
+  "answer": "hyena",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of the medium-sized to large feliform carnivores of the subfamily Hyaeninae (genera Hyaena and Crocuta), native to Africa and Asia and noted for the sound similar to laughter which they can make if excited.",
+    "nudge": "(Sub-Saharan Africa) A man that performs ritualized sex acts with recently widowed women and menarchal girls.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of the medium-sized to large feliform carnivores of the subfamily Hyaeninae (genera Hyaena and Crocuta), native to Africa and Asia and noted for the sound similar to laughter which they can make if excited.",
+    "phonetic": "/haɪˈiːnə/"
+  },
+  "updatedAt": "2026-07-22T03:21:27.078Z"
+}

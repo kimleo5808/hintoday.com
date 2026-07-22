@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 793,
+  "date": "2023-08-21",
+  "answer": "beach",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The shore of a body of water, especially when sandy or pebbly.",
+    "nudge": "A horizontal strip of land, usually sandy, adjoining water.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The shore of a body of water, especially when sandy or pebbly.",
+    "phonetic": "/biːt͡ʃ/"
+  },
+  "relatedWords": [
+    "backshore",
+    "sand",
+    "strand"
+  ],
+  "updatedAt": "2026-07-22T03:40:43.976Z"
+}

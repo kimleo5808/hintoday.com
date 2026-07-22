@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1632,
+  "date": "2025-12-07",
+  "answer": "flute",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A woodwind instrument consisting of a tube with a row of holes that produce sound through vibrations caused by air blown across the edge of the holes, often tuned by plugging one or more holes with a finger; the Western concert ___, a transverse side-blown ___ of European origin.",
+    "nudge": "A recorder, also a woodwind instrument.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A woodwind instrument consisting of a tube with a row of holes that produce sound through vibrations caused by air blown across the edge of the holes, often tuned by plugging one or more holes with a finger; the Western concert flute, a transverse side-blown flute of European origin.",
+    "phonetic": "/fluːt/"
+  },
+  "updatedAt": "2026-07-22T03:06:46.933Z"
+}

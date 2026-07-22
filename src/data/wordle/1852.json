@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1852,
+  "date": "2026-07-15",
+  "answer": "pshaw",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To express disgust or contempt.",
+    "nudge": "Indicating disapproval, scoffery, irritation, impatience or disbelief.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To express disgust or contempt.",
+    "example": "Pshaw! I can't believe it!",
+    "phonetic": "/pʃɔː/"
+  },
+  "relatedWords": [
+    "bah",
+    "feh",
+    "phht",
+    "pht"
+  ],
+  "updatedAt": "2026-07-22T02:58:00.893Z"
+}

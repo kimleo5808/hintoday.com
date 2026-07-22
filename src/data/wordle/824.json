@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 824,
+  "date": "2023-09-21",
+  "answer": "stone",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hard earthen substance that can form large rocks.",
+    "nudge": "A small piece of ___, a pebble.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A hard earthen substance that can form large rocks.",
+    "example": "a peach stone",
+    "phonetic": "/stɐʉn/"
+  },
+  "relatedWords": [
+    "rock",
+    "calculus",
+    "pip",
+    "pit"
+  ],
+  "updatedAt": "2026-07-22T03:39:28.304Z"
+}

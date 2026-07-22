@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1395,
+  "date": "2025-04-14",
+  "answer": "crest",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The summit of a hill or mountain ridge.",
+    "nudge": "A tuft, or other natural ornament, growing on an animal's head, for example the comb of a cockerel, the swelling on the head of a snake, the lengthened feathers of the crown or nape of bird, etc.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The summit of a hill or mountain ridge.",
+    "phonetic": "/kɹɛst/"
+  },
+  "relatedWords": [
+    "cockscomb",
+    "comb"
+  ],
+  "updatedAt": "2026-07-22T03:16:18.962Z"
+}

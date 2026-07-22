@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1645,
+  "date": "2025-12-20",
+  "answer": "white",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The color/colour of snow or milk; the colour of light containing equal amounts of all visible wavelengths.",
+    "nudge": "A person of European descent with light-coloured skin.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The color/colour of snow or milk; the colour of light containing equal amounts of all visible wavelengths.",
+    "example": "Write in black ink on white paper.",
+    "phonetic": "/waɪt/"
+  },
+  "relatedWords": [
+    "fair",
+    "pale"
+  ],
+  "updatedAt": "2026-07-22T03:06:13.645Z"
+}

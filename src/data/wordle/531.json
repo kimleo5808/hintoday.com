@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 531,
+  "date": "2022-12-02",
+  "answer": "chafe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Heat excited by friction.",
+    "nudge": "Injury or wear caused by friction.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Heat excited by friction.",
+    "example": "to chafe a cable",
+    "phonetic": "/tʃeɪf/"
+  },
+  "updatedAt": "2026-07-22T03:51:23.338Z"
+}

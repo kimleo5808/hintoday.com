@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1398,
+  "date": "2025-04-17",
+  "answer": "stood",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(heading) To position or be positioned physically.",
+    "nudge": "(heading) To position or be positioned mentally.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(heading) To position or be positioned physically.",
+    "phonetic": "/stʊd/"
+  },
+  "updatedAt": "2026-07-22T03:16:11.627Z"
+}

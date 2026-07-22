@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 586,
+  "date": "2023-01-26",
+  "answer": "beefy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Similar to, or tasting like beef.",
+    "nudge": "Containing beef.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Similar to, or tasting like beef.",
+    "example": "The barman was a big, beefy guy with his sleeves rolled up and tattoos on his arms.",
+    "phonetic": "/ˈbiːfi/"
+  },
+  "updatedAt": "2026-07-22T03:49:09.225Z"
+}

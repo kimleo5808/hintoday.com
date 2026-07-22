@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1715,
+  "date": "2026-02-28",
+  "answer": "hydra",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of several small freshwater polyps of the genus ___ and related genera, having a naked cylindrical body and an oral opening surrounded by tentacles.",
+    "nudge": "A dragon-like creature with many heads and the ability to regrow them when maimed.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of several small freshwater polyps of the genus Hydra and related genera, having a naked cylindrical body and an oral opening surrounded by tentacles.",
+    "phonetic": "/ˈhaɪdɹə/"
+  },
+  "updatedAt": "2026-07-22T03:03:22.926Z"
+}

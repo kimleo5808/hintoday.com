@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 816,
+  "date": "2023-09-13",
+  "answer": "clear",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Full extent; distance between extreme limits; especially; the distance between the nearest surfaces of two bodies, or the space between walls.",
+    "nudge": "The completion of a stage or challenge, or of the whole game.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Full extent; distance between extreme limits; especially; the distance between the nearest surfaces of two bodies, or the space between walls.",
+    "example": "a room ten feet square in the clear",
+    "phonetic": "/klɪə(ɹ)/"
+  },
+  "relatedWords": [
+    "stub",
+    "pellucid",
+    "transparent",
+    "homogeneous"
+  ],
+  "updatedAt": "2026-07-22T03:39:48.070Z"
+}

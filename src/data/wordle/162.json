@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 162,
+  "date": "2021-11-28",
+  "answer": "store",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A place where items may be accumulated or routinely kept.",
+    "nudge": "A supply held in storage.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A place where items may be accumulated or routinely kept.",
+    "example": "This building used to be a store for old tires.",
+    "phonetic": "/stɔː/"
+  },
+  "relatedWords": [
+    "memory",
+    "boutique",
+    "shop",
+    "stock"
+  ],
+  "updatedAt": "2026-07-22T04:06:43.127Z"
+}

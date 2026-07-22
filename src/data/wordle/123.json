@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 123,
+  "date": "2021-10-20",
+  "answer": "jaunt",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wearisome journey.",
+    "nudge": "A short excursion for pleasure or refreshment; a ramble; a short journey.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A wearisome journey.",
+    "phonetic": "/ˈdʒɑːnt/"
+  },
+  "updatedAt": "2026-07-22T04:08:20.404Z"
+}

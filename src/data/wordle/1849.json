@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1849,
+  "date": "2026-07-12",
+  "answer": "clack",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An abrupt, sharp sound, especially one made by two hard objects colliding repetitively; a sound midway between a click and a clunk.",
+    "nudge": "Anything that causes a ___ noise, such as the clapper of a mill, or a ___ valve.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An abrupt, sharp sound, especially one made by two hard objects colliding repetitively; a sound midway between a click and a clunk.",
+    "phonetic": "/klæk/"
+  },
+  "updatedAt": "2026-07-22T02:58:07.675Z"
+}

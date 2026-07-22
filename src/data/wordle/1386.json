@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1386,
+  "date": "2025-04-05",
+  "answer": "foamy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An inexpensive surfboard made of extruded polystyrene foam",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An inexpensive surfboard made of extruded polystyrene foam",
+    "example": "A young surfer learning on a foamie Surfing: Skills - Training - Techniques",
+    "phonetic": "/fəʊmi/"
+  },
+  "relatedWords": [
+    "frothy",
+    "spumescent"
+  ],
+  "updatedAt": "2026-07-22T03:16:40.316Z"
+}

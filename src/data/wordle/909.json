@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 909,
+  "date": "2023-12-15",
+  "answer": "topic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Subject; theme; a category or general area of interest.",
+    "nudge": "Discussion thread.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Subject; theme; a category or general area of interest.",
+    "example": "A society where a topic cannot be discussed, does not have free speech.",
+    "phonetic": "/ˈtɒpɪk/"
+  },
+  "relatedWords": [
+    "subject"
+  ],
+  "updatedAt": "2026-07-22T03:35:59.668Z"
+}

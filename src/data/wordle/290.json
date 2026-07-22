@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 290,
+  "date": "2022-04-05",
+  "answer": "natal",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or relating to birth.",
+    "nudge": "Of or relating to the buttocks.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or relating to birth."
+  },
+  "updatedAt": "2026-07-22T04:01:19.339Z"
+}

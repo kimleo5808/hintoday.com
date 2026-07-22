@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1068,
+  "date": "2024-05-22",
+  "answer": "exalt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To honor; to hold in high esteem.",
+    "nudge": "To raise in rank, status etc., to elevate.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To honor; to hold in high esteem.",
+    "example": "They exalted their queen.",
+    "phonetic": "/ɪɡˈzɔːlt/"
+  },
+  "relatedWords": [
+    "upgrade"
+  ],
+  "updatedAt": "2026-07-22T03:29:32.881Z"
+}

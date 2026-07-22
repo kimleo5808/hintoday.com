@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 220,
+  "date": "2022-01-25",
+  "answer": "sugar",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Sucrose in the form of small crystals, obtained from ___ cane or ___ beet and used to sweeten food and drink.",
+    "nudge": "A specific variety of ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Sucrose in the form of small crystals, obtained from sugar cane or sugar beet and used to sweeten food and drink.",
+    "example": "He usually has his coffee white with one sugar.",
+    "phonetic": "/ˈʃʊɡə(ɹ)/"
+  },
+  "relatedWords": [
+    "sweeten",
+    "sugar-coat"
+  ],
+  "updatedAt": "2026-07-22T04:04:13.738Z"
+}

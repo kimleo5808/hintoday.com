@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 771,
+  "date": "2023-07-30",
+  "answer": "bathe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of swimming or ___, especially in the sea, a lake, or a river; a swimming bath.",
+    "nudge": "To clean oneself by immersion in water or using water; to take a bath, have a bath.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of swimming or bathing, especially in the sea, a lake, or a river; a swimming bath.",
+    "example": "I'm going to have a midnight bathe tonight.",
+    "phonetic": "/beɪð/"
+  },
+  "updatedAt": "2026-07-22T03:41:37.453Z"
+}

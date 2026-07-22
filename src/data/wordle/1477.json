@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1477,
+  "date": "2025-07-05",
+  "answer": "baler",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A machine for creating bales, e.g., of hay or cotton.",
+    "nudge": "A person who creates bales, either by operating or feeding such a machine, or by creating the bales by hand.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A machine for creating bales, e.g., of hay or cotton.",
+    "example": "Farmer Jones is in straits because his baler is broken down and he's got three fields of hay ready to bale."
+  },
+  "updatedAt": "2026-07-22T03:13:03.115Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1524,
+  "date": "2025-08-21",
+  "answer": "extol",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To praise; to make high.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To praise; to make high.",
+    "phonetic": "/ɪkˈstəʊl/"
+  },
+  "relatedWords": [
+    "belaud",
+    "flatter"
+  ],
+  "updatedAt": "2026-07-22T03:11:11.180Z"
+}

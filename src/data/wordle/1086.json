@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1086,
+  "date": "2024-06-09",
+  "answer": "crowd",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group of people congregated or collected into a close body without order.",
+    "nudge": "Several things collected or closely pressed together; also, some things adjacent to each other.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group of people congregated or collected into a close body without order.",
+    "example": "After the movie let out, a crowd of people pushed through the exit doors.",
+    "phonetic": "/kɹaʊd/"
+  },
+  "relatedWords": [
+    "audience",
+    "group",
+    "multitude",
+    "public"
+  ],
+  "updatedAt": "2026-07-22T03:28:49.021Z"
+}

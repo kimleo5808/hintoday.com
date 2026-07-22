@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1634,
+  "date": "2025-12-09",
+  "answer": "snide",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An underhanded, tricky person given to sharp practise; a sharper; a cheat.",
+    "nudge": "Counterfeit money",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An underhanded, tricky person given to sharp practise; a sharper; a cheat.",
+    "example": "Don't make snide remarks to me.",
+    "phonetic": "/snaɪd/"
+  },
+  "updatedAt": "2026-07-22T03:06:41.916Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 213,
+  "date": "2022-01-18",
+  "answer": "proxy",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An agent or substitute authorized to act for another person.",
+    "nudge": "The authority to act for another, especially when written.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An agent or substitute authorized to act for another person.",
+    "example": "a proxy indicator",
+    "phonetic": "/ˈpɹɒk.si/"
+  },
+  "relatedWords": [
+    "deputy",
+    "representative",
+    "substitute"
+  ],
+  "updatedAt": "2026-07-22T04:04:35.106Z"
+}

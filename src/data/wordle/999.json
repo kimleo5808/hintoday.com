@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 999,
+  "date": "2024-03-14",
+  "answer": "since",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "From a specified time in the past.",
+    "nudge": "From: referring to a period of time ending in the present and defining it by the point in time at which it started, or the period in which its starting point occurred.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "From a specified time in the past.",
+    "example": "A short/long time since",
+    "phonetic": "/sɪns/"
+  },
+  "relatedWords": [
+    "sith",
+    "sithen"
+  ],
+  "updatedAt": "2026-07-22T03:32:21.647Z"
+}

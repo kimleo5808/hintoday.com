@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 548,
+  "date": "2022-12-19",
+  "answer": "slate",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fine-grained homogeneous sedimentary rock composed of clay or volcanic ash which has been metamorphosed so that it cleaves easily into thin layers.",
+    "nudge": "The bluish-grey colour of most ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fine-grained homogeneous sedimentary rock composed of clay or volcanic ash which has been metamorphosed so that it cleaves easily into thin layers.",
+    "example": "Put it on my slate – I’ll pay you next week.",
+    "phonetic": "/sleɪt/"
+  },
+  "relatedWords": [
+    "account",
+    "bill"
+  ],
+  "updatedAt": "2026-07-22T03:50:41.911Z"
+}

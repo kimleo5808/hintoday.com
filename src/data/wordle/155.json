@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 155,
+  "date": "2021-11-21",
+  "answer": "radio",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The technology that allows for the transmission of sound or other signals by modulation of electromagnetic waves.",
+    "nudge": "A device that can capture (receive) the signal sent over ___ waves and render the modulated signal as sound.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The technology that allows for the transmission of sound or other signals by modulation of electromagnetic waves.",
+    "example": "I think the boat is sinking; we'd better radio for help. / I radioed him already. / Radio the coordinates this time. / OK. I radioed them the coordinates.",
+    "phonetic": "/ˈɹeɪdiˌəʊ/"
+  },
+  "relatedWords": [
+    "receiver",
+    "tuner",
+    "wireless"
+  ],
+  "updatedAt": "2026-07-22T04:06:59.936Z"
+}

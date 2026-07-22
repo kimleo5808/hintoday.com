@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1520,
+  "date": "2025-08-17",
+  "answer": "lousy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Remarkably bad; of poor quality, dirty, or underhanded; mean, contemptible.",
+    "nudge": "Infested with lice.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Remarkably bad; of poor quality, dirty, or underhanded; mean, contemptible.",
+    "example": "No offense, but his cooking is lousy.",
+    "phonetic": "/laʊ.zi/"
+  },
+  "relatedWords": [
+    "inundated",
+    "jam-packed",
+    "teeming",
+    "miserable"
+  ],
+  "updatedAt": "2026-07-22T03:11:20.834Z"
+}

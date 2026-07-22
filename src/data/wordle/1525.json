@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1525,
+  "date": "2025-08-22",
+  "answer": "ratty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Similar to a rat; ratlike.",
+    "nudge": "Infested with rats.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Similar to a rat; ratlike.",
+    "phonetic": "/ˈɹati/"
+  },
+  "relatedWords": [
+    "battered",
+    "tattered",
+    "torn"
+  ],
+  "updatedAt": "2026-07-22T03:11:08.945Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 408,
+  "date": "2022-08-01",
+  "answer": "quart",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A unit of liquid capacity equal to two pints; one-fourth (quarter) of a gallon. Equivalent to 1.136 liters in the UK and 0.946 liter (liquid ___) or 1.101 liters (dry ___) in the U.S.",
+    "nudge": "Four successive cards of the same suit.",
+    "letters": 5,
+    "firstLetter": "Q",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A unit of liquid capacity equal to two pints; one-fourth (quarter) of a gallon. Equivalent to 1.136 liters in the UK and 0.946 liter (liquid quart) or 1.101 liters (dry quart) in the U.S.",
+    "phonetic": "/kwɔːt/"
+  },
+  "updatedAt": "2026-07-22T03:56:29.468Z"
+}

@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 532,
+  "date": "2022-12-03",
+  "answer": "torso",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The main part of the (human) body that extends from the neck to the groin, excluding the head and limbs.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The main part of the (human) body that extends from the neck to the groin, excluding the head and limbs.",
+    "phonetic": "/ˈtɔː.səʊ/"
+  },
+  "relatedWords": [
+    "trunk"
+  ],
+  "updatedAt": "2026-07-22T03:51:21.065Z"
+}

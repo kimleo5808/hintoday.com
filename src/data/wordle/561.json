@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 561,
+  "date": "2023-01-01",
+  "answer": "whine",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long-drawn, high-pitched complaining cry or sound",
+    "nudge": "A complaint or criticism",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long-drawn, high-pitched complaining cry or sound",
+    "example": "The jet engines whined at take off.",
+    "phonetic": "/waɪn/"
+  },
+  "updatedAt": "2026-07-22T03:50:10.318Z"
+}

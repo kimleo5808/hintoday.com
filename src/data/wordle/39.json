@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 39,
+  "date": "2021-07-28",
+  "answer": "outdo",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To excel; go beyond in performance; surpass.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To excel; go beyond in performance; surpass.",
+    "phonetic": "/aʊtˈdu/"
+  },
+  "relatedWords": [
+    "outperform",
+    "outrival"
+  ],
+  "updatedAt": "2026-07-22T04:11:55.632Z"
+}

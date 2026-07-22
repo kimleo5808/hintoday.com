@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1251,
+  "date": "2024-11-21",
+  "answer": "spine",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The series of bones situated at the back from the head to the pelvis of a person, or from the head to the tail of an animal; backbone, vertebral column.",
+    "nudge": "Something resembling a backbone, such as a ridge, or a long, central structure from which other structures radiate.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The series of bones situated at the back from the head to the pelvis of a person, or from the head to the tail of an animal; backbone, vertebral column.",
+    "phonetic": "/spaɪn/"
+  },
+  "relatedWords": [
+    "needle",
+    "quill",
+    "spike",
+    "virgula"
+  ],
+  "updatedAt": "2026-07-22T03:22:08.926Z"
+}

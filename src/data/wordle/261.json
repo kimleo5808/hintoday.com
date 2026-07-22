@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 261,
+  "date": "2022-03-07",
+  "answer": "hoard",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hidden supply or fund.",
+    "nudge": "A cache of valuable objects or artefacts; a trove.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A hidden supply or fund.",
+    "example": "a hoard of provisions; a hoard of money",
+    "phonetic": "/hɔːd/"
+  },
+  "relatedWords": [
+    "engross",
+    "uphoard"
+  ],
+  "updatedAt": "2026-07-22T04:02:32.116Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 330,
+  "date": "2022-05-15",
+  "answer": "yield",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To pay, give in payment; repay, recompense; reward; requite.",
+    "nudge": "To furnish; to afford; to render; to give forth.",
+    "letters": 5,
+    "firstLetter": "Y",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To pay, give in payment; repay, recompense; reward; requite.",
+    "example": "Yield the right of way to pedestrians.",
+    "phonetic": "/jiːld/"
+  },
+  "relatedWords": [
+    "bear",
+    "capitulate",
+    "cede",
+    "defer"
+  ],
+  "updatedAt": "2026-07-22T03:59:42.598Z"
+}

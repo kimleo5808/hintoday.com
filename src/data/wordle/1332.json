@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1332,
+  "date": "2025-02-10",
+  "answer": "goody",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A good character in a story, often a hero.",
+    "nudge": "A small amount of something good to eat.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A good character in a story, often a hero.",
+    "phonetic": "/ˈɡʊdi/"
+  },
+  "updatedAt": "2026-07-22T03:18:49.865Z"
+}

@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 971,
+  "date": "2024-02-15",
+  "answer": "ascot",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Ascot tie"
+  },
+  "updatedAt": "2026-07-22T03:33:30.035Z"
+}

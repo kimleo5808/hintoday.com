@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 259,
+  "date": "2022-03-05",
+  "answer": "brine",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Salt water; water saturated or strongly impregnated with salt; a salt-and-water solution for pickling.",
+    "nudge": "The sea or ocean; the water of the sea.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Salt water; water saturated or strongly impregnated with salt; a salt-and-water solution for pickling.",
+    "example": "Do you want a can of tuna in oil or in brine?",
+    "phonetic": "/bɹaɪn/"
+  },
+  "updatedAt": "2026-07-22T04:02:36.938Z"
+}

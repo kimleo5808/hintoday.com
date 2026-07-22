@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 898,
+  "date": "2023-12-04",
+  "answer": "worst",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Unfavorable; negative; not good.",
+    "nudge": "Not suitable or fitting.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Unfavorable; negative; not good.",
+    "example": "Abducting children is bad for mothers.",
+    "phonetic": "/wɜːst/"
+  },
+  "relatedWords": [
+    "badass",
+    "evil",
+    "vicious",
+    "vile"
+  ],
+  "updatedAt": "2026-07-22T03:36:26.434Z"
+}

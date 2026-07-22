@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 90,
+  "date": "2021-09-17",
+  "answer": "round",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "So as to form a circle or trace a circular path, or approximation thereof.",
+    "nudge": "So as to surround or be near.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "So as to form a circle or trace a circular path, or approximation thereof.",
+    "example": "High above, vultures circled around.",
+    "phonetic": "/ˈɹaʊnd/"
+  },
+  "relatedWords": [
+    "rump",
+    "canon",
+    "surround",
+    "circular"
+  ],
+  "updatedAt": "2026-07-22T04:09:45.164Z"
+}

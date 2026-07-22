@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1169,
+  "date": "2024-08-31",
+  "answer": "spout",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tube or lip through which liquid or steam is poured or discharged.",
+    "nudge": "A stream of liquid.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tube or lip through which liquid or steam is poured or discharged.",
+    "example": "I dropped my china teapot, and its spout broke.",
+    "phonetic": "/spaʊt/"
+  },
+  "updatedAt": "2026-07-22T03:25:28.803Z"
+}

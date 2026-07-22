@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 238,
+  "date": "2022-02-12",
+  "answer": "ultra",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An ultraroyalist in France.",
+    "nudge": "An extremist, especially an ultranationalist.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An ultraroyalist in France.",
+    "example": "an ultra reformer; ultra measures",
+    "phonetic": "/ˈʌltɹə/"
+  },
+  "updatedAt": "2026-07-22T04:03:30.122Z"
+}

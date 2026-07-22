@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 463,
+  "date": "2022-09-25",
+  "answer": "admit",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To allow to enter; to grant entrance (to), whether into a place, into the mind, or into consideration",
+    "nudge": "To allow (someone) to enter a profession or to enjoy a privilege; to recognize as qualified for a franchise.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To allow to enter; to grant entrance (to), whether into a place, into the mind, or into consideration",
+    "example": "A ticket admits one into a playhouse.",
+    "phonetic": "/ədˈmɪt/"
+  },
+  "relatedWords": [
+    "inlet",
+    "acknowledge",
+    "own",
+    "confess"
+  ],
+  "updatedAt": "2026-07-22T03:54:10.632Z"
+}

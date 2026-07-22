@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 383,
+  "date": "2022-07-07",
+  "answer": "agape",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "In a state of astonishment, wonder, expectation, or eager attention; as with mouth hanging open.",
+    "nudge": "In a state of astonishment, wonder, expectation, or eager attention.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "In a state of astonishment, wonder, expectation, or eager attention; as with mouth hanging open.",
+    "phonetic": "/əˈɡeɪp/"
+  },
+  "relatedWords": [
+    "dumbstruck",
+    "open-mouthed",
+    "wide-eyed",
+    "agog"
+  ],
+  "updatedAt": "2026-07-22T03:57:31.219Z"
+}

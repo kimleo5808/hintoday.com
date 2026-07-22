@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 352,
+  "date": "2022-06-06",
+  "answer": "gloom",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Darkness, dimness or obscurity.",
+    "nudge": "A melancholic, depressing or despondent atmosphere.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Darkness, dimness or obscurity.",
+    "example": "the gloom of a forest, or of midnight",
+    "phonetic": "/ɡlum/"
+  },
+  "updatedAt": "2026-07-22T03:58:47.047Z"
+}

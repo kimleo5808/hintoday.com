@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1582,
+  "date": "2025-10-18",
+  "answer": "haven",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A harbour or anchorage protected from the sea.",
+    "nudge": "(by extension) A place of safety; a refuge or sanctuary.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A harbour or anchorage protected from the sea.",
+    "phonetic": "/ˈheɪvən/"
+  },
+  "relatedWords": [
+    "refuge",
+    "sanctuary",
+    "zoar"
+  ],
+  "updatedAt": "2026-07-22T03:08:54.104Z"
+}

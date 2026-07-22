@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 513,
+  "date": "2022-11-14",
+  "answer": "maple",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tree of the Acer genus, characterised by its usually palmate leaves and winged seeds.",
+    "nudge": "The wood of such a tree, prized for its hardness and attractive appearance",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tree of the Acer genus, characterised by its usually palmate leaves and winged seeds.",
+    "phonetic": "/ˈmeɪpl̩/"
+  },
+  "updatedAt": "2026-07-22T03:52:07.216Z"
+}

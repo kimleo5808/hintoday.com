@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1476,
+  "date": "2025-07-04",
+  "answer": "curve",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A gentle bend, such as in a road.",
+    "nudge": "A simple figure containing no straight portions and no angles; a ___ line.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A gentle bend, such as in a road.",
+    "example": "You should slow down when approaching a curve.",
+    "phonetic": "/kɜːv/"
+  },
+  "updatedAt": "2026-07-22T03:13:05.473Z"
+}

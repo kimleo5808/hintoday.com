@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1636,
+  "date": "2025-12-11",
+  "answer": "guess",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To reach a partly (or totally) unqualified conclusion.",
+    "nudge": "To solve by a correct conjecture; to conjecture rightly.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To reach a partly (or totally) unqualified conclusion.",
+    "example": "He who guesses the riddle shall have the ring.",
+    "phonetic": "/ɡɛs/"
+  },
+  "relatedWords": [
+    "assume",
+    "hypothesize",
+    "speculate",
+    "estimate"
+  ],
+  "updatedAt": "2026-07-22T03:06:35.851Z"
+}

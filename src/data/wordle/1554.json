@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1554,
+  "date": "2025-09-20",
+  "answer": "defer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To delay or postpone",
+    "nudge": "After winning the opening coin toss, to postpone until the start of the second half a team's choice of whether to kick off or receive (and to allow the opposing team to make this choice at the start of the first half).",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To delay or postpone",
+    "example": "We're going to defer the decision until we have all the facts.",
+    "phonetic": "/dɪˈfɜː(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:09:59.372Z"
+}

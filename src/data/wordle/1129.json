@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1129,
+  "date": "2024-07-22",
+  "answer": "cadet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A student at a military school who is training to be an officer.",
+    "nudge": "A younger or youngest son, who would not inherit as a firstborn son would.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A student at a military school who is training to be an officer.",
+    "example": "a cadet branch of the family",
+    "phonetic": "/kəˈdɛt/"
+  },
+  "updatedAt": "2026-07-22T03:27:04.006Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1199,
+  "date": "2024-09-30",
+  "answer": "cloud",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A rock; boulder; a hill.",
+    "nudge": "A visible mass of water droplets suspended in the air.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rock; boulder; a hill.",
+    "example": "He opened the door and was greeted by a cloud of bats.",
+    "phonetic": "/klaʊd/"
+  },
+  "updatedAt": "2026-07-22T03:24:15.479Z"
+}

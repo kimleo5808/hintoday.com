@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1322,
+  "date": "2025-01-31",
+  "answer": "toast",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A proposed salutation (e.g. to say \"cheers\") while drinking alcohol.",
+    "nudge": "A person, group, or notable object to which a salutation with alcohol is made; a person or group held in similar esteem.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Toasted bread.",
+    "example": "I ate a piece of toast for breakfast.",
+    "phonetic": "/təʊst/"
+  },
+  "updatedAt": "2026-07-22T03:19:14.260Z"
+}

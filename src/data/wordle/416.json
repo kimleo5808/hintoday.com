@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 416,
+  "date": "2022-08-09",
+  "answer": "patty",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(US, Australia, New Zealand) A flattened portion of ground meat or a vegetarian equivalent, usually round but sometimes square in shape.",
+    "nudge": "A pastry with various fillings and spices baked inside a flaky shell, often tinted golden yellow with an egg yolk mixture or turmeric.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(US, Australia, New Zealand) A flattened portion of ground meat or a vegetarian equivalent, usually round but sometimes square in shape.",
+    "phonetic": "/ˈpæti/"
+  },
+  "updatedAt": "2026-07-22T03:56:08.852Z"
+}

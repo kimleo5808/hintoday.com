@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 518,
+  "date": "2022-11-19",
+  "answer": "avert",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To turn aside or away.",
+    "nudge": "To ward off, or prevent, the occurrence or effects of.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To turn aside or away.",
+    "example": "To avert the eyes from an object.",
+    "phonetic": "/əˈvɜːt/"
+  },
+  "relatedWords": [
+    "forestall"
+  ],
+  "updatedAt": "2026-07-22T03:51:55.272Z"
+}

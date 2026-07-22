@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1290,
+  "date": "2024-12-30",
+  "answer": "stare",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A persistent gaze.",
+    "nudge": "(construed with at) To look fixedly (at something).",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A persistent gaze.",
+    "example": "the stares of astonished passers-by",
+    "phonetic": "/stɛə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:20:32.915Z"
+}

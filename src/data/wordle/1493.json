@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1493,
+  "date": "2025-07-21",
+  "answer": "tizzy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A state of nervous excitement, confusion, or distress; a dither.",
+    "nudge": "A sixpence; a tester.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A state of nervous excitement, confusion, or distress; a dither."
+  },
+  "relatedWords": [
+    "dither",
+    "upset"
+  ],
+  "updatedAt": "2026-07-22T03:12:25.270Z"
+}

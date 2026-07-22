@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1843,
+  "date": "2026-07-06",
+  "answer": "toddy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A drink made from alcoholic liquor mixed with sugar, spice and hot water.",
+    "nudge": "The sweet sap from any of several tropical trees fermented to make an alcoholic drink.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A drink made from alcoholic liquor mixed with sugar, spice and hot water."
+  },
+  "updatedAt": "2026-07-22T02:58:21.221Z"
+}

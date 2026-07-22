@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1660,
+  "date": "2026-01-04",
+  "answer": "posse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group or company of people, originally especially one having hostile intent; a throng, a crowd.",
+    "nudge": "A group of people summoned to help law enforcement.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group or company of people, originally especially one having hostile intent; a throng, a crowd.",
+    "phonetic": "/ˈpɒ.si/"
+  },
+  "updatedAt": "2026-07-22T03:05:36.866Z"
+}

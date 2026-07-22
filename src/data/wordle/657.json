@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 657,
+  "date": "2023-04-07",
+  "answer": "locus",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A place or locality, especially a centre of activity or the scene of a crime.",
+    "nudge": "The set of all points whose coordinates satisfy a given equation or condition.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A place or locality, especially a centre of activity or the scene of a crime.",
+    "example": "The cafeteria was the locus of activity.",
+    "phonetic": "/ˈləʊkəs/"
+  },
+  "updatedAt": "2026-07-22T03:46:15.880Z"
+}

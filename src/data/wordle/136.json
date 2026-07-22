@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 136,
+  "date": "2021-11-02",
+  "answer": "great",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person of major significance, accomplishment or acclaim.",
+    "nudge": "The main division in a pipe organ, usually the loudest division.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person of major significance, accomplishment or acclaim.",
+    "example": "Newton and Einstein are two of the greats of the history of science.",
+    "phonetic": "/ɡɹeɪt/"
+  },
+  "relatedWords": [
+    "gr8",
+    "grt"
+  ],
+  "updatedAt": "2026-07-22T04:07:46.593Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 902,
+  "date": "2023-12-08",
+  "answer": "sharp",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The symbol ♯, placed after the name of a note in the key signature or before a note on the staff to indicate that the note is to be played a semitone higher.",
+    "nudge": "A note that is played a semitone higher than usual; denoted by the name of the note that is followed by the symbol ♯.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The symbol ♯, placed after the name of a note in the key signature or before a note on the staff to indicate that the note is to be played a semitone higher.",
+    "example": "The pitch pipe sounded out a perfect F♯ (F sharp).",
+    "phonetic": "/ʃɑːp/"
+  },
+  "relatedWords": [
+    "keen",
+    "razor",
+    "razor-sharp",
+    "pointed"
+  ],
+  "updatedAt": "2026-07-22T03:36:16.737Z"
+}

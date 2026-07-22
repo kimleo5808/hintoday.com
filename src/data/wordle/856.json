@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 856,
+  "date": "2023-10-23",
+  "answer": "tempo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A frequency or rate.",
+    "nudge": "A move which is part of one's own plan or strategy and forces, e.g. by means of a check or attacking a piece, the opponent to make a move which is not bad but of no use for him (the player gains a ___, the opponent loses a ___), or equivalently a player achieves the same result in fewer moves by one approach rather than another.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A frequency or rate.",
+    "phonetic": "/ˈtɛm.pəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:38:10.097Z"
+}

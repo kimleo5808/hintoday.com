@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1354,
+  "date": "2025-03-04",
+  "answer": "check",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A situation in which the king is directly threatened by an opposing piece.",
+    "nudge": "An inspection or examination.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A situation in which the king is directly threatened by an opposing piece.",
+    "example": "I don't know if she will be there, but it's worth a check.",
+    "phonetic": "/t͡ʃɛk/"
+  },
+  "relatedWords": [
+    "bill",
+    "cheque",
+    "checkmark",
+    "tick"
+  ],
+  "updatedAt": "2026-07-22T03:17:57.843Z"
+}

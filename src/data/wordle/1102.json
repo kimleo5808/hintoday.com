@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1102,
+  "date": "2024-06-25",
+  "answer": "savor",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The specific taste or smell of something.",
+    "nudge": "A distinctive sensation.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The specific taste or smell of something."
+  },
+  "updatedAt": "2026-07-22T03:28:09.820Z"
+}

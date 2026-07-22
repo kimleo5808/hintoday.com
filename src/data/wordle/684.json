@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 684,
+  "date": "2023-05-04",
+  "answer": "guppy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tiny freshwater fish, Poecilia reticulata, popular in home aquariums, that usually has a plain body and black or dark blue tail for the females and a more colorful tail for the males.",
+    "nudge": "By extension, any tiny fish.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tiny freshwater fish, Poecilia reticulata, popular in home aquariums, that usually has a plain body and black or dark blue tail for the females and a more colorful tail for the males.",
+    "example": "Fred kept a tank of guppies by the windowsill.",
+    "phonetic": "/ˈɡʌpi/"
+  },
+  "relatedWords": [
+    "millionfish"
+  ],
+  "updatedAt": "2026-07-22T03:45:10.341Z"
+}

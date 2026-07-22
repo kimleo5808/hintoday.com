@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 679,
+  "date": "2023-04-29",
+  "answer": "cedar",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A coniferous tree of the genus Cedrus in the family Pinaceae.",
+    "nudge": "A coniferous tree of the family Cupressaceae, especially of the genera Juniperus, Cupressus, Calocedrus, or Thuja.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A coniferous tree of the genus Cedrus in the family Pinaceae.",
+    "phonetic": "/ˈsiː.də/"
+  },
+  "updatedAt": "2026-07-22T03:45:22.893Z"
+}

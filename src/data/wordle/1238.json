@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1238,
+  "date": "2024-11-08",
+  "answer": "ready",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "To prepare; to make ___ for action.",
+    "nudge": "Prepared for immediate action or use.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Ready money; cash",
+    "example": "The porridge is ready to serve.",
+    "phonetic": "/ˈɹɛdi/"
+  },
+  "relatedWords": [
+    "yark",
+    "dexterous",
+    "easy",
+    "expert"
+  ],
+  "updatedAt": "2026-07-22T03:22:40.719Z"
+}

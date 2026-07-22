@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 270,
+  "date": "2022-03-16",
+  "answer": "cater",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "To provide, particularly:",
+    "nudge": "A person employed to obtain and maintain the storage of provisions, especially food.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Caterer",
+    "example": "The merchants are the purveyors of fine selections.",
+    "phonetic": "/ˈkeɪtə/"
+  },
+  "relatedWords": [
+    "manciple",
+    "obsonator",
+    "steward",
+    "grocer"
+  ],
+  "updatedAt": "2026-07-22T04:02:10.489Z"
+}

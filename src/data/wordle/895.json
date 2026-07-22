@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 895,
+  "date": "2023-12-01",
+  "answer": "taken",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To get into one's hands, possession or control, with or without force.",
+    "nudge": "To receive or accept (something) (especially something given or bestowed, awarded, etc).",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To get into one's hands, possession or control, with or without force.",
+    "example": "I'll take that plate off the table.",
+    "phonetic": "/ˈteɪkən/"
+  },
+  "relatedWords": [
+    "capture",
+    "conquer",
+    "seize",
+    "ingest"
+  ],
+  "updatedAt": "2026-07-22T03:36:33.340Z"
+}

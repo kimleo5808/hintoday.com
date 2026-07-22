@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 716,
+  "date": "2023-06-05",
+  "answer": "ennui",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A gripping listlessness or melancholia caused by boredom; depression.",
+    "nudge": "To make bored or listless; to weary.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A gripping listlessness or melancholia caused by boredom; depression.",
+    "phonetic": "/ɒnˈwiː/"
+  },
+  "relatedWords": [
+    "acedia",
+    "boredom",
+    "weltschmerz"
+  ],
+  "updatedAt": "2026-07-22T03:43:51.949Z"
+}

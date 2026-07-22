@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1365,
+  "date": "2025-03-15",
+  "answer": "ladle",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A deep-bowled spoon with a long, usually curved, handle.",
+    "nudge": "A container used in a foundry to transport and pour out molten metal.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A deep-bowled spoon with a long, usually curved, handle.",
+    "example": "One man ladled molten steel into the shot sleeve.",
+    "phonetic": "/ˈleɪ.dəl/"
+  },
+  "relatedWords": [
+    "dipper"
+  ],
+  "updatedAt": "2026-07-22T03:17:31.288Z"
+}

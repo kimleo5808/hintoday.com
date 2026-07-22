@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1533,
+  "date": "2025-08-30",
+  "answer": "elate",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make joyful or proud.",
+    "nudge": "To lift up; raise; elevate.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make joyful or proud.",
+    "phonetic": "/ɪˈleɪt/"
+  },
+  "updatedAt": "2026-07-22T03:10:49.968Z"
+}

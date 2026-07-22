@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1809,
+  "date": "2026-06-02",
+  "answer": "basis",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A physical base or foundation.",
+    "nudge": "A starting point, base or foundation for an argument or hypothesis.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A physical base or foundation.",
+    "example": "Cars must be checked on a yearly basis.",
+    "phonetic": "/ˈbeɪsɪs/"
+  },
+  "relatedWords": [
+    "base"
+  ],
+  "updatedAt": "2026-07-22T02:59:40.642Z"
+}

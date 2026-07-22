@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 889,
+  "date": "2023-11-25",
+  "answer": "guide",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone who ___, especially someone hired to show people around a place or an institution and offer information and explanation.",
+    "nudge": "A document or book that offers information or instruction; guidebook.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone who guides, especially someone hired to show people around a place or an institution and offer information and explanation.",
+    "example": "The guide led us around the museum and explained the exhibits.",
+    "phonetic": "/ɡaɪd/"
+  },
+  "updatedAt": "2026-07-22T03:36:47.803Z"
+}

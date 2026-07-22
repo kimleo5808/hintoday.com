@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1312,
+  "date": "2025-01-21",
+  "answer": "icing",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sweet glaze made primarily of sugar and often flavored, typically used for baked goods; frosting.",
+    "nudge": "A minor violation of ice hockey rules, occurring when a player shoots the puck from his/her side of the red line so that it crosses the goal line on the opponent's side. A team playing short-handed is not penalized for this.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sweet glaze made primarily of sugar and often flavored, typically used for baked goods; frosting.",
+    "example": "Milton Keynes have yet to ice a team this season",
+    "phonetic": "/ˈaɪsɪŋ/"
+  },
+  "updatedAt": "2026-07-22T03:19:38.537Z"
+}

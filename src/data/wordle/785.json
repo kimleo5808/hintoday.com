@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 785,
+  "date": "2023-08-13",
+  "answer": "wrath",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "To anger; to enrage.",
+    "nudge": "Wrathful; wroth; very angry.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Great anger.",
+    "example": "Homer relates an episode in the Trojan War that reveals the tragic consequences of the wrath of Achilles.",
+    "phonetic": "/ɹæθ/"
+  },
+  "relatedWords": [
+    "fury",
+    "ire"
+  ],
+  "updatedAt": "2026-07-22T03:41:03.350Z"
+}

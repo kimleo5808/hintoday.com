@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1532,
+  "date": "2025-08-29",
+  "answer": "graft",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small shoot or scion of a tree inserted in another tree, the stock of which is to support and nourish it. The two unite and become one tree, but the ___ determines the kind of fruit.",
+    "nudge": "A branch or portion of a tree growing from such a shoot.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small shoot or scion of a tree inserted in another tree, the stock of which is to support and nourish it. The two unite and become one tree, but the graft determines the kind of fruit.",
+    "phonetic": "/ɡɹæft/"
+  },
+  "relatedWords": [
+    "affix",
+    "attach",
+    "unite"
+  ],
+  "updatedAt": "2026-07-22T03:10:52.345Z"
+}

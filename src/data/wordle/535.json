@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 535,
+  "date": "2022-12-06",
+  "answer": "amber",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Ambergris, the waxy product of the sperm whale.",
+    "nudge": "A hard, generally yellow to brown translucent fossil resin, used for jewellery. One variety, blue ___, appears blue rather than yellow under direct sunlight.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Ambergris, the waxy product of the sperm whale.",
+    "example": "an amber codon, an amber mutation, an amber suppressor",
+    "phonetic": "/ˈam.bə/"
+  },
+  "relatedWords": [
+    "yellow",
+    "ambergris"
+  ],
+  "updatedAt": "2026-07-22T03:51:13.852Z"
+}

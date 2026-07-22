@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 591,
+  "date": "2023-01-31",
+  "answer": "cross",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A geometrical figure consisting of two straight lines or bars intersecting each other such that at least one of them is bisected by the other.",
+    "nudge": "Any geometric figure having this or a similar shape, such as a ___ of Lorraine or a Maltese ___.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A geometrical figure consisting of two straight lines or bars intersecting each other such that at least one of them is bisected by the other.",
+    "example": "Put a cross for a wrong answer and a tick for a right one.",
+    "phonetic": "/kɹɑs/"
+  },
+  "relatedWords": [
+    "hybrid",
+    "cross-fertilize",
+    "crossbreed",
+    "angry"
+  ],
+  "updatedAt": "2026-07-22T03:48:57.094Z"
+}

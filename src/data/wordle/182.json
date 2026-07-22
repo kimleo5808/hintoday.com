@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 182,
+  "date": "2021-12-18",
+  "answer": "champ",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Buddy, sport, mate (as a term of address)",
+    "nudge": "An ongoing winner in a game or contest.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Buddy, sport, mate (as a term of address)",
+    "example": "Whatcha doing, champ?",
+    "phonetic": "/t͡ʃæmp/"
+  },
+  "relatedWords": [
+    "paladin"
+  ],
+  "updatedAt": "2026-07-22T04:05:52.427Z"
+}

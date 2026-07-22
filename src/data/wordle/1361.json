@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1361,
+  "date": "2025-03-11",
+  "answer": "track",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A mark left by something that has passed along.",
+    "nudge": "A mark or impression left by the foot, either of man or animal.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A mark left by something that has passed along.",
+    "example": "Can you see any tracks in the snow?",
+    "phonetic": "/tɹæk/"
+  },
+  "relatedWords": [
+    "area",
+    "parcel",
+    "region",
+    "tract"
+  ],
+  "updatedAt": "2026-07-22T03:17:40.898Z"
+}

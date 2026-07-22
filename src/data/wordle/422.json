@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 422,
+  "date": "2022-08-15",
+  "answer": "poker",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A metal rod, generally of wrought iron, for adjusting the burning logs or coals in a fire; a firestick.",
+    "nudge": "A tool like a soldering iron for making ___ drawings.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A metal rod, generally of wrought iron, for adjusting the burning logs or coals in a fire; a firestick.",
+    "phonetic": "/ˈpəʊkə/"
+  },
+  "relatedWords": [
+    "firestick",
+    "stoker"
+  ],
+  "updatedAt": "2026-07-22T03:55:54.258Z"
+}

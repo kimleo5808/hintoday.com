@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1371,
+  "date": "2025-03-21",
+  "answer": "nudge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A gentle push.",
+    "nudge": "A feature of instant messaging software used to get the attention of another user, as by shaking the conversation window or playing a sound.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A gentle push.",
+    "example": "Since the machine was showing two lemons and a cherry, I decided to try a nudge.",
+    "phonetic": "/nʌdʒ/"
+  },
+  "updatedAt": "2026-07-22T03:17:16.562Z"
+}

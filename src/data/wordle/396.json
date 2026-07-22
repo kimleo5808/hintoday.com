@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 396,
+  "date": "2022-07-20",
+  "answer": "trite",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Often in reference to a word or phrase: used so many times that it is commonplace, or no longer interesting or effective; worn out, hackneyed.",
+    "nudge": "So well established as to be beyond debate: ___ law.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Often in reference to a word or phrase: used so many times that it is commonplace, or no longer interesting or effective; worn out, hackneyed.",
+    "phonetic": "/tɹaɪt/"
+  },
+  "updatedAt": "2026-07-22T03:56:59.046Z"
+}

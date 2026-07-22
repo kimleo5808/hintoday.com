@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 947,
+  "date": "2024-01-22",
+  "answer": "tweak",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sharp pinch or jerk; a twist or twitch.",
+    "nudge": "A slight adjustment or modification.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sharp pinch or jerk; a twist or twitch.",
+    "example": "a tweak of the nose",
+    "phonetic": "/twiːk/"
+  },
+  "updatedAt": "2026-07-22T03:34:28.114Z"
+}

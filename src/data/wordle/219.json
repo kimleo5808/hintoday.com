@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 219,
+  "date": "2022-01-24",
+  "answer": "knoll",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small mound or rounded hill.",
+    "nudge": "To ring (a bell) mournfully; to knell.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small mound or rounded hill.",
+    "phonetic": "/nəʊl/"
+  },
+  "updatedAt": "2026-07-22T04:04:16.172Z"
+}

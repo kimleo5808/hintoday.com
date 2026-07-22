@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1681,
+  "date": "2026-01-25",
+  "answer": "strut",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Protuberance, air pressure",
+    "nudge": "To swell; protuberate; bulge or spread out.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Protuberance, air pressure",
+    "example": "He strutted about the yard, thinking himself master of all he surveyed.",
+    "phonetic": "/stɹʌt/"
+  },
+  "relatedWords": [
+    "swagger",
+    "rib"
+  ],
+  "updatedAt": "2026-07-22T03:04:45.941Z"
+}

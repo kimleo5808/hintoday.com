@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1539,
+  "date": "2025-09-05",
+  "answer": "drift",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(physical) Movement; that which moves or is moved.",
+    "nudge": "The act or motion of ___; the force which impels or drives; an overpowering influence or impulse.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(physical) Movement; that which moves or is moved.",
+    "example": "genetic drift",
+    "phonetic": "/dɹɪft/"
+  },
+  "updatedAt": "2026-07-22T03:10:35.704Z"
+}

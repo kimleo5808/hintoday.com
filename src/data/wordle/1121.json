@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1121,
+  "date": "2024-07-14",
+  "answer": "video",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Television, television show, movie.",
+    "nudge": "A short film clip, with or without audio (as in a music ___, or one of the plethora of user-generated short movies on sites such as YouTube).",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Television, television show, movie.",
+    "phonetic": "/ˈvɪ.di.əʊ/"
+  },
+  "updatedAt": "2026-07-22T03:27:23.743Z"
+}

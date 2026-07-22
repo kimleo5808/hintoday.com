@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 892,
+  "date": "2023-11-28",
+  "answer": "scope",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The breadth, depth or reach of a subject; a domain.",
+    "nudge": "A device used in aiming a projectile, through which the person aiming looks at the intended target.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The breadth, depth or reach of a subject; a domain.",
+    "example": "the scope of an adverb",
+    "phonetic": "/ˈskoʊp/"
+  },
+  "updatedAt": "2026-07-22T03:36:40.552Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1217,
+  "date": "2024-10-18",
+  "answer": "stint",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A period of time spent doing or being something; a spell.",
+    "nudge": "Limit; bound; restraint; extent.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A period of time spent doing or being something; a spell.",
+    "example": "He had a stint in jail.",
+    "phonetic": "/stɪnt/"
+  },
+  "updatedAt": "2026-07-22T03:23:31.857Z"
+}

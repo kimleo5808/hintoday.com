@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1113,
+  "date": "2024-07-06",
+  "answer": "scoff",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Derision; ridicule; a derisive or mocking expression of scorn, contempt, or reproach.",
+    "nudge": "An object of scorn, mockery, or derision.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Derision; ridicule; a derisive or mocking expression of scorn, contempt, or reproach.",
+    "phonetic": "/skɒf/"
+  },
+  "relatedWords": [
+    "derision",
+    "ridicule",
+    "sneer",
+    "contemn"
+  ],
+  "updatedAt": "2026-07-22T03:27:43.395Z"
+}

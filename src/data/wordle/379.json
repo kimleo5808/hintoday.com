@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 379,
+  "date": "2022-07-03",
+  "answer": "lilac",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large shrub of the genus Syringa, especially Syringa vulgaris, bearing white, pale-pink or purple flowers.",
+    "nudge": "A flower of the ___ shrub.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large shrub of the genus Syringa, especially Syringa vulgaris, bearing white, pale-pink or purple flowers.",
+    "phonetic": "/ˈlaɪlək/"
+  },
+  "updatedAt": "2026-07-22T03:57:41.177Z"
+}

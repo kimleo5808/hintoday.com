@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1724,
+  "date": "2026-03-09",
+  "answer": "hasty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Acting in haste; being too hurried or quick",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Acting in haste; being too hurried or quick",
+    "example": "Without much thinking about it they made a hasty decision to buy it.",
+    "phonetic": "/ˈheɪsti/"
+  },
+  "updatedAt": "2026-07-22T03:03:02.169Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 622,
+  "date": "2023-03-03",
+  "answer": "squat",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Nothing; nothing whatsoever.",
+    "nudge": "A position assumed by bending deeply at the knees while resting on one's feet.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Nothing; nothing whatsoever.",
+    "phonetic": "/skwɒt/"
+  },
+  "updatedAt": "2026-07-22T03:47:41.086Z"
+}

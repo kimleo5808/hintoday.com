@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1044,
+  "date": "2024-04-28",
+  "answer": "prune",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The dried, wrinkled fruit of certain species of plum.",
+    "nudge": "An old woman, especially a wrinkly one.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A plum.",
+    "example": "A good grape grower will prune the vines once a year.",
+    "phonetic": "/pɹuːn/"
+  },
+  "updatedAt": "2026-07-22T03:30:31.153Z"
+}

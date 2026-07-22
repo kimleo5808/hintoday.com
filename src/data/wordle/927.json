@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 927,
+  "date": "2024-01-02",
+  "answer": "aging",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To cause to grow old; to impart the characteristics of age to.",
+    "nudge": "To postpone an action that would extinguish something, as a debt.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To cause to grow old; to impart the characteristics of age to.",
+    "example": "Grief ages us.",
+    "phonetic": "/ˈeɪ.dʒɪŋ/"
+  },
+  "relatedWords": [
+    "mature",
+    "elden"
+  ],
+  "updatedAt": "2026-07-22T03:35:16.587Z"
+}

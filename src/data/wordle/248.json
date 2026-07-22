@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 248,
+  "date": "2022-02-22",
+  "answer": "thorn",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sharp protective spine of a plant.",
+    "nudge": "Any shrub or small tree that bears ___, especially a hawthorn.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sharp protective spine of a plant.",
+    "example": "the cockspur thorn",
+    "phonetic": "/θɔːn/"
+  },
+  "updatedAt": "2026-07-22T04:03:04.734Z"
+}

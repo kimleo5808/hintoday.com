@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 271,
+  "date": "2022-03-17",
+  "answer": "movie",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A recorded sequence of images displayed on a screen at a rate sufficiently fast to create the appearance of motion.",
+    "nudge": "(usually plural) A cinema.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A recorded sequence of images displayed on a screen at a rate sufficiently fast to create the appearance of motion.",
+    "example": "Let's go to the movies.",
+    "phonetic": "/ˈmuːvi/"
+  },
+  "relatedWords": [
+    "film",
+    "flick",
+    "photoplay",
+    "picture"
+  ],
+  "updatedAt": "2026-07-22T04:02:08.106Z"
+}

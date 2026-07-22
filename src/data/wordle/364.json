@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 364,
+  "date": "2022-06-18",
+  "answer": "cacao",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tree, Theobroma ___, whose seed is used to make chocolate.",
+    "nudge": "This tree's seed, the cocoa bean.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tree, Theobroma cacao, whose seed is used to make chocolate.",
+    "phonetic": "/kəˈkeɪ̯əʊ̯/"
+  },
+  "updatedAt": "2026-07-22T03:58:17.871Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 86,
+  "date": "2021-09-13",
+  "answer": "goner",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone (or something) doomed; a hopeless case.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone (or something) doomed; a hopeless case.",
+    "example": "I'm a goner if this plan doesn't work.",
+    "phonetic": "/ˈɡɒnə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T04:09:55.397Z"
+}

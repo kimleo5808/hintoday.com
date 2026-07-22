@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 964,
+  "date": "2024-02-08",
+  "answer": "place",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(physical) An area; somewhere within an area.",
+    "nudge": "A location or position in space.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(physical) An area; somewhere within an area.",
+    "example": "I'm in a strange place at the moment.",
+    "phonetic": "/pleɪs/"
+  },
+  "relatedWords": [
+    "mindset",
+    "mood",
+    "location",
+    "position"
+  ],
+  "updatedAt": "2026-07-22T03:33:46.937Z"
+}

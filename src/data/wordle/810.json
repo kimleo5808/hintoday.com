@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 810,
+  "date": "2023-09-07",
+  "answer": "dwell",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A period of time in which a system or component remains in a given state.",
+    "nudge": "A brief pause in the motion of part of a mechanism to allow an operation to be completed.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A period of time in which a system or component remains in a given state.",
+    "phonetic": "/dwɛl/"
+  },
+  "updatedAt": "2026-07-22T03:40:02.454Z"
+}

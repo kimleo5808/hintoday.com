@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1739,
+  "date": "2026-03-24",
+  "answer": "brood",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The young of certain animals, especially a group of young birds or fowl hatched at one time by the same mother.",
+    "nudge": "The young of any egg-laying creature, especially if produced at the same time.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The young of certain animals, especially a group of young birds or fowl hatched at one time by the same mother.",
+    "example": "In some species of birds, both the mother and father brood the eggs.",
+    "phonetic": "/bɹuːd/"
+  },
+  "updatedAt": "2026-07-22T03:02:25.812Z"
+}

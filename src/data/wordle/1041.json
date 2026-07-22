@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1041,
+  "date": "2024-04-25",
+  "answer": "intro",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An introduction.",
+    "nudge": "The opening sequence at beginning of a film, television program, etc.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An introduction.",
+    "phonetic": "/ˈɪntɹoʊ/"
+  },
+  "updatedAt": "2026-07-22T03:30:38.418Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1368,
+  "date": "2025-03-18",
+  "answer": "timer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone or something which times.",
+    "nudge": "A device used to measure amounts of time.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone or something which times.",
+    "phonetic": "/ˈtaɪmɚ/"
+  },
+  "updatedAt": "2026-07-22T03:17:23.668Z"
+}

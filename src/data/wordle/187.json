@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 187,
+  "date": "2021-12-23",
+  "answer": "gripe",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A complaint, often a petty or trivial one.",
+    "nudge": "A wire rope, often used on davits and other life raft launching systems.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A complaint, often a petty or trivial one.",
+    "example": "the gripe of a sword",
+    "phonetic": "/ɡɹʌɪp/"
+  },
+  "relatedWords": [
+    "bitch",
+    "complain",
+    "whine",
+    "whinge"
+  ],
+  "updatedAt": "2026-07-22T04:05:38.447Z"
+}

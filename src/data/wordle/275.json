@@ -1,0 +1,14 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 275,
+  "date": "2022-03-21",
+  "answer": "their",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-07-22T04:01:58.537Z"
+}

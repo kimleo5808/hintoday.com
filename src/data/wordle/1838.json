@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1838,
+  "date": "2026-07-01",
+  "answer": "demur",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Stop; pause; hesitation as to proceeding; suspense of decision or action; scruple.",
+    "nudge": "To linger; to stay; to tarry",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Stop; pause; hesitation as to proceeding; suspense of decision or action; scruple.",
+    "example": "I demur to that statement.",
+    "phonetic": "/dɪˈmɜː/"
+  },
+  "updatedAt": "2026-07-22T02:58:32.635Z"
+}

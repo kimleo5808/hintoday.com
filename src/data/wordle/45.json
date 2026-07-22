@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 45,
+  "date": "2021-08-03",
+  "answer": "crate",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large open box or basket, used especially to transport fragile goods.",
+    "nudge": "(mildly) A vehicle (car, aircraft, spacecraft, etc.) seen as unreliable.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large open box or basket, used especially to transport fragile goods.",
+    "phonetic": "/kɹeɪt/"
+  },
+  "updatedAt": "2026-07-22T04:11:39.119Z"
+}

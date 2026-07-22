@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1811,
+  "date": "2026-06-04",
+  "answer": "alloy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A metal that is a combination of two or more elements, at least one of which is a metal.",
+    "nudge": "A metal of lesser value, mixed with a metal of greater value.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A metal that is a combination of two or more elements, at least one of which is a metal.",
+    "example": "gold without alloy"
+  },
+  "updatedAt": "2026-07-22T02:59:36.006Z"
+}

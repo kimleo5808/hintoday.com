@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 447,
+  "date": "2022-09-09",
+  "answer": "theme",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A subject of a talk or an artistic piece; a topic.",
+    "nudge": "A recurring idea; a motif.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A subject of a talk or an artistic piece; a topic.",
+    "example": "We themed the birthday party around superheroes.",
+    "phonetic": "/θiːm/"
+  },
+  "updatedAt": "2026-07-22T03:54:51.475Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 579,
+  "date": "2023-01-19",
+  "answer": "mucky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Covered in muck.",
+    "nudge": "Obscene, pornographic.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Covered in muck.",
+    "example": "a mucky magazine",
+    "phonetic": "/ˈmʌki/"
+  },
+  "relatedWords": [
+    "dirty",
+    "filthy",
+    "muddy",
+    "x-rated"
+  ],
+  "updatedAt": "2026-07-22T03:49:26.351Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 829,
+  "date": "2023-09-26",
+  "answer": "loyal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having or demonstrating undivided and constant support for someone or something.",
+    "nudge": "Firm in allegiance to a person or institution.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having or demonstrating undivided and constant support for someone or something.",
+    "phonetic": "/ˈlɔɪəl/"
+  },
+  "updatedAt": "2026-07-22T03:39:15.897Z"
+}

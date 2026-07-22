@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 658,
+  "date": "2023-04-08",
+  "answer": "ledge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A shelf on which articles may be laid; also, that which resembles such a shelf in form or use, as a projecting ridge or part, or a molding or edge in joinery.",
+    "nudge": "A shelf, ridge, or reef, of rocks.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A shelf on which articles may be laid; also, that which resembles such a shelf in form or use, as a projecting ridge or part, or a molding or edge in joinery.",
+    "example": "http//www.independent.co.uk/sport/football/news-and-comment/pete-jenson-adebayors-fresh-start-means-hard-work-short-hair-ndash-and-vital-goals-2263767.html, http//www.telegraph.co.uk/sport/tennis/wimbledon/8605605/Andy-Murray-v-Feliciano-Lopez-at-Wimbledon-2011-as-it-happened.html, https//web.archive.org/web/20121109021139/http://www.bbc.co.uk/sport/0/olympics/19083758",
+    "phonetic": "/lɛdʒ/"
+  },
+  "updatedAt": "2026-07-22T03:46:13.462Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 775,
+  "date": "2023-08-03",
+  "answer": "party",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person or group of people constituting a particular side in a contract or legal action.",
+    "nudge": "A group of people forming one side in a given dispute, contest etc.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person or group of people constituting a particular side in a contract or legal action.",
+    "example": "The contract requires that the party of the first part pay the fee.",
+    "phonetic": "/ˈpɑ(ː)ɾi/"
+  },
+  "relatedWords": [
+    "bash",
+    "do",
+    "rave"
+  ],
+  "updatedAt": "2026-07-22T03:41:27.670Z"
+}

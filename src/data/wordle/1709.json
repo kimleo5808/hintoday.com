@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1709,
+  "date": "2026-02-22",
+  "answer": "guava",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tropical tree or shrub of the myrtle family, Psidium guajava.",
+    "nudge": "Its yellowish tropical fruit, 1¼ to 2 inches, globular or pear-shaped with thin, yellow, green or brown skin, is often made into jams and jellies. The meat is yellowish or pale green to pink in color.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tropical tree or shrub of the myrtle family, Psidium guajava.",
+    "phonetic": "/ˈɡwɑvə/"
+  },
+  "updatedAt": "2026-07-22T03:03:38.142Z"
+}

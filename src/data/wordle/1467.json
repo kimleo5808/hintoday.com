@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1467,
+  "date": "2025-06-25",
+  "answer": "comfy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Comfortable.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Comfortable.",
+    "example": "The robe and slippers were so warm and comfy she just fell asleep in her chair.",
+    "phonetic": "/ˈkʌm.fi/"
+  },
+  "updatedAt": "2026-07-22T03:13:26.894Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1071,
+  "date": "2024-05-25",
+  "answer": "titan",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something or someone of very large stature, greatness, or godliness.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something or someone of very large stature, greatness, or godliness.",
+    "phonetic": "/ˈtaɪtən/"
+  },
+  "updatedAt": "2026-07-22T03:29:25.496Z"
+}

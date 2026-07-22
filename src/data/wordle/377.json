@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 377,
+  "date": "2022-07-01",
+  "answer": "pinto",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A horse with a patchy coloration that includes white.",
+    "nudge": "Pied, mottled.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A horse with a patchy coloration that includes white.",
+    "phonetic": "/ˈpɪntəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:57:46.002Z"
+}

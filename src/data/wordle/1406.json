@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1406,
+  "date": "2025-04-25",
+  "answer": "known",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To perceive the truth or factuality of; to be certain of or that.",
+    "nudge": "To be aware of; to be cognizant of.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To perceive the truth or factuality of; to be certain of or that.",
+    "example": "He knew something terrible was going to happen.",
+    "phonetic": "/nəʊn/"
+  },
+  "relatedWords": [
+    "coitize"
+  ],
+  "updatedAt": "2026-07-22T03:15:53.165Z"
+}

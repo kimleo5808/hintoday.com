@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 293,
+  "date": "2022-04-08",
+  "answer": "scare",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A minor fright.",
+    "nudge": "A cause of slight terror; something that inspires fear or dread.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A minor fright.",
+    "example": "Johnny had a bad scare last night.",
+    "phonetic": "/skɛə/"
+  },
+  "updatedAt": "2026-07-22T04:01:12.405Z"
+}

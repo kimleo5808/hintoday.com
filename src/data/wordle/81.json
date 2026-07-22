@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 81,
+  "date": "2021-09-08",
+  "answer": "parry",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A defensive or deflective action; an act of ___.",
+    "nudge": "A simple defensive action designed to deflect an attack, performed with the forte of the blade.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A defensive or deflective action; an act of parrying.",
+    "phonetic": "/ˈpæɹi/"
+  },
+  "updatedAt": "2026-07-22T04:10:08.761Z"
+}

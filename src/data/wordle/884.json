@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 884,
+  "date": "2023-11-20",
+  "answer": "candy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Edible, sweet-tasting confectionery containing sugar, or sometimes artificial sweeteners, and often flavored with fruit, chocolate, nuts, herbs and spices, or artificial flavors.",
+    "nudge": "A piece of confectionery of this kind.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Edible, sweet-tasting confectionery containing sugar, or sometimes artificial sweeteners, and often flavored with fruit, chocolate, nuts, herbs and spices, or artificial flavors.",
+    "example": "Fruits preserved in sugar candy after a time.",
+    "phonetic": "/ˈkændi/"
+  },
+  "relatedWords": [
+    "confectionery",
+    "lollies",
+    "sweet",
+    "lolly"
+  ],
+  "updatedAt": "2026-07-22T03:36:59.942Z"
+}

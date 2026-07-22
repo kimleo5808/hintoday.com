@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 300,
+  "date": "2022-04-15",
+  "answer": "shame",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Uncomfortable or painful feeling due to recognition or consciousness of one's own impropriety or dishonor or something being exposed that should have been kept private.",
+    "nudge": "Something to regret.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Uncomfortable or painful feeling due to recognition or consciousness of one's own impropriety or dishonor or something being exposed that should have been kept private.",
+    "example": "The teenager couldn’t bear the shame of introducing his parents.",
+    "phonetic": "/ʃeɪm/"
+  },
+  "relatedWords": [
+    "dishonor",
+    "humiliation",
+    "mortification",
+    "pity"
+  ],
+  "updatedAt": "2026-07-22T04:00:55.623Z"
+}

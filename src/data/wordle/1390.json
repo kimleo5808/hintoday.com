@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1390,
+  "date": "2025-04-09",
+  "answer": "wheat",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of several cereal grains, of the genus Triticum, that yields flour as used in bakery.",
+    "nudge": "A light brown colour, like that of ___.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of several cereal grains, of the genus Triticum, that yields flour as used in bakery.",
+    "phonetic": "/wiːt/"
+  },
+  "updatedAt": "2026-07-22T03:16:30.789Z"
+}

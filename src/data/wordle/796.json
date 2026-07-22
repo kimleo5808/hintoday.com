@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 796,
+  "date": "2023-08-24",
+  "answer": "wordy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Using an excessive number of words.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Using an excessive number of words.",
+    "example": "The story was long and very wordy.",
+    "phonetic": "/ˈwɝdi/"
+  },
+  "relatedWords": [
+    "pleonastic",
+    "sesquipedalian",
+    "verbose"
+  ],
+  "updatedAt": "2026-07-22T03:40:36.728Z"
+}

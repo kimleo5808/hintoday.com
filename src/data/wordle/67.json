@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 67,
+  "date": "2021-08-25",
+  "answer": "crass",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Coarse; crude; unrefined or insensitive; lacking discrimination",
+    "nudge": "Materialistic",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Coarse; crude; unrefined or insensitive; lacking discrimination",
+    "phonetic": "/kɹæs/"
+  },
+  "updatedAt": "2026-07-22T04:10:43.278Z"
+}

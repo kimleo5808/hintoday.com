@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1239,
+  "date": "2024-11-09",
+  "answer": "swell",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To become bigger, especially due to being engorged.",
+    "nudge": "To cause to become bigger.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To become bigger, especially due to being engorged.",
+    "example": "Rains and dissolving snow swell the rivers in spring.",
+    "phonetic": "/swɛl/"
+  },
+  "relatedWords": [
+    "dandy",
+    "dude",
+    "toff",
+    "fork"
+  ],
+  "updatedAt": "2026-07-22T03:22:38.322Z"
+}

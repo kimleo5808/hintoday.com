@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1653,
+  "date": "2025-12-28",
+  "answer": "abbot",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The superior or head of an abbey or monastery.",
+    "nudge": "The pastor and/or administrator of an order, including minor and major orders starting with the minor order of porter.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The superior or head of an abbey or monastery.",
+    "example": "The newly appointed abbot decided to take a tour of the abbey with the cardinal's emissary.",
+    "phonetic": "/ˈæb.ət/"
+  },
+  "updatedAt": "2026-07-22T03:05:54.066Z"
+}

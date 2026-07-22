@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 411,
+  "date": "2022-08-04",
+  "answer": "rhyme",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "___ verse (poetic form)",
+    "nudge": "A thought expressed in verse; a verse; a poem; a tale told in verse.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Rhyming verse (poetic form)",
+    "example": "Many editors say they don't want stories written in rhyme.",
+    "phonetic": "/ɹaɪm/"
+  },
+  "updatedAt": "2026-07-22T03:56:22.148Z"
+}

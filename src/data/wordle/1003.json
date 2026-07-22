@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1003,
+  "date": "2024-03-18",
+  "answer": "spelt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To read (something) as though letter by letter; to peruse slowly or with effort.",
+    "nudge": "(sometimes with “out”) To write or say the letters that form a word or part of a word.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To read (something) as though letter by letter; to peruse slowly or with effort.",
+    "example": "I find it difficult to spell because I'm dyslexic.",
+    "phonetic": "/ˈspɛlt/"
+  },
+  "relatedWords": [
+    "comprise",
+    "forebode",
+    "mean",
+    "signify"
+  ],
+  "updatedAt": "2026-07-22T03:32:11.931Z"
+}

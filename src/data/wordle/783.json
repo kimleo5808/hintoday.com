@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 783,
+  "date": "2023-08-11",
+  "answer": "hello",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "\"___!\" or an equivalent greeting.",
+    "nudge": "To greet with \"___\".",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "\"Hello!\" or an equivalent greeting.",
+    "example": "Hello, everyone.",
+    "phonetic": "/həˈləʊ/"
+  },
+  "relatedWords": [
+    "greeting"
+  ],
+  "updatedAt": "2026-07-22T03:41:08.325Z"
+}

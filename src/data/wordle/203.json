@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 203,
+  "date": "2022-01-08",
+  "answer": "crank",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bent piece of an axle or shaft, or an attached arm perpendicular, or nearly so, to the end of a shaft or wheel, used to impart a rotation to a wheel or other mechanical device; also used to change circular into reciprocating motion, or reciprocating into circular motion.",
+    "nudge": "The act of converting power into motion, by turning a crankshaft.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bent piece of an axle or shaft, or an attached arm perpendicular, or nearly so, to the end of a shaft or wheel, used to impart a rotation to a wheel or other mechanical device; also used to change circular into reciprocating motion, or reciprocating into circular motion.",
+    "example": "I grind my coffee by hand with a coffee grinder with a crank handle.",
+    "phonetic": "/kɹæŋk/"
+  },
+  "relatedWords": [
+    "cock",
+    "dick",
+    "crackpot",
+    "kook"
+  ],
+  "updatedAt": "2026-07-22T04:04:59.019Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1516,
+  "date": "2025-08-13",
+  "answer": "kefir",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fermented milk drink from the Caucasus and Eastern Europe, similar to yogurt but more liquidy.",
+    "nudge": "A disbeliever, a denier: someone who denies the truths from Allah; or more broadly any non-Muslim.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fermented milk drink from the Caucasus and Eastern Europe, similar to yogurt but more liquidy.",
+    "phonetic": "/kəˈfɪə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:11:30.555Z"
+}

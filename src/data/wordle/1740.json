@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1740,
+  "date": "2026-03-25",
+  "answer": "wiser",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Showing good judgement or the benefit of experience.",
+    "nudge": "Disrespectful.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Showing good judgement or the benefit of experience.",
+    "example": "\"It is a profitable thing, if one is wise, to seem foolish\" - Aeschylus",
+    "phonetic": "/ˈwaɪzə/"
+  },
+  "updatedAt": "2026-07-22T03:02:23.438Z"
+}

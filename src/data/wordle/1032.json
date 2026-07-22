@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1032,
+  "date": "2024-04-16",
+  "answer": "shank",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The part of the leg between the knee and the ankle.",
+    "nudge": "Meat from that part of an animal.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The part of the leg between the knee and the ankle.",
+    "example": "the shank of the morning",
+    "phonetic": "/ʃæŋk/"
+  },
+  "relatedWords": [
+    "shiv",
+    "depants"
+  ],
+  "updatedAt": "2026-07-22T03:31:01.838Z"
+}

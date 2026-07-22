@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1276,
+  "date": "2024-12-16",
+  "answer": "boast",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A brag; ostentatious positive appraisal of oneself.",
+    "nudge": "Something that one brags about.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A brag; ostentatious positive appraisal of oneself.",
+    "example": "It was his regular boast that he could eat two full English breakfasts in one sitting.",
+    "phonetic": "/bəʊst/"
+  },
+  "relatedWords": [
+    "brag"
+  ],
+  "updatedAt": "2026-07-22T03:21:07.729Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 938,
+  "date": "2024-01-13",
+  "answer": "heard",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(stative) To perceive sounds through the ear.",
+    "nudge": "(stative) To perceive (a sound, or something producing a sound) with the ear, to recognize (something) in an auditory way.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(stative) To perceive sounds through the ear.",
+    "example": "I was deaf, and now I can hear.",
+    "phonetic": "/hiːɹd/"
+  },
+  "updatedAt": "2026-07-22T03:34:49.857Z"
+}

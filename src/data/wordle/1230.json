@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1230,
+  "date": "2024-10-31",
+  "answer": "weird",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Fate; destiny; luck.",
+    "nudge": "A prediction.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Fate; destiny; luck.",
+    "example": "There are lots of weird people in this place.",
+    "phonetic": "/ˈwiːəd/"
+  },
+  "relatedWords": [
+    "norns",
+    "kismet",
+    "lot",
+    "orlay"
+  ],
+  "updatedAt": "2026-07-22T03:23:00.290Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1755,
+  "date": "2026-04-09",
+  "answer": "laden",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To fill or load (related to cargo or a shipment).",
+    "nudge": "To weigh down, oppress, or burden.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To fill or load (related to cargo or a shipment).",
+    "example": "to lade water out of a tub, or into a cistern",
+    "phonetic": "/ˈleɪdən/"
+  },
+  "updatedAt": "2026-07-22T03:01:47.178Z"
+}

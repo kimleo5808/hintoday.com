@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 402,
+  "date": "2022-07-26",
+  "answer": "cinch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A simple saddle girth used in Mexico.",
+    "nudge": "Something that is very easy to do.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A simple saddle girth used in Mexico.",
+    "example": "No problem. It's a cinch.",
+    "phonetic": "/sɪntʃ/"
+  },
+  "relatedWords": [
+    "breeze",
+    "cakewalk",
+    "doddle",
+    "walkover"
+  ],
+  "updatedAt": "2026-07-22T03:56:44.272Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1769,
+  "date": "2026-04-23",
+  "answer": "tweet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sound of a bird; any short high-pitched sound or whistle.",
+    "nudge": "An entry posted on the microblogging service Twitter.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sound of a bird; any short high-pitched sound or whistle.",
+    "phonetic": "/twiːt/"
+  },
+  "updatedAt": "2026-07-22T03:01:14.662Z"
+}

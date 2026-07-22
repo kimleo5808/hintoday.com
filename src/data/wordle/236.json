@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 236,
+  "date": "2022-02-10",
+  "answer": "pause",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A button whose functions are ___ and resuming something, such as a DVD player, a video game or a computer.",
+    "nudge": "A temporary stop or rest; an intermission of action; interruption; suspension; cessation.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A button whose functions are pausing and resuming something, such as a DVD player, a video game or a computer.",
+    "example": "Teach the pupil to mind the pauses.",
+    "phonetic": "/pɔːz/"
+  },
+  "relatedWords": [
+    "break",
+    "holiday",
+    "recess",
+    "hiatus"
+  ],
+  "updatedAt": "2026-07-22T04:03:35.019Z"
+}

@@ -1,0 +1,89 @@
+---
+// Wordle progressive hints (4 tiers: category -> vowels & repeats -> first
+// letter -> masked nudge) + letter-by-letter reveal + gated word reveal.
+// Green ramp (Wordle's motif — outline styling only, never the NYT tile grid).
+// Answer is in the HTML, only visually collapsed. Past puzzles pass answerOpen.
+import Icon from './Icon.astro';
+import LetterReveal from './LetterReveal.astro';
+import type { WordlePuzzle } from '../lib/wordle';
+
+export interface Props {
+  puzzle: WordlePuzzle;
+  answerOpen?: boolean;
+}
+const { puzzle, answerOpen = false } = Astro.props;
+const { hints } = puzzle;
+const posLabel = hints.partOfSpeech ? `It's a ${hints.partOfSpeech}. ` : '';
+const vowelLabel = hints.vowels === 1 ? 'just one vowel' : `${hints.vowels} vowels`;
+const repeatLabel = hints.hasRepeat
+  ? 'one letter appears more than once'
+  : 'all five letters are different';
+const word = puzzle.answer.toUpperCase();
+
+const steps = [
+  { n: 1, label: 'Category', body: `${posLabel}${hints.theme}` },
+  { n: 2, label: 'Vowels & repeats', bodyHtml: `Today's word has <strong>${vowelLabel}</strong>, and <strong>${repeatLabel}</strong>.` },
+  { n: 3, label: 'First letter', bodyHtml: `It starts with <strong>${hints.firstLetter}</strong>.` },
+  ...(hints.nudge ? [{ n: 4, label: 'Getting closer', body: hints.nudge }] : []),
+];
+---
+
+<ol class="steps">
+  {steps.map((s) => (
+    <li>
+      <details class="hint">
+        <summary>
+          <span class="step-num" aria-hidden="true">{s.n}</span>
+          <span class="step-label"><span class="step-kicker">Hint {s.n}</span>{s.label}</span>
+        </summary>
+        <div class="hint-body">{s.bodyHtml ? <Fragment set:html={s.bodyHtml} /> : s.body}</div>
+      </details>
+    </li>
+  ))}
+</ol>
+
+<LetterReveal word={puzzle.answer} />
+
+<details class="answer" id="answer" open={answerOpen}>
+  <summary><Icon name="unlock" size={20} class="answer-icon" /><span>Reveal the word</span></summary>
+  <div class="answer-body">
+    <p class="answer-kicker">Wordle answer #{puzzle.puzzleNumber}</p>
+    <p class="answer-word">{word}</p>
+    <p class="answer-note">
+      {hints.partOfSpeech && <span class="answer-pos">{hints.partOfSpeech}</span>}
+      {puzzle.wordFile?.phonetic && <span class="answer-ph">{puzzle.wordFile.phonetic}</span>}
+    </p>
+  </div>
+</details>
+
+<style>
+  .steps { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+  details.hint { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); box-shadow: var(--shadow-sm); border-left: 5px solid var(--line); }
+  details.hint[open] { box-shadow: var(--shadow-md); }
+  .steps li:nth-child(1) details.hint { border-left-color: #bbf7d0; }
+  .steps li:nth-child(2) details.hint { border-left-color: #4ade80; }
+  .steps li:nth-child(3) details.hint { border-left-color: #22c55e; }
+  .steps li:nth-child(4) details.hint { border-left-color: #16a34a; }
+  summary { cursor: pointer; padding: 0.9rem 1.1rem; font-weight: 700; list-style: none; display: flex; align-items: center; gap: 0.9rem; }
+  summary::-webkit-details-marker { display: none; }
+  .step-num { flex: 0 0 auto; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: #dcfce7; color: #15803d; font-weight: 800; font-size: 0.98rem; }
+  .step-label { display: flex; flex-direction: column; line-height: 1.2; }
+  .step-kicker { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+  summary::after { content: '＋'; margin-left: auto; color: var(--muted); font-weight: 700; }
+  details[open] > summary::after { content: '－'; }
+  summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: var(--radius-sm); }
+  .hint-body { padding: 0 1.1rem 1.1rem 4.1rem; color: var(--fg); }
+
+  details.answer { margin-top: 1.2rem; border: 1px solid color-mix(in srgb, var(--reveal) 40%, var(--line)); border-left: 5px solid var(--reveal); border-radius: var(--radius-sm); background: var(--card); box-shadow: var(--shadow-md); overflow: hidden; }
+  details.answer > summary { color: var(--reveal-ink); background: var(--reveal); padding: 1.05rem 1.2rem; font-size: 1.08rem; }
+  details.answer > summary::after { color: var(--reveal-ink); opacity: 0.9; }
+  .answer-body { padding: 0.5rem 1.2rem 1.3rem; }
+  .answer-kicker { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0.7rem 0 0.1rem; }
+  .answer-word { font-size: clamp(2.2rem, 7vw, 3rem); line-height: 1.05; font-weight: 800; letter-spacing: 0.14em; color: var(--fg); margin: 0.1rem 0 0.4rem; }
+  details.answer[open] .answer-word { animation: pop 0.34s cubic-bezier(0.2, 0.8, 0.2, 1.15); }
+  @keyframes pop { 0% { opacity: 0; transform: scale(0.8); } 100% { opacity: 1; transform: scale(1); } }
+  .answer-note { color: var(--muted); font-size: 0.95rem; margin: 0; display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+  .answer-pos { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #15803d; background: #dcfce7; padding: 0.18rem 0.55rem; border-radius: var(--radius-pill); }
+  .answer-ph { font-family: var(--font-mono); font-size: 0.9rem; }
+  @media (prefers-reduced-motion: reduce) { details.answer[open] .answer-word { animation: none; } }
+</style>

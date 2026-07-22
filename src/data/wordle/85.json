@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 85,
+  "date": "2021-09-12",
+  "answer": "greet",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To welcome in a friendly manner, either in person or through another means e.g. writing or over the phone/internet",
+    "nudge": "To arrive at or reach, or meet (talking of something which brings joy)",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To welcome in a friendly manner, either in person or through another means e.g. writing or over the phone/internet",
+    "example": "A brilliant dawn greeted her eyes as she looked out of the window.",
+    "phonetic": "/ɡɹiːt/"
+  },
+  "updatedAt": "2026-07-22T04:09:57.842Z"
+}

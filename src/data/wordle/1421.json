@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1421,
+  "date": "2025-05-10",
+  "answer": "yeast",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An often humid, yellowish froth produced by fermenting malt worts, and used to brew beer, leaven bread, and also used in certain medicines.",
+    "nudge": "A single-celled fungus of a wide variety of taxonomic families.",
+    "letters": 5,
+    "firstLetter": "Y",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An often humid, yellowish froth produced by fermenting malt worts, and used to brew beer, leaven bread, and also used in certain medicines.",
+    "phonetic": "/iːst/"
+  },
+  "updatedAt": "2026-07-22T03:15:17.325Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 664,
+  "date": "2023-04-14",
+  "answer": "thief",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who carries out a theft.",
+    "nudge": "One who steals another person's property, especially by stealth and without using force or violence.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who carries out a theft.",
+    "phonetic": "/θiːf/"
+  },
+  "updatedAt": "2026-07-22T03:45:58.891Z"
+}

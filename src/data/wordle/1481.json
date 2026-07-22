@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1481,
+  "date": "2025-07-09",
+  "answer": "novel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Newly made, formed or evolved; having no precedent; of recent origin; new.",
+    "nudge": "Original, especially in an interesting way; new and striking; not of the typical or ordinary type.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Newly made, formed or evolved; having no precedent; of recent origin; new.",
+    "phonetic": "/ˈnɒvl̩/"
+  },
+  "relatedWords": [
+    "unusual"
+  ],
+  "updatedAt": "2026-07-22T03:12:53.731Z"
+}

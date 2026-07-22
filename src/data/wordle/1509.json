@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1509,
+  "date": "2025-08-06",
+  "answer": "groan",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A low, mournful sound uttered in pain or grief.",
+    "nudge": "A low, guttural sound uttered in frustration, disapproval, or ecstasy.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A low, mournful sound uttered in pain or grief.",
+    "example": "The wooden table groaned under the weight of the banquet.",
+    "phonetic": "/ɡɹəʊn/"
+  },
+  "updatedAt": "2026-07-22T03:11:47.503Z"
+}

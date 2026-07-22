@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 860,
+  "date": "2023-10-27",
+  "answer": "noble",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An aristocrat; one of aristocratic blood.",
+    "nudge": "A medieval gold coin of England in the 14th and 15th centuries, usually valued at 6s 8d.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An aristocrat; one of aristocratic blood.",
+    "example": "This country house was occupied by nobles in the 16th century.",
+    "phonetic": "/ˈnəʊbəl/"
+  },
+  "relatedWords": [
+    "great",
+    "honorable",
+    "superior"
+  ],
+  "updatedAt": "2026-07-22T03:37:58.467Z"
+}

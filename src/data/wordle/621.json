@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 621,
+  "date": "2023-03-02",
+  "answer": "above",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something, especially a person's name in legal documents, that appears higher on the same page or on a preceding page.",
+    "nudge": "Higher authority.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Heaven.",
+    "example": "He's in a better place now, floating free as the clouds above.",
+    "phonetic": "/əˈbʌv/"
+  },
+  "updatedAt": "2026-07-22T03:47:43.462Z"
+}

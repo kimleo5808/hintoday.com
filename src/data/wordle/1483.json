@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1483,
+  "date": "2025-07-11",
+  "answer": "brand",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A conflagration; a flame.",
+    "nudge": "A piece of burning wood or peat, or a glowing cinder.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A conflagration; a flame.",
+    "example": "To burn something to brands and ashes.",
+    "phonetic": "/bɹand/"
+  },
+  "relatedWords": [
+    "logo",
+    "marque",
+    "trademark",
+    "tradename"
+  ],
+  "updatedAt": "2026-07-22T03:12:48.784Z"
+}

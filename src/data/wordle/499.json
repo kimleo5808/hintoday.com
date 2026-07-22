@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 499,
+  "date": "2022-10-31",
+  "answer": "aptly",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In an apt or suitable manner; fitly; appropriately",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In an apt or suitable manner; fitly; appropriately",
+    "example": "My friend, aptly nicknamed \"Shorty\"",
+    "phonetic": "/ˈæp(t).li/"
+  },
+  "updatedAt": "2026-07-22T03:52:41.218Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 30,
+  "date": "2021-07-19",
+  "answer": "pride",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The quality or state of being proud; an unreasonable overestimation of one's own superiority in terms of talents, looks, wealth, importance etc., which manifests itself in lofty airs, distance, reserve and often contempt of others.",
+    "nudge": "(often with of or in) A sense of one's own worth, and abhorrence of what is beneath or unworthy of one; lofty self-respect; noble self-esteem; elevation of character; dignified bearing; proud delight; -- in a good sense.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The quality or state of being proud; an unreasonable overestimation of one's own superiority in terms of talents, looks, wealth, importance etc., which manifests itself in lofty airs, distance, reserve and often contempt of others.",
+    "example": "He had pride of ownership in his department.",
+    "phonetic": "/pɹaɪd/"
+  },
+  "relatedWords": [
+    "dignity",
+    "prid",
+    "sandpiper",
+    "conceit"
+  ],
+  "updatedAt": "2026-07-22T04:12:18.177Z"
+}

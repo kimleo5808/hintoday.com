@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 242,
+  "date": "2022-02-16",
+  "answer": "caulk",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A pointed projection on a horseshoe to prevent it slipping.",
+    "nudge": "A spike on the sole of a boot to prevent slipping, particularly used in logging",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A pointed projection on a horseshoe to prevent it slipping.",
+    "phonetic": "/kɑk/"
+  },
+  "updatedAt": "2026-07-22T04:03:20.340Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 858,
+  "date": "2023-10-25",
+  "answer": "retry",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Another attempt.",
+    "nudge": "To try or attempt again.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Another attempt.",
+    "example": "to retry connecting to the Internet after an error",
+    "phonetic": "/riˈtɹaɪ/"
+  },
+  "updatedAt": "2026-07-22T03:38:05.225Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 181,
+  "date": "2021-12-17",
+  "answer": "peach",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tree (Prunus persica), native to China and now widely cultivated throughout temperate regions, having pink flowers and edible fruit.",
+    "nudge": "The soft juicy stone fruit of the ___ tree, having yellow flesh, downy, red-tinted yellow skin, and a deeply sculptured pit or stone containing a single seed.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tree (Prunus persica), native to China and now widely cultivated throughout temperate regions, having pink flowers and edible fruit.",
+    "phonetic": "/piːt͡ʃ/"
+  },
+  "relatedWords": [
+    "peachtree",
+    "agreeable",
+    "fair",
+    "orange"
+  ],
+  "updatedAt": "2026-07-22T04:05:54.787Z"
+}

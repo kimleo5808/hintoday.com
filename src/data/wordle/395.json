@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 395,
+  "date": "2022-07-19",
+  "answer": "angry",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Displaying or feeling anger.",
+    "nudge": "(said about a wound or a rash) Inflamed and painful.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Displaying or feeling anger.",
+    "example": "An angry mob started looting the warehouse.",
+    "phonetic": "/ˈæŋ.ɡɹi/"
+  },
+  "relatedWords": [
+    "annoyed",
+    "apoplectic",
+    "enraged",
+    "furious"
+  ],
+  "updatedAt": "2026-07-22T03:57:01.501Z"
+}

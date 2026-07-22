@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 486,
+  "date": "2022-10-18",
+  "answer": "exist",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(stative) to be; have existence; have being or reality",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(stative) to be; have existence; have being or reality",
+    "phonetic": "/ɪɡˈzɪst/"
+  },
+  "relatedWords": [
+    "be"
+  ],
+  "updatedAt": "2026-07-22T03:53:13.269Z"
+}

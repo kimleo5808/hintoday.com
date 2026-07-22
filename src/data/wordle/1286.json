@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1286,
+  "date": "2024-12-26",
+  "answer": "affix",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which is ___; an appendage.",
+    "nudge": "A bound morpheme added to the word’s stem's end.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which is affixed; an appendage.",
+    "example": "to affix a stigma to a person"
+  },
+  "relatedWords": [
+    "addition",
+    "supplement",
+    "postfix",
+    "suffix"
+  ],
+  "updatedAt": "2026-07-22T03:20:42.741Z"
+}

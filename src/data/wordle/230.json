@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 230,
+  "date": "2022-02-04",
+  "answer": "pleat",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fold in the fabric of a garment, usually a skirt, as a part of the design of the garment, with the purpose of adding controlled fullness and freedom of movement, or taking up excess fabric. There are many types of ___, differing in their construction and appearance.",
+    "nudge": "A fold in an organ, usually a longitudinal fold in a long leaf such as that of palmetto, lending it stiffness.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fold in the fabric of a garment, usually a skirt, as a part of the design of the garment, with the purpose of adding controlled fullness and freedom of movement, or taking up excess fabric. There are many types of pleats, differing in their construction and appearance.",
+    "phonetic": "/pliːt/"
+  },
+  "updatedAt": "2026-07-22T04:03:49.798Z"
+}

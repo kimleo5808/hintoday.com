@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 717,
+  "date": "2023-06-06",
+  "answer": "scout",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person sent out to gain and bring in tidings; especially, one employed in war to gain information about the enemy and ground.",
+    "nudge": "An act of ___ or reconnoitering.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person sent out to gain and bring in tidings; especially, one employed in war to gain information about the enemy and ground.",
+    "example": "to scout an idea or an apology",
+    "phonetic": "[skʌʊt]"
+  },
+  "updatedAt": "2026-07-22T03:43:49.463Z"
+}

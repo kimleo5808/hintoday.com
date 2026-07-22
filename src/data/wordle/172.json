@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 172,
+  "date": "2021-12-08",
+  "answer": "break",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An instance of ___ something into two or more pieces.",
+    "nudge": "A physical space that opens up in something or between two things.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An instance of breaking something into two or more pieces.",
+    "example": "The femur has a clean break and so should heal easily.",
+    "phonetic": "/bɹeɪk/"
+  },
+  "relatedWords": [
+    "split",
+    "breach",
+    "gap",
+    "space"
+  ],
+  "updatedAt": "2026-07-22T04:06:17.894Z"
+}

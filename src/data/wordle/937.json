@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 937,
+  "date": "2024-01-12",
+  "answer": "route",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A course or way which is traveled or passed.",
+    "nudge": "A regular itinerary of stops, or the path followed between these stops, such as for delivery or passenger transportation.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A course or way which is traveled or passed.",
+    "example": "The route was used so much that it formed a rut.",
+    "phonetic": "/ɹʉːt/"
+  },
+  "relatedWords": [
+    "circuit",
+    "lu",
+    "province",
+    "jailbreak"
+  ],
+  "updatedAt": "2026-07-22T03:34:52.226Z"
+}

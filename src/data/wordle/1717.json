@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1717,
+  "date": "2026-03-02",
+  "answer": "slime",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Soft, moist earth or clay, having an adhesive quality; viscous mud; any substance of a dirty nature, that is moist, soft, and adhesive; bitumen; mud containing metallic ore, obtained in the preparatory dressing.",
+    "nudge": "Any mucilaginous substance; or a mucus-like substance which exudes from the bodies of certain animals, such as snails or slugs.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Soft, moist earth or clay, having an adhesive quality; viscous mud; any substance of a dirty nature, that is moist, soft, and adhesive; bitumen; mud containing metallic ore, obtained in the preparatory dressing.",
+    "phonetic": "/slaɪm/"
+  },
+  "relatedWords": [
+    "sludge"
+  ],
+  "updatedAt": "2026-07-22T03:03:18.206Z"
+}

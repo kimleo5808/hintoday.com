@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 606,
+  "date": "2023-02-15",
+  "answer": "salsa",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A spicy tomato sauce, often including onions and hot peppers.",
+    "nudge": "A style of urban music originally from New York heavily influenced by Cuban dance music, jazz and rock.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A spicy tomato sauce, often including onions and hot peppers.",
+    "phonetic": "/ˈsɑl.sə/"
+  },
+  "updatedAt": "2026-07-22T03:48:20.454Z"
+}

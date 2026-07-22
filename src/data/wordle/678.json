@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 678,
+  "date": "2023-04-28",
+  "answer": "circa",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "preposition",
+    "theme": "Approximately, about, around (typically in relation to time)",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "preposition",
+    "definition": "Approximately, about, around (typically in relation to time)",
+    "example": "Julius Caesar visited this area circa 50 BC.",
+    "phonetic": "/ˈsɜːkə/"
+  },
+  "updatedAt": "2026-07-22T03:45:25.307Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 749,
+  "date": "2023-07-08",
+  "answer": "cower",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To crouch or cringe, or to avoid or shy away from something, in fear.",
+    "nudge": "To crouch in general.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To crouch or cringe, or to avoid or shy away from something, in fear.",
+    "example": "He'd be useless in war. He'd just cower in his bunker until the enemy came in and shot him, or until the war was over.",
+    "phonetic": "/ˈkaʊə/"
+  },
+  "updatedAt": "2026-07-22T03:42:31.014Z"
+}

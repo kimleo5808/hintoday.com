@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 53,
+  "date": "2021-08-11",
+  "answer": "flesh",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The soft tissue of the body, especially muscle and fat.",
+    "nudge": "The skin of a human or animal.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The soft tissue of the body, especially muscle and fat.",
+    "phonetic": "/flɛʃ/"
+  },
+  "updatedAt": "2026-07-22T04:11:19.446Z"
+}

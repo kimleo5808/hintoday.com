@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 298,
+  "date": "2022-04-13",
+  "answer": "chunk",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A part of something that has been separated.",
+    "nudge": "A representative portion of a substance, often large and irregular.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A part of something that has been separated.",
+    "example": "The statue broke into chunks.",
+    "phonetic": "/t͡ʃʌŋk/"
+  },
+  "updatedAt": "2026-07-22T04:01:00.411Z"
+}

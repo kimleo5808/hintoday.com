@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1272,
+  "date": "2024-12-12",
+  "answer": "vying",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To fight for superiority; to contend; to compete eagerly so as to gain something.",
+    "nudge": "To rival (something), etc.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To fight for superiority; to contend; to compete eagerly so as to gain something.",
+    "example": "Her suitors were all vying for her attention.",
+    "phonetic": "/ˈvaɪ.ɪŋ/"
+  },
+  "relatedWords": [
+    "battle",
+    "compete",
+    "oppose"
+  ],
+  "updatedAt": "2026-07-22T03:21:17.356Z"
+}

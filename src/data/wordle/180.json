@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 180,
+  "date": "2021-12-16",
+  "answer": "using",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To utilize or employ.",
+    "nudge": "To accustom; to habituate. (Now common only in participial form. Uses the same pronunciation as the noun; see usage notes.)",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To utilize or employ.",
+    "example": "soldiers who are used to hardships and danger",
+    "phonetic": "/ˈjuːzɪŋ/"
+  },
+  "relatedWords": [
+    "apply",
+    "employ",
+    "engage",
+    "utilise"
+  ],
+  "updatedAt": "2026-07-22T04:05:58.177Z"
+}

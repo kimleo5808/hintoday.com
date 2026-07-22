@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 185,
+  "date": "2021-12-21",
+  "answer": "pluck",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An instance of ___.",
+    "nudge": "The lungs, heart with trachea and often oesophagus removed from slaughtered animals.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An instance of plucking.",
+    "example": "Those tiny birds are hardly worth the tedious pluck.",
+    "phonetic": "/plʌk/"
+  },
+  "relatedWords": [
+    "plonk"
+  ],
+  "updatedAt": "2026-07-22T04:05:45.088Z"
+}

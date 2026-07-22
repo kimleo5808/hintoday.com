@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 896,
+  "date": "2023-12-02",
+  "answer": "genre",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A kind; a stylistic category or sort, especially of literature or other artworks.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A kind; a stylistic category or sort, especially of literature or other artworks.",
+    "example": "The computer game Half-Life redefined the first-person shooter genre.",
+    "phonetic": "/(d)ʒɒn.ɹə/"
+  },
+  "relatedWords": [
+    "class",
+    "kind",
+    "type"
+  ],
+  "updatedAt": "2026-07-22T03:36:31.056Z"
+}

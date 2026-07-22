@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 582,
+  "date": "2023-01-22",
+  "answer": "matey",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The conclusive victory in a game of chess that occurs when an opponent's king is threatened with unavoidable capture.",
+    "nudge": "(by extension) Any losing situation with no escape; utter defeat.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The conclusive victory in a game of chess that occurs when an opponent's king is threatened with unavoidable capture.",
+    "example": "He's my best mate."
+  },
+  "relatedWords": [
+    "buddy",
+    "fellow",
+    "fere",
+    "friend"
+  ],
+  "updatedAt": "2026-07-22T03:49:18.915Z"
+}

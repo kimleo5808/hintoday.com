@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 209,
+  "date": "2022-01-14",
+  "answer": "tangy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having a sharp, pungent flavor",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having a sharp, pungent flavor",
+    "phonetic": "/ˈtæŋiː/"
+  },
+  "updatedAt": "2026-07-22T04:04:44.617Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 645,
+  "date": "2023-03-26",
+  "answer": "untie",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To loosen, as something interlaced or knotted; to disengage the parts of.",
+    "nudge": "To free from fastening or from restraint; to let loose; to unbind.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To loosen, as something interlaced or knotted; to disengage the parts of.",
+    "example": "to untie a knot",
+    "phonetic": "/ʌnˈtaɪ/"
+  },
+  "updatedAt": "2026-07-22T03:46:44.718Z"
+}

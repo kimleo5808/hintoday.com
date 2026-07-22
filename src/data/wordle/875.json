@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 875,
+  "date": "2023-11-11",
+  "answer": "actor",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who performs, plays a part in a theatrical play or film.",
+    "nudge": "One who acts; a doer.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who performs, plays a part in a theatrical play or film.",
+    "phonetic": "/ˈæk.tə/"
+  },
+  "relatedWords": [
+    "complainant",
+    "plaintiff",
+    "role",
+    "doer"
+  ],
+  "updatedAt": "2026-07-22T03:37:21.950Z"
+}

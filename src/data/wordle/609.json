@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 609,
+  "date": "2023-02-18",
+  "answer": "avail",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Effect in achieving a goal or aim; purpose, use (now usually in negative constructions).",
+    "nudge": "Proceeds; profits from business transactions.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Effect in achieving a goal or aim; purpose, use (now usually in negative constructions).",
+    "example": "I tried fixing it, to no avail.  Labor, without economy, is of little avail.",
+    "phonetic": "/əˈveɪl/"
+  },
+  "updatedAt": "2026-07-22T03:48:12.954Z"
+}

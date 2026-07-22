@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 472,
+  "date": "2022-10-04",
+  "answer": "bough",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A firm branch of a tree.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A firm branch of a tree.",
+    "example": "When the bough breaks, the cradle will fall.",
+    "phonetic": "/baʊ/"
+  },
+  "updatedAt": "2026-07-22T03:53:48.543Z"
+}

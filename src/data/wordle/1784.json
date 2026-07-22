@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1784,
+  "date": "2026-05-08",
+  "answer": "umbra",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The fully shaded inner region of a shadow cast by an opaque object.",
+    "nudge": "The central region of a sunspot.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The fully shaded inner region of a shadow cast by an opaque object.",
+    "phonetic": "/ˈʌmbɹə/"
+  },
+  "updatedAt": "2026-07-22T03:00:39.476Z"
+}

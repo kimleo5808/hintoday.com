@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1691,
+  "date": "2026-02-04",
+  "answer": "chide",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To admonish in blame; to reproach angrily.",
+    "nudge": "To utter words of disapprobation and displeasure; to find fault; to contend angrily.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To admonish in blame; to reproach angrily.",
+    "phonetic": "/tʃaɪd/"
+  },
+  "updatedAt": "2026-07-22T03:04:21.532Z"
+}

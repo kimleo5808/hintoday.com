@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 563,
+  "date": "2023-01-03",
+  "answer": "antic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A grotesque representation of a figure; a gargoyle.",
+    "nudge": "A caricature.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A grotesque representation of a figure; a gargoyle.",
+    "phonetic": "/ˈæn.tɪk/"
+  },
+  "relatedWords": [
+    "antiquated",
+    "disused",
+    "outdated"
+  ],
+  "updatedAt": "2026-07-22T03:50:05.566Z"
+}

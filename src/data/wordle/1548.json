@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1548,
+  "date": "2025-09-14",
+  "answer": "noisy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Making a noise, especially a loud unpleasant sound",
+    "nudge": "Full of noise.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Making a noise, especially a loud unpleasant sound",
+    "example": "the noisy crowd.",
+    "phonetic": "/ˈnɔːɪzɪ/"
+  },
+  "relatedWords": [
+    "boisterous",
+    "clamorous",
+    "turbulent",
+    "vociferous"
+  ],
+  "updatedAt": "2026-07-22T03:10:13.741Z"
+}

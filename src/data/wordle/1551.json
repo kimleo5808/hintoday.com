@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1551,
+  "date": "2025-09-17",
+  "answer": "teeth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The ability to be enforced, or to be enforced to any useful effect.",
+    "nudge": "To bite on something to relieve discomfort caused by growing ___.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The ability to be enforced, or to be enforced to any useful effect.",
+    "example": "The international community's sanctions against the regime had some teeth to them this time around.",
+    "phonetic": "/tiːθ/"
+  },
+  "relatedWords": [
+    "enforceability",
+    "chompers",
+    "breed",
+    "dentize"
+  ],
+  "updatedAt": "2026-07-22T03:10:06.522Z"
+}

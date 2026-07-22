@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 541,
+  "date": "2022-12-12",
+  "answer": "apply",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To lay or place; to put (one thing to another)",
+    "nudge": "To put to use; to use or employ for a particular purpose, or in a particular case",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To lay or place; to put (one thing to another)",
+    "example": "to apply cream to a rash",
+    "phonetic": "/əˈplaɪ/"
+  },
+  "relatedWords": [
+    "appropriate",
+    "devote",
+    "use",
+    "attach"
+  ],
+  "updatedAt": "2026-07-22T03:50:59.140Z"
+}

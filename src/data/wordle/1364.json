@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1364,
+  "date": "2025-03-14",
+  "answer": "piece",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A part of a larger whole, usually in such a form that it is able to be separated from other parts.",
+    "nudge": "A single item belonging to a class of similar items",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A part of a larger whole, usually in such a form that it is able to be separated from other parts.",
+    "example": "I’d like another piece of pie.",
+    "phonetic": "/piːs/"
+  },
+  "updatedAt": "2026-07-22T03:17:33.718Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1193,
+  "date": "2024-09-24",
+  "answer": "handy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Easy to use, useful.",
+    "nudge": "Nearby, within reach.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Easy to use, useful.",
+    "example": "Some people regard duct tape as a handy fix-all.",
+    "phonetic": "/ˈhæn.di/"
+  },
+  "relatedWords": [
+    "crafty"
+  ],
+  "updatedAt": "2026-07-22T03:24:30.191Z"
+}

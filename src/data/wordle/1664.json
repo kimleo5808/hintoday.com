@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1664,
+  "date": "2026-01-08",
+  "answer": "blast",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A violent gust of wind.",
+    "nudge": "A forcible stream of gas or liquid from an orifice, for example from a bellows, the mouth, etc.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A violent gust of wind.",
+    "example": "many tons of iron were melted at a blast",
+    "phonetic": "/blɑːst/"
+  },
+  "updatedAt": "2026-07-22T03:05:27.040Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 724,
+  "date": "2023-06-13",
+  "answer": "plunk",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The dull thud of something landing on a surface.",
+    "nudge": "A large sum of money.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The dull thud of something landing on a surface.",
+    "example": "Enrique plunked his money down on the counter with a sigh and bellied up to the bar.",
+    "phonetic": "/plʌŋk/"
+  },
+  "relatedWords": [
+    "flump",
+    "thud",
+    "twang"
+  ],
+  "updatedAt": "2026-07-22T03:43:32.710Z"
+}

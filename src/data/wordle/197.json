@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 197,
+  "date": "2022-01-02",
+  "answer": "boost",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A push from behind, as to one who is endeavoring to climb.",
+    "nudge": "Something that helps, or adds power or effectiveness; assistance.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A push from behind, as to one who is endeavoring to climb.",
+    "example": "The controversy gave a boost to the author's sales.",
+    "phonetic": "/buːst/"
+  },
+  "updatedAt": "2026-07-22T04:05:13.608Z"
+}

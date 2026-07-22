@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1203,
+  "date": "2024-10-04",
+  "answer": "title",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A prefix (honorific) or suffix (post-nominal) added to a person's name to signify either veneration, official position or a professional or academic qualification. See also",
+    "nudge": "Legal right to ownership of a property; a deed or other certificate proving this.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A prefix (honorific) or suffix (post-nominal) added to a person's name to signify either veneration, official position or a professional or academic qualification. See also",
+    "example": "a good title to an estate, or an imperfect title",
+    "phonetic": "/ˈtaɪtl̩/"
+  },
+  "updatedAt": "2026-07-22T03:24:05.673Z"
+}

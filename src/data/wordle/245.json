@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 245,
+  "date": "2022-02-19",
+  "answer": "swill",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(collective) A mixture of solid and liquid food scraps fed to pigs etc; especially kitchen waste for this purpose.",
+    "nudge": "(by extension) Any disgusting or distasteful liquid.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(collective) A mixture of solid and liquid food scraps fed to pigs etc; especially kitchen waste for this purpose.",
+    "example": "I cannot believe anyone could drink this swill.",
+    "phonetic": "/swɪl/"
+  },
+  "relatedWords": [
+    "pigswill",
+    "slops",
+    "hogwash",
+    "swig"
+  ],
+  "updatedAt": "2026-07-22T04:03:12.248Z"
+}

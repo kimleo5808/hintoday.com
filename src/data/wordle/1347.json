@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1347,
+  "date": "2025-02-25",
+  "answer": "dryer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who, or that which, dries; a desiccative.",
+    "nudge": "A household appliance that removes the water from clothing by accelerating evaporation, usually though heat and a tumbling motion.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who, or that which, dries; a desiccative.",
+    "example": "The sun and a northwesterly wind are great driers of the earth.",
+    "phonetic": "/ˈdɹaɪə/"
+  },
+  "updatedAt": "2026-07-22T03:18:14.173Z"
+}

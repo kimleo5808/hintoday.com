@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 654,
+  "date": "2023-04-04",
+  "answer": "ratio",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A number representing a comparison between two named things.",
+    "nudge": "The relative magnitudes of two quantities (usually expressed as a quotient).",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A number representing a comparison between two named things.",
+    "example": "The schoolchildren ganged up to ratio the school catering over its shamefully undemocratic inclusion of vegetables in meals.",
+    "phonetic": "/ˈɹeɪ.ʃi.əʊ/"
+  },
+  "updatedAt": "2026-07-22T03:46:22.995Z"
+}

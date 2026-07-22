@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1329,
+  "date": "2025-02-07",
+  "answer": "swath",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The track cut out by a scythe in mowing.",
+    "nudge": "A broad sweep or expanse, such as of land or of people.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The track cut out by a scythe in mowing.",
+    "example": "A large swath of the population is opposed to this government policy.",
+    "phonetic": "/swɒθ/"
+  },
+  "updatedAt": "2026-07-22T03:18:57.196Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1504,
+  "date": "2025-08-01",
+  "answer": "banjo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stringed musical instrument (chordophone), usually with a round body, a membrane-like soundboard and a fretted neck, played by plucking or strumming the strings.",
+    "nudge": "Any of various similar musical instruments, such as the Tuvan doshpuluur, with a membrane-like soundboard.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stringed musical instrument (chordophone), usually with a round body, a membrane-like soundboard and a fretted neck, played by plucking or strumming the strings.",
+    "example": "I come from Alabama with my banjo on my knee...",
+    "phonetic": "/ˈbæn.dʒəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:11:59.583Z"
+}

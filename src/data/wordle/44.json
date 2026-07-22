@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 44,
+  "date": "2021-08-02",
+  "answer": "digit",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stage of proficiency or qualification in a course of study, now especially an award bestowed by a university or, in some countries, a college, as a certification of academic achievement. (In the United States, can include secondary schools.)",
+    "nudge": "A unit of measurement of angle equal to 1/360 of a circle's circumference.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stage of proficiency or qualification in a course of study, now especially an award bestowed by a university or, in some countries, a college, as a certification of academic achievement. (In the United States, can include secondary schools.)",
+    "example": "She has two bachelor's degrees and is studying towards a master's degree.",
+    "phonetic": "/ˈdɪdʒɪt/"
+  },
+  "relatedWords": [
+    "arcdegree",
+    "°",
+    "finger",
+    "figure"
+  ],
+  "updatedAt": "2026-07-22T04:11:42.620Z"
+}

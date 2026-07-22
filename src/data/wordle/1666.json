@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1666,
+  "date": "2026-01-10",
+  "answer": "manic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of or pertaining to someone who exhibits mania or craziness; wicked.",
+    "nudge": "Suffering from mania, the state of an abnormally elevated or irritable mood, arousal, and/or energy levels.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of or pertaining to someone who exhibits mania or craziness; wicked.",
+    "phonetic": "/ˈmænɪk/"
+  },
+  "updatedAt": "2026-07-22T03:05:21.847Z"
+}

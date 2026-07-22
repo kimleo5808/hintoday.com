@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 656,
+  "date": "2023-04-06",
+  "answer": "leafy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Covered with leaves",
+    "nudge": "Containing much foliage",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Covered with leaves",
+    "example": "leafy trees",
+    "phonetic": "/ˈliːfi/"
+  },
+  "relatedWords": [
+    "foliated",
+    "laminate",
+    "layered"
+  ],
+  "updatedAt": "2026-07-22T03:46:18.201Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1460,
+  "date": "2025-06-18",
+  "answer": "munch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A location or restaurant where good eating can be expected.",
+    "nudge": "An act of eating.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A location or restaurant where good eating can be expected.",
+    "example": "Sally is having a breakfast munch at her place!",
+    "phonetic": "/mʌntʃ/"
+  },
+  "updatedAt": "2026-07-22T03:13:43.964Z"
+}

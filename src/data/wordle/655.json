@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 655,
+  "date": "2023-04-05",
+  "answer": "smash",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sound of a violent impact; a violent striking together.",
+    "nudge": "A traffic collision.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sound of a violent impact; a violent striking together.",
+    "example": "I could hear the screech of the brakes, then the horrible smash of cars colliding.",
+    "phonetic": "/smæʃ/"
+  },
+  "relatedWords": [
+    "crash",
+    "shatter",
+    "dash",
+    "slaughter"
+  ],
+  "updatedAt": "2026-07-22T03:46:20.593Z"
+}

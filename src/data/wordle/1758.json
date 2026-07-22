@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1758,
+  "date": "2026-04-12",
+  "answer": "alley",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A narrow street or passageway, especially one through the middle of a block giving access to the rear of lots or buildings.",
+    "nudge": "The area between the outfielders.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A narrow street or passageway, especially one through the middle of a block giving access to the rear of lots or buildings.",
+    "example": "The parking lot to my friend's apartment building is in the alley.",
+    "phonetic": "/ˈæ.li/"
+  },
+  "relatedWords": [
+    "alleyway",
+    "gap",
+    "lane"
+  ],
+  "updatedAt": "2026-07-22T03:01:39.909Z"
+}

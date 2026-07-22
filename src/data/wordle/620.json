@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 620,
+  "date": "2023-03-01",
+  "answer": "moose",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The largest member of the deer family (Alces americanus, sometimes included in Alces alces), of which the male has very large, palmate antlers.",
+    "nudge": "An ugly person.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The largest member of the deer family (Alces americanus, sometimes included in Alces alces), of which the male has very large, palmate antlers.",
+    "example": "We saw a moose at the edge of the woods.",
+    "phonetic": "/muːs/"
+  },
+  "relatedWords": [
+    "elk"
+  ],
+  "updatedAt": "2026-07-22T03:47:46.010Z"
+}

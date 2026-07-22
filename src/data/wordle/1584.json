@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1584,
+  "date": "2025-10-20",
+  "answer": "limbo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(Roman Catholic theology, since circa 400 A.D.) The place where innocent souls exist temporarily until they can enter heaven, notably those of the saints who died before the advent of Christ (limbus patruum) and those of unbaptized but innocent children (limbus infantum).",
+    "nudge": "(by extension, since the 16th century) Any in-between place, state or condition of neglect or oblivion which results in an unresolved status, delay or deadlock.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(Roman Catholic theology, since circa 400 A.D.) The place where innocent souls exist temporarily until they can enter heaven, notably those of the saints who died before the advent of Christ (limbus patruum) and those of unbaptized but innocent children (limbus infantum).",
+    "example": "My application has been stuck in bureaucratic limbo for two weeks.",
+    "phonetic": "/ˈlɪmbəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:08:49.240Z"
+}

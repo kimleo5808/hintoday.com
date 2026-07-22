@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1793,
+  "date": "2026-05-17",
+  "answer": "bylaw",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A local custom or law of a settlement or district.",
+    "nudge": "A rule made by a local authority to regulate its own affairs.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A local custom or law of a settlement or district.",
+    "phonetic": "/ˈbaɪ.lɔː/"
+  },
+  "updatedAt": "2026-07-22T03:00:18.438Z"
+}

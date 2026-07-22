@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 14,
+  "date": "2021-07-03",
+  "answer": "stink",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A strong bad smell.",
+    "nudge": "A complaint or objection.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A strong bad smell.",
+    "example": "If you don't make a stink about the problem, nothing will be done.",
+    "phonetic": "/stɪŋk/"
+  },
+  "relatedWords": [
+    "fetor",
+    "odor",
+    "odour",
+    "pong"
+  ],
+  "updatedAt": "2026-07-22T04:13:00.415Z"
+}

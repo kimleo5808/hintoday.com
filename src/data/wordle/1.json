@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1,
+  "date": "2021-06-20",
+  "answer": "rebut",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To drive back or beat back; to repulse.",
+    "nudge": "To deny the truth of something, especially by presenting arguments that disprove it.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To drive back or beat back; to repulse.",
+    "phonetic": "/ɹɪ.ˈbʌt/"
+  },
+  "updatedAt": "2026-07-22T04:13:32.451Z"
+}

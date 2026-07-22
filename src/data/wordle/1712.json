@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1712,
+  "date": "2026-02-25",
+  "answer": "shred",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long, narrow piece cut or torn off; a strip.",
+    "nudge": "In general, a fragment; a piece; a particle; a very small amount.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long, narrow piece cut or torn off; a strip.",
+    "example": "There isn't a shred of evidence to support his claims.",
+    "phonetic": "/ʃɹɛd/"
+  },
+  "updatedAt": "2026-07-22T03:03:30.695Z"
+}

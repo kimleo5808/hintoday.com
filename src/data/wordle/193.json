@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 193,
+  "date": "2021-12-29",
+  "answer": "tapir",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any one of the species of large odd-toed ungulates of the taxonomic family Tapiridae with a long prehensile upper lip, of which all four surviving species are in genus Tapirus.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any one of the species of large odd-toed ungulates of the taxonomic family Tapiridae with a long prehensile upper lip, of which all four surviving species are in genus Tapirus.",
+    "phonetic": "/ˈteɪpiːə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T04:05:23.353Z"
+}

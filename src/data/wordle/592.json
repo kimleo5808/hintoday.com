@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 592,
+  "date": "2023-02-01",
+  "answer": "scold",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To burn with hot liquid.",
+    "nudge": "To heat almost to boiling.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To burn with hot liquid.",
+    "example": "to scald the hand",
+    "phonetic": "/skəʊld/"
+  },
+  "updatedAt": "2026-07-22T03:48:54.663Z"
+}

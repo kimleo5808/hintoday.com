@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 481,
+  "date": "2022-10-13",
+  "answer": "equal",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person or thing of ___ status to others.",
+    "nudge": "State of being ___; equality.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person or thing of equal status to others.",
+    "example": "This beer has no equal.",
+    "phonetic": "/ˈiːkwəl/"
+  },
+  "relatedWords": [
+    "peer",
+    "entail",
+    "imply",
+    "lead"
+  ],
+  "updatedAt": "2026-07-22T03:53:25.649Z"
+}

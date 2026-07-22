@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 413,
+  "date": "2022-08-06",
+  "answer": "alien",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any life form of extraterrestrial or extradimensional origin.",
+    "nudge": "A person, animal, plant, or other thing which is from outside the family, group, organization, or territory under consideration.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any life form of extraterrestrial or extradimensional origin.",
+    "example": "alien subjects, enemies, property, or shores",
+    "phonetic": "/ˈeɪ.li.ən/"
+  },
+  "relatedWords": [
+    "outlander",
+    "fremd",
+    "guest",
+    "stranger"
+  ],
+  "updatedAt": "2026-07-22T03:56:16.285Z"
+}

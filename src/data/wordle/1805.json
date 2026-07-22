@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1805,
+  "date": "2026-05-29",
+  "answer": "clang",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A loud, ringing sound, like that made by free-hanging metal objects striking each other.",
+    "nudge": "Quality of tone.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A loud, ringing sound, like that made by free-hanging metal objects striking each other.",
+    "phonetic": "/klæŋ/"
+  },
+  "updatedAt": "2026-07-22T02:59:50.072Z"
+}

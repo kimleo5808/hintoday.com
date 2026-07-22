@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1817,
+  "date": "2026-06-10",
+  "answer": "align",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To form a line; to fall into line.",
+    "nudge": "To adjust or form to a line; to range or form in line; to bring into line.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To form a line; to fall into line.",
+    "phonetic": "/æˈlaɪn/"
+  },
+  "relatedWords": [
+    "coordinate",
+    "synchronize"
+  ],
+  "updatedAt": "2026-07-22T02:59:22.247Z"
+}

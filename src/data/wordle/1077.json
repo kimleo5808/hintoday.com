@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1077,
+  "date": "2024-05-31",
+  "answer": "chaos",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The unordered state of matter in classical accounts of cosmogony.",
+    "nudge": "Any state of disorder; a confused or amorphous mixture or conglomeration.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The unordered state of matter in classical accounts of cosmogony.",
+    "example": "After the earthquake, the local hospital was in chaos",
+    "phonetic": "/ˈkeɪ.ɒs/"
+  },
+  "updatedAt": "2026-07-22T03:29:11.108Z"
+}

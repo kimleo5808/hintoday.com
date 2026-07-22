@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1264,
+  "date": "2024-12-04",
+  "answer": "crypt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cave or cavern.",
+    "nudge": "An underground vault, especially one beneath a church that is used as a burial place.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 0,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cave or cavern.",
+    "phonetic": "/kɹɪpt/"
+  },
+  "updatedAt": "2026-07-22T03:21:36.807Z"
+}

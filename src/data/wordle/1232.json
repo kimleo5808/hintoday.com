@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1232,
+  "date": "2024-11-02",
+  "answer": "snoop",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A private detective",
+    "nudge": "To be devious and cunning so as not to be seen.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of snooping",
+    "example": "Be careful what you say around Gene because he's the bosses' snoop.",
+    "phonetic": "/snuːp/"
+  },
+  "updatedAt": "2026-07-22T03:22:55.358Z"
+}

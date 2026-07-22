@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1139,
+  "date": "2024-08-01",
+  "answer": "chalk",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A soft, white, powdery limestone.",
+    "nudge": "A piece of ___, or nowadays processed compressed gypsum, that is used for drawing and for writing on a blackboard.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A soft, white, powdery limestone.",
+    "phonetic": "/t͡ʃɔːk/"
+  },
+  "updatedAt": "2026-07-22T03:26:40.731Z"
+}

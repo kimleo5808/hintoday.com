@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1419,
+  "date": "2025-05-08",
+  "answer": "balmy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Producing balm.",
+    "nudge": "Soothing or fragrant.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Producing balm.",
+    "phonetic": "/ˈbɑː.mi/"
+  },
+  "relatedWords": [
+    "barmy"
+  ],
+  "updatedAt": "2026-07-22T03:15:22.103Z"
+}

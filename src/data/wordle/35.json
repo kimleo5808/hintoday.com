@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 35,
+  "date": "2021-07-24",
+  "answer": "paper",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sheet material used for writing on or printing on (or as a non-waterproof container), usually made by draining cellulose fibres from a suspension in water.",
+    "nudge": "A newspaper or anything used as such (such as a newsletter or listing magazine).",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sheet material used for writing on or printing on (or as a non-waterproof container), usually made by draining cellulose fibres from a suspension in water.",
+    "example": "a paper of pins, tacks, opium, etc.",
+    "phonetic": "/ˈpeɪpə/"
+  },
+  "relatedWords": [
+    "bookfell"
+  ],
+  "updatedAt": "2026-07-22T04:12:04.768Z"
+}

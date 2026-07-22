@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 208,
+  "date": "2022-01-13",
+  "answer": "abbey",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The office or dominion of an abbot or abbess.",
+    "nudge": "A monastery or society of people, secluded from the world and devoted to religion and celibacy, which is headed by an abbot or abbess; also, the monastic building or buildings.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The office or dominion of an abbot or abbess.",
+    "phonetic": "/ˈæb.i/"
+  },
+  "updatedAt": "2026-07-22T04:04:47.027Z"
+}

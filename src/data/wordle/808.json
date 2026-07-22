@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 808,
+  "date": "2023-09-05",
+  "answer": "birch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various trees of the genus Betula, native to countries in the Northern Hemisphere.",
+    "nudge": "A hard wood taken from the ___ tree, typically used to make furniture.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various trees of the genus Betula, native to countries in the Northern Hemisphere.",
+    "phonetic": "/bɜːtʃ/"
+  },
+  "relatedWords": [
+    "makepeace",
+    "switch"
+  ],
+  "updatedAt": "2026-07-22T03:40:07.415Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1672,
+  "date": "2026-01-16",
+  "answer": "racer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone who takes part in a race.",
+    "nudge": "An animal known for its fast speed, or suitable for racing; applied especially to a number of North American snakes, certain kinds of lake trout, etc.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Someone who takes part in a race.",
+    "phonetic": "/ˈɹeɪsə/"
+  },
+  "updatedAt": "2026-07-22T03:05:07.576Z"
+}

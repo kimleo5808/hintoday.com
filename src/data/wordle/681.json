@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 681,
+  "date": "2023-05-01",
+  "answer": "range",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A line or series of mountains, buildings, etc.",
+    "nudge": "A fireplace; a fire or other cooking apparatus; now specifically, a large cooking stove with many hotplates.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A line or series of mountains, buildings, etc.",
+    "example": "We sell a wide range of cars.",
+    "phonetic": "/ɹeɪndʒ/"
+  },
+  "relatedWords": [
+    "base",
+    "compass",
+    "distance",
+    "radius"
+  ],
+  "updatedAt": "2026-07-22T03:45:17.733Z"
+}

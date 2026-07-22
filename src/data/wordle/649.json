@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 649,
+  "date": "2023-03-30",
+  "answer": "bread",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A foodstuff made by baking dough made from cereals.",
+    "nudge": "Any variety of ___.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A foodstuff made by baking dough made from cereals.",
+    "phonetic": "/bɹeːd/"
+  },
+  "relatedWords": [
+    "dough",
+    "lolly",
+    "paper",
+    "spondulicks"
+  ],
+  "updatedAt": "2026-07-22T03:46:35.000Z"
+}

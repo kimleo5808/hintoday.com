@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 936,
+  "date": "2024-01-11",
+  "answer": "brief",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A writ summoning one to answer to any action.",
+    "nudge": "An answer to any action.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A writ summoning one to answer to any action.",
+    "example": "We got a news brief.",
+    "phonetic": "/bɹiːf/"
+  },
+  "updatedAt": "2026-07-22T03:34:54.616Z"
+}

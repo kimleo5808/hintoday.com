@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 956,
+  "date": "2024-01-31",
+  "answer": "bulky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Being large in size, mass, or volume.",
+    "nudge": "Having excess body mass, especially muscle.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Being large in size, mass, or volume.",
+    "phonetic": "/ˈbʌlki/"
+  },
+  "updatedAt": "2026-07-22T03:34:06.103Z"
+}

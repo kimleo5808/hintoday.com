@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 799,
+  "date": "2023-08-27",
+  "answer": "peace",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A state of tranquility, quiet, and harmony; absence of violence. For instance, a state free from civil disturbance.",
+    "nudge": "A state free of oppressive and unpleasant thoughts and emotions.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A state of tranquility, quiet, and harmony; absence of violence. For instance, a state free from civil disturbance.",
+    "example": "Our lounge strives to maintain an environment of peace for the comfort of our customers.",
+    "phonetic": "/piːs/"
+  },
+  "relatedWords": [
+    "frith"
+  ],
+  "updatedAt": "2026-07-22T03:40:29.348Z"
+}

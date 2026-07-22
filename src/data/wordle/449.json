@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 449,
+  "date": "2022-09-11",
+  "answer": "tibia",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The inner and usually the larger of the two bones of the leg or hind limb below the knee, the shinbone",
+    "nudge": "The second segment from the end of an insect's leg, between the femur and tarsus.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The inner and usually the larger of the two bones of the leg or hind limb below the knee, the shinbone"
+  },
+  "relatedWords": [
+    "shin",
+    "shinbone"
+  ],
+  "updatedAt": "2026-07-22T03:54:45.555Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 754,
+  "date": "2023-07-13",
+  "answer": "barge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large flat-bottomed towed or self-propelled boat used mainly for river and canal transport of heavy goods or bulk cargo.",
+    "nudge": "A richly decorated ceremonial state vessel propelled by rowers for river processions.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A large flat-bottomed towed or self-propelled boat used mainly for river and canal transport of heavy goods or bulk cargo.",
+    "phonetic": "/bɑːdʒ/"
+  },
+  "relatedWords": [
+    "lighter"
+  ],
+  "updatedAt": "2026-07-22T03:42:18.784Z"
+}

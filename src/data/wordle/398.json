@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 398,
+  "date": "2022-07-22",
+  "answer": "tryst",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A prearranged meeting or assignation, now especially between lovers to meet at a specific place and time.",
+    "nudge": "A mutual agreement, a covenant.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 0,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A prearranged meeting or assignation, now especially between lovers to meet at a specific place and time.",
+    "phonetic": "/tɹaɪst/"
+  },
+  "updatedAt": "2026-07-22T03:56:54.589Z"
+}

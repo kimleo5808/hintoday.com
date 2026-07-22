@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1351,
+  "date": "2025-03-01",
+  "answer": "hover",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "To float in the air.",
+    "nudge": "To linger or hang in one place, especially in an uncertain manner.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of hovering",
+    "example": "The hummingbird hovered by the plant.",
+    "phonetic": "/ˈhɒ.və(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:18:05.044Z"
+}

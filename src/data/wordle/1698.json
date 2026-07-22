@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1698,
+  "date": "2026-02-11",
+  "answer": "vegan",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who does not eat, drink or otherwise consume any animal products",
+    "nudge": "A person committed to avoiding products and practices that inherently involve animal use, including all foods containing animal products, and to abstaining from direct and intentional harm to animals as far as possible; an adherent to veganism.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who does not eat, drink or otherwise consume any animal products",
+    "example": "Our vegan-friendly shaving brush is made with synthetic bristles instead of badger hair.",
+    "phonetic": "/ˈviːɡən/"
+  },
+  "updatedAt": "2026-07-22T03:04:04.911Z"
+}

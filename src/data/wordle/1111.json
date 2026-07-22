@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1111,
+  "date": "2024-07-04",
+  "answer": "debut",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A performer's first performance to the public, in sport, the arts or some other area.",
+    "nudge": "The first public presentation of a theatrical play, motion picture, opera, musical composition, dance, or other performing arts piece.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A performer's first performance to the public, in sport, the arts or some other area.",
+    "example": "Since making its debut two years ago, the program has gained cult status.",
+    "phonetic": "/dəˈbʉː/"
+  },
+  "updatedAt": "2026-07-22T03:27:48.292Z"
+}

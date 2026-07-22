@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 677,
+  "date": "2023-04-27",
+  "answer": "logic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A method of human thought that involves thinking in a linear, step-by-step manner about how a problem can be solved. ___ is the basis of many principles including the scientific method.",
+    "nudge": "The study of the principles and criteria of valid inference and demonstration.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A method of human thought that involves thinking in a linear, step-by-step manner about how a problem can be solved. Logic is the basis of many principles including the scientific method.",
+    "example": "It's hard to work out his system of logic.",
+    "phonetic": "/ˈlɒdʒɪk/"
+  },
+  "updatedAt": "2026-07-22T03:45:27.666Z"
+}

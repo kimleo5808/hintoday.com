@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1013,
+  "date": "2024-03-28",
+  "answer": "speak",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A low class bar, a speakeasy.",
+    "nudge": "Language, jargon, or terminology used uniquely in a particular environment or group.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A low class bar, a speakeasy.",
+    "example": "Corporate speak; IT speak.",
+    "phonetic": "/spiːk/"
+  },
+  "relatedWords": [
+    "articulate",
+    "talk",
+    "verbalize"
+  ],
+  "updatedAt": "2026-07-22T03:31:47.955Z"
+}

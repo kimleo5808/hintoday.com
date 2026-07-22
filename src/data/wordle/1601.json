@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1601,
+  "date": "2025-11-06",
+  "answer": "guise",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Customary way of speaking or acting; fashion, manner, practice (often used formerly in such phrases as \"at his own ___\"; that is, in his own fashion, to suit himself.)",
+    "nudge": "External appearance in manner or dress; appropriate indication or expression; garb; shape.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Customary way of speaking or acting; fashion, manner, practice (often used formerly in such phrases as \"at his own guise\"; that is, in his own fashion, to suit himself.)",
+    "example": "Under the guise of patriotism",
+    "phonetic": "/ˈɡaɪz/"
+  },
+  "updatedAt": "2026-07-22T03:08:08.357Z"
+}

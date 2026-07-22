@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 3,
+  "date": "2021-06-22",
+  "answer": "humph",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To utter \"___!\" in doubt or disapproval.",
+    "nudge": "Used to express doubt or disapproval",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To utter \"humph!\" in doubt or disapproval.",
+    "phonetic": "/h(ə)mf/"
+  },
+  "relatedWords": [
+    "humbug"
+  ],
+  "updatedAt": "2026-07-22T04:13:27.489Z"
+}

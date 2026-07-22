@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1654,
+  "date": "2025-12-29",
+  "answer": "fruit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(often in the plural) In general, a product of plant growth useful to man or animals.",
+    "nudge": "Specifically, a sweet, edible part of a plant that resembles seed-bearing ___ (see next sense), even if it does not develop from a floral ovary; also used in a technically imprecise sense for some sweet or sweetish vegetables, such as the petioles of rhubarb, that resemble a true ___ or are used in cookery as if they were a ___.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(often in the plural) In general, a product of plant growth useful to man or animals.",
+    "example": "His long nights in the office eventually bore fruit when his business boomed and he was given a raise.",
+    "phonetic": "/fɹuːt/"
+  },
+  "updatedAt": "2026-07-22T03:05:51.577Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 600,
+  "date": "2023-02-09",
+  "answer": "stage",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A platform; a surface, generally elevated, upon which show performances or other public events are given.",
+    "nudge": "A floor or storey of a house.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A phase.",
+    "example": "Completion of an identifiable stage of maintenance such as removing an aircraft engine for repair or storage.",
+    "phonetic": "/steɪd͡ʒ/"
+  },
+  "relatedWords": [
+    "level",
+    "tier",
+    "area",
+    "board"
+  ],
+  "updatedAt": "2026-07-22T03:48:35.138Z"
+}

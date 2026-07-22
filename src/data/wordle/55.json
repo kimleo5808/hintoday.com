@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 55,
+  "date": "2021-08-13",
+  "answer": "forth",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "Forward in time, place or degree.",
+    "nudge": "Out into view; from a particular place or position.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "Forward in time, place or degree.",
+    "example": "The plants in spring put forth leaves.",
+    "phonetic": "/fɔːθ/"
+  },
+  "relatedWords": [
+    "fromward"
+  ],
+  "updatedAt": "2026-07-22T04:11:14.565Z"
+}

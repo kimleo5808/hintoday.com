@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1261,
+  "date": "2024-12-01",
+  "answer": "mauve",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bright purple synthetic dye.",
+    "nudge": "The colour of this dye; a pale purple or violet colour.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bright purple synthetic dye.",
+    "phonetic": "/məʊv/"
+  },
+  "updatedAt": "2026-07-22T03:21:44.102Z"
+}

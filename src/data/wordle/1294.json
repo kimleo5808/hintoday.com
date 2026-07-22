@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1294,
+  "date": "2025-01-03",
+  "answer": "cheap",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Trade; traffic; chaffer; chaffering.",
+    "nudge": "A market; marketplace.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Trade; traffic; chaffer; chaffering.",
+    "example": "the cheap trick of hiding deadly lava under pushable blocks",
+    "phonetic": "/t͡ʃiːp/"
+  },
+  "relatedWords": [
+    "bargain",
+    "frugal",
+    "inexpensive",
+    "no-frills"
+  ],
+  "updatedAt": "2026-07-22T03:20:22.200Z"
+}

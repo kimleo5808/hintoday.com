@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1448,
+  "date": "2025-06-06",
+  "answer": "edify",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To build, construct.",
+    "nudge": "To instruct or improve morally or intellectually.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To build, construct.",
+    "phonetic": "/ˈɛdɪfaɪ/"
+  },
+  "updatedAt": "2026-07-22T03:14:12.662Z"
+}

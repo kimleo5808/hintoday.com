@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 502,
+  "date": "2022-11-03",
+  "answer": "aloud",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Spoken out loud.",
+    "nudge": "With a loud voice, or great noise; loudly; audibly.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Spoken out loud.",
+    "example": "Try speaking aloud rather than whispering.",
+    "phonetic": "/əˈlaʊd/"
+  },
+  "updatedAt": "2026-07-22T03:52:33.852Z"
+}

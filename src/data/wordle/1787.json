@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1787,
+  "date": "2026-05-11",
+  "answer": "newly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "Very recently; in the immediate past.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "Very recently; in the immediate past.",
+    "example": "She smelled the newly budding flowers.",
+    "phonetic": "/ˈnjuːli/"
+  },
+  "relatedWords": [
+    "freshly",
+    "recently"
+  ],
+  "updatedAt": "2026-07-22T03:00:32.393Z"
+}

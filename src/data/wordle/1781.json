@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1781,
+  "date": "2026-05-05",
+  "answer": "latch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To close or lock as if with a ___.",
+    "nudge": "To catch; lay hold of.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To close or lock as if with a latch.",
+    "phonetic": "/lætʃ/"
+  },
+  "updatedAt": "2026-07-22T03:00:46.809Z"
+}

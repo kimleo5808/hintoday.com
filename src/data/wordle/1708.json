@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1708,
+  "date": "2026-02-21",
+  "answer": "awake",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Not asleep; conscious.",
+    "nudge": "(by extension) Alert, aware.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Not asleep; conscious.",
+    "example": "They were awake to the possibility of a decline in sales.",
+    "phonetic": "/əˈweɪk/"
+  },
+  "relatedWords": [
+    "conscious",
+    "lucid",
+    "wary",
+    "woke"
+  ],
+  "updatedAt": "2026-07-22T03:03:40.528Z"
+}

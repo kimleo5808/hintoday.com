@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1610,
+  "date": "2025-11-15",
+  "answer": "clung",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To hold very tightly, as to not fall off.",
+    "nudge": "To adhere to an object, without being affixed, in such a way as to follow its contours. Used especially of fabrics and films.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To hold very tightly, as to not fall off.",
+    "example": "Seaweed clung to the anchor.",
+    "phonetic": "/ˈklʌŋ/"
+  },
+  "relatedWords": [
+    "cleave",
+    "stick",
+    "clinch",
+    "grip"
+  ],
+  "updatedAt": "2026-07-22T03:07:45.729Z"
+}

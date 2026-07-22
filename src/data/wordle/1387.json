@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1387,
+  "date": "2025-04-06",
+  "answer": "villa",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(plural \"___\") A house, often larger and more expensive than average, in the countryside or on the coast, often used as a retreat.",
+    "nudge": "(plural \"___\") A family house, often semi-detached, in a middle class street.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(plural \"villas\") A house, often larger and more expensive than average, in the countryside or on the coast, often used as a retreat.",
+    "phonetic": "/ˈvɪlə/"
+  },
+  "updatedAt": "2026-07-22T03:16:37.892Z"
+}

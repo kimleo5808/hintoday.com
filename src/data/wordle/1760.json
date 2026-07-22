@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1760,
+  "date": "2026-04-14",
+  "answer": "cycle",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An interval of space or time in which one set of events or phenomena is completed.",
+    "nudge": "A complete rotation of anything.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An interval of space or time in which one set of events or phenomena is completed.",
+    "example": "the cycle of the seasons, or of the year",
+    "phonetic": "/ˈsaɪkəl/"
+  },
+  "updatedAt": "2026-07-22T03:01:35.268Z"
+}

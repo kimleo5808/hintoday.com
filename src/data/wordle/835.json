@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 835,
+  "date": "2023-10-02",
+  "answer": "merry",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Jolly and full of high spirits.",
+    "nudge": "Festive and full of fun and laughter.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Jolly and full of high spirits.",
+    "example": "We had a very merry Christmas.",
+    "phonetic": "/ˈmɛɹi/"
+  },
+  "relatedWords": [
+    "energetic",
+    "lively",
+    "spirited",
+    "delightful"
+  ],
+  "updatedAt": "2026-07-22T03:39:01.202Z"
+}

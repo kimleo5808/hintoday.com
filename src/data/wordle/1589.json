@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1589,
+  "date": "2025-10-25",
+  "answer": "gauge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A measure; a standard of measure; an instrument to determine dimensions, distance, or capacity; a standard",
+    "nudge": "An act of measuring.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A measure; a standard of measure; an instrument to determine dimensions, distance, or capacity; a standard",
+    "example": "A vessel has the weather gauge of another when on the windward side of it, and the lee gauge when on the lee side of it.",
+    "phonetic": "/ˈɡeɪdʒ/"
+  },
+  "updatedAt": "2026-07-22T03:08:37.386Z"
+}

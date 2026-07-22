@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1083,
+  "date": "2024-06-06",
+  "answer": "ether",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The substance formerly supposed to fill the upper regions of the atmosphere above the clouds, in particular as a medium breathed by deities.",
+    "nudge": "Often as aether and more fully as luminiferous aether: a substance once thought to fill all unoccupied space that allowed electromagnetic waves to pass through it and interact with matter, without exerting any resistance to matter or energy; its existence was disproved by the 1887 Michelson–Morley experiment and the theory of relativity propounded by Albert Einstein (1879–1955).",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The substance formerly supposed to fill the upper regions of the atmosphere above the clouds, in particular as a medium breathed by deities.",
+    "example": "The battle rapper ethered his opponent and caused him to slink away in shame.",
+    "phonetic": "/ˈiːθə/"
+  },
+  "updatedAt": "2026-07-22T03:28:56.463Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 633,
+  "date": "2023-03-14",
+  "answer": "surly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Irritated, bad-tempered, unfriendly.",
+    "nudge": "Threatening, menacing, gloomy.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Irritated, bad-tempered, unfriendly.",
+    "example": "The surly weather put us all in a bad mood.",
+    "phonetic": "/ˈsɜːli/"
+  },
+  "updatedAt": "2026-07-22T03:47:14.028Z"
+}

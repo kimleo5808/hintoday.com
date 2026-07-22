@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1594,
+  "date": "2025-10-30",
+  "answer": "lathe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To invite; bid; ask.",
+    "nudge": "An administrative division of the county of Kent, in England, from the Anglo-Saxon period until it fell entirely out of use in the early twentieth century.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To invite; bid; ask.",
+    "example": "He shaped the bedpost by turning it on a lathe.",
+    "phonetic": "/leɪð/"
+  },
+  "updatedAt": "2026-07-22T03:08:25.240Z"
+}

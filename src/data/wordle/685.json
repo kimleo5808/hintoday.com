@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 685,
+  "date": "2023-05-05",
+  "answer": "below",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "In a lower place.",
+    "nudge": "On a lower storey.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "In a lower place.",
+    "example": "the landlubbers lying down below",
+    "phonetic": "/bɪˈləʊ/"
+  },
+  "relatedWords": [
+    "downwards",
+    "beneath",
+    "under",
+    "underneath"
+  ],
+  "updatedAt": "2026-07-22T03:45:07.879Z"
+}

@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 928,
+  "date": "2024-01-03",
+  "answer": "twirl",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A movement where a person spins round elegantly; a pirouette.",
+    "nudge": "Any rotating movement; a spin.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A movement where a person spins round elegantly; a pirouette.",
+    "example": "The conductor gave his baton a twirl, and the orchestra began to play.",
+    "phonetic": "/ˈtwɜː(ɹ)l/"
+  },
+  "relatedWords": [
+    "screw"
+  ],
+  "updatedAt": "2026-07-22T03:35:14.150Z"
+}

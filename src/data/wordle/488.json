@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 488,
+  "date": "2022-10-20",
+  "answer": "denim",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A textile often made of cotton with a distinct diagonal pattern.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A textile often made of cotton with a distinct diagonal pattern.",
+    "phonetic": "/ˈdɛnɪm/"
+  },
+  "updatedAt": "2026-07-22T03:53:08.465Z"
+}

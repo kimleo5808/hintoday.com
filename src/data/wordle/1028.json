@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1028,
+  "date": "2024-04-12",
+  "answer": "whiny",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Whining; tending to whine or complain.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Whining; tending to whine or complain.",
+    "example": "Emily is very whiny; she keeps complaining about trivial things.",
+    "phonetic": "/ˈwaɪni/"
+  },
+  "updatedAt": "2026-07-22T03:31:11.860Z"
+}

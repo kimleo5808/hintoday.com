@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 758,
+  "date": "2023-07-17",
+  "answer": "droop",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something which is limp or sagging",
+    "nudge": "A condition or posture of ___",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something which is limp or sagging",
+    "example": "He walked with a discouraged droop.",
+    "phonetic": "/ˈdɹuːp/"
+  },
+  "updatedAt": "2026-07-22T03:42:09.040Z"
+}

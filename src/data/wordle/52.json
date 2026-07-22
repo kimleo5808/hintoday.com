@@ -1,0 +1,19 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 52,
+  "date": "2021-08-10",
+  "answer": "unmet",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Not met; unfulfilled; not achieved",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Not met; unfulfilled; not achieved"
+  },
+  "updatedAt": "2026-07-22T04:11:21.883Z"
+}

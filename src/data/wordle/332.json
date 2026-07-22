@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 332,
+  "date": "2022-05-17",
+  "answer": "being",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A living creature.",
+    "nudge": "The state or fact of existence, consciousness, or life, or something in such a state.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A living creature.",
+    "phonetic": "/ˈbiːɪŋ/"
+  },
+  "relatedWords": [
+    "as",
+    "because"
+  ],
+  "updatedAt": "2026-07-22T03:59:37.619Z"
+}

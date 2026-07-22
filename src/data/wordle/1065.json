@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1065,
+  "date": "2024-05-19",
+  "answer": "hitch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sudden pull.",
+    "nudge": "Any of various knots used to attach a rope to an object other than another rope.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sudden pull.",
+    "example": "His truck sported a heavy-duty hitch for his boat.",
+    "phonetic": "/hɪtʃ/"
+  },
+  "relatedWords": [
+    "catch",
+    "affix",
+    "join",
+    "splice"
+  ],
+  "updatedAt": "2026-07-22T03:29:40.218Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 128,
+  "date": "2021-10-25",
+  "answer": "fling",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act of throwing, often violently.",
+    "nudge": "An act of moving the limbs or body with violent movements, especially in a dance.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of throwing, often violently.",
+    "example": "the fling of a horse",
+    "phonetic": "/ˈflɪŋ/"
+  },
+  "relatedWords": [
+    "hookup"
+  ],
+  "updatedAt": "2026-07-22T04:08:06.851Z"
+}

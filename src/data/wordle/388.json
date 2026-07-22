@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 388,
+  "date": "2022-07-12",
+  "answer": "night",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The period between sunset and sunrise, when a location faces far away from the sun, thus when the sky is dark.",
+    "nudge": "(Astronomy) The period of darkness beginning at the end of evening astronomical twilight when the sun is 18 degrees below the horizon, and ending at the beginning of morning astronomical twilight.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The period between sunset and sunrise, when a location faces far away from the sun, thus when the sky is dark.",
+    "example": "How do you sleep at night when you attack your kids like that!?",
+    "phonetic": "/naɪt/"
+  },
+  "relatedWords": [
+    "blackness",
+    "darkness",
+    "gloom",
+    "obscurity"
+  ],
+  "updatedAt": "2026-07-22T03:57:18.762Z"
+}

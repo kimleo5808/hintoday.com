@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1283,
+  "date": "2024-12-23",
+  "answer": "sauna",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A room or a house designed for heat sessions.",
+    "nudge": "The act of using a ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A room or a house designed for heat sessions.",
+    "example": "The hotel has a sauna in the basement.",
+    "phonetic": "/ˈsaʊ.nə/"
+  },
+  "relatedWords": [
+    "firebath"
+  ],
+  "updatedAt": "2026-07-22T03:20:50.295Z"
+}

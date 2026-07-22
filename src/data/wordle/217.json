@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 217,
+  "date": "2022-01-22",
+  "answer": "wince",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sudden movement or gesture of shrinking away.",
+    "nudge": "A reel used in dyeing, steeping, or washing cloth; a winch. It is placed over the division wall between two ___ pits so as to allow the cloth to descend into either compartment at will.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sudden movement or gesture of shrinking away.",
+    "example": "A horse winces.",
+    "phonetic": "/wɪns/"
+  },
+  "updatedAt": "2026-07-22T04:04:21.038Z"
+}

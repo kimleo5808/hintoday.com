@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 333,
+  "date": "2022-05-18",
+  "answer": "scour",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The removal of sediment caused by swiftly moving water.",
+    "nudge": "A place ___ out by running water, as in the bed of a stream below a waterfall.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The removal of sediment caused by swiftly moving water.",
+    "example": "Bridge scour may scoop out scour holes and compromise the integrity of the structure.",
+    "phonetic": "/ˈskaʊə/"
+  },
+  "updatedAt": "2026-07-22T03:59:34.725Z"
+}

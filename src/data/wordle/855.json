@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 855,
+  "date": "2023-10-22",
+  "answer": "given",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(ditransitive) To move, shift, provide something abstract or concrete to someone or something or somewhere.",
+    "nudge": "(ditransitive) To estimate or predict (a duration or probability) for (something).",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(ditransitive) To move, shift, provide something abstract or concrete to someone or something or somewhere.",
+    "example": "I give it a 95% chance of success.",
+    "phonetic": "/ˈɡɪ.vən/"
+  },
+  "relatedWords": [
+    "bend",
+    "cede",
+    "flex",
+    "move"
+  ],
+  "updatedAt": "2026-07-22T03:38:12.534Z"
+}

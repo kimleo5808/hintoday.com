@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1427,
+  "date": "2025-05-16",
+  "answer": "fifth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The person or thing in the ___ position.",
+    "nudge": "One of five equal parts of a whole.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The person or thing in the fifth position.",
+    "phonetic": "/fɪft/"
+  },
+  "relatedWords": [
+    "⅕",
+    "5th",
+    "v",
+    "vth"
+  ],
+  "updatedAt": "2026-07-22T03:15:02.799Z"
+}

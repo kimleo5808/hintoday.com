@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1439,
+  "date": "2025-05-28",
+  "answer": "polar",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The line joining the points of contact of tangents drawn to meet a curve from a point called the pole of the line.",
+    "nudge": "Of or having a pole or polarity.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The line joining the points of contact of tangents drawn to meet a curve from a point called the pole of the line.",
+    "phonetic": "/ˈpəʊ̯lə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:14:33.913Z"
+}

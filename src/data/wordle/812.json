@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 812,
+  "date": "2023-09-09",
+  "answer": "lucky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(of people) Favoured by luck; fortunate; having good success or good fortune",
+    "nudge": "Producing, or resulting in, good fortune",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(of people) Favoured by luck; fortunate; having good success or good fortune",
+    "example": "The downed pilot is very lucky to be alive.",
+    "phonetic": "/ˈlʌki/"
+  },
+  "relatedWords": [
+    "fortunate",
+    "successful",
+    "auspicious",
+    "favorable"
+  ],
+  "updatedAt": "2026-07-22T03:39:57.585Z"
+}

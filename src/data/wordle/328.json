@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 328,
+  "date": "2022-05-13",
+  "answer": "tipsy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Slightly drunk, fuddled, staggering, foolish as a result of drinking alcoholic beverages",
+    "nudge": "(metonymy) unsteady, askew",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Slightly drunk, fuddled, staggering, foolish as a result of drinking alcoholic beverages",
+    "phonetic": "/ˈtɪp.si/"
+  },
+  "relatedWords": [
+    "buzzed",
+    "merry",
+    "squiffy",
+    "off-kilter"
+  ],
+  "updatedAt": "2026-07-22T03:59:47.480Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 303,
+  "date": "2022-04-18",
+  "answer": "flair",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A natural or innate talent or aptitude.",
+    "nudge": "Distinctive style or elegance.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A natural or innate talent or aptitude.",
+    "example": "to have a flair for art",
+    "phonetic": "/flɛə̯/"
+  },
+  "relatedWords": [
+    "elan",
+    "elegance",
+    "grace",
+    "panache"
+  ],
+  "updatedAt": "2026-07-22T04:00:48.262Z"
+}

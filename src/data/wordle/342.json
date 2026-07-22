@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 342,
+  "date": "2022-05-27",
+  "answer": "tiara",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The papal crown.",
+    "nudge": "An ornamental coronet.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The papal crown.",
+    "phonetic": "/tiˈɑːɹə/"
+  },
+  "updatedAt": "2026-07-22T03:59:12.360Z"
+}

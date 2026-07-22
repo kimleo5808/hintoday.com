@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1534,
+  "date": "2025-08-31",
+  "answer": "petal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One of the component parts of the corolla of a flower. It applies particularly, but not necessarily only, when the corolla consists of separate parts, that is when the ___ are not connately fused. ___ are often brightly colored.",
+    "nudge": "Term of endearment.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One of the component parts of the corolla of a flower. It applies particularly, but not necessarily only, when the corolla consists of separate parts, that is when the petals are not connately fused. Petals are often brightly colored.",
+    "phonetic": "/ˈpɛtl̩/"
+  },
+  "updatedAt": "2026-07-22T03:10:47.571Z"
+}

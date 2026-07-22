@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 551,
+  "date": "2022-12-22",
+  "answer": "excel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To surpass someone or something; to be better or do better than someone or something.",
+    "nudge": "To be much better than others.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To surpass someone or something; to be better or do better than someone or something.",
+    "example": "I excelled everyone else with my exam results.",
+    "phonetic": "/ɪkˈsɛl/"
+  },
+  "relatedWords": [
+    "rock",
+    "rule",
+    "exceed",
+    "overstep"
+  ],
+  "updatedAt": "2026-07-22T03:50:34.512Z"
+}

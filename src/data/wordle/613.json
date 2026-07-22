@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 613,
+  "date": "2023-02-22",
+  "answer": "riper",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(of fruits, vegetables, seeds etc.) Ready for reaping or gathering; having attained perfection; mature",
+    "nudge": "(of foods) Advanced to the state of fitness for use; mellow",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(of fruits, vegetables, seeds etc.) Ready for reaping or gathering; having attained perfection; mature",
+    "example": "ripe apples"
+  },
+  "relatedWords": [
+    "consummate"
+  ],
+  "updatedAt": "2026-07-22T03:48:03.311Z"
+}

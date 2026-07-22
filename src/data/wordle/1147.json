@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1147,
+  "date": "2024-08-09",
+  "answer": "ounce",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An avoirdupois ___, weighing 1/16 of an avoirdupois pound, or 28.3495 grams.",
+    "nudge": "A troy ___, weighing 1/12 of a troy pound, or 480 grains, or 31.1035 grams.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An avoirdupois ounce, weighing 1/16 of an avoirdupois pound, or 28.3495 grams.",
+    "example": "He didn't feel even an ounce of regret for his actions.",
+    "phonetic": "/aʊns/"
+  },
+  "relatedWords": [
+    "℥"
+  ],
+  "updatedAt": "2026-07-22T03:26:21.535Z"
+}

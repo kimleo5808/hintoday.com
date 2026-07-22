@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1164,
+  "date": "2024-08-26",
+  "answer": "stake",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A piece of wood or other material, usually long and slender, pointed at one end so as to be easily driven into the ground as a marker or a support or stay.",
+    "nudge": "A piece of wood driven in the ground, placed in the middle of the court, that is used as the finishing point after scoring 12 hoops in croquet.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A piece of wood or other material, usually long and slender, pointed at one end so as to be easily driven into the ground as a marker or a support or stay.",
+    "example": "We have surveyor's stakes at all four corners of this field, to mark exactly its borders.",
+    "phonetic": "/steɪk/"
+  },
+  "relatedWords": [
+    "peg",
+    "bet",
+    "hazard",
+    "wager"
+  ],
+  "updatedAt": "2026-07-22T03:25:41.021Z"
+}

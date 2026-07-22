@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 624,
+  "date": "2023-03-05",
+  "answer": "toxic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having a chemical nature that is harmful to health or lethal if consumed or otherwise entering into the body in sufficient quantities.",
+    "nudge": "Appearing grossly unwell; characterised by serious, potentially life-threatening compromise in the respiratory, circulatory or other body systems.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having a chemical nature that is harmful to health or lethal if consumed or otherwise entering into the body in sufficient quantities.",
+    "example": "Tobacco smoke contains many toxic substances.",
+    "phonetic": "/ˈtɒk.sɪk/"
+  },
+  "relatedWords": [
+    "poisonous",
+    "venomous"
+  ],
+  "updatedAt": "2026-07-22T03:47:36.108Z"
+}

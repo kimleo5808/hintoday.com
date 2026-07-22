@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 482,
+  "date": "2022-10-14",
+  "answer": "floor",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The interior bottom or surface of a house or building; the supporting surface of a room.",
+    "nudge": "Ground (surface of the Earth, as opposed to the sky or water or underground).",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The interior bottom or surface of a house or building; the supporting surface of a room.",
+    "example": "The room has a wooden floor.",
+    "phonetic": "/flɔː/"
+  },
+  "relatedWords": [
+    "possession"
+  ],
+  "updatedAt": "2026-07-22T03:53:23.162Z"
+}

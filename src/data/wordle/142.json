@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 142,
+  "date": "2021-11-08",
+  "answer": "groin",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The crease or depression of the human body at the junction of the trunk and the thigh, together with the surrounding region.",
+    "nudge": "The area adjoining this fold or depression.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The crease or depression of the human body at the junction of the trunk and the thigh, together with the surrounding region.",
+    "example": "He pulled a muscle in his groin.",
+    "phonetic": "/ɡɹɔɪn/"
+  },
+  "updatedAt": "2026-07-22T04:07:32.075Z"
+}

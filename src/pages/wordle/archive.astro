@@ -1,0 +1,150 @@
+---
+// /wordle/archive — the full answer list back to #0 (2021-06-19). Recent 30 days
+// as cards; older years as compact rows so ~1,860 entries stay light. The word
+// itself is printed for every entry (spoiler page by nature, like every archive).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../../components/Icon.astro';
+import { allPuzzles, formatShortDate } from '../../lib/wordle';
+
+const puzzles = allPuzzles();
+const total = puzzles.length;
+const newest = puzzles[0];
+const recentCards = puzzles.slice(0, 30);
+const older = puzzles.slice(30);
+
+const yearOf = (p: (typeof puzzles)[number]) => p.date.slice(0, 4);
+const years: { key: string; items: typeof puzzles }[] = [];
+for (const p of older) {
+  const key = yearOf(p);
+  const g = years.find((x) => x.key === key);
+  if (g) g.items.push(p);
+  else years.push({ key, items: [p] });
+}
+
+const path = '/wordle/archive';
+const title = 'Wordle Answer Archive — Every Past Answer Since #0 | HinToday';
+const description = `The full Wordle answer archive: all ${total} past answers back to #0 ("CIGAR", June 19, 2021), by puzzle number and date — each with hints, meaning, and difficulty.`;
+
+const faq = [
+  { q: 'How far back does the Wordle archive go?', a: `All the way: ${total} answers, from today back to puzzle #0 — "CIGAR" on June 19, 2021, the game's launch day — and it grows by one every day.` },
+  { q: 'How do I find a specific Wordle answer?', a: 'The last 30 days are shown as cards; every earlier answer is listed by year with its number, date, and word. Use your browser\'s find-in-page (Ctrl/Cmd+F) to jump to a number like "#1720" or a word.' },
+  { q: 'Has Wordle ever repeated an answer?', a: 'The NYT curates the list to avoid re-using past answers, though close variants and plurals of earlier words have appeared. Scanning a year in this archive is the quickest way to check a word.' },
+];
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Wordle', item: `${site}/wordle/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/wordle/">Wordle</a> <span>›</span> <span class="here">Archive</span></nav>
+
+  <header class="hero">
+    <p class="hero-eyebrow">Wordle · Archive · #{0}–#{newest.puzzleNumber}</p>
+    <h1 class="hero-title">Wordle Answer Archive</h1>
+    <p class="hero-sub">{total} answers · updated daily. Every Wordle ever, back to "CIGAR" on launch day — each with hints, meaning, and a difficulty score.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/wordle-answer-today"><Icon name="unlock" size={18} /> Today's answer →</a>
+      <a class="btn-hero-ghost" href="/wordle/">How to play</a>
+    </div>
+  </header>
+
+  <section class="month" aria-label="Last 30 days">
+    <h2>Last 30 Days</h2>
+    <ul class="agrid">
+      {recentCards.map((p) => {
+        const isToday = p.puzzleNumber === newest.puzzleNumber;
+        return (
+          <li>
+            <a class="acard card" href={isToday ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`}>
+              <div class="acard-top">
+                <span class="aletter">{p.hints.firstLetter}</span>
+                <span class="acard-h">{p.answer.toUpperCase()}</span>
+                {isToday && <span class="atag today">Today</span>}
+              </div>
+              <p class="acard-meta">#{p.puzzleNumber} · {p.hints.partOfSpeech ?? 'word'}</p>
+              <div class="acard-foot">
+                <span class="adate">{formatShortDate(`${p.date}T12:00:00Z`)}</span>
+                <span class="aview">{isToday ? 'Hints & answer →' : 'View →'}</span>
+              </div>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  {years.map((y) => (
+    <section class="year" aria-label={`Answers from ${y.key}`}>
+      <h2>{y.key} <span class="ycount">({y.items.length} answers)</span></h2>
+      <ul class="rows">
+        {y.items.map((p) => (
+          <li><a class="row" href={`/wordle/${p.puzzleNumber}`}><span class="r-num">#{p.puzzleNumber}</span><span class="r-word">{p.answer.toUpperCase()}</span><span class="r-date">{formatShortDate(`${p.date}T12:00:00Z`)}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <div class="divider" role="presentation"><span>About the archive</span></div>
+
+  <section aria-label="About the archive">
+    <h2>Every Wordle Answer Since Launch Day</h2>
+    <p>This is the complete <strong>Wordle answer archive</strong> — all {total} words, from today's puzzle back to <a href="/wordle/0">#0, "CIGAR"</a>, on June 19, 2021. Every entry opens a full page with spoiler-safe hints, the word's meaning, and our difficulty score, so the archive doubles as a record of <em>why</em> each day felt easy or brutal.</p>
+    <h3>How to use the archive</h3>
+    <p>The last 30 days are cards; earlier answers are compact rows grouped by year. Looking for a specific puzzle? Find-in-page a number ("#1500") or a word. New to the game? Start with our <a href="/wordle/">how-to-play guide</a>, or jump to <a href="/wordle-answer-today">today's Wordle answer</a>.</p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Archive FAQ</h2>
+    <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+  </section>
+
+  <style>
+    section { margin: 2.4rem 0; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.8rem; padding: clamp(1.7rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #16a34a, #15803d); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 58ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #15803d; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    p { font-size: 1.03rem; line-height: 1.7; } h3 { margin: 1.4rem 0 0.3rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.8rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #bbf7d0, #4ade80, #22c55e, #16a34a); opacity: 0.6; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .month h2, .year h2 { padding-bottom: 0.4rem; border-bottom: 1px solid var(--line); }
+    .ycount { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+    .agrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+    .acard { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.2rem 1.3rem; color: var(--fg); transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease; }
+    .acard:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #16a34a 35%, var(--line)); }
+    .acard-top { display: flex; align-items: center; gap: 0.6rem; }
+    .aletter { width: 34px; height: 34px; flex: 0 0 auto; display: grid; place-items: center; font-weight: 800; font-size: 1rem; color: #15803d; background: #dcfce7; border-radius: 10px; }
+    .acard-h { font-weight: 800; font-size: 1.08rem; letter-spacing: 0.06em; }
+    .atag { font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.5rem; border-radius: 6px; margin-left: auto; }
+    .atag.today { color: #fff; background: #16a34a; }
+    .acard-meta { margin: 0; font-size: 0.78rem; color: var(--muted); font-family: var(--font-mono); }
+    .acard-foot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 0.3rem; }
+    .adate { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); }
+    .aview { color: #15803d; font-weight: 700; font-size: 0.86rem; }
+    .rows { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.3rem; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+    .row { display: flex; align-items: baseline; gap: 0.6rem; padding: 0.42rem 0.7rem; border-radius: 8px; color: var(--fg); font-size: 0.9rem; border: 1px solid transparent; }
+    .row:hover { text-decoration: none; background: color-mix(in srgb, #16a34a 6%, var(--card)); border-color: color-mix(in srgb, #16a34a 30%, var(--line)); }
+    .r-num { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); flex: 0 0 auto; min-width: 3.4em; }
+    .r-word { font-weight: 700; letter-spacing: 0.05em; }
+    .r-date { margin-left: auto; font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted); }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+  </style>
+</BaseLayout>

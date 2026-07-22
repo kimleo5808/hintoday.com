@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1150,
+  "date": "2024-08-12",
+  "answer": "skiff",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Term used in tea gardens and denotes the act of cutting/pruning the bushes as per the specific norms. Various types of ___ are used viz Light ___ (LS), Medium ___ (MS), Deep ___ (DS) and Level Of ___ (LOS).",
+    "nudge": "A small flat-bottomed open boat with a pointed bow and square stern.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Term used in tea gardens and denotes the act of cutting/pruning the bushes as per the specific norms. Various types of skiff are used viz Light Skiff (LS), Medium Skiff (MS), Deep Skiff (DS) and Level Of Skiff (LOS).",
+    "example": "A skiff of rain blew into the shed and the two men moved their chairs back.",
+    "phonetic": "/skɪf/"
+  },
+  "updatedAt": "2026-07-22T03:26:14.313Z"
+}

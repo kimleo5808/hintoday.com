@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1700,
+  "date": "2026-02-13",
+  "answer": "mooch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An aimless stroll.",
+    "nudge": "One who ___; a moocher.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An aimless stroll.",
+    "example": "Jack wouldn't be arriving for another ten minutes, so I had a mooch around the garden.",
+    "phonetic": "/muːtʃ/"
+  },
+  "updatedAt": "2026-07-22T03:04:00.149Z"
+}

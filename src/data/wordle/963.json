@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 963,
+  "date": "2024-02-07",
+  "answer": "after",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Later; second (of two); next, following, subsequent",
+    "nudge": "(where the frame of reference is within the ship) At or towards the stern of a ship.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Later; second (of two); next, following, subsequent",
+    "example": "The after gun is abaft the forward gun.",
+    "phonetic": "/ˈæf.tə(ɹ)/"
+  },
+  "relatedWords": [
+    "post"
+  ],
+  "updatedAt": "2026-07-22T03:33:49.344Z"
+}

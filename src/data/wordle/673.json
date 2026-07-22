@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 673,
+  "date": "2023-04-23",
+  "answer": "unzip",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To open something using a zipper.",
+    "nudge": "To come open by means of a zipper.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To open something using a zipper."
+  },
+  "updatedAt": "2026-07-22T03:45:37.249Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1397,
+  "date": "2025-04-16",
+  "answer": "moral",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(of a narrative) The ethical significance or practical lesson.",
+    "nudge": "(chiefly in the plural) ___ practices or teachings: modes of conduct.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(of a narrative) The ethical significance or practical lesson.",
+    "example": "a candidate with strong morals",
+    "phonetic": "/ˈmɒɹəl/"
+  },
+  "relatedWords": [
+    "ethics",
+    "mores",
+    "ethical",
+    "incorruptible"
+  ],
+  "updatedAt": "2026-07-22T03:16:14.043Z"
+}

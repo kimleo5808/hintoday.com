@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 358,
+  "date": "2022-06-12",
+  "answer": "float",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A buoyant device used to support something in water or another liquid.",
+    "nudge": "A mass of timber or boards fastened together, and conveyed down a stream by the current; a raft.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A buoyant device used to support something in water or another liquid.",
+    "example": "Attach the float and the weight to the fishing line, above the hook.",
+    "phonetic": "/fləʊt/"
+  },
+  "updatedAt": "2026-07-22T03:58:32.720Z"
+}

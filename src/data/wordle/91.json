@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 91,
+  "date": "2021-09-18",
+  "answer": "audit",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A judicial examination.",
+    "nudge": "An examination in general.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A judicial examination.",
+    "example": "National Assembly audit",
+    "phonetic": "/ɔː.dɪt/"
+  },
+  "updatedAt": "2026-07-22T04:09:42.663Z"
+}

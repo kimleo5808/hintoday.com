@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 49,
+  "date": "2021-08-07",
+  "answer": "pound",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A unit of mass equal to 16 avoirdupois ounces (= 453.592 37 g). Today this value is the most common meaning of \"___\" as a unit of weight.",
+    "nudge": "A unit of mass equal to 12 troy ounces (≈ 373.242 g). Today, this is a common unit of weight when measuring precious metals, and is little used elsewhere.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A unit of mass equal to 16 avoirdupois ounces (= 453.592 37 g). Today this value is the most common meaning of \"pound\" as a unit of weight.",
+    "example": "the Rhode Island pound; the New Hampshire pound",
+    "phonetic": "/paʊnd/"
+  },
+  "relatedWords": [
+    "gbp",
+    "nicker",
+    "quid",
+    "£"
+  ],
+  "updatedAt": "2026-07-22T04:11:29.363Z"
+}

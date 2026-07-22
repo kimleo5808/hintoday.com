@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 536,
+  "date": "2022-12-07",
+  "answer": "joust",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tilting match: a mock combat between two mounted knights or men-at-arms using lances in the lists or enclosed field.",
+    "nudge": "To engage in mock combat on horseback, as two knights in the lists; to tilt.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tilting match: a mock combat between two mounted knights or men-at-arms using lances in the lists or enclosed field.",
+    "phonetic": "/dʒʌʊst/"
+  },
+  "relatedWords": [
+    "tilt"
+  ],
+  "updatedAt": "2026-07-22T03:51:11.332Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1134,
+  "date": "2024-07-27",
+  "answer": "juice",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A liquid from a plant, especially fruit.",
+    "nudge": "A beverage made of ___.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A liquid from a plant, especially fruit.",
+    "example": "Squeeze the orange and some juice will come out.",
+    "phonetic": "/d͡ʒuːs/"
+  },
+  "relatedWords": [
+    "cut",
+    "take",
+    "vig",
+    "vigorish"
+  ],
+  "updatedAt": "2026-07-22T03:26:52.104Z"
+}

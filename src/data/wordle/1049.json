@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1049,
+  "date": "2024-05-03",
+  "answer": "ebony",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hard, dense, deep black wood from various subtropical and tropical trees, especially of the genus Diospyros.",
+    "nudge": "A tree that yields such wood.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A hard, dense, deep black wood from various subtropical and tropical trees, especially of the genus Diospyros.",
+    "phonetic": "/ˈɛb.ən.i/"
+  },
+  "updatedAt": "2026-07-22T03:30:19.050Z"
+}

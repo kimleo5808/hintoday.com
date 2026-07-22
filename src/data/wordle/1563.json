@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1563,
+  "date": "2025-09-29",
+  "answer": "civil",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having to do with people and government office as opposed to the military or religion.",
+    "nudge": "Behaving in a reasonable or polite manner.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having to do with people and government office as opposed to the military or religion.",
+    "example": "She went into civil service because she wanted to help the people.",
+    "phonetic": "/ˈsɪv.əl/"
+  },
+  "updatedAt": "2026-07-22T03:09:39.116Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1623,
+  "date": "2025-11-28",
+  "answer": "colic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Severe pains that grip the abdomen or the disease that causes such pains (due to intestinal or bowel-related problems).",
+    "nudge": "A medicinal plant used to relieve such symptoms.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Severe pains that grip the abdomen or the disease that causes such pains (due to intestinal or bowel-related problems).",
+    "phonetic": "/ˈkɒl.ɪk/"
+  },
+  "updatedAt": "2026-07-22T03:07:09.977Z"
+}

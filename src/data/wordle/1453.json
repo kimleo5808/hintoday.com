@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1453,
+  "date": "2025-06-11",
+  "answer": "plaid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A type of twilled woollen cloth, often with a tartan or chequered pattern.",
+    "nudge": "A length of such material used as a piece of clothing, formerly worn in the Scottish Highlands and other parts of northern Britain and remaining as an item of ceremonial dress worn by members of Scottish pipe bands.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A type of twilled woollen cloth, often with a tartan or chequered pattern.",
+    "example": "They played long and hard.",
+    "phonetic": "/plad/"
+  },
+  "relatedWords": [
+    "defraud"
+  ],
+  "updatedAt": "2026-07-22T03:14:00.791Z"
+}

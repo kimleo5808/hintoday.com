@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 516,
+  "date": "2022-11-17",
+  "answer": "there",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That status; that position.",
+    "nudge": "(location) In a place or location (stated, implied or otherwise indicated) at some distance from the speaker (compare here).",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That place.",
+    "example": "You rinse and de-string the green beans; I'll take it from there.",
+    "phonetic": "/ðeː(ɹ)/"
+  },
+  "relatedWords": [
+    "thither",
+    "yonder"
+  ],
+  "updatedAt": "2026-07-22T03:52:00.063Z"
+}

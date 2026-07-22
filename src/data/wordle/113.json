@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 113,
+  "date": "2021-10-10",
+  "answer": "hatch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A horizontal door in a floor or ceiling.",
+    "nudge": "An opening in a wall at window height for the purpose of serving food or other items. A pass through.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A horizontal door in a floor or ceiling.",
+    "example": "The cook passed the dishes through the serving hatch.",
+    "phonetic": "/hætʃ/"
+  },
+  "updatedAt": "2026-07-22T04:08:44.746Z"
+}

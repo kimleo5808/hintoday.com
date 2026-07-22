@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 949,
+  "date": "2024-01-24",
+  "answer": "relic",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which remains; that which is left after loss or decay; a remaining portion.",
+    "nudge": "Something old and outdated, possibly kept for sentimental reasons.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which remains; that which is left after loss or decay; a remaining portion.",
+    "phonetic": "/ˈɹɛlɪk/"
+  },
+  "relatedWords": [
+    "halidom",
+    "lave",
+    "remainder",
+    "remnant"
+  ],
+  "updatedAt": "2026-07-22T03:34:23.237Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1400,
+  "date": "2025-04-19",
+  "answer": "inbox",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A container in which papers to be dealt with are put.",
+    "nudge": "An electronic folder serving the same purpose.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A container in which papers to be dealt with are put.",
+    "example": "The kids, my ex, my parents, the job, bills — my inbox is full.",
+    "phonetic": "/ˈɪmbɒks/"
+  },
+  "relatedWords": [
+    "in-basket",
+    "in-tray",
+    "message"
+  ],
+  "updatedAt": "2026-07-22T03:16:07.171Z"
+}

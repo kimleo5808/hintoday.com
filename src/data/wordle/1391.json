@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1391,
+  "date": "2025-04-10",
+  "answer": "turbo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Turbocharger.",
+    "nudge": "Turbomolecular pump.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Turbocharger.",
+    "example": "This is a turbo tournament: the blinds increase every 5 minutes! Level 1 = 150/300; level 2 = 200/400; etc.",
+    "phonetic": "/ˈtɜːbəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:16:28.475Z"
+}

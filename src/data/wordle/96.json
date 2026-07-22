@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 96,
+  "date": "2021-09-23",
+  "answer": "civic",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of, relating to, or belonging to a city, a citizen, or citizenship; municipal or civil.",
+    "nudge": "Of or relating to the citizen, or of good citizenship and its rights and duties.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of, relating to, or belonging to a city, a citizen, or citizenship; municipal or civil.",
+    "example": "Thousands of people came to the Civic Center to show off their civic pride.",
+    "phonetic": "/ˈsɪvɪk/"
+  },
+  "updatedAt": "2026-07-22T04:09:30.183Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 350,
+  "date": "2022-06-04",
+  "answer": "froth",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Unimportant events or actions; drivel",
+    "nudge": "To create ___ in (a liquid).",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Foam",
+    "example": "Froth is a very important feature of many types of coffee.",
+    "phonetic": "/fɹɑθ/"
+  },
+  "updatedAt": "2026-07-22T03:58:51.945Z"
+}

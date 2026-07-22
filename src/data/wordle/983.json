@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 983,
+  "date": "2024-02-27",
+  "answer": "sense",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of the manners by which living beings perceive the physical world: for humans sight, smell, hearing, touch, taste.",
+    "nudge": "Perception through the intellect; apprehension; awareness.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of the manners by which living beings perceive the physical world: for humans sight, smell, hearing, touch, taste.",
+    "example": "a sense of security",
+    "phonetic": "/sɛn(t)s/"
+  },
+  "updatedAt": "2026-07-22T03:33:00.579Z"
+}

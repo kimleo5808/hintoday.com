@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1489,
+  "date": "2025-07-17",
+  "answer": "modal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ proposition.",
+    "nudge": "A ___ form, notably a ___ auxiliary.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A modal proposition.",
+    "example": "a modal dialog; a modal window"
+  },
+  "relatedWords": [
+    "conditioning",
+    "forming"
+  ],
+  "updatedAt": "2026-07-22T03:12:34.933Z"
+}

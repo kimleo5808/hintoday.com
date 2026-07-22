@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 567,
+  "date": "2023-01-07",
+  "answer": "lemon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A yellowish citrus fruit.",
+    "nudge": "A semitropical evergreen tree, Citrus limon, that bears such fruits.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A yellowish citrus fruit.",
+    "example": "He didn’t realise until he’d paid for it that the car was a lemon.",
+    "phonetic": "/ˈlɛmən/"
+  },
+  "relatedWords": [
+    "bomb",
+    "pwp",
+    "smutfic"
+  ],
+  "updatedAt": "2026-07-22T03:49:55.694Z"
+}

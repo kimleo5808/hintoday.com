@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 497,
+  "date": "2022-10-29",
+  "answer": "libel",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A written or pictorial false statement which unjustly seeks to damage someone's reputation.",
+    "nudge": "The act or crime of displaying such a statement publicly.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A written or pictorial false statement which unjustly seeks to damage someone's reputation.",
+    "example": "He libelled her when he published that.",
+    "phonetic": "/ˈlaɪbəl/"
+  },
+  "updatedAt": "2026-07-22T03:52:46.055Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 228,
+  "date": "2022-02-02",
+  "answer": "moist",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "Slightly wet; characterised by the presence of moisture, not dry; damp.",
+    "nudge": "Of eyes: tearful, wet with tears.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To moisten.",
+    "phonetic": "/mɔɪst/"
+  },
+  "relatedWords": [
+    "dank",
+    "damp",
+    "thoan",
+    "thone"
+  ],
+  "updatedAt": "2026-07-22T04:03:54.547Z"
+}

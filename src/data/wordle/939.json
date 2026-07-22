@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 939,
+  "date": "2024-01-14",
+  "answer": "doing",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(auxiliary) A syntactic marker.",
+    "nudge": "To perform; to execute.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(auxiliary) A syntactic marker.",
+    "example": "All you ever do is surf the Internet. What will you do this afternoon?",
+    "phonetic": "/ˈduːɪŋ/"
+  },
+  "relatedWords": [
+    "accomplish",
+    "functionate",
+    "attend",
+    "serve"
+  ],
+  "updatedAt": "2026-07-22T03:34:47.606Z"
+}

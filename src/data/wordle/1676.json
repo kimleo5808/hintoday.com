@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1676,
+  "date": "2026-01-20",
+  "answer": "sully",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "To soil or stain; to dirty.",
+    "nudge": "To corrupt or damage.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A blemish.",
+    "example": "He did not wish to sully his hands with gardening.",
+    "phonetic": "/ˈsʌli/"
+  },
+  "relatedWords": [
+    "sowl"
+  ],
+  "updatedAt": "2026-07-22T03:04:57.894Z"
+}

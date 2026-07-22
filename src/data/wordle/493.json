@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 493,
+  "date": "2022-10-25",
+  "answer": "foggy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Obscured by mist or fog; unclear; hazy",
+    "nudge": "Confused, befuddled, etc.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Obscured by mist or fog; unclear; hazy",
+    "example": "He was still foggy with sleep."
+  },
+  "updatedAt": "2026-07-22T03:52:56.213Z"
+}

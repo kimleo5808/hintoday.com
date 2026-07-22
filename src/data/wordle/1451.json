@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1451,
+  "date": "2025-06-09",
+  "answer": "board",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A relatively long, wide and thin piece of any material, usually wood or similar, often for use in construction or furniture-making.",
+    "nudge": "A device (e.g., switchboard) containing electrical switches and other controls and designed to control lights, sound, telephone connections, etc.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A relatively long, wide and thin piece of any material, usually wood or similar, often for use in construction or furniture-making.",
+    "example": "Each player starts the game with four counters on the board.",
+    "phonetic": "/bɔːd/"
+  },
+  "updatedAt": "2026-07-22T03:14:05.542Z"
+}

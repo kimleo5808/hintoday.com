@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 642,
+  "date": "2023-03-23",
+  "answer": "staid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Not capricious or impulsive; sedate, serious, sober.",
+    "nudge": "Always fixed in the same location; stationary.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Not capricious or impulsive; sedate, serious, sober.",
+    "phonetic": "/sted/"
+  },
+  "relatedWords": [
+    "composed",
+    "dignified",
+    "regular",
+    "steady"
+  ],
+  "updatedAt": "2026-07-22T03:46:52.152Z"
+}

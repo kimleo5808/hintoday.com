@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 890,
+  "date": "2023-11-26",
+  "answer": "solid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A substance in the fundamental state of matter that retains its size and shape without need of a container (as opposed to a liquid or gas).",
+    "nudge": "A three-dimensional figure (as opposed to a surface, an area, or a curve).",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A substance in the fundamental state of matter that retains its size and shape without need of a container (as opposed to a liquid or gas).",
+    "example": "I owe him; he did me a solid last year.",
+    "phonetic": "/ˈsɒlɪd/"
+  },
+  "relatedWords": [
+    "closed",
+    "massive",
+    "substantial"
+  ],
+  "updatedAt": "2026-07-22T03:36:45.288Z"
+}

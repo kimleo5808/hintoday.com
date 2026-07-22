@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1292,
+  "date": "2025-01-01",
+  "answer": "nerve",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bundle of neurons with their connective tissue sheaths, blood vessels and lymphatics.",
+    "nudge": "A vein in a leaf; a grain in wood",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bundle of neurons with their connective tissue sheaths, blood vessels and lymphatics.",
+    "example": "The nerves can be seen through the skin.",
+    "phonetic": "/nɛɾv/"
+  },
+  "relatedWords": [
+    "balls",
+    "brashness",
+    "brazenness"
+  ],
+  "updatedAt": "2026-07-22T03:20:28.068Z"
+}

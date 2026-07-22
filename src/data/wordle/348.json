@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 348,
+  "date": "2022-06-02",
+  "answer": "showy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "(sometimes derogatory) calling attention; flashy; standing out to the eye",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "(sometimes derogatory) calling attention; flashy; standing out to the eye",
+    "phonetic": "/ˈʃəʊ.i/"
+  },
+  "updatedAt": "2026-07-22T03:58:56.877Z"
+}

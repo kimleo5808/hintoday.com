@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1204,
+  "date": "2024-10-05",
+  "answer": "miner",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who works in a mine.",
+    "nudge": "An operator of ordnance mines and similar explosives.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who works in a mine.",
+    "phonetic": "/ˈmaɪnə/"
+  },
+  "updatedAt": "2026-07-22T03:24:03.316Z"
+}

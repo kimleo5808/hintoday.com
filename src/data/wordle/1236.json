@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1236,
+  "date": "2024-11-06",
+  "answer": "truly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adverb",
+    "theme": "(manner) In accordance with the facts; truthfully, accurately.",
+    "nudge": "(modal) Honestly, genuinely, in fact, really.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adverb",
+    "definition": "(manner) In accordance with the facts; truthfully, accurately.",
+    "example": "That is truly all I know.",
+    "phonetic": "/ˈtɹuːli/"
+  },
+  "relatedWords": [
+    "literally",
+    "frankly",
+    "sincerely",
+    "exceedingly"
+  ],
+  "updatedAt": "2026-07-22T03:22:45.560Z"
+}

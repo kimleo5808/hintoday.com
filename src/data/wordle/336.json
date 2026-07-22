@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 336,
+  "date": "2022-05-21",
+  "answer": "scrap",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A (small) piece; a fragment; a detached, incomplete portion.",
+    "nudge": "(usually in the plural) Leftover food.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A (small) piece; a fragment; a detached, incomplete portion.",
+    "example": "I found a scrap of cloth to patch the hole.",
+    "phonetic": "/skɹæp/"
+  },
+  "updatedAt": "2026-07-22T03:59:27.228Z"
+}

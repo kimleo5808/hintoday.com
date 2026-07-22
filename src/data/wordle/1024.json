@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1024,
+  "date": "2024-04-08",
+  "answer": "breed",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "All animals or plants of the same species or subspecies.",
+    "nudge": "A race or lineage; offspring or issue.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "All animals or plants of the same species or subspecies.",
+    "example": "a breed of animal",
+    "phonetic": "/bɹiːd/"
+  },
+  "relatedWords": [
+    "raise",
+    "rear"
+  ],
+  "updatedAt": "2026-07-22T03:31:21.257Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 915,
+  "date": "2023-12-21",
+  "answer": "built",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To form (something) by combining materials or parts.",
+    "nudge": "To develop or give form to (something) according to a plan or process.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To form (something) by combining materials or parts.",
+    "example": "This code won't build any more. Have you made any changes?",
+    "phonetic": "/ˈbɪlt/"
+  },
+  "relatedWords": [
+    "create",
+    "base",
+    "found",
+    "ground"
+  ],
+  "updatedAt": "2026-07-22T03:35:45.406Z"
+}

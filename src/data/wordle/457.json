@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 457,
+  "date": "2022-09-19",
+  "answer": "trice",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To pull, to pull out or away, to pull sharply.",
+    "nudge": "To drag or haul, especially with a rope; specifically to haul or hoist and tie up by means of a rope.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To pull, to pull out or away, to pull sharply.",
+    "phonetic": "/tɹaɪs/"
+  },
+  "updatedAt": "2026-07-22T03:54:25.843Z"
+}

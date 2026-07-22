@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 428,
+  "date": "2022-08-21",
+  "answer": "waste",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Excess of material, useless by-products or damaged, unsaleable products; garbage; rubbish.",
+    "nudge": "Excrement or urine.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Excess of material, useless by-products or damaged, unsaleable products; garbage; rubbish.",
+    "example": "The cage was littered with animal waste",
+    "phonetic": "/weɪst/"
+  },
+  "relatedWords": [
+    "cack",
+    "duppy",
+    "top"
+  ],
+  "updatedAt": "2026-07-22T03:55:38.449Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1685,
+  "date": "2026-01-29",
+  "answer": "flaky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Consisting of flakes or of small, loose masses; lying, or cleaving off, in flakes or layers; flakelike.",
+    "nudge": "(of a person) Unreliable; likely to make plans with others but then abandon those plans.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Consisting of flakes or of small, loose masses; lying, or cleaving off, in flakes or layers; flakelike.",
+    "example": "I cannot enjoy the online game because of my flaky Internet connection.",
+    "phonetic": "/ˈfleɪkiː/"
+  },
+  "updatedAt": "2026-07-22T03:04:36.095Z"
+}

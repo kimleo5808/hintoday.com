@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1861,
+  "date": "2026-07-24",
+  "answer": "putty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A form of cement, made from linseed oil and whiting, used to fix panes of glass.",
+    "nudge": "Any of a range of similar substances.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A form of cement, made from linseed oil and whiting, used to fix panes of glass.",
+    "phonetic": "/ˈpʌti/"
+  },
+  "updatedAt": "2026-07-22T02:57:36.432Z"
+}

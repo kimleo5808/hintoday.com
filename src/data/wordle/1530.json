@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1530,
+  "date": "2025-08-27",
+  "answer": "tower",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A very tall iron-framed structure, usually painted red and white, on which microwave, radio, satellite, or other communication antennas are installed; mast.",
+    "nudge": "A similarly framed structure with a platform or enclosed area on top, used as a lookout for spotting fires, plane crashes, fugitives, etc.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A very tall iron-framed structure, usually painted red and white, on which microwave, radio, satellite, or other communication antennas are installed; mast.",
+    "example": "The office block towered into the sky.",
+    "phonetic": "/ˈtaʊ.ə(ɹ)/"
+  },
+  "relatedWords": [
+    "donjon"
+  ],
+  "updatedAt": "2026-07-22T03:10:57.300Z"
+}

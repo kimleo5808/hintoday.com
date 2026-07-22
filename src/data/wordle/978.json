@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 978,
+  "date": "2024-02-22",
+  "answer": "heavy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A villain or bad guy; the one responsible for evil or aggressive acts.",
+    "nudge": "A doorman, bouncer or bodyguard.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A villain or bad guy; the one responsible for evil or aggressive acts.",
+    "example": "With his wrinkled, uneven face, the actor always seemed to play the heavy in films.",
+    "phonetic": "/ˈhe.vi/"
+  },
+  "relatedWords": [
+    "swear",
+    "sweer"
+  ],
+  "updatedAt": "2026-07-22T03:33:13.077Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 975,
+  "date": "2024-02-19",
+  "answer": "price",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The cost required to gain possession of something.",
+    "nudge": "The cost of an action or deed.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The cost required to gain possession of something.",
+    "example": "I paid a high price for my folly.",
+    "phonetic": "/pɹaɪs/"
+  },
+  "updatedAt": "2026-07-22T03:33:20.348Z"
+}

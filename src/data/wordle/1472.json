@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1472,
+  "date": "2025-06-30",
+  "answer": "blink",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of very quickly closing both eyes and opening them again.",
+    "nudge": "The time needed to close and reopen one's eyes.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of very quickly closing both eyes and opening them again.",
+    "example": "The loser in the staring game is the person who blinks first.",
+    "phonetic": "/blɪŋk/"
+  },
+  "relatedWords": [
+    "nictitate"
+  ],
+  "updatedAt": "2026-07-22T03:13:15.034Z"
+}

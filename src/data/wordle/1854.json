@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1854,
+  "date": "2026-07-17",
+  "answer": "legal",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The ___ department of a company.",
+    "nudge": "Paper in sheets 8½ in × 14 in (215.9 mm × 355.6 mm).",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The legal department of a company.",
+    "example": "Legal wants this in writing.",
+    "phonetic": "/ˈliː.ɡəl/"
+  },
+  "updatedAt": "2026-07-22T02:57:56.399Z"
+}

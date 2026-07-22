@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 34,
+  "date": "2021-07-23",
+  "answer": "staff",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(plural ___ or staves) A long, straight, thick wooden rod or stick, especially one used to assist in walking.",
+    "nudge": "(plural staves) A series of horizontal lines on which musical notes are written; a stave.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(plural staffs or staves) A long, straight, thick wooden rod or stick, especially one used to assist in walking.",
+    "example": "The company employed 10 new members of staff this month.",
+    "phonetic": "/ˈstæf/"
+  },
+  "relatedWords": [
+    "personnel",
+    "stave"
+  ],
+  "updatedAt": "2026-07-22T04:12:07.026Z"
+}

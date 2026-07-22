@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1026,
+  "date": "2024-04-10",
+  "answer": "broth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Water in which food (meat or vegetable etc) has been boiled.",
+    "nudge": "A soup made from ___ and other ingredients such as vegetables, herbs or diced meat.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Water in which food (meat or vegetable etc) has been boiled.",
+    "phonetic": "/bɹɑθ/"
+  },
+  "relatedWords": [
+    "bouillon",
+    "liquor",
+    "stock"
+  ],
+  "updatedAt": "2026-07-22T03:31:16.542Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 777,
+  "date": "2023-08-05",
+  "answer": "anode",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An electrode, of a cell or other electrically polarized device, through which a positive current of electricity flows inwards (and thus, electrons flow outwards). It can have either a negative or a positive voltage.",
+    "nudge": "(by extension) The electrode at which chemical oxidation of anions takes place, usually resulting in the erosion of metal from the electrode.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An electrode, of a cell or other electrically polarized device, through which a positive current of electricity flows inwards (and thus, electrons flow outwards). It can have either a negative or a positive voltage.",
+    "phonetic": "/ˈæn.əʊd/"
+  },
+  "updatedAt": "2026-07-22T03:41:22.782Z"
+}

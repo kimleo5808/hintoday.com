@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1040,
+  "date": "2024-04-24",
+  "answer": "overt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Open and not concealed or secret.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Open and not concealed or secret.",
+    "phonetic": "/ə(ʊ)ˈvɜːt/"
+  },
+  "relatedWords": [
+    "manifest",
+    "open",
+    "patent",
+    "plain"
+  ],
+  "updatedAt": "2026-07-22T03:30:40.867Z"
+}

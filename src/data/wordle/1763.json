@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1763,
+  "date": "2026-04-17",
+  "answer": "belle",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An attractive woman.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An attractive woman.",
+    "example": "In her new dress she felt like the belle of the ball.",
+    "phonetic": "/bɛl/"
+  },
+  "updatedAt": "2026-07-22T03:01:28.338Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1414,
+  "date": "2025-05-03",
+  "answer": "patsy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who is taken advantage of, especially by being cheated or blamed for something.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who is taken advantage of, especially by being cheated or blamed for something.",
+    "phonetic": "/ˈpætsi/"
+  },
+  "relatedWords": [
+    "scapegoat",
+    "sucker"
+  ],
+  "updatedAt": "2026-07-22T03:15:34.077Z"
+}

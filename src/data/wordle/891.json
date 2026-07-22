@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 891,
+  "date": "2023-11-27",
+  "answer": "tawny",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A light brown to brownish orange colour.",
+    "nudge": "Of a light brown to brownish orange color.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A light brown to brownish orange colour.",
+    "phonetic": "/ˈtɔːni/"
+  },
+  "relatedWords": [
+    "fulvous"
+  ],
+  "updatedAt": "2026-07-22T03:36:42.884Z"
+}

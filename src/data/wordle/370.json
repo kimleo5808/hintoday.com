@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 370,
+  "date": "2022-06-24",
+  "answer": "smite",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To hit, to strike.",
+    "nudge": "To strike down or kill with godly force.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To hit, to strike.",
+    "example": "Bob was smitten with Laura from the first time he saw her.",
+    "phonetic": "/smaɪt/"
+  },
+  "updatedAt": "2026-07-22T03:58:03.429Z"
+}

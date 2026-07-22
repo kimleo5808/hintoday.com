@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1328,
+  "date": "2025-02-06",
+  "answer": "pupil",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A learner under the supervision of a teacher or professor.",
+    "nudge": "An orphan who is a minor and under the protection of the state.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A learner under the supervision of a teacher or professor.",
+    "phonetic": "/ˈpjuːpəl/"
+  },
+  "updatedAt": "2026-07-22T03:18:59.543Z"
+}

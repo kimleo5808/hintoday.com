@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1106,
+  "date": "2024-06-29",
+  "answer": "zebra",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of three species of genus Equus: E. grevyi, E. quagga, or E. ___, all with black and white stripes and native to Africa.",
+    "nudge": "An unlikely diagnosis, especially for symptoms probably caused by a common ailment. (Originates in the advice often given to medical students: \"when you hear hoofbeats, think of horses, not ___\".)",
+    "letters": 5,
+    "firstLetter": "Z",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of three species of genus Equus: E. grevyi, E. quagga, or E. zebra, all with black and white stripes and native to Africa.",
+    "phonetic": "/ˈziːbɹə/"
+  },
+  "relatedWords": [
+    "fascinoma"
+  ],
+  "updatedAt": "2026-07-22T03:28:00.350Z"
+}

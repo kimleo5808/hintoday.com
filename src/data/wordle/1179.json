@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1179,
+  "date": "2024-09-10",
+  "answer": "rebel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who resists an established authority, often violently",
+    "nudge": "A person from the Confederate States of America",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A person who resists an established authority, often violently",
+    "phonetic": "/ˈɹɛbəl/"
+  },
+  "relatedWords": [
+    "defy"
+  ],
+  "updatedAt": "2026-07-22T03:25:04.204Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1265,
+  "date": "2024-12-05",
+  "answer": "endow",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To provide with a dower or a dowry.",
+    "nudge": "To give property to (someone) as a gift; specifically, to provide (a person or institution) with support in the form of a permanent fund of money or other benefits.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To provide with a dower or a dowry.",
+    "example": "She was endowed with a beautiful voice.",
+    "phonetic": "/ɛn-/"
+  },
+  "relatedWords": [
+    "begift",
+    "bless",
+    "gift"
+  ],
+  "updatedAt": "2026-07-22T03:21:34.136Z"
+}

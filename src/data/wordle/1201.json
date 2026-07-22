@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1201,
+  "date": "2024-10-02",
+  "answer": "shell",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hard external covering of an animal.",
+    "nudge": "The hard calcareous covering of a bird egg.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A hard external covering of an animal.",
+    "example": "The restaurant served caramelized onion shells.",
+    "phonetic": "/ʃɛl/"
+  },
+  "relatedWords": [
+    "shell-like"
+  ],
+  "updatedAt": "2026-07-22T03:24:10.647Z"
+}

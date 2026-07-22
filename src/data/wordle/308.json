@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 308,
+  "date": "2022-04-23",
+  "answer": "olive",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A tree, Olea europaea, cultivated since ancient times in the Mediterranean for its fruit and the oil obtained from it.",
+    "nudge": "The small oval fruit of this tree, eaten ripe (usually black) or unripe (usually green).",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tree, Olea europaea, cultivated since ancient times in the Mediterranean for its fruit and the oil obtained from it.",
+    "example": "a beef olive",
+    "phonetic": "/ˈɒlɪv/"
+  },
+  "updatedAt": "2026-07-22T04:00:35.352Z"
+}

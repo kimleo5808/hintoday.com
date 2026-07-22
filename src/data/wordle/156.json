@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 156,
+  "date": "2021-11-22",
+  "answer": "rouge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Red or pink makeup to add colour to the cheeks; blusher.",
+    "nudge": "Any reddish pink colour.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Red or pink makeup to add colour to the cheeks; blusher.",
+    "example": "She rouged her face before setting out for the party.",
+    "phonetic": "/ɹuːʒ/"
+  },
+  "relatedWords": [
+    "blush"
+  ],
+  "updatedAt": "2026-07-22T04:06:57.585Z"
+}

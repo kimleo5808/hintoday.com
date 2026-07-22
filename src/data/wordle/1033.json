@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1033,
+  "date": "2024-04-17",
+  "answer": "tithe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The tenth part of the increase arising from the profits of land and stock, allotted to the clergy for their support, as in England, or devoted to religious or charitable uses.",
+    "nudge": "A contribution to one's religious community or congregation of worship (notably to the LDS church)",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A tenth.",
+    "phonetic": "/taɪð/"
+  },
+  "relatedWords": [
+    "decim",
+    "decima",
+    "decimate",
+    "decimation"
+  ],
+  "updatedAt": "2026-07-22T03:30:58.480Z"
+}

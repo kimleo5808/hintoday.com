@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1418,
+  "date": "2025-05-07",
+  "answer": "macho",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ___ person; a person who tends to display masculine characteristics, such as domineering, fierceness, and bravado.",
+    "nudge": "The striped mullet of California (Mugil cephalus, syn. Mugil mexicanus).",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A macho person; a person who tends to display masculine characteristics, such as domineering, fierceness, and bravado.",
+    "phonetic": "/ˈmætʃəʊ/"
+  },
+  "updatedAt": "2026-07-22T03:15:24.537Z"
+}

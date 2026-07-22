@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1384,
+  "date": "2025-04-03",
+  "answer": "shear",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A cutting tool similar to scissors, but often larger.",
+    "nudge": "The act of ___, or something removed by ___.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A cutting tool similar to scissors, but often larger.",
+    "phonetic": "/ʃɪə(ɹ)/"
+  },
+  "updatedAt": "2026-07-22T03:16:45.108Z"
+}

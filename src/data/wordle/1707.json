@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1707,
+  "date": "2026-02-20",
+  "answer": "stank",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To have a strong bad smell.",
+    "nudge": "To be greatly inferior; to perform badly.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To have a strong bad smell.",
+    "example": "That movie stinks. I didn't even stay for the end.",
+    "phonetic": "/stæŋk/"
+  },
+  "relatedWords": [
+    "blow",
+    "suck",
+    "fishy",
+    "pong"
+  ],
+  "updatedAt": "2026-07-22T03:03:43.088Z"
+}

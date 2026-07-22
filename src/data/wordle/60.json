@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 60,
+  "date": "2021-08-18",
+  "answer": "seedy",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Full of seeds.",
+    "nudge": "Disreputable, run-down.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Full of seeds.",
+    "example": "Pomegranates are as seedy as any fruit you are likely to see.",
+    "phonetic": "/ˈsiːdi/"
+  },
+  "relatedWords": [
+    "sleazy"
+  ],
+  "updatedAt": "2026-07-22T04:11:01.679Z"
+}

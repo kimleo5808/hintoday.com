@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 698,
+  "date": "2023-05-18",
+  "answer": "shorn",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To cut, originally with a sword or other bladed weapon, now usually with shears, or as if using shears.",
+    "nudge": "To remove the fleece from a sheep etc by clipping.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To cut, originally with a sword or other bladed weapon, now usually with shears, or as if using shears.",
+    "phonetic": "/ʃɔːn/"
+  },
+  "updatedAt": "2026-07-22T03:44:35.776Z"
+}

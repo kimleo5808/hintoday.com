@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 848,
+  "date": "2023-10-15",
+  "answer": "leaky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Having leaks; not fully sealed.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Having leaks; not fully sealed.",
+    "example": "The leaky bucket only dripped one drop at a time, but by the time I got back to the house it was half empty.",
+    "phonetic": "/ˈliːki/"
+  },
+  "updatedAt": "2026-07-22T03:38:29.162Z"
+}

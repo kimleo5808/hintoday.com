@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 184,
+  "date": "2021-12-20",
+  "answer": "brake",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A fern; bracken.",
+    "nudge": "A thicket, or an area overgrown with briers etc.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A fern; bracken.",
+    "example": "The farmer's son brakes the flax while mother brakes the bread dough",
+    "phonetic": "/bɹeɪk/"
+  },
+  "relatedWords": [
+    "swipe",
+    "crack",
+    "fracture",
+    "burst"
+  ],
+  "updatedAt": "2026-07-22T04:05:47.543Z"
+}

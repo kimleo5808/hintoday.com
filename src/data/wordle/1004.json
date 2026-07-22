@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1004,
+  "date": "2024-03-19",
+  "answer": "abide",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To endure without yielding; to withstand; await defiantly; to encounter; to persevere.",
+    "nudge": "To bear patiently; to tolerate; to put up with; stand.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To endure without yielding; to withstand; await defiantly; to encounter; to persevere.",
+    "example": "The old oak tree abides the wind endlessly.",
+    "phonetic": "/əˈbaɪd/"
+  },
+  "relatedWords": [
+    "brook",
+    "resist",
+    "dwell",
+    "live"
+  ],
+  "updatedAt": "2026-07-22T03:32:09.552Z"
+}

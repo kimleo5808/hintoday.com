@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 924,
+  "date": "2023-12-30",
+  "answer": "three",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The digit/figure 3.",
+    "nudge": "Anything measuring ___ units, as length.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The digit/figure 3.",
+    "example": "Put all the threes in a separate container.",
+    "phonetic": "/θɹiː/"
+  },
+  "relatedWords": [
+    "leash",
+    "tether"
+  ],
+  "updatedAt": "2026-07-22T03:35:23.924Z"
+}

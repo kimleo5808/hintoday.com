@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 319,
+  "date": "2022-05-04",
+  "answer": "train",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Elongated portion.",
+    "nudge": "Connected sequence of people or things.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Elongated portion.",
+    "example": "She trained seven hours a day to prepare for the Olympics.",
+    "phonetic": "/tɹeɪn/"
+  },
+  "updatedAt": "2026-07-22T04:00:08.748Z"
+}

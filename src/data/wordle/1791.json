@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1791,
+  "date": "2026-05-15",
+  "answer": "creed",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "That which is believed; accepted doctrine, especially religious doctrine; a particular set of beliefs; any summary of principles or opinions professed or adhered to.",
+    "nudge": "(specifically) A reading or statement of belief that summarizes the faith it represents; a confession of faith for public use, especially one which is brief and comprehensive.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "That which is believed; accepted doctrine, especially religious doctrine; a particular set of beliefs; any summary of principles or opinions professed or adhered to.",
+    "example": "A creed is a manifesto of religious or spiritual beliefs",
+    "phonetic": "/kɹiːd/"
+  },
+  "updatedAt": "2026-07-22T03:00:23.015Z"
+}

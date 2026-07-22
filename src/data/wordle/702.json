@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 702,
+  "date": "2023-05-22",
+  "answer": "igloo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A dome-shaped Inuit shelter, constructed of blocks cut from snow.",
+    "nudge": "A cavity, or excavation, made in the snow by a seal, over its breathing hole in the sea ice.",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A dome-shaped Inuit shelter, constructed of blocks cut from snow.",
+    "phonetic": "/ˈɪɡluː/"
+  },
+  "updatedAt": "2026-07-22T03:44:25.912Z"
+}

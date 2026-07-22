@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 79,
+  "date": "2021-09-06",
+  "answer": "front",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The foremost side of something or the end that faces the direction it normally moves.",
+    "nudge": "The side of a building with the main entrance.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The foremost side of something or the end that faces the direction it normally moves.",
+    "example": "Officially it's a dry-cleaning shop, but everyone knows it's a front for the mafia.",
+    "phonetic": "/fɹʌnt/"
+  },
+  "relatedWords": [
+    "fore",
+    "feign",
+    "first",
+    "lead"
+  ],
+  "updatedAt": "2026-07-22T04:10:13.907Z"
+}

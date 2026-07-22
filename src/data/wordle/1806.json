@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1806,
+  "date": "2026-05-30",
+  "answer": "smile",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A facial expression comprised by flexing the muscles of both ends of one's mouth, often showing the front teeth, without vocalisation, and in humans is a common involuntary or voluntary expression of happiness, pleasure, amusement or anxiety.",
+    "nudge": "Favour; propitious regard.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A facial expression comprised by flexing the muscles of both ends of one's mouth, often showing the front teeth, without vocalisation, and in humans is a common involuntary or voluntary expression of happiness, pleasure, amusement or anxiety.",
+    "example": "He always puts a smile on my face.",
+    "phonetic": "/ˈsmaɪ.əl/"
+  },
+  "relatedWords": [
+    "treat"
+  ],
+  "updatedAt": "2026-07-22T02:59:47.628Z"
+}

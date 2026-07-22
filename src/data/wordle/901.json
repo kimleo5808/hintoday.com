@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 901,
+  "date": "2023-12-07",
+  "answer": "sleep",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To rest in a state of reduced consciousness.",
+    "nudge": "(of a spinning top or yo-yo) To spin on its axis with no other perceptible motion.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To rest in a state of reduced consciousness.",
+    "example": "You should sleep 8 hours a day.",
+    "phonetic": "/sliːp/"
+  },
+  "relatedWords": [
+    "eye-snot",
+    "sleepies",
+    "crusty",
+    "gound"
+  ],
+  "updatedAt": "2026-07-22T03:36:19.183Z"
+}

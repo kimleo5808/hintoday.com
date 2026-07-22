@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 284,
+  "date": "2022-03-30",
+  "answer": "stove",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A heater, a closed apparatus to burn fuel for the warming of a room.",
+    "nudge": "A device for heating food, (UK) a cooker.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A heater, a closed apparatus to burn fuel for the warming of a room.",
+    "example": "to stove feathers",
+    "phonetic": "/stəʊv/"
+  },
+  "updatedAt": "2026-07-22T04:01:34.635Z"
+}

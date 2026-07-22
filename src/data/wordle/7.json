@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 7,
+  "date": "2021-06-26",
+  "answer": "evade",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To get away from by cunning; to avoid by dexterity, subterfuge, address, or ingenuity; to elude; to cleverly escape from",
+    "nudge": "To escape; to slip away; — sometimes with from.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To get away from by cunning; to avoid by dexterity, subterfuge, address, or ingenuity; to elude; to cleverly escape from",
+    "example": "He evaded his opponent's blows.",
+    "phonetic": "/ɪˈveɪd/"
+  },
+  "relatedWords": [
+    "dodge",
+    "end-run",
+    "equivocate",
+    "shuffle"
+  ],
+  "updatedAt": "2026-07-22T04:13:17.781Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 989,
+  "date": "2024-03-04",
+  "answer": "flame",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The visible part of fire; a stream of burning vapour or gas, emitting light and heat.",
+    "nudge": "A romantic partner or lover in a usually short-lived but passionate affair.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The visible part of fire; a stream of burning vapour or gas, emitting light and heat.",
+    "example": "The cello has a two-piece back with a beautiful narrow flame.",
+    "phonetic": "/fleɪm/"
+  },
+  "updatedAt": "2026-07-22T03:32:46.115Z"
+}

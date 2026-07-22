@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1794,
+  "date": "2026-05-18",
+  "answer": "loath",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Averse, disinclined; reluctant, unwilling.",
+    "nudge": "Angry, hostile.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Averse, disinclined; reluctant, unwilling.",
+    "example": "I was loath to return to the office without the Henderson file.",
+    "phonetic": "/ləʊθ/"
+  },
+  "relatedWords": [
+    "abhor",
+    "abominate",
+    "despise"
+  ],
+  "updatedAt": "2026-07-22T03:00:16.138Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 970,
+  "date": "2024-02-14",
+  "answer": "talon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sharp, hooked claw of a bird of prey or other predatory animal.",
+    "nudge": "One of certain small prominences on the hind part of the face of an elephant's tooth.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sharp, hooked claw of a bird of prey or other predatory animal.",
+    "phonetic": "/ˈtælən/"
+  },
+  "updatedAt": "2026-07-22T03:33:32.392Z"
+}

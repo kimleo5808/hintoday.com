@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 276,
+  "date": "2022-03-22",
+  "answer": "slosh",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A quantity of a liquid; more than a splash.",
+    "nudge": "A ___ sound or motion.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A quantity of a liquid; more than a splash.",
+    "example": "We added a slosh of white wine to the sauce."
+  },
+  "updatedAt": "2026-07-22T04:01:54.074Z"
+}

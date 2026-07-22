@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1652,
+  "date": "2025-12-27",
+  "answer": "batch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The quantity of bread or other baked goods baked at one time.",
+    "nudge": "(by extension) A quantity of anything produced at one operation.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The quantity of bread or other baked goods baked at one time.",
+    "example": "We made a batch of cookies to take to the party.",
+    "phonetic": "/bæt͡ʃ/"
+  },
+  "relatedWords": [
+    "group",
+    "lot",
+    "pressing",
+    "run"
+  ],
+  "updatedAt": "2026-07-22T03:05:56.408Z"
+}

@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1550,
+  "date": "2025-09-16",
+  "answer": "lefty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who is left-handed.",
+    "nudge": "One who has left-wing political views.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "One who is left-handed.",
+    "example": "I'll bet my lefty he won't show up for work today.",
+    "phonetic": "/ˈlɛfti/"
+  },
+  "relatedWords": [
+    "left-hander",
+    "southpaw"
+  ],
+  "updatedAt": "2026-07-22T03:10:09.002Z"
+}

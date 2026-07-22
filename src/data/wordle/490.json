@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 490,
+  "date": "2022-10-22",
+  "answer": "spiel",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A lengthy and extravagant speech or argument usually intended to persuade.",
+    "nudge": "An early form of rap music.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lengthy and extravagant speech or argument usually intended to persuade.",
+    "phonetic": "/spiːl/"
+  },
+  "updatedAt": "2026-07-22T03:53:03.574Z"
+}

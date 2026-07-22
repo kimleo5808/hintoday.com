@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 167,
+  "date": "2021-12-03",
+  "answer": "grime",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Dirt, grease, soot, etc. that is ingrained and difficult to remove.",
+    "nudge": "A genre of urban music that emerged in London, England, in the early 2000s, primarily a development of UK garage, dancehall, and hip hop.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Dirt, grease, soot, etc. that is ingrained and difficult to remove.",
+    "example": "Underneath all that soot, dirt and grime is the true beauty of the church in soft shades of sandstone.",
+    "phonetic": "/ɡɹaɪm/"
+  },
+  "updatedAt": "2026-07-22T04:06:30.792Z"
+}

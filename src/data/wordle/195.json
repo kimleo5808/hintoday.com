@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 195,
+  "date": "2021-12-31",
+  "answer": "unify",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "Cause to become one; make into a unit; consolidate; merge; combine.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "Cause to become one; make into a unit; consolidate; merge; combine.",
+    "phonetic": "/ˈjuːnɪfaɪ/"
+  },
+  "updatedAt": "2026-07-22T04:05:18.521Z"
+}

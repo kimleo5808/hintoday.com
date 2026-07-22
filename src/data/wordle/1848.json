@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1848,
+  "date": "2026-07-11",
+  "answer": "avian",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bird-like or flying creature.",
+    "nudge": "(furry fandom) Someone who roleplays or describes themselves as being a bird or bird-like animal character with human characteristics.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bird.",
+    "phonetic": "/ˈeɪvi.ən/"
+  },
+  "relatedWords": [
+    "feathery",
+    "birdly",
+    "feathered",
+    "plumed"
+  ],
+  "updatedAt": "2026-07-22T02:58:09.947Z"
+}

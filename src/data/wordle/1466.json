@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1466,
+  "date": "2025-06-24",
+  "answer": "elite",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A special group or social class of people which have a superior intellectual, social or economic status as, the ___ of society.",
+    "nudge": "Someone who is among the best at a certain task.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A special group or social class of people which have a superior intellectual, social or economic status as, the elite of society.",
+    "phonetic": "/eɪˈliːt/"
+  },
+  "updatedAt": "2026-07-22T03:13:29.312Z"
+}

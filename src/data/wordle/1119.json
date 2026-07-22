@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1119,
+  "date": "2024-07-12",
+  "answer": "jiffy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A very short, unspecified length of time.",
+    "nudge": "A unit of time defined by the frequency of its basic timer – historically, and by convention, 0.01 of a second, but some computer operating systems use other values.",
+    "letters": 5,
+    "firstLetter": "J",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A very short, unspecified length of time.",
+    "example": "I’ll be back in a jiffy.",
+    "phonetic": "/ˈd͡ʒɪ.fi/"
+  },
+  "relatedWords": [
+    "jif",
+    "jiff"
+  ],
+  "updatedAt": "2026-07-22T03:27:28.358Z"
+}

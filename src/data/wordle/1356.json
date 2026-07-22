@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1356,
+  "date": "2025-03-06",
+  "answer": "alert",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A notification of higher importance than an advisory.",
+    "nudge": "A state of readiness for potential combat.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An alarm.",
+    "example": "an airborne alert; ground alert",
+    "phonetic": "/əˈlɜːt/"
+  },
+  "updatedAt": "2026-07-22T03:17:53.030Z"
+}

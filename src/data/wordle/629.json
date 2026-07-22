@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 629,
+  "date": "2023-03-10",
+  "answer": "revel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An instance of merrymaking; a celebration.",
+    "nudge": "A kind of dance.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An instance of merrymaking; a celebration.",
+    "example": "The comedian had been telling us about his sleep being disturbed by noise. Then came the reveal: he was sleeping on a bed in a department store.",
+    "phonetic": "/ˈɹɛv.əl/"
+  },
+  "relatedWords": [
+    "carouse",
+    "celebrate",
+    "jamb"
+  ],
+  "updatedAt": "2026-07-22T03:47:23.945Z"
+}

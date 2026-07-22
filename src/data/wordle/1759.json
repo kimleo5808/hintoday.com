@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1759,
+  "date": "2026-04-13",
+  "answer": "elfin",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An elf; an inhabitant of fairy-land.",
+    "nudge": "A little urchin or child.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An elf; an inhabitant of fairy-land.",
+    "phonetic": "/ˈɛlfɪn/"
+  },
+  "relatedWords": [
+    "elven"
+  ],
+  "updatedAt": "2026-07-22T03:01:37.561Z"
+}

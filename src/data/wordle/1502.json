@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1502,
+  "date": "2025-07-30",
+  "answer": "assay",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Trial, attempt.",
+    "nudge": "Examination and determination; test.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Trial, attempt.",
+    "phonetic": "/əˈseɪ/"
+  },
+  "updatedAt": "2026-07-22T03:12:04.251Z"
+}

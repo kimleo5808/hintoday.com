@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1244,
+  "date": "2024-11-14",
+  "answer": "uvula",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The fleshy appendage that hangs from the back of the palate, that closes the nasopharynx during swallowing.",
+    "nudge": "The slight elevation in the mucous membrane immediately behind the internal urethral orifice of the urinary bladder, caused by the middle lobe of the prostate.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The fleshy appendage that hangs from the back of the palate, that closes the nasopharynx during swallowing.",
+    "phonetic": "/ˈjuːv.jʊ.lə/"
+  },
+  "relatedWords": [
+    "staphyle",
+    "tonsils"
+  ],
+  "updatedAt": "2026-07-22T03:22:26.324Z"
+}

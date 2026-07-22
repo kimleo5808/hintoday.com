@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1218,
+  "date": "2024-10-19",
+  "answer": "fiber",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A single elongated piece of a given material, roughly round in cross-section, often twisted with other ___ to form thread.",
+    "nudge": "A material in the form of ___.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A single elongated piece of a given material, roughly round in cross-section, often twisted with other fibers to form thread.",
+    "example": "The microscope showed a single blue fiber stuck to the sole of the shoe.",
+    "phonetic": "/ˈfaɪ.bə/"
+  },
+  "updatedAt": "2026-07-22T03:23:29.494Z"
+}

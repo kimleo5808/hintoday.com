@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 941,
+  "date": "2024-01-16",
+  "answer": "blond",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A pale yellowish (golden brown) color, especially said of hair color.",
+    "nudge": "A person with this hair color.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A pale yellowish (golden brown) color, especially said of hair color.",
+    "example": "blond ale",
+    "phonetic": "/blɒnd/"
+  },
+  "updatedAt": "2026-07-22T03:34:42.575Z"
+}

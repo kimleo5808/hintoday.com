@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1845,
+  "date": "2026-07-08",
+  "answer": "demon",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An evil supernatural spirit.",
+    "nudge": "A neutral supernatural spirit.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An evil supernatural spirit.",
+    "example": "He’s a demon at the card tables.",
+    "phonetic": "/ˈdiː.mən/"
+  },
+  "relatedWords": [
+    "genius"
+  ],
+  "updatedAt": "2026-07-22T02:58:16.708Z"
+}

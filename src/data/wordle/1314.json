@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1314,
+  "date": "2025-01-23",
+  "answer": "upper",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A stimulant, such as amphetamine, that increases energy and decreases appetite.",
+    "nudge": "The ___ portion of something",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A stimulant, such as amphetamine, that increases energy and decreases appetite.",
+    "phonetic": "/ˈʌpə/"
+  },
+  "updatedAt": "2026-07-22T03:19:33.691Z"
+}

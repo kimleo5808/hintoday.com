@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 774,
+  "date": "2023-08-02",
+  "answer": "beget",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To father; to sire; to produce (a child).",
+    "nudge": "To cause; to produce.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To father; to sire; to produce (a child).",
+    "phonetic": "/biˈɡɛt/"
+  },
+  "updatedAt": "2026-07-22T03:41:30.088Z"
+}

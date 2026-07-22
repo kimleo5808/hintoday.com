@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 153,
+  "date": "2021-11-19",
+  "answer": "finer",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Senses referring to subjective quality.",
+    "nudge": "Senses referring to objective quality.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Senses referring to subjective quality.",
+    "example": "[...] to nudge it through the covers (or tickle it down to fine leg) for a four [...]",
+    "phonetic": "/ˈfaɪnə/"
+  },
+  "relatedWords": [
+    "fine-threaded",
+    "fine-grained",
+    "powdered",
+    "powdery"
+  ],
+  "updatedAt": "2026-07-22T04:07:04.759Z"
+}

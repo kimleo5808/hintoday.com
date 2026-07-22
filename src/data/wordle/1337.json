@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1337,
+  "date": "2025-02-15",
+  "answer": "crook",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A bend; turn; curve; curvature; a flexure.",
+    "nudge": "A bending of the knee; a genuflection.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A bend; turn; curve; curvature; a flexure.",
+    "example": "She held the baby in the crook of her arm.",
+    "phonetic": "/kɹʊk/"
+  },
+  "updatedAt": "2026-07-22T03:18:37.787Z"
+}

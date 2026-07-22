@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 569,
+  "date": "2023-01-09",
+  "answer": "pixie",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(fantasy literature, fairy tales) A playful sprite or elflike or fairy-like creature.",
+    "nudge": "A cute, petite woman with short hair.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(fantasy literature, fairy tales) A playful sprite or elflike or fairy-like creature.",
+    "phonetic": "/ˈpɪksi/"
+  },
+  "relatedWords": [
+    "brownie",
+    "fair",
+    "gnome",
+    "imp"
+  ],
+  "updatedAt": "2026-07-22T03:49:50.661Z"
+}

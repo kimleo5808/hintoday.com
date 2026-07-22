@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 380,
+  "date": "2022-07-04",
+  "answer": "sever",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To suffer disjunction; to be parted or separated.",
+    "nudge": "To make a separation or distinction; to distinguish.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To cut free.",
+    "example": "After he graduated, he severed all links to his family.",
+    "phonetic": "/ˈsɛv.ɚ/"
+  },
+  "relatedWords": [
+    "becut"
+  ],
+  "updatedAt": "2026-07-22T03:57:38.698Z"
+}

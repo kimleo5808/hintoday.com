@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 544,
+  "date": "2022-12-15",
+  "answer": "rival",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A competitor (person, team, company, etc.) with the same goal as another, or striving to attain the same thing. Defeating a ___ may be a primary or necessary goal of a competitor.",
+    "nudge": "Someone or something with similar claims of quality or distinction as another.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A competitor (person, team, company, etc.) with the same goal as another, or striving to attain the same thing. Defeating a rival may be a primary or necessary goal of a competitor.",
+    "example": "Chris is my biggest rival in the 400-metre race.",
+    "phonetic": "/ˈɹaɪvəl/"
+  },
+  "updatedAt": "2026-07-22T03:50:51.904Z"
+}

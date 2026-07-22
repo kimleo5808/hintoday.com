@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 494,
+  "date": "2022-10-26",
+  "answer": "flout",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act by which something is ___; violation of a law.",
+    "nudge": "A mockery or insult.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act by which something is flouted; violation of a law.",
+    "phonetic": "/flʌʊt/"
+  },
+  "updatedAt": "2026-07-22T03:52:53.701Z"
+}

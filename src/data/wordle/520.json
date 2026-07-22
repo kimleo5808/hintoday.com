@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 520,
+  "date": "2022-11-21",
+  "answer": "axiom",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A seemingly self-evident or necessary truth which is based on assumption; a principle or proposition which cannot actually be proved or disproved.",
+    "nudge": "(proof theory) A fundamental assumption that serves as a basis for deduction of theorems; a postulate (sometimes distinguished from postulates as being universally applicable, whereas postulates are particular to a certain science or context).",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A seemingly self-evident or necessary truth which is based on assumption; a principle or proposition which cannot actually be proved or disproved.",
+    "example": "The axioms of political economy cannot be considered absolute truths.",
+    "phonetic": "/ˈaks.ɪ.əm/"
+  },
+  "relatedWords": [
+    "postulate",
+    "axioma"
+  ],
+  "updatedAt": "2026-07-22T03:51:50.250Z"
+}

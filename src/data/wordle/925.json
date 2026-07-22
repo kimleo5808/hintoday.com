@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 925,
+  "date": "2023-12-31",
+  "answer": "salty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Tasting of salt.",
+    "nudge": "Containing salt.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Tasting of salt.",
+    "phonetic": "/ˈsɒl.ti/"
+  },
+  "updatedAt": "2026-07-22T03:35:21.396Z"
+}

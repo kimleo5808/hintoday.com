@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 450,
+  "date": "2022-09-12",
+  "answer": "booze",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any alcoholic beverage.",
+    "nudge": "A session of drinking alcohol; a drinking party.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any alcoholic beverage.",
+    "example": "We were out all night boozing until we dragged ourselves home hung over.",
+    "phonetic": "/buːz/"
+  },
+  "relatedWords": [
+    "grog"
+  ],
+  "updatedAt": "2026-07-22T03:54:43.122Z"
+}

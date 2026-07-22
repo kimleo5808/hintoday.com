@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 170,
+  "date": "2021-12-06",
+  "answer": "epoch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A particular period of history, especially one considered noteworthy or remarkable.",
+    "nudge": "A notable event which marks the beginning of such a period.",
+    "letters": 5,
+    "firstLetter": "E",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A particular period of history, especially one considered noteworthy or remarkable.",
+    "phonetic": "/ˈiːˌpɒk/"
+  },
+  "relatedWords": [
+    "age",
+    "era"
+  ],
+  "updatedAt": "2026-07-22T04:06:23.248Z"
+}

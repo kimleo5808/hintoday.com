@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 662,
+  "date": "2023-04-12",
+  "answer": "borax",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A white or gray/grey crystalline salt, with a slight alkaline taste, used as a flux, in soldering metals, making enamels, fixing colors/colours on porcelain, and as a soap, etc.",
+    "nudge": "The sodium salt of boric acid, Na2B4O7, either anhydrous or with 5 or 10 molecules of water of crystallisation; sodium tetraborate.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A white or gray/grey crystalline salt, with a slight alkaline taste, used as a flux, in soldering metals, making enamels, fixing colors/colours on porcelain, and as a soap, etc."
+  },
+  "relatedWords": [
+    "e285",
+    "preservative"
+  ],
+  "updatedAt": "2026-07-22T03:46:03.603Z"
+}
