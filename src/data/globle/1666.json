@@ -1,0 +1,69 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1666,
+  "date": "2026-07-24",
+  "answer": "Brunei",
+  "answerIso2": "bn",
+  "flag": "🇧🇳",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "B",
+    "capital": "Bandar Seri Begawan"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Bandar Seri Begawan",
+    "population": 428962,
+    "area": 5765,
+    "languages": [
+      "Malay"
+    ],
+    "currencies": [
+      "Brunei dollar",
+      "Singapore dollar"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭"
+    },
+    {
+      "name": "Laos",
+      "iso2": "la",
+      "flag": "🇱🇦"
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭"
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬"
+    }
+  ],
+  "updatedAt": "2026-07-22T06:23:08.209Z"
+}

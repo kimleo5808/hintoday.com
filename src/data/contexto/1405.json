@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1405,
+  "date": "2026-07-24",
+  "answer": "spice",
+  "lemma": "spice",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Aromatic or pungent plant matter (usually dried) used to season or flavour food.",
+    "letters": 5,
+    "firstLetter": "S",
+    "nudge": "Appeal, interest; an attribute that makes something appealing, interesting, or engaging."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-07-22T06:23:06.994Z"
+}
