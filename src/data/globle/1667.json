@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1667,
+  "date": "2026-07-25",
+  "answer": "Algeria",
+  "answerIso2": "dz",
+  "flag": "🇩🇿",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "A",
+    "capital": "Algiers"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Algiers",
+    "population": 42228429,
+    "area": 2381741,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Algerian dinar"
+    ],
+    "neighbourCount": 7
+  },
+  "neighbours": [
+    {
+      "name": "Tunisia",
+      "iso2": "tn",
+      "flag": "🇹🇳"
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾"
+    },
+    {
+      "name": "Niger",
+      "iso2": "ne",
+      "flag": "🇳🇪"
+    },
+    {
+      "name": "Western Sahara",
+      "iso2": "eh",
+      "flag": "🇪🇭"
+    },
+    {
+      "name": "Mauritania",
+      "iso2": "mr",
+      "flag": "🇲🇷"
+    },
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱"
+    },
+    {
+      "name": "Morocco",
+      "iso2": "ma",
+      "flag": "🇲🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    }
+  ],
+  "updatedAt": "2026-07-23T06:25:16.823Z"
+}

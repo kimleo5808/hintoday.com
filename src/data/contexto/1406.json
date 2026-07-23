@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1406,
+  "date": "2026-07-25",
+  "answer": "diver",
+  "lemma": "diver",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone who dives, especially as a sport.",
+    "letters": 5,
+    "firstLetter": "D",
+    "nudge": "Someone who works underwater; a frogman."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "urinator"
+  ],
+  "updatedAt": "2026-07-23T06:25:15.675Z"
+}
