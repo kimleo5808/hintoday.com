@@ -1,0 +1,62 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1668,
+  "date": "2026-07-26",
+  "answer": "Bahrain",
+  "answerIso2": "bh",
+  "flag": "🇧🇭",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "B",
+    "capital": "Manama"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Manama",
+    "population": 1569439,
+    "area": 765,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Bahraini dinar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    }
+  ],
+  "updatedAt": "2026-07-24T06:20:41.857Z"
+}

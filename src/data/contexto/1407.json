@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1407,
+  "date": "2026-07-26",
+  "answer": "knuckle",
+  "lemma": "knuckle",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of the joints between the phalanges of the fingers.",
+    "letters": 7,
+    "firstLetter": "K",
+    "nudge": "(by extension) A mechanical joint."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "knuckle under"
+  ],
+  "updatedAt": "2026-07-24T06:20:40.565Z"
+}

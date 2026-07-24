@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1505,
+  "date": "2026-07-26",
+  "answer": "Vanuatu",
+  "answerIso2": "vu",
+  "flag": "🇻🇺",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "firstLetter": "V",
+    "capital": "Port Vila",
+    "topExport": "Non-fillet Frozen Fish"
+  },
+  "exports": [
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 38.2
+    },
+    {
+      "name": "Special Purpose Ships",
+      "section": 17,
+      "share": 37.3
+    },
+    {
+      "name": "Perfume Plants",
+      "section": 2,
+      "share": 9.1
+    },
+    {
+      "name": "Molluscs",
+      "section": 1,
+      "share": 4.1
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 2.9
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 2.7
+    },
+    {
+      "name": "Copra",
+      "section": 2,
+      "share": 1.7
+    },
+    {
+      "name": "Other Sea Vessels",
+      "section": 17,
+      "share": 1.2
+    },
+    {
+      "name": "Rough Wood",
+      "section": 9,
+      "share": 0.5
+    },
+    {
+      "name": "Locust beans, seaweed, sugar beet, cane, for food",
+      "section": 2,
+      "share": 0.3
+    }
+  ],
+  "othersShare": 2,
+  "tradePartners": [
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 65
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 10.7
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 6
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 4.4
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭",
+      "share": 3
+    },
+    {
+      "name": "Fiji",
+      "iso2": "fj",
+      "flag": "🇫🇯",
+      "share": 2.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-24T06:20:41.436Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1863,
+  "date": "2026-07-26",
+  "answer": "grape",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small, round, smooth-skinned edible fruit, usually purple, red, or green, that grows in bunches on vines of genus Vitis.",
+    "nudge": "A woody vine that bears clusters of ___; a grapevine; of genus Vitis.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small, round, smooth-skinned edible fruit, usually purple, red, or green, that grows in bunches on vines of genus Vitis.",
+    "phonetic": "/ɡɹeɪp/"
+  },
+  "updatedAt": "2026-07-24T06:20:42.648Z"
+}
