@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 380,
+  "nytId": 402,
+  "date": "2024-06-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DIVULGE, AS PRIVATE INFORMATION",
+      "words": [
+        "TALK",
+        "DISH",
+        "TELL",
+        "SPILL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DIVIDE",
+      "words": [
+        "FORK",
+        "PART",
+        "SPLIT",
+        "BRANCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SILENT “K”",
+      "words": [
+        "UNKNOWN",
+        "DOORKNOB",
+        "KNIFE",
+        "TOPKNOT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KEY TO SUCCESS, SO TO SPEAK",
+      "words": [
+        "FORMULA",
+        "RECIPE",
+        "SECRET",
+        "TICKET"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:17.717Z"
+}

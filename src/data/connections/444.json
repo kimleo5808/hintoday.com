@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 444,
+  "nytId": 467,
+  "date": "2024-08-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLAYGROUND EQUIPMENT",
+      "words": [
+        "MONKEY BARS",
+        "SLIDE",
+        "SWINGS",
+        "TEETER-TOTTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOUND AT THE END OF A STRING/CORD",
+      "words": [
+        "PENDULUM",
+        "TEA BAG",
+        "TETHERBALL",
+        "YO-YO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DESCRIBED AS DRY",
+      "words": [
+        "MARTINI",
+        "HUMOR",
+        "TEETOTALER",
+        "DESERT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BABY ___",
+      "words": [
+        "TEETH",
+        "STEPS",
+        "BOOMER",
+        "BLUES"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:38:38.163Z"
+}

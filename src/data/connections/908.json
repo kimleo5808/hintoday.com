@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 908,
+  "nytId": 960,
+  "date": "2025-12-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TRICKY",
+      "words": [
+        "TOUGH",
+        "STICKY",
+        "DELICATE",
+        "COMPLEX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STATE OF AFFAIRS",
+      "words": [
+        "DEAL",
+        "STORY",
+        "STATUS",
+        "SITUATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSIC BOARD GAMES",
+      "words": [
+        "SORRY",
+        "MASTERMIND",
+        "OPERATION",
+        "MOUSE TRAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TALK",
+      "words": [
+        "BABY",
+        "SWEET",
+        "PILLOW",
+        "SMALL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:26:26.081Z"
+}

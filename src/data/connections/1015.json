@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1015,
+  "nytId": 1097,
+  "date": "2026-03-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OVERSEE",
+      "words": [
+        "RUN",
+        "CHAIR",
+        "HEAD",
+        "LEAD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PICTURE TAKEN FROM A FILM",
+      "words": [
+        "STILL",
+        "IMAGE",
+        "FRAME",
+        "SHOT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMPONENTS OF A WEIGHTLIFTING SETUP",
+      "words": [
+        "RACK",
+        "BENCH",
+        "BAR",
+        "WEIGHTS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ SURF",
+      "words": [
+        "COUCH",
+        "CROWD",
+        "CHANNEL",
+        "KITE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:31:11.475Z"
+}

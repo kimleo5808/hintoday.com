@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 826,
+  "nytId": 867,
+  "date": "2025-09-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENTRYWAY",
+      "words": [
+        "DOOR",
+        "GATE",
+        "PORTAL",
+        "HATCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAP FEATURES",
+      "words": [
+        "SCALE",
+        "KEY",
+        "COMPASS",
+        "INSET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SURPASS",
+      "words": [
+        "TOP",
+        "BEST",
+        "BEAT",
+        "BETTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STREETS WITH SYMBOLIC IMPORTANCE",
+      "words": [
+        "MAIN",
+        "WALL",
+        "FLEET",
+        "DOWNING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:07:16.922Z"
+}

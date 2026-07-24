@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 933,
+  "nytId": 994,
+  "date": "2025-12-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INTENTION",
+      "words": [
+        "GOAL",
+        "POINT",
+        "OBJECT",
+        "AIM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MEASURING DEVICES",
+      "words": [
+        "COMPASS",
+        "CLOCK",
+        "SCALE",
+        "RULER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A FLIGHT",
+      "words": [
+        "TAXI",
+        "TOUCHDOWN",
+        "CLIMB",
+        "TAKEOFF"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BIKE ACCESSORIES",
+      "words": [
+        "BELL",
+        "BASKET",
+        "RACK",
+        "REFLECTOR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:31.832Z"
+}

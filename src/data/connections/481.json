@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 481,
+  "nytId": 509,
+  "date": "2024-10-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONCAVITY",
+      "words": [
+        "DING",
+        "DIMPLE",
+        "DENT",
+        "DIVOT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SMALL AMOUNT",
+      "words": [
+        "DROP",
+        "DASH",
+        "DAB",
+        "DOLLOP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DISNEY CHARACTERS",
+      "words": [
+        "DAISY",
+        "DOC",
+        "DALE",
+        "DORY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DATE",
+      "words": [
+        "DREAM",
+        "DINNER",
+        "DUE",
+        "DELIVERY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:40:22.427Z"
+}

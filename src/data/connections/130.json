@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 130,
+  "nytId": 130,
+  "date": "2023-10-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FALSIFY",
+      "words": [
+        "FAKE",
+        "FORGE",
+        "FABRICATE",
+        "FIX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MILD OATHS",
+      "words": [
+        "FUDGE",
+        "FIE",
+        "FRICK",
+        "FIDDLESTICKS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TV SHOWS",
+      "words": [
+        "FIREFLY",
+        "FLEABAG",
+        "FLIPPER",
+        "FARGO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FAST ___",
+      "words": [
+        "FOOD",
+        "FASHION",
+        "FORWARD",
+        "FRIENDS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:17:32.697Z"
+}

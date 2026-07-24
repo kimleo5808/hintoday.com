@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1132,
+  "nytId": 1212,
+  "date": "2026-07-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GRAND FINALE",
+      "words": [
+        "SWAN SONG",
+        "EPILOGUE",
+        "LAST DANCE",
+        "FAREWELL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN IN AN ARCADE",
+      "words": [
+        "CRANE GAME",
+        "TICKETS",
+        "TOKENS",
+        "PINBALL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FOUR GROUPS OF FOUR",
+      "words": [
+        "CARDINAL DIRECTIONS",
+        "SUITS",
+        "SEASONS",
+        "CLASSICAL ELEMENTS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN PARTS OF A CAR",
+      "words": [
+        "SATIRES",
+        "ROBIN HOOD",
+        "PLOT SPOILER",
+        "TREE TRUNK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:18.603Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1101,
+  "nytId": 1185,
+  "date": "2026-06-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CREAMY SALAD DRESSINGS",
+      "words": [
+        "GREEN GODDESS",
+        "RANCH",
+        "BLUE CHEESE",
+        "CAESAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ATTENDANTS",
+      "words": [
+        "COURT",
+        "SUITE",
+        "ENTOURAGE",
+        "RETINUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RARE THINGS, IDIOMATICALLY",
+      "words": [
+        "BLACK SWAN",
+        "UNICORN",
+        "BLUE MOON",
+        "PERFECT STORM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"HOOPS\" MIGHT REFER TO",
+      "words": [
+        "EARRINGS",
+        "BASKETBALL",
+        "RED TAPE",
+        "RHYTHMIC GYMNASTICS GEAR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:59.739Z"
+}

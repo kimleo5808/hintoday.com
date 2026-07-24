@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1139,
+  "nytId": 1223,
+  "date": "2026-07-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TALK AT LENGTH",
+      "words": [
+        "YAK",
+        "RAMBLE",
+        "DRONE",
+        "BABBLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OUTCOMES FOR A BATTER",
+      "words": [
+        "WALK",
+        "SINGLE",
+        "STRIKEOUT",
+        "HOME RUN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BRING TO MIND, AS A MEMORY",
+      "words": [
+        "SPARK",
+        "JOG",
+        "PROMPT",
+        "REFRESH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF RELIGIOUS ROLES",
+      "words": [
+        "CANTER",
+        "LLAMA",
+        "NONE",
+        "FRYER"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T14:51:35.962Z"
+}

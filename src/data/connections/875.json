@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 875,
+  "nytId": 923,
+  "date": "2025-11-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GOODS TO BE TRANSPORTED",
+      "words": [
+        "CARGO",
+        "LOAD",
+        "HAUL",
+        "FREIGHT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LIGHT BROWN SHADES",
+      "words": [
+        "KHAKI",
+        "TAN",
+        "CAMEL",
+        "FAWN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SHOW SIGNS OF PHYSICAL EXERTION",
+      "words": [
+        "CRAMP",
+        "SWEAT",
+        "PANT",
+        "REDDEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF ZODIAC SIGNS",
+      "words": [
+        "CAPRI",
+        "AQUA",
+        "GEM",
+        "SAG"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:19:50.022Z"
+}

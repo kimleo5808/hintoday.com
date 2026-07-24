@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 743,
+  "nytId": 777,
+  "date": "2025-06-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF JEANS",
+      "words": [
+        "SKINNY",
+        "FLARE",
+        "MOM",
+        "BOYFRIEND"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FICTION CATEGORIES",
+      "words": [
+        "HISTORICAL",
+        "LITERARY",
+        "YOUNG ADULT",
+        "SPECULATIVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS IN HEMINGWAY TITLES",
+      "words": [
+        "BELL",
+        "SUN",
+        "OLD MAN",
+        "FAREWELL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ GLASS GLASSWARE",
+      "words": [
+        "OLD FASHIONED",
+        "COCKTAIL",
+        "COLLINS",
+        "SHOT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:58:30.547Z"
+}

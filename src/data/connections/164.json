@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 164,
+  "nytId": 164,
+  "date": "2023-11-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AREAS BETWEEN MOUNTAINS AND HILLS",
+      "words": [
+        "PASS",
+        "RAVINE",
+        "CANYON",
+        "GULCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EAT VORACIOUSLY",
+      "words": [
+        "SCARF",
+        "WOLF",
+        "GORGE",
+        "GULP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURED IN “SNOW WHITE”",
+      "words": [
+        "MIRROR",
+        "APPLE",
+        "BASHFUL",
+        "QUEEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“C” + BIRD",
+      "words": [
+        "CLARK",
+        "COWL",
+        "CRAVEN",
+        "CHEN"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:24:16.331Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 536,
+  "nytId": 568,
+  "date": "2024-11-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "APPRECIATION",
+      "words": [
+        "THANKS",
+        "PRAISE",
+        "CREDIT",
+        "RECOGNITION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FRAUDSTER",
+      "words": [
+        "QUACK",
+        "CON",
+        "CHEAT",
+        "FAKE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EAT VORACIOUSLY",
+      "words": [
+        "GOBBLE",
+        "BOLT",
+        "DOWN",
+        "SCARF"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TUESDAY",
+      "words": [
+        "GIVING",
+        "FAT",
+        "TACO",
+        "SUPER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:58.433Z"
+}

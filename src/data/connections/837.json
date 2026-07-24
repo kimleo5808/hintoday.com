@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 837,
+  "nytId": 875,
+  "date": "2025-09-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LEFT-LEANING, POLITICALLY",
+      "words": [
+        "LEFT",
+        "PROGRESSIVE",
+        "BLUE",
+        "LIBERAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ICE CREAM PARLOR ORDERS",
+      "words": [
+        "SPLIT",
+        "CUP",
+        "SHAKE",
+        "CONE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MATT DAMON MOVIES, WITH \"THE\"",
+      "words": [
+        "MARTIAN",
+        "DEPARTED",
+        "RAINMAKER",
+        "GOOD SHEPHERD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NAMED \"APOLLO\"",
+      "words": [
+        "GREEK/ROMAN GOD",
+        "SPACECRAFT",
+        "THEATER",
+        "FICTIONAL BOXER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:07:50.132Z"
+}

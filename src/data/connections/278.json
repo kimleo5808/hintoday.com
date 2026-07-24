@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 278,
+  "nytId": 285,
+  "date": "2024-03-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CRITICIZE",
+      "words": [
+        "TRASH",
+        "KNOCK",
+        "BLAST",
+        "SLAM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "“MY MISTAKE!”",
+      "words": [
+        "SORRY",
+        "OOPS",
+        "APOLOGIES",
+        "PARDON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ALIBI",
+      "words": [
+        "OUT",
+        "EXCUSE",
+        "DEFENSE",
+        "REASON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PLAY ___",
+      "words": [
+        "DIRTY",
+        "DATE",
+        "DOH",
+        "DEAD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:30:17.815Z"
+}

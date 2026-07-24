@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 288,
+  "nytId": 293,
+  "date": "2024-03-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOW FAST SOMETHING IS GOING",
+      "words": [
+        "PACE",
+        "SPEED",
+        "RATE",
+        "CLIP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "\"STEP ON IT!\"",
+      "words": [
+        "MOVE",
+        "FASTER",
+        "GO",
+        "HURRY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "N.B.A. TEAM PLAYER",
+      "words": [
+        "CLIPPER",
+        "ROCKET",
+        "SPUR",
+        "PACER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TELE___",
+      "words": [
+        "MEDICINE",
+        "PROMPTER",
+        "COMMUTE",
+        "VISION"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:30:47.536Z"
+}

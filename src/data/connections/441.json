@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 441,
+  "nytId": 470,
+  "date": "2024-08-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOPPING MAD",
+      "words": [
+        "STEAMING",
+        "BOILING",
+        "FUMING",
+        "LIVID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STATUS",
+      "words": [
+        "RANKING",
+        "STATION",
+        "POSITION",
+        "STANDING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS THAT MAKE UP THE ACRONYM “HVAC”",
+      "words": [
+        "AIR",
+        "HEATING",
+        "VENTILATION",
+        "CONDITIONING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ACTIVITIES THAT INVOLVE FOLDING",
+      "words": [
+        "POKER",
+        "BAKING",
+        "LAUNDRY",
+        "ORIGAMI"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:18.577Z"
+}

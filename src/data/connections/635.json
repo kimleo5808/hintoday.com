@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 635,
+  "nytId": 669,
+  "date": "2025-03-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EMBLEM",
+      "words": [
+        "LABEL",
+        "MARK",
+        "SEAL",
+        "STAMP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SUBJECTS OF ACCLAIMED MUSICAL BIOPICS",
+      "words": [
+        "CASH",
+        "MERCURY",
+        "DYLAN",
+        "BROWN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "U.S. CITIES",
+      "words": [
+        "BUFFALO",
+        "HELENA",
+        "IRVING",
+        "PHOENIX"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FRUITS WITH THEIR SECOND LETTERS CHANGED",
+      "words": [
+        "AMPLE",
+        "LUMON",
+        "DOTE",
+        "POACH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:48:15.658Z"
+}

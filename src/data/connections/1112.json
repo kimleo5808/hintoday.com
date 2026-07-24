@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1112,
+  "nytId": 1198,
+  "date": "2026-06-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MONOPOLY SQUARES",
+      "words": [
+        "BOARDWALK",
+        "INCOME TAX",
+        "SHORT LINE",
+        "WATER WORKS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMPONENTS OF A FASHION SHOW",
+      "words": [
+        "CATWALK",
+        "COLLECTION",
+        "DESIGNER",
+        "MODEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMONLY STRIPED THINGS",
+      "words": [
+        "CREDIT CARD",
+        "CROSSWALK",
+        "BILLIARD BALL",
+        "BARBER POLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN HORSE GAITS",
+      "words": [
+        "FOXTROT",
+        "ENVELOPE",
+        "FIREWALK",
+        "DECANTER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:30.214Z"
+}

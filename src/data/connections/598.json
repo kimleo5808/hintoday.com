@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 598,
+  "nytId": 624,
+  "date": "2025-01-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OWNED",
+      "words": [
+        "POSSESSED",
+        "BORE",
+        "HAD",
+        "HELD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS YOU MIGHT DO IN YOUR SLEEP",
+      "words": [
+        "TALK",
+        "DROOL",
+        "DREAM",
+        "SNORE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOVIE SERIES WITH 2024 RELEASES",
+      "words": [
+        "WICKED",
+        "VENOM",
+        "ALIEN",
+        "GLADIATOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ HOUSE",
+      "words": [
+        "GINGERBREAD",
+        "FULL",
+        "HAUNTED",
+        "WHITE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:46:28.979Z"
+}

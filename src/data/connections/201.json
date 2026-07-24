@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 201,
+  "nytId": 201,
+  "date": "2023-12-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHIRTS",
+      "words": [
+        "POLO",
+        "TEE",
+        "CROP",
+        "TANK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COOL, IN ’80S SLANG",
+      "words": [
+        "BAD",
+        "FLY",
+        "FRESH",
+        "RAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LETTER SPELLINGS",
+      "words": [
+        "JAY",
+        "GEE",
+        "BEE",
+        "EX"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ GEORGE",
+      "words": [
+        "SAINT",
+        "BOY",
+        "BY",
+        "CURIOUS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:26:15.815Z"
+}

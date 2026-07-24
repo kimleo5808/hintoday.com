@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 744,
+  "nytId": 783,
+  "date": "2025-06-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STRICT",
+      "words": [
+        "STERN",
+        "FIRM",
+        "TOUGH",
+        "RIGID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOTANICAL COVERINGS",
+      "words": [
+        "POD",
+        "HULL",
+        "SHELL",
+        "HUSK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN IN OPENING CREDITS",
+      "words": [
+        "CAST",
+        "STUDIO",
+        "TITLE",
+        "DIRECTOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "OBJECTS IN 0-, 1-, 2- AND 3-DIMENSIONAL SPACE",
+      "words": [
+        "SOLID",
+        "PLANE",
+        "LINE",
+        "POINT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:32.783Z"
+}

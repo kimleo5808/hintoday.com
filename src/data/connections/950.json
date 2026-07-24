@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 950,
+  "nytId": 1005,
+  "date": "2026-01-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF HATS",
+      "words": [
+        "PANAMA",
+        "PORKPIE",
+        "DERBY",
+        "FEDORA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMPONENTS OF A KID’S BEDTIME ROUTINE",
+      "words": [
+        "BATH",
+        "PAJAMAS",
+        "BRUSHING",
+        "STORY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSICAL ACTS WITH \"A\" AS THE ONLY VOWEL",
+      "words": [
+        "ALABAMA",
+        "SANTANA",
+        "BANANARAMA",
+        "KANSAS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GRAND ___",
+      "words": [
+        "BAHAMA",
+        "SLAM",
+        "PIANO",
+        "CANYON"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:28:16.504Z"
+}

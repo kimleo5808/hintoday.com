@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 922,
+  "nytId": 961,
+  "date": "2025-12-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FINDINGS",
+      "words": [
+        "DATA",
+        "INTELLIGENCE",
+        "INFORMATION",
+        "DETAILS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DINNER OPTIONS",
+      "words": [
+        "COOK",
+        "DELIVERY",
+        "GO OUT",
+        "LEFTOVERS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "U.S. CABINET DEPARTMENTS",
+      "words": [
+        "LABOR",
+        "ENERGY",
+        "EDUCATION",
+        "COMMERCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF PLACES TO PARK A SHIP",
+      "words": [
+        "WORF",
+        "BIRTH",
+        "PEER",
+        "DOC"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:27:03.124Z"
+}

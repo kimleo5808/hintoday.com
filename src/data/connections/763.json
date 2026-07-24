@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 763,
+  "nytId": 799,
+  "date": "2025-07-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INSULT",
+      "words": [
+        "ZING",
+        "SLIGHT",
+        "KNOCK",
+        "BURN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CREDIT CARD INFO",
+      "words": [
+        "ZIP",
+        "NUMBER",
+        "EXPIRATION",
+        "NAME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR PRINTED MATTER",
+      "words": [
+        "RAG",
+        "GLOSSY",
+        "ZINE",
+        "MAG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WINE NICKNAMES",
+      "words": [
+        "CAB",
+        "BUBBLY",
+        "ZIN",
+        "CHARD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:26.819Z"
+}

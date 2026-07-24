@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1100,
+  "nytId": 1184,
+  "date": "2026-06-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STAYING POWER",
+      "words": [
+        "LEGS",
+        "TRACTION",
+        "MOMENTUM",
+        "STAMINA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GET READY FOR A NIGHT OUT",
+      "words": [
+        "CHANGE",
+        "SHOWER",
+        "PRIMP",
+        "ACCESSORIZE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHINESE ZODIAC ANIMALS",
+      "words": [
+        "HORSE",
+        "SNAKE",
+        "DOG",
+        "DRAGON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FLOWERS",
+      "words": [
+        "ANEMONE",
+        "LARKSPUR",
+        "MONKSHOOD",
+        "PHLOX"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:57.477Z"
+}

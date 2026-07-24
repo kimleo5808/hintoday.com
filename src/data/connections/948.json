@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 948,
+  "nytId": 1011,
+  "date": "2026-01-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FIXED",
+      "words": [
+        "FIRM",
+        "FAST",
+        "SECURE",
+        "TIGHT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RECEIVER OF GOODS OR SERVICES",
+      "words": [
+        "CLIENT",
+        "ACCOUNT",
+        "USER",
+        "CONSUMER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STARTING WITH WEATHER CONDITIONS",
+      "words": [
+        "FROSTY",
+        "SNOWMAN",
+        "RAINMAKER",
+        "MISTLETOE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SILENT ___",
+      "words": [
+        "AUCTION",
+        "MOVIE",
+        "PARTNER",
+        "TREATMENT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:28:09.605Z"
+}

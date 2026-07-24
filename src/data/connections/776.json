@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 776,
+  "nytId": 816,
+  "date": "2025-07-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HERBS AND SPICES",
+      "words": [
+        "ANISE",
+        "SAGE",
+        "MACE",
+        "DILL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHADES OF GREEN",
+      "words": [
+        "BOTTLE",
+        "KELLY",
+        "HUNTER",
+        "PEA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TRAVEL ON FOOT",
+      "words": [
+        "TREK",
+        "MARCH",
+        "HIKE",
+        "TRAMP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF EUROPEAN CAPITALS",
+      "words": [
+        "LUXE",
+        "WARS",
+        "COPE",
+        "SARA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:00:03.012Z"
+}

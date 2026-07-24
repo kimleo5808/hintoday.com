@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 995,
+  "nytId": 1071,
+  "date": "2026-03-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GYMNASTICS APPARATUS",
+      "words": [
+        "VAULT",
+        "BEAM",
+        "HORSE",
+        "RINGS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STATUS",
+      "words": [
+        "RANK",
+        "STATION",
+        "STANDING",
+        "POSITION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BASEBALL CALLS",
+      "words": [
+        "BALL",
+        "SAFE",
+        "FOUL",
+        "STRIKE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CHICKEN",
+      "words": [
+        "SPRING",
+        "RUBBER",
+        "FUNKY",
+        "POPCORN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:30:15.021Z"
+}

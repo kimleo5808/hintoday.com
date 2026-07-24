@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 586,
+  "nytId": 614,
+  "date": "2025-01-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FRANKFURTER",
+      "words": [
+        "BANGER",
+        "LINK",
+        "BRAT",
+        "SAUSAGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STRIKE",
+      "words": [
+        "HIT",
+        "BOP",
+        "TAP",
+        "KNOCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WEB BROWSERS",
+      "words": [
+        "OPERA",
+        "EDGE",
+        "SAFARI",
+        "CHROME"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH BEER BRANDS",
+      "words": [
+        "ROSEBUD",
+        "PEPPERONI",
+        "CONTRABASS",
+        "AUTOHARP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:58.189Z"
+}

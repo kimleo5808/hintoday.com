@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 24,
+  "nytId": 24,
+  "date": "2023-07-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CANDY BARS",
+      "words": [
+        "MILKY WAY",
+        "BOUNTY",
+        "CRUNCH",
+        "HEATH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VIDEO GAME CONSOLES",
+      "words": [
+        "GENESIS",
+        "SWITCH",
+        "WII",
+        "DREAMCAST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EAR PARTS",
+      "words": [
+        "HAMMER",
+        "ANVIL",
+        "STIRRUP",
+        "COCHLEA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BAND NAMES MINUS NUMBERS",
+      "words": [
+        "SUM",
+        "MAROON",
+        "U",
+        "BLINK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:12:10.589Z"
+}

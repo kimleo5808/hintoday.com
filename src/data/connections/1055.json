@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1055,
+  "nytId": 1135,
+  "date": "2026-05-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MAKE GLOSSY",
+      "words": [
+        "WAX",
+        "BUFF",
+        "SHINE",
+        "POLISH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TRANSLUCENT GOLDEN THINGS",
+      "words": [
+        "ALE",
+        "HONEY",
+        "CITRINE",
+        "AMBER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURES OF A BIRD'S HEAD",
+      "words": [
+        "CREST",
+        "COMB",
+        "WATTLE",
+        "BEAK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NUMBERS WITH FIRST LETTER CHANGED",
+      "words": [
+        "POUR",
+        "HIVE",
+        "MIX",
+        "WIGHT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:37:57.855Z"
+}

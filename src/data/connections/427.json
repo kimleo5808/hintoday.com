@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 427,
+  "nytId": 451,
+  "date": "2024-08-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LARGE BOAT",
+      "words": [
+        "SHIP",
+        "CRAFT",
+        "BARGE",
+        "VESSEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ALL-TIME GREAT",
+      "words": [
+        "CHAMP",
+        "BEST",
+        "GOAT",
+        "LEGEND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "REGARDING",
+      "words": [
+        "ON",
+        "ABOUT",
+        "TOWARD",
+        "CONCERNING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF BODY FEATURES",
+      "words": [
+        "I",
+        "MUSSEL",
+        "HARE",
+        "NAVAL"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:37:36.268Z"
+}

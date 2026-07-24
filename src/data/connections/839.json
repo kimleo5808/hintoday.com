@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 839,
+  "nytId": 877,
+  "date": "2025-09-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LOVING",
+      "words": [
+        "TENDER",
+        "WARM",
+        "KIND",
+        "SWEET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "APPENDAGES",
+      "words": [
+        "FLIPPER",
+        "WING",
+        "ARM",
+        "FIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "POPCORN-MAKING METHODS",
+      "words": [
+        "KETTLE",
+        "POPPER",
+        "MICROWAVE",
+        "STOVETOP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SQUANDER, WITH “AWAY”",
+      "words": [
+        "FRITTER",
+        "THROW",
+        "TRIFLE",
+        "FIDDLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:07:56.055Z"
+}

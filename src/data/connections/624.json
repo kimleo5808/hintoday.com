@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 624,
+  "nytId": 650,
+  "date": "2025-02-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EAT VORACIOUSLY",
+      "words": [
+        "SCARF",
+        "GULP",
+        "WOLF",
+        "GOBBLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BEND UNDER PRESSURE",
+      "words": [
+        "CAVE",
+        "BUCKLE",
+        "BOW",
+        "GIVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSIC NAUTICAL TATTOOS",
+      "words": [
+        "MERMAID",
+        "COMPASS",
+        "SWALLOW",
+        "ANCHOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BODY PARTS PLUS LETTER",
+      "words": [
+        "HEARTH",
+        "BUTTE",
+        "CHINA",
+        "SHINE"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:47:44.867Z"
+}

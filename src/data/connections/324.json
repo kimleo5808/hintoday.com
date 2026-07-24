@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 324,
+  "nytId": 333,
+  "date": "2024-04-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DIPPING SAUCES",
+      "words": [
+        "RANCH",
+        "BARBECUE",
+        "MARINARA",
+        "AIOLI"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INTERROGATE",
+      "words": [
+        "QUESTION",
+        "GRILL",
+        "EXAMINE",
+        "PROBE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TRANSACTION RECORD",
+      "words": [
+        "STATEMENT",
+        "BILL",
+        "RECEIPT",
+        "INVOICE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “STOCK” MIGHT MEAN",
+      "words": [
+        "CATTLE",
+        "BROTH",
+        "ANCESTRY",
+        "MERCHANDISE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:39.509Z"
+}

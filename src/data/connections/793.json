@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 793,
+  "nytId": 831,
+  "date": "2025-08-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GROUPS OF TEN",
+      "words": [
+        "BOWLING PINS",
+        "DECADE",
+        "FINGERS",
+        "COMMANDMENTS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACES WITH LANES",
+      "words": [
+        "SUPERMARKET",
+        "BOWLING ALLEY",
+        "HIGHWAY",
+        "SWIMMING POOL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LANDMARKS IN DOWNTOWN NYC",
+      "words": [
+        "CITY HALL",
+        "BOWLING GREEN",
+        "WALL STREET",
+        "BROOKLYN BRIDGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH HOLES",
+      "words": [
+        "BOWLING BALL",
+        "GOLF COURSE",
+        "SPONGE",
+        "COLANDER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:05:53.344Z"
+}

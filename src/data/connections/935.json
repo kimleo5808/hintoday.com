@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 935,
+  "nytId": 989,
+  "date": "2026-01-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIT OF MAGIC",
+      "words": [
+        "CURSE",
+        "SPELL",
+        "CHARM",
+        "HEX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REMOVE THE COVERING FROM",
+      "words": [
+        "SHUCK",
+        "SKIN",
+        "SHELL",
+        "PEEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "\"ENTHUSIAST\" EQUIVALENT",
+      "words": [
+        "HEAD",
+        "RAT",
+        "HOUND",
+        "BUFF"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BUTTER___",
+      "words": [
+        "SCOTCH",
+        "NUT",
+        "FLY",
+        "FINGERS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:27:36.263Z"
+}

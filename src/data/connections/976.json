@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 976,
+  "nytId": 1035,
+  "date": "2026-02-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ACT LOVESTRUCK",
+      "words": [
+        "MOON",
+        "PINE",
+        "SWOON",
+        "YEARN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EARNINGS",
+      "words": [
+        "NET",
+        "RETURN",
+        "GAIN",
+        "YIELD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMPACT MASS",
+      "words": [
+        "CAKE",
+        "PUCK",
+        "BLOCK",
+        "BRICK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ROLLER ___",
+      "words": [
+        "RINK",
+        "COASTER",
+        "BAG",
+        "DERBY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:29:23.394Z"
+}

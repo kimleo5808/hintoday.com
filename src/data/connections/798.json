@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 798,
+  "nytId": 838,
+  "date": "2025-08-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONVENIENTLY LOCATED",
+      "words": [
+        "CLOSE",
+        "HANDY",
+        "ACCESSIBLE",
+        "NEARBY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NEEDS FOR SENDING A LETTER",
+      "words": [
+        "STAMP",
+        "ADDRESS",
+        "ENVELOPE",
+        "NAME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS ON A DOOR",
+      "words": [
+        "WELCOME",
+        "OPEN",
+        "PUSH",
+        "EXIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FIRST AMENDMENT FREEDOMS",
+      "words": [
+        "PRESS",
+        "SPEECH",
+        "PETITION",
+        "ASSEMBLY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:05.315Z"
+}

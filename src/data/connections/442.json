@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 442,
+  "nytId": 469,
+  "date": "2024-08-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OFFICIAL SANCTIONING",
+      "words": [
+        "SUPPORT",
+        "BLESSING",
+        "CONSENT",
+        "APPROVAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TORUS-SHAPED THINGS",
+      "words": [
+        "TIRE",
+        "BAGEL",
+        "LIFESAVER",
+        "WREATH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BAD GOLF SHOTS",
+      "words": [
+        "SLICE",
+        "WHIFF",
+        "HOOK",
+        "SHANK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FOOTWEAR MINUS “ER” SOUND",
+      "words": [
+        "SNEAK",
+        "SLIP",
+        "LOAF",
+        "WADE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:42:20.234Z"
+}

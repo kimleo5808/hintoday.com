@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 898,
+  "nytId": 911,
+  "date": "2025-11-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SMALL-TIME",
+      "words": [
+        "MICKEY MOUSE",
+        "RINKY-DINK",
+        "TRIVIAL",
+        "TWO-BIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT ARE PINK",
+      "words": [
+        "BARBIE DREAMHOUSE",
+        "CHERRY BLOSSOM",
+        "CALAMINE LOTION",
+        "FLAMINGO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS YOU CAN SCRATCH",
+      "words": [
+        "BUG BITE",
+        "LOTTERY TICKET",
+        "VINYL RECORD",
+        "YOUR HEAD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH OPTIMISTIC WORDS",
+      "words": [
+        "HAPPY MEAL",
+        "GLAD-HAND",
+        "MERRY-GO-ROUND",
+        "SUNNY-SIDE UP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:57.256Z"
+}

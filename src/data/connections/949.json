@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 949,
+  "nytId": 1004,
+  "date": "2026-01-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GARDENING TOOLS",
+      "words": [
+        "SHOVEL",
+        "HOSE",
+        "SPADE",
+        "RAKE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UNMOVING",
+      "words": [
+        "STATIC",
+        "STATIONARY",
+        "FROZEN",
+        "STILL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT COME IN FLAKES",
+      "words": [
+        "CEREAL",
+        "SNOW",
+        "SALT",
+        "DANDRUFF"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS FORMED BY TWO MEN’S NAMES",
+      "words": [
+        "MELTED",
+        "LEVITATE",
+        "PATRON",
+        "JACKAL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:12.633Z"
+}

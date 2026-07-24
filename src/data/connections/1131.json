@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1131,
+  "nytId": 1202,
+  "date": "2026-07-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SKINCARE PRODUCTS",
+      "words": [
+        "TONER",
+        "PEEL",
+        "EYE CREAM",
+        "CLAY MASK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHADES OF BLACK",
+      "words": [
+        "INK",
+        "JET",
+        "CHARCOAL",
+        "PITCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH PRECISION",
+      "words": [
+        "NEEDLE",
+        "LASER",
+        "BULLSEYE",
+        "CLOCKWORK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH TINY MARKS",
+      "words": [
+        "DOT MATRIX",
+        "POINT BREAK",
+        "PERIOD PIECE",
+        "SPOT REMOVER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:16.536Z"
+}

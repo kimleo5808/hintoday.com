@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 371,
+  "nytId": 393,
+  "date": "2024-06-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CURRENT SITUATION",
+      "words": [
+        "SHAPE",
+        "STATE",
+        "FORM",
+        "CONDITION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REMOTE RURAL AREA",
+      "words": [
+        "BUSH",
+        "COUNTRY",
+        "STICKS",
+        "WOODS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSIC LAWN ORNAMENTS",
+      "words": [
+        "FLAMINGO",
+        "FOUNTAIN",
+        "GNOME",
+        "PINWHEEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TALE",
+      "words": [
+        "FISH",
+        "FOLK",
+        "FAIRY",
+        "TALL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:34:51.760Z"
+}

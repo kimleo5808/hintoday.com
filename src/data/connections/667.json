@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 667,
+  "nytId": 704,
+  "date": "2025-04-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PRICK",
+      "words": [
+        "PIERCE",
+        "STICK",
+        "POKE",
+        "JAB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RADIO LINGO",
+      "words": [
+        "NEGATIVE",
+        "ROGER",
+        "OVER",
+        "COPY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OLD TESTAMENT BOOKS",
+      "words": [
+        "NUMBERS",
+        "JOB",
+        "DANIEL",
+        "JUDGES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS PRONOUNCED “SH” WITHOUT AN “SH”",
+      "words": [
+        "SEAN",
+        "SUGAR",
+        "SURE",
+        "SIOBHAN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:54:52.981Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 584,
+  "nytId": 616,
+  "date": "2025-01-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MEANS",
+      "words": [
+        "VEHICLE",
+        "MEDIUM",
+        "TOOL",
+        "MECHANISM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LACKING",
+      "words": [
+        "SHY",
+        "LOW",
+        "LIGHT",
+        "SHORT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MARTINI SPECIFICATIONS",
+      "words": [
+        "DIRTY",
+        "WET",
+        "PERFECT",
+        "DRY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FICTIONAL MISTERS",
+      "words": [
+        "PEANUT",
+        "ROBOT",
+        "BIG",
+        "TOAD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:47.289Z"
+}

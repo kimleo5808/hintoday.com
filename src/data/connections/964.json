@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 964,
+  "nytId": 1021,
+  "date": "2026-01-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REGION",
+      "words": [
+        "AREA",
+        "POCKET",
+        "PATCH",
+        "CLUSTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GROOMING ITEMS",
+      "words": [
+        "COMPACT",
+        "COMB",
+        "NAIL FILE",
+        "TWEEZERS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH ADHESIVE SURFACES",
+      "words": [
+        "TAPE",
+        "STICKER",
+        "BAND-AID",
+        "LINT ROLLER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ HAND",
+      "words": [
+        "MINUTE",
+        "POKER",
+        "UPPER",
+        "HELPING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:28:53.239Z"
+}

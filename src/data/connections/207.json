@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 207,
+  "nytId": 208,
+  "date": "2024-01-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GIFT-GIVING ACCESSORIES",
+      "words": [
+        "BOX",
+        "BOW",
+        "CARD",
+        "WRAPPING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DATING APP ACTIONS",
+      "words": [
+        "MATCH",
+        "SWIPE",
+        "BLOCK",
+        "MESSAGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COOL, IN SLANG",
+      "words": [
+        "SICK",
+        "FIRE",
+        "TIGHT",
+        "LIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LUCKY ___",
+      "words": [
+        "CHARM",
+        "STRIKE",
+        "DUCK",
+        "BREAK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:26:31.911Z"
+}

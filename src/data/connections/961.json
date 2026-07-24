@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 961,
+  "nytId": 1019,
+  "date": "2026-01-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUITE THE LAUGH",
+      "words": [
+        "CARD",
+        "JOKER",
+        "CHARACTER",
+        "CUTUP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NHL TEAM MEMBER",
+      "words": [
+        "PENGUIN",
+        "DEVIL",
+        "FLYER",
+        "RANGER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FIRST WORDS OF ROBIN HOOD CHARACTER NAMES",
+      "words": [
+        "FRIAR",
+        "ROBIN",
+        "SHERIFF",
+        "MAID"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH BASEBALL GEAR",
+      "words": [
+        "BATMOBILE",
+        "BASEMENT",
+        "CAPSTONE",
+        "BALLROOM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:44.481Z"
+}

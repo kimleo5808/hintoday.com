@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 668,
+  "nytId": 703,
+  "date": "2025-04-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROUND THREE-DIMENSIONAL OBJECTS",
+      "words": [
+        "BALL",
+        "GLOBE",
+        "ORB",
+        "SPHERE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PUNCH",
+      "words": [
+        "POP",
+        "SOCK",
+        "SLUG",
+        "POUND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANIMALS IN THE WITCHES' BREW IN “MACBETH”",
+      "words": [
+        "DOG",
+        "FROG",
+        "BAT",
+        "NEWT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FOX___",
+      "words": [
+        "GLOVE",
+        "TROT",
+        "HOUND",
+        "HOLE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:56.357Z"
+}

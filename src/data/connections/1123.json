@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1123,
+  "nytId": 1205,
+  "date": "2026-07-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CUT INTO THIN PIECES",
+      "words": [
+        "PLANE",
+        "SHAVE",
+        "GRATE",
+        "SLIVER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOTIF",
+      "words": [
+        "DRIFT",
+        "PLOT",
+        "THREAD",
+        "THEME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GUITAR-PLAYING TECHNIQUES",
+      "words": [
+        "PLUCK",
+        "PICK",
+        "TAP",
+        "STRUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOUSE OF ___",
+      "words": [
+        "WAX",
+        "CARDS",
+        "WORSHIP",
+        "LORDS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:40:58.074Z"
+}

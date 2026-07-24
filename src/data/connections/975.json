@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 975,
+  "nytId": 1037,
+  "date": "2026-02-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXHIBITION",
+      "words": [
+        "EXPOSITION",
+        "CONVENTION",
+        "FAIR",
+        "SHOW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS SPELLING OUT INITIALISMS",
+      "words": [
+        "EMCEE",
+        "OKAY",
+        "DEEJAY",
+        "KAYO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DVD BONUS FEATURES",
+      "words": [
+        "INTERVIEW",
+        "COMMENTARY",
+        "OUTTAKES",
+        "TRAILER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH PARTS OF A WHEEL",
+      "words": [
+        "SPOKESPERSON",
+        "RIMSHOT",
+        "TIRESOME",
+        "HUBBUB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:20.553Z"
+}

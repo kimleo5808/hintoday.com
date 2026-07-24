@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 346,
+  "nytId": 366,
+  "date": "2024-05-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BODY PARTS IN \"HEAD, SHOULDERS, KNEES AND TOES\"",
+      "words": [
+        "KNEES",
+        "SHOULDERS",
+        "HEAD",
+        "TOES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CAR, INFORMALLY",
+      "words": [
+        "WHEELS",
+        "RIDE",
+        "WHIP",
+        "AUTO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "REMOVES THE COVERING OF",
+      "words": [
+        "PEELS",
+        "SHELLS",
+        "SHUCKS",
+        "PARES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "\"BUZZY\" THINGS",
+      "words": [
+        "BEES",
+        "GOSSIP",
+        "CAFFEINE",
+        "INTERCOMS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:33:45.405Z"
+}

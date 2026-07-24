@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 796,
+  "nytId": 834,
+  "date": "2025-08-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "POULTRY CUTS",
+      "words": [
+        "THIGH",
+        "BREAST",
+        "TENDER",
+        "WING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HANDLE, AS A BILL",
+      "words": [
+        "TAKE CARE OF",
+        "PAY",
+        "FOOT",
+        "SETTLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPLENDID",
+      "words": [
+        "FINE",
+        "CAPITAL",
+        "GRAND",
+        "BRILLIANT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF CULINARY NUTS",
+      "words": [
+        "HAZE",
+        "PEC",
+        "CASH",
+        "MAC"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:00.912Z"
+}

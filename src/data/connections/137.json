@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 137,
+  "nytId": 137,
+  "date": "2023-10-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INCREASE",
+      "words": [
+        "GROW",
+        "SWELL",
+        "MOUNT",
+        "BUILD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXCELLENT, IN OLD SLANG",
+      "words": [
+        "ACES",
+        "NEATO",
+        "NIFTY",
+        "KEEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FINE BUBBLES",
+      "words": [
+        "HEAD",
+        "LATHER",
+        "FOAM",
+        "FROTH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPHERICAL THINGS",
+      "words": [
+        "GLOBE",
+        "BUBBLE",
+        "MARBLE",
+        "PEARL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:22:55.305Z"
+}

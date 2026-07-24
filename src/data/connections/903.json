@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 903,
+  "nytId": 938,
+  "date": "2025-11-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TOLERATE",
+      "words": [
+        "SWALLOW",
+        "STAND",
+        "BEAR",
+        "STOMACH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FLOP",
+      "words": [
+        "LEMON",
+        "TURKEY",
+        "MISS",
+        "BUST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FICTIONAL PIRATES",
+      "words": [
+        "HOOK",
+        "SPARROW",
+        "SILVER",
+        "LUFFY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN COLOR HOMOPHONES",
+      "words": [
+        "COCKATIEL",
+        "UNREAD",
+        "CAMEROON",
+        "WHISTLEBLEW"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:26:13.026Z"
+}

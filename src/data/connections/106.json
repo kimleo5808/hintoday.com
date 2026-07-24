@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 106,
+  "nytId": 106,
+  "date": "2023-09-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BRIDAL ACCESSORIES",
+      "words": [
+        "TRAIN",
+        "RING",
+        "BOUQUET",
+        "VEIL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "“C” WORDS FOR “ENVELOP”",
+      "words": [
+        "COAT",
+        "CAKE",
+        "CRUST",
+        "COVER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "JACKS",
+      "words": [
+        "MA",
+        "BLACK",
+        "FROST",
+        "SPARROW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SOCIAL MEDIA APP ENDINGS",
+      "words": [
+        "GRAM",
+        "BOOK",
+        "TUBE",
+        "IN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:16:19.373Z"
+}

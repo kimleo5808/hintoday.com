@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 907,
+  "nytId": 958,
+  "date": "2025-12-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CUDDLE",
+      "words": [
+        "DRAW CLOSE",
+        "NUZZLE",
+        "HOLD TIGHT",
+        "SPOON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IMBIBE",
+      "words": [
+        "GUZZLE",
+        "KNOCK BACK",
+        "SWILL",
+        "POUND DOWN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS YOU ASSEMBLE",
+      "words": [
+        "PUZZLE",
+        "IKEA FURNITURE",
+        "LEGO SET",
+        "MODEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SNOUTS",
+      "words": [
+        "ROSTRUM",
+        "MUZZLE",
+        "BEAK",
+        "PROBOSCIS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:22.447Z"
+}

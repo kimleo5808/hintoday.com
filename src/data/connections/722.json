@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 722,
+  "nytId": 761,
+  "date": "2025-06-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXPEDITION",
+      "words": [
+        "ODYSSEY",
+        "JOURNEY",
+        "VOYAGE",
+        "QUEST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HOLD DEAR",
+      "words": [
+        "TREASURE",
+        "VALUE",
+        "ESTEEM",
+        "PRIZE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS WHOSE ONLY VOWEL IS “Y”",
+      "words": [
+        "SPHYNX",
+        "MYRRH",
+        "NYMPH",
+        "RHYTHM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NAMES ENDING IN “K” PLUS WORD",
+      "words": [
+        "MARKDOWN",
+        "JACKPOT",
+        "FRANKINCENSE",
+        "NICKNAME"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:57:32.630Z"
+}

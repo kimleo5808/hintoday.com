@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 630,
+  "nytId": 660,
+  "date": "2025-03-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CELLPHONE MODES",
+      "words": [
+        "VIBRATE",
+        "AIRPLANE",
+        "DO NOT DISTURB",
+        "RING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EVADE",
+      "words": [
+        "SHAKE",
+        "LOSE",
+        "DODGE",
+        "ESCAPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT “W” MIGHT STAND FOR",
+      "words": [
+        "WIN",
+        "WEST",
+        "TUNGSTEN",
+        "WATT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___STRING",
+      "words": [
+        "SHOE",
+        "HAM",
+        "DRAW",
+        "HEART"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:48:02.792Z"
+}

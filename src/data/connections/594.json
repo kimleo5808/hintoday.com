@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 594,
+  "nytId": 627,
+  "date": "2025-01-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SCHOOL PERIODS",
+      "words": [
+        "RECESS",
+        "LUNCH",
+        "CLASS",
+        "HOMEROOM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURES OF A SKI RESORT",
+      "words": [
+        "SLOPE",
+        "MOGUL",
+        "LODGE",
+        "LIFT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS DERIVED FROM JAPANESE",
+      "words": [
+        "GINKGO",
+        "EMOJI",
+        "TYCOON",
+        "KARAOKE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER THE PREFIX “TRI-”",
+      "words": [
+        "ANGLE",
+        "DENT",
+        "POD",
+        "CYCLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:19.235Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 174,
+  "nytId": 174,
+  "date": "2023-12-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONTAINERS",
+      "words": [
+        "HAMPER",
+        "BASKET",
+        "CHEST",
+        "BIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CIRCULAR SHAPES",
+      "words": [
+        "HOOP",
+        "RING",
+        "BAND",
+        "CIRCLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RESTRICT",
+      "words": [
+        "CAP",
+        "CURB",
+        "CHECK",
+        "LIMIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ JAM",
+      "words": [
+        "NBA",
+        "PAPER",
+        "PEARL",
+        "TRAFFIC"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:24:49.173Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 272,
+  "nytId": 282,
+  "date": "2024-03-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EAT VORACIOUSLY",
+      "words": [
+        "SCARF",
+        "WOLF",
+        "DOWN",
+        "INHALE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AREAS OF ACADEMIC FOCUS",
+      "words": [
+        "MAJOR",
+        "DEGREE",
+        "CONCENTRATION",
+        "MINOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNIVERSAL",
+      "words": [
+        "BLANKET",
+        "GENERAL",
+        "BROAD",
+        "SWEEPING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPACE ___",
+      "words": [
+        "CADET",
+        "BAR",
+        "HEATER",
+        "STATION"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:30:01.387Z"
+}

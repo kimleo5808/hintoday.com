@@ -1,0 +1,108 @@
+---
+// /connections/archive — full past-answers hub, month-grouped, each card showing
+// the puzzle number + the four difficulty-colour dots. Free archive back to #1.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '../../components/Icon.astro';
+import ClampMonth from '../../components/ClampMonth.astro';
+import ConnectionsCard from '../../components/ConnectionsCard.astro';
+import { allPuzzles } from '../../lib/connections';
+
+const puzzles = allPuzzles();
+const total = puzzles.length;
+const newest = puzzles[0];
+
+const monthFmt = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const groups: { key: string; items: typeof puzzles }[] = [];
+for (const p of puzzles) {
+  const key = monthFmt.format(new Date(`${p.date}T00:00:00Z`));
+  const g = groups.find((x) => x.key === key);
+  if (g) g.items.push(p);
+  else groups.push({ key, items: [p] });
+}
+
+const path = '/connections/archive';
+const title = 'Connections Answer Archive — Every Past Puzzle | HinToday';
+const description = 'The full NYT Connections answer archive: every past puzzle by number and date with all four colour-coded groups — free, back to puzzle #1.';
+
+const faq = [
+  { q: 'How far back does the Connections archive go?', a: `Our archive lists ${total} ${total === 1 ? 'puzzle' : 'puzzles'} — back to #1 (June 12, 2023) — and grows by one every day.` },
+  { q: 'How do I find a specific Connections answer?', a: 'Puzzles are grouped by month, newest first. Click a card to open that day\'s four groups and the purple breakdown.' },
+];
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Connections', item: `${site}/connections/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/connections/">Connections</a> <span>›</span> <span class="here">Archive</span></nav>
+
+  <header class="hero">
+    <p class="hero-eyebrow">Connections · Archive</p>
+    <h1 class="hero-title">Connections Answer Archive</h1>
+    <p class="hero-sub">{total} {total === 1 ? 'puzzle' : 'puzzles'} · updated daily. Every past NYT Connections answer by number and date, with all four groups — free, back to #1.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/connections-answer-today"><Icon name="unlock" size={18} /> Today's answer →</a>
+      <a class="btn-hero-ghost" href="/connections/">How to play</a>
+    </div>
+  </header>
+
+  {groups.map((g) => {
+    const nums = g.items.map((p) => p.puzzleNumber);
+    const lo = Math.min(...nums), hi = Math.max(...nums);
+    return (
+      <ClampMonth heading={`Connections #${lo}–#${hi} Answers`} sub={g.key} accent="#4f46e5">
+        <ul class="agrid">
+          {g.items.map((p) => {
+            const isToday = p.puzzleNumber === newest.puzzleNumber;
+            return (<li><ConnectionsCard puzzle={p} href={isToday ? '/connections-answer-today' : `/connections/${p.puzzleNumber}`} isToday={isToday} /></li>);
+          })}
+        </ul>
+      </ClampMonth>
+    );
+  })}
+
+  <div class="divider" role="presentation"><span>About the archive</span></div>
+
+  <section aria-label="About the archive">
+    <h2>Every Past Connections Puzzle in One Place</h2>
+    <p>This is the complete <strong>NYT Connections answer archive</strong>. Every day a new puzzle goes live, its four colour-coded groups and the purple breakdown are added here so nothing is lost — a free, browsable record all the way back to puzzle #1 on June 12, 2023.</p>
+    <h3>How to use the archive</h3>
+    <p>Puzzles are grouped by month, newest first. Click any card to open its full page. New to the game? Start with our <a href="/connections/">how-to-play guide</a>; for the latest, jump to <a href="/connections-answer-today">today's Connections answers</a>.</p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Archive FAQ</h2>
+    <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+  </section>
+
+  <style>
+    section { margin: 2.4rem 0; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.8rem; padding: clamp(1.7rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #4f46e5, #4338ca); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 58ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #4338ca; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    p { font-size: 1.03rem; line-height: 1.7; } h3 { margin: 1.4rem 0 0.3rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.8rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #c7d2fe, #a5b4fc, #6366f1, #4338ca); opacity: 0.6; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .agrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); } .agrid li { display: flex; }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+  </style>
+</BaseLayout>

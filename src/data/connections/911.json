@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 911,
+  "nytId": 967,
+  "date": "2025-12-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GOAD, WITH \"ON\"",
+      "words": [
+        "EGG",
+        "SPUR",
+        "URGE",
+        "PUSH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FAMOUS STREETS IN LOS ANGELES",
+      "words": [
+        "VINE",
+        "RODEO",
+        "SUNSET",
+        "MULHOLLAND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MEMBER OF A DALLAS PRO SPORTS TEAM",
+      "words": [
+        "WING",
+        "COWBOY",
+        "STAR",
+        "MAVERICK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "EUROPEAN CAPITALS MINUS SECOND-TO-LAST LETTER",
+      "words": [
+        "SOFA",
+        "ROE",
+        "MINK",
+        "PARS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:32.839Z"
+}

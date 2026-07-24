@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 757,
+  "nytId": 792,
+  "date": "2025-07-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INFORMANT",
+      "words": [
+        "RAT",
+        "LEAK",
+        "SOURCE",
+        "CANARY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIG IMPRESSION",
+      "words": [
+        "FOOTPRINT",
+        "SPLASH",
+        "MARK",
+        "IMPACT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BASKETBALL MOVES",
+      "words": [
+        "DRIBBLE",
+        "SHOOT",
+        "BLOCK",
+        "PASS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TOP ___",
+      "words": [
+        "DOG",
+        "SECRET",
+        "BANANA",
+        "HAT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:59:08.591Z"
+}

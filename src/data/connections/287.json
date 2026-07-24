@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 287,
+  "nytId": 292,
+  "date": "2024-03-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "YELLOW-BROWN SHADES",
+      "words": [
+        "CAMEL",
+        "BEIGE",
+        "TAN",
+        "KHAKI"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FAIL TO ATTEND",
+      "words": [
+        "SKIP",
+        "CUT",
+        "DITCH",
+        "MISS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DECISIVE VICTORY",
+      "words": [
+        "ROMP",
+        "BLOWOUT",
+        "SWEEP",
+        "ROUT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ WHEEL",
+      "words": [
+        "COLOR",
+        "HAMSTER",
+        "CHEESE",
+        "PRAYER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:30:45.024Z"
+}

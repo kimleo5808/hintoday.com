@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 373,
+  "nytId": 395,
+  "date": "2024-06-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REMOTE CONTROL BUTTONS",
+      "words": [
+        "POWER",
+        "MENU",
+        "VOLUME",
+        "CHANNEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HIDE FROM VIEW",
+      "words": [
+        "SHIELD",
+        "SCREEN",
+        "BLOCK",
+        "COVER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DRINK GARNISHES",
+      "words": [
+        "UMBRELLA",
+        "CHERRY",
+        "SWORD",
+        "OLIVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FIRST WORD IN BOND MOVIE TITLES",
+      "words": [
+        "CASINO",
+        "DIAMONDS",
+        "TOMORROW",
+        "QUANTUM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:58.541Z"
+}

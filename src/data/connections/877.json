@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 877,
+  "nytId": 917,
+  "date": "2025-11-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STEER",
+      "words": [
+        "PILOT",
+        "DRIVE",
+        "DIRECT",
+        "GUIDE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THIN LAYER",
+      "words": [
+        "LEAF",
+        "SHEET",
+        "FILM",
+        "COAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FILE EXTENSIONS",
+      "words": [
+        "DOC",
+        "MID",
+        "ZIP",
+        "TIFF"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ GUITAR",
+      "words": [
+        "AIR",
+        "ELECTRIC",
+        "SLIDE",
+        "RHYTHM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:19:56.206Z"
+}

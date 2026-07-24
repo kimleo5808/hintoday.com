@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 369,
+  "nytId": 391,
+  "date": "2024-06-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WRITING ASSIGNMENTS",
+      "words": [
+        "PAPER",
+        "REPORT",
+        "ESSAY",
+        "ARTICLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT ARE PINK",
+      "words": [
+        "FLAMINGO",
+        "ERASER",
+        "BUBBLE GUM",
+        "CARNATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NATO PHONETIC ALPHABET",
+      "words": [
+        "YANKEE",
+        "VICTOR",
+        "HOTEL",
+        "FOXTROT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ASSOCIATED WITH #2",
+      "words": [
+        "DEPUTY",
+        "SILVER MEDAL",
+        "PENCIL",
+        "DEREK JETER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:45.629Z"
+}

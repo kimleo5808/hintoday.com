@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 392,
+  "nytId": 411,
+  "date": "2024-07-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHANGE STATES OF MATTER",
+      "words": [
+        "MELT",
+        "CONDENSE",
+        "FREEZE",
+        "VAPORIZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REPLACEMENT",
+      "words": [
+        "COVER",
+        "SUB",
+        "BACKUP",
+        "ALTERNATE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANGY NAMES FOR PROFESSIONS",
+      "words": [
+        "COPPER",
+        "SHRINK",
+        "HACK",
+        "SUIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MARIAH CAREY NUMBER ONE HITS",
+      "words": [
+        "HONEY",
+        "HERO",
+        "SOMEDAY",
+        "FANTASY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:52.835Z"
+}

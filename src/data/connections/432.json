@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 432,
+  "nytId": 456,
+  "date": "2024-08-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MEH",
+      "words": [
+        "OK",
+        "FAIR",
+        "AVERAGE",
+        "SO-SO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "U.S. STATE ABBREVIATIONS",
+      "words": [
+        "HI",
+        "MA",
+        "PA",
+        "OR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BOOTS",
+      "words": [
+        "COWBOY",
+        "ANKLE",
+        "GO-GO",
+        "THIGH-HIGH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT GO UP AND DOWN",
+      "words": [
+        "SUN",
+        "TIDE",
+        "YO-YO",
+        "ELEVATOR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:53.664Z"
+}

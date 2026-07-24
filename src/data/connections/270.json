@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 270,
+  "nytId": 275,
+  "date": "2024-03-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHARED",
+      "words": [
+        "JOINT",
+        "COMMON",
+        "COLLECTIVE",
+        "MUTUAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RID OF CONTENTS",
+      "words": [
+        "FLUSH",
+        "DRAIN",
+        "CLEAR",
+        "EMPTY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH “STUB”",
+      "words": [
+        "TOE",
+        "CIGARETTE",
+        "PENCIL",
+        "TICKET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DREAM",
+      "words": [
+        "PIPE",
+        "FEVER",
+        "AMERICAN",
+        "LUCID"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:29:56.667Z"
+}

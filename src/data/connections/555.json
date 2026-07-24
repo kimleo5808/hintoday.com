@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 555,
+  "nytId": 587,
+  "date": "2024-12-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INTREPIDITY",
+      "words": [
+        "PLUCK",
+        "NERVE",
+        "HEART",
+        "GRIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROAD",
+      "words": [
+        "DRAG",
+        "ARTERY",
+        "DRIVE",
+        "AVENUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF PAPER",
+      "words": [
+        "TISSUE",
+        "WAX",
+        "GRAPH",
+        "CONSTRUCTION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF TENNIS COURTS",
+      "words": [
+        "CARPET",
+        "CLAY",
+        "GRASS",
+        "HARD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:43:57.468Z"
+}

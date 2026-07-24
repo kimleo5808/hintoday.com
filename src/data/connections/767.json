@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 767,
+  "nytId": 806,
+  "date": "2025-07-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MEDDLE",
+      "words": [
+        "POKE",
+        "PRY",
+        "SNOOP",
+        "NOSE AROUND"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS AFTER “NO” TO MEAN “IT’S ALL GOOD”",
+      "words": [
+        "HARD FEELINGS",
+        "SWEAT",
+        "BIGGIE",
+        "WORRIES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUPER ___",
+      "words": [
+        "MARIO WORLD",
+        "PAC",
+        "POWER",
+        "GLUE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH FISH",
+      "words": [
+        "DRUM AND BASS",
+        "WU-TANG",
+        "CAPE COD",
+        "CAMISOLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:37.201Z"
+}

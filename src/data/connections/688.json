@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 688,
+  "nytId": 714,
+  "date": "2025-04-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COOKING CONCOCTIONS",
+      "words": [
+        "BATTER",
+        "PASTE",
+        "MIXTURE",
+        "DOUGH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN ON A TABLE AT A DINNER PARTY",
+      "words": [
+        "CANDLESTICK",
+        "PITCHER",
+        "PLATE",
+        "PLACEMAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS TO CLIMB",
+      "words": [
+        "LADDER",
+        "ROPE",
+        "MOUNTAIN",
+        "TREE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"DIAMOND\" CAN REFER TO",
+      "words": [
+        "SUIT",
+        "INFIELD",
+        "GEMSTONE",
+        "RHOMBUS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:49.901Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 601,
+  "nytId": 629,
+  "date": "2025-02-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TINT",
+      "words": [
+        "SHADE",
+        "TONE",
+        "HUE",
+        "TINGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMPONENTS OF A MYSTERY",
+      "words": [
+        "CLUE",
+        "SUSPECT",
+        "DETECTIVE",
+        "ALIBI"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TAKE ISSUE WITH",
+      "words": [
+        "CHALLENGE",
+        "CONTEST",
+        "QUESTION",
+        "DISPUTE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STRIKE A ___",
+      "words": [
+        "MATCH",
+        "CHORD",
+        "DEAL",
+        "POSE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:46:35.785Z"
+}

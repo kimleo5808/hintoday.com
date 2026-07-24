@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 326,
+  "nytId": 334,
+  "date": "2024-05-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HIGHLY SKILLED",
+      "words": [
+        "ACE",
+        "CRACKERJACK",
+        "HOTSHOT",
+        "EXPERT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "USED TO FIX A FLAT",
+      "words": [
+        "JACK",
+        "WRENCH",
+        "TIRE",
+        "CHOCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "JOAQUIN PHOENIX MOVIES",
+      "words": [
+        "JOKER",
+        "HER",
+        "SIGNS",
+        "GLADIATOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS STARTING WITH MUSIC GENRES",
+      "words": [
+        "POPCORN",
+        "RAPTURE",
+        "SOULMATE",
+        "ROCKETRY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:45.269Z"
+}

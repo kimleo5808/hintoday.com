@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 785,
+  "nytId": 823,
+  "date": "2025-08-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ARTHROPODS",
+      "words": [
+        "APHID",
+        "BEETLE",
+        "TICK",
+        "MITE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TREES",
+      "words": [
+        "CEDAR",
+        "BEECH",
+        "PINE",
+        "YEW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "[LETTER] (IS) FOR ___",
+      "words": [
+        "EFFORT",
+        "VENDETTA",
+        "APPLE",
+        "COOKIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT SOUNDS LIKE TWO LETTERS",
+      "words": [
+        "DECAY",
+        "EASY",
+        "GEO",
+        "ZITI"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:00:26.041Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 731,
+  "nytId": 770,
+  "date": "2025-06-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BOAST",
+      "words": [
+        "CROW",
+        "STRUT",
+        "SHOW OFF",
+        "BLUSTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ARC-SHAPED THINGS",
+      "words": [
+        "EYEBROW",
+        "RAINBOW",
+        "FLIGHT PATH",
+        "BANANA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CEREAL MASCOTS",
+      "words": [
+        "ROOSTER",
+        "LEPRECHAUN",
+        "COUNT",
+        "ELVES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WAYS TO DENOTE A CITATION",
+      "words": [
+        "NUMBER",
+        "DAGGER",
+        "ASTERISK",
+        "PARENS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:57.853Z"
+}

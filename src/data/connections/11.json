@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 11,
+  "nytId": 11,
+  "date": "2023-06-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPICES BEGINNING WITH “C”",
+      "words": [
+        "CUMIN",
+        "CORIANDER",
+        "CLOVE",
+        "CARDAMOM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TERMS OF ENDEARMENT",
+      "words": [
+        "SUGAR",
+        "BOO",
+        "SWEETIE",
+        "HONEY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH WINGS",
+      "words": [
+        "ANGEL",
+        "BIRD",
+        "AIRPLANE",
+        "PEGASUS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPICE GIRLS",
+      "words": [
+        "GINGER",
+        "BABY",
+        "SCARY",
+        "POSH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:01:25.153Z"
+}

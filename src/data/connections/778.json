@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 778,
+  "nytId": 815,
+  "date": "2025-07-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOREMOST",
+      "words": [
+        "INITIAL",
+        "ORIGINAL",
+        "PRIMARY",
+        "FIRST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INDICATION",
+      "words": [
+        "TRACE",
+        "SIGN",
+        "EVIDENCE",
+        "HINT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ITEM IN A COLLECTION",
+      "words": [
+        "STAMP",
+        "RECORD",
+        "COIN",
+        "COMIC"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ MOVIE",
+      "words": [
+        "BUDDY",
+        "SILENT",
+        "DATE",
+        "CULT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:00:07.611Z"
+}

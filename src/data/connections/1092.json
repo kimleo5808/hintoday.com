@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1092,
+  "nytId": 1171,
+  "date": "2026-06-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TRANSLUCENT, AS FABRIC",
+      "words": [
+        "SHEER",
+        "THIN",
+        "GOSSAMER",
+        "GAUZY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPEAK",
+      "words": [
+        "STATE",
+        "UTTER",
+        "EXPRESS",
+        "VOICE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DEMOLISH",
+      "words": [
+        "GUT",
+        "LEVEL",
+        "TOTAL",
+        "TRASH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MUSIC GENRE SUFFIXES",
+      "words": [
+        "POP",
+        "WAVE",
+        "STEP",
+        "CORE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:36.806Z"
+}

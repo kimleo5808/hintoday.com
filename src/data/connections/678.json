@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 678,
+  "nytId": 709,
+  "date": "2025-04-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPOKEN PRESENTATION",
+      "words": [
+        "ADDRESS",
+        "LECTURE",
+        "TALK",
+        "SPEECH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ADJECTIVES FOR A DESERT",
+      "words": [
+        "HOT",
+        "SANDY",
+        "DRY",
+        "VAST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DOG BREEDS, INFORMALLY",
+      "words": [
+        "GOLDEN",
+        "LAB",
+        "BULLY",
+        "CHOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "REPRESENTED BY THREE-DIGIT NUMBERS",
+      "words": [
+        "DEVIL",
+        "INTRO CLASS",
+        "CANNABIS",
+        "JAMES BOND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:24.528Z"
+}

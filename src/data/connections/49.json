@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 49,
+  "nytId": 49,
+  "date": "2023-07-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RELATIVES",
+      "words": [
+        "AUNT",
+        "NEPHEW",
+        "MOTHER",
+        "COUSIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SYNONYMS FOR OFFBEAT",
+      "words": [
+        "QUIRKY",
+        "KOOKY",
+        "DAFFY",
+        "WACKY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DISNEY DUCKS",
+      "words": [
+        "DAISY",
+        "SCROOGE",
+        "DEWEY",
+        "DONALD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CLOCK",
+      "words": [
+        "ALARM",
+        "GRANDFATHER",
+        "BIOLOGICAL",
+        "CUCKOO"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:13:22.581Z"
+}

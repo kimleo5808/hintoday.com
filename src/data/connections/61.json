@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 61,
+  "nytId": 61,
+  "date": "2023-08-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THEORETICAL PHYSICISTS",
+      "words": [
+        "OPPENHEIMER",
+        "HAWKING",
+        "EINSTEIN",
+        "FEYNMAN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TALENT",
+      "words": [
+        "GENIUS",
+        "FACULTY",
+        "GIFT",
+        "FLAIR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AUSTRALIAN TERMS",
+      "words": [
+        "BARBIE",
+        "BUSH",
+        "MATE",
+        "CRIKEY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ POINT",
+      "words": [
+        "MATCH",
+        "WEST",
+        "SELLING",
+        "MOOT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:13:57.370Z"
+}

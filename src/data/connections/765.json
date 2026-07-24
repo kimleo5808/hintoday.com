@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 765,
+  "nytId": 802,
+  "date": "2025-07-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GYMNASTICS APPARATUS",
+      "words": [
+        "VAULT",
+        "BARS",
+        "BEAM",
+        "RINGS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FORCE TO LEAVE",
+      "words": [
+        "BOOT",
+        "BOUNCE",
+        "EJECT",
+        "REMOVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HORROR MOVIES FROM 2022",
+      "words": [
+        "PEARL",
+        "SMILE",
+        "SCREAM",
+        "NOPE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HORSE___",
+      "words": [
+        "POWER",
+        "PLAY",
+        "SHOE",
+        "FEATHERS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:59:32.424Z"
+}

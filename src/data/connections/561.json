@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 561,
+  "nytId": 590,
+  "date": "2024-12-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOMOPHONES",
+      "words": [
+        "U",
+        "YOU",
+        "EWE",
+        "YEW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NECKLINES",
+      "words": [
+        "BOAT",
+        "CREW",
+        "V",
+        "SCOOP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WAYS TO EXPRESS 1,000",
+      "words": [
+        "M",
+        "THOU",
+        "K",
+        "GRAND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SUPER ___",
+      "words": [
+        "BOWL",
+        "8",
+        "GLUE",
+        "TUESDAY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:44:41.223Z"
+}

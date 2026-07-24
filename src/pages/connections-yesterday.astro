@@ -1,0 +1,141 @@
+---
+// /connections-yesterday — yesterday's four groups revealed, with the purple
+// breakdown. Targets "connections yesterday" / "yesterday's connections answers".
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import ConnectionsGrid from '../components/ConnectionsGrid.astro';
+import ConnectionsCard from '../components/ConnectionsCard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, purpleGroup } from '../lib/connections';
+
+const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 8);
+const path = '/connections-yesterday';
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const diff = puzzle ? difficulty(puzzle) : null;
+const purple = puzzle ? purpleGroup(puzzle) : undefined;
+
+const title = puzzle ? `Yesterday's Connections Answers — #${puzzle.puzzleNumber} (${longDate}) | HinToday` : "Yesterday's Connections Answers | HinToday";
+const description = puzzle ? `Yesterday's Connections answers for #${puzzle.puzzleNumber} (${longDate}): all four colour-coded groups and the purple group explained.` : "Yesterday's Connections answers and hints.";
+
+const faq = puzzle ? [
+  { q: "What were yesterday's Connections answers?", a: `Yesterday's Connections (#${puzzle.puzzleNumber}, ${longDate}) had four groups from yellow to purple — all shown above.` },
+  { q: "What was the purple group yesterday?", a: purple ? `The purple group was "${purple.title}": ${purple.words.join(', ')}.` : 'The purple group is shown above.' },
+  { q: "Where is today's Connections answer?", a: "Today's groups, hints, and a live reset countdown are on our today's Connections answer page, updated daily." },
+] : [];
+const site = 'https://hintoday.com';
+const articleLd = puzzle && { '@context': 'https://schema.org', '@type': 'Article', headline: `Yesterday's Connections Answers — #${puzzle.puzzleNumber}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = puzzle && { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Connections', item: `${site}/connections/` }, { '@type': 'ListItem', position: 3, name: 'Yesterday', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path}>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  {faqLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/connections/">Connections</a> <span>›</span> <span class="here">Yesterday</span></nav>
+
+  <article>
+    <header class="hero">
+      <p class="hero-eyebrow">Connections · Yesterday{puzzle && <> · #{puzzle.puzzleNumber}</>}</p>
+      <h1 class="hero-title">Yesterday's Connections Answers</h1>
+      <p class="hero-sub">{puzzle ? `All four groups for #${puzzle.puzzleNumber} (${longDate}), plus the purple breakdown.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href={puzzle ? '#answer' : '/connections-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the groups' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/connections/archive">Archive</a>
+      </div>
+    </header>
+
+    {puzzle && diff ? (
+      <>
+        <div class="facts" aria-label="Facts">
+          <div class="fact"><span class="fact-k">Puzzle</span><span class="fact-v">#{puzzle.puzzleNumber}</span></div>
+          <div class="fact"><span class="fact-k">Editor</span><span class="fact-v fact-cap">{puzzle.editor ?? '—'}</span></div>
+          <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+          <div class="fact"><span class="fact-k">Trap group</span><span class="fact-v fact-cap">Purple</span></div>
+        </div>
+
+        <section class="grid-wrap" aria-label="Yesterday's groups">
+          <h2>Yesterday's Four Groups</h2>
+          <ConnectionsGrid puzzle={puzzle} answerOpen={true} />
+        </section>
+
+        {purple && (
+          <section class="purple-wrap" aria-label="Purple group">
+            <h2>The Purple Group</h2>
+            <div class="purple-card">
+              <p class="purple-title">{puzzle.purpleTrick ? `${puzzle.purpleTrick} · ` : ''}{purple.title}</p>
+              <p class="purple-words">{purple.words.join(' · ')}</p>
+            </div>
+          </section>
+        )}
+
+        <AdSlot label="top" />
+
+        <a class="info-card card today-cta" href="/connections-answer-today"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Connections groups, hints, and a live countdown →</p></a>
+
+        <section class="recent" aria-label="Recent Connections answers">
+          <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Connections answers</h3></div>
+          <ul class="pgrid">
+            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><ConnectionsCard puzzle={p} href={isToday ? '/connections-answer-today' : `/connections/${p.puzzleNumber}`} isToday={isToday} /></li>); })}
+          </ul>
+          <div class="recent-more"><a class="btn-viewall" href="/connections/archive">View all Connections answers →</a></div>
+        </section>
+
+        <section class="guide faq" aria-label="FAQ"><h2>Yesterday's Connections FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>
+
+        <nav class="more" aria-label="More Connections"><ul>
+          <li><a href="/connections-answer-today">Today's Connections answers &amp; hints</a></li>
+          <li><a href="/connections/archive">Browse the full archive</a></li>
+          <li><a href="/connections/">What is Connections &amp; how to play</a></li>
+        </ul></nav>
+      </>
+    ) : (
+      <p class="lead"><a href="/connections-answer-today">Today's Connections answer</a> · <a href="/connections/archive">Archive</a></p>
+    )}
+  </article>
+
+  <style>
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.4rem; padding: clamp(1.6rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #4f46e5, #4338ca); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 56ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #4338ca; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; } .fact-cap { font-size: 1rem; line-height: 1.2; }
+    section { margin: 1.4rem 0; } .grid-wrap h2, section > h2 { margin: 0 0 0.6rem; }
+    .purple-card { border: 1px solid color-mix(in srgb, #b072c0 45%, var(--line)); border-left: 5px solid #b072c0; border-radius: var(--radius-sm); background: var(--card); box-shadow: var(--shadow-sm); padding: 1rem 1.2rem; }
+    .purple-title { margin: 0 0 0.3rem; font-weight: 800; } .purple-words { margin: 0; font-weight: 800; color: #8e44ad; }
+    .today-cta { display: block; margin: 1.4rem 0; padding: 1.2rem 1.3rem; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .today-cta:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #4f46e5 35%, var(--line)); }
+    .today-cta h3 { margin: 0 0 0.5rem; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .today-cta h3 :global(svg) { color: #4f46e5; }
+    .info-p { margin: 0; font-size: 0.96rem; line-height: 1.6; color: var(--muted); }
+    .recent-head { margin-bottom: 0.8rem; }
+    .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .recent-head h3 :global(svg) { color: #4f46e5; }
+    .pgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); } .pgrid li { display: flex; }
+    .recent-more { text-align: center; margin-top: 1.5rem; }
+    .btn-viewall { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.95rem; color: #4f46e5; padding: 0.7rem 1.5rem; border: 1px solid color-mix(in srgb, #4f46e5 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); }
+    .btn-viewall:hover { text-decoration: none; background: color-mix(in srgb, #4f46e5 8%, var(--card)); transform: translateY(-2px); }
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; } .lead { font-size: 1.05rem; }
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</BaseLayout>

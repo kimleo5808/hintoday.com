@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 852,
+  "nytId": 892,
+  "date": "2025-10-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SIGNIFICANT",
+      "words": [
+        "BIG",
+        "SERIOUS",
+        "MAJOR",
+        "IMPORTANT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONE IN A SEPTET",
+      "words": [
+        "SISTER",
+        "WONDER",
+        "CONTINENT",
+        "DEADLY SIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TAROT CARDS, WITH \"THE\"",
+      "words": [
+        "LOVERS",
+        "STAR",
+        "DEVIL",
+        "MAGICIAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ EYE",
+      "words": [
+        "THIRD",
+        "MAGIC",
+        "NAKED",
+        "EVIL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:08:34.468Z"
+}

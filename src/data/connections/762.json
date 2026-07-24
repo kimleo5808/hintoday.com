@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 762,
+  "nytId": 800,
+  "date": "2025-07-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENDORSE",
+      "words": [
+        "CHAMPION",
+        "SECOND",
+        "BACK",
+        "SUPPORT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DETAILED",
+      "words": [
+        "MINUTE",
+        "ELABORATE",
+        "PARTICULAR",
+        "THOROUGH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ERA",
+      "words": [
+        "PERIOD",
+        "DAY",
+        "AGE",
+        "TIME"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "IN THE NATO ALPHABET",
+      "words": [
+        "UNIFORM",
+        "VICTOR",
+        "ECHO",
+        "KILO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:24.541Z"
+}

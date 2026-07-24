@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 220,
+  "nytId": 219,
+  "date": "2024-01-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DATA SET DATA",
+      "words": [
+        "RANGE",
+        "MODE",
+        "MEAN",
+        "MEDIAN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CHEMISTRY TERMS",
+      "words": [
+        "BASE",
+        "BOND",
+        "SOLUTION",
+        "ELEMENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ADJECTIVE INTENSIFIERS",
+      "words": [
+        "PRETTY",
+        "RATHER",
+        "REAL",
+        "AWFUL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RADIO HALL OF FAME MEMBERS",
+      "words": [
+        "GROSS",
+        "GLASS",
+        "STERN",
+        "KING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:16.228Z"
+}

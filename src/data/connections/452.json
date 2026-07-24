@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 452,
+  "nytId": 493,
+  "date": "2024-09-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HAIR SALON OFFERINGS",
+      "words": [
+        "COLOR",
+        "BLOWOUT",
+        "CUT",
+        "TRIM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CRITICIZE",
+      "words": [
+        "BASH",
+        "PAN",
+        "BLAST",
+        "SLAM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OBTAIN",
+      "words": [
+        "BAG",
+        "LAND",
+        "SCORE",
+        "SNAG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEASURED IN FOOTBALL STATS",
+      "words": [
+        "SACK",
+        "RECEPTION",
+        "YARD",
+        "ATTEMPT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:00.597Z"
+}

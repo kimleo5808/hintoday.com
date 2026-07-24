@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 888,
+  "nytId": 935,
+  "date": "2025-11-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENHANCE THE TASTE OF",
+      "words": [
+        "SEASON",
+        "SALT",
+        "FLAVOR",
+        "SPICE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PUNCTUATION MARKS",
+      "words": [
+        "PERIOD",
+        "SLASH",
+        "DASH",
+        "COLON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF ACTORS",
+      "words": [
+        "FILM",
+        "STAGE",
+        "METHOD",
+        "CHARACTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ ZONE",
+      "words": [
+        "TWILIGHT",
+        "TIME",
+        "COMFORT",
+        "BUFFER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:25:31.050Z"
+}

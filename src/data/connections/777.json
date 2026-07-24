@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 777,
+  "nytId": 818,
+  "date": "2025-07-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"NOTHING TO IT!\"",
+      "words": [
+        "EASY",
+        "CHILD’S PLAY",
+        "PIECE OF CAKE",
+        "NO SWEAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OUTDOOR EVENTS",
+      "words": [
+        "PICNIC",
+        "TAILGATE",
+        "BLOCK PARTY",
+        "FESTIVAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS BEFORE \"SCHOOL\"",
+      "words": [
+        "GRADE",
+        "ELEMENTARY",
+        "GRAMMAR",
+        "PRIMARY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ASSOCIATED WITH TRICKS",
+      "words": [
+        "HALLOWEEN",
+        "CON GAME",
+        "MAGIC SHOW",
+        "HEARTS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:00:05.309Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 527,
+  "nytId": 552,
+  "date": "2024-11-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AREA OF EXPERTISE",
+      "words": [
+        "FOCUS",
+        "FIELD",
+        "CONCENTRATION",
+        "SPECIALTY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO UNLOCK A DEVICE",
+      "words": [
+        "FACE",
+        "PIN",
+        "PASSWORD",
+        "FINGERPRINT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PASTA SHAPES",
+      "words": [
+        "RIBBON",
+        "WHEEL",
+        "EAR",
+        "ELBOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DOUBLE ___",
+      "words": [
+        "JEOPARDY",
+        "AGENT",
+        "STANDARD",
+        "DRIBBLE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:33.046Z"
+}

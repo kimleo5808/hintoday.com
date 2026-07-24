@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 35,
+  "nytId": 35,
+  "date": "2023-07-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "U.S. COINS",
+      "words": [
+        "NICKEL",
+        "QUARTER",
+        "PENNY",
+        "DIME"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "METAL ELEMENTS",
+      "words": [
+        "TIN",
+        "LEAD",
+        "IRON",
+        "ZINC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LUCKY CHARMS MARSHMALLOWS",
+      "words": [
+        "HORSESHOE",
+        "RAINBOW",
+        "CLOVER",
+        "MOON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ AND ___",
+      "words": [
+        "HALF",
+        "NECK",
+        "SO",
+        "AGAIN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:12:40.329Z"
+}

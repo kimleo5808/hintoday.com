@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 301,
+  "nytId": 309,
+  "date": "2024-04-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DISORDERLY PLACE",
+      "words": [
+        "PIGPEN",
+        "STY",
+        "DUMP",
+        "MESS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STURDY",
+      "words": [
+        "FIRM",
+        "SOUND",
+        "STABLE",
+        "SOLID"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FOUND IN CRACKER JACKS",
+      "words": [
+        "PEANUTS",
+        "PRIZE",
+        "CARAMEL",
+        "POPCORN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ HORSE",
+      "words": [
+        "CRAZY",
+        "GIFT",
+        "CHARLEY",
+        "DARK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:31:24.869Z"
+}

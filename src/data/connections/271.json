@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 271,
+  "nytId": 276,
+  "date": "2024-03-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS TO SEW",
+      "words": [
+        "DART",
+        "HEM",
+        "PLEAT",
+        "SEAM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO PRESERVE FOOD",
+      "words": [
+        "CAN",
+        "DRY",
+        "FREEZE",
+        "CURE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SHARP QUALITY",
+      "words": [
+        "PUNCH",
+        "EDGE",
+        "SPICE",
+        "BITE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BIRDS MINUS LAST LETTER",
+      "words": [
+        "HAW",
+        "LOO",
+        "CONDO",
+        "HERO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:29:58.870Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 543,
+  "nytId": 571,
+  "date": "2024-12-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "APTITUDE",
+      "words": [
+        "NOSE",
+        "GIFT",
+        "INSTINCT",
+        "FLAIR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXTERIOR",
+      "words": [
+        "FACE",
+        "FRONT",
+        "SURFACE",
+        "OUTSIDE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TECH COMPANIES",
+      "words": [
+        "APPLE",
+        "AMAZON",
+        "ORACLE",
+        "INTUIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___STONE",
+      "words": [
+        "LIME",
+        "YELLOW",
+        "RHINE",
+        "BRIM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:43:21.026Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 269,
+  "nytId": 274,
+  "date": "2024-03-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF AN AIRPORT",
+      "words": [
+        "RUNWAY",
+        "TERMINAL",
+        "HANGAR",
+        "TARMAC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LEGAL TERMS",
+      "words": [
+        "LAWSUIT",
+        "CLAIM",
+        "COMPLAINT",
+        "ACTION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS A JUGGLER JUGGLES",
+      "words": [
+        "CLUB",
+        "BEANBAG",
+        "TORCH",
+        "RING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS ENDING IN CLOTHING",
+      "words": [
+        "WINDSOCK",
+        "TURNCOAT",
+        "FOXGLOVE",
+        "GUMSHOE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:42:17.940Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 730,
+  "nytId": 771,
+  "date": "2025-06-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ARBITRATE",
+      "words": [
+        "MODERATE",
+        "JUDGE",
+        "CHAIR",
+        "MEDIATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS YOU CAN INSERT IN A DOCUMENT",
+      "words": [
+        "IMAGE",
+        "TABLE",
+        "TEXT BOX",
+        "CHART"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "'80S SLANG",
+      "words": [
+        "CHILL",
+        "RADICAL",
+        "WORD",
+        "PSYCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DUTY",
+      "words": [
+        "CIVIC",
+        "JURY",
+        "CUSTOMS",
+        "HEAVY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:57:55.618Z"
+}

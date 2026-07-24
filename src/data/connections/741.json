@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 741,
+  "nytId": 779,
+  "date": "2025-06-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STOCKY",
+      "words": [
+        "STOUT",
+        "THICK",
+        "SQUAT",
+        "SOLID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMPANY",
+      "words": [
+        "FIRM",
+        "HOUSE",
+        "OUTFIT",
+        "CONCERN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "APPLE PRODUCTS",
+      "words": [
+        "BRANDY",
+        "BUTTER",
+        "CIDER",
+        "SAUCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF EUROPEAN COUNTRIES",
+      "words": [
+        "MALT",
+        "PORT",
+        "LUXE",
+        "GERM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:25.411Z"
+}

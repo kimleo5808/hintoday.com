@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 496,
+  "nytId": 527,
+  "date": "2024-10-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BRING ABOUT",
+      "words": [
+        "PROVOKE",
+        "INSPIRE",
+        "PROMPT",
+        "GENERATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT ARE OFTEN SCENTED",
+      "words": [
+        "SOAP",
+        "CANDLE",
+        "INCENSE",
+        "LOTION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT MIGHT STING",
+      "words": [
+        "NETTLE",
+        "INSULT",
+        "JELLYFISH",
+        "WASP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "VIDEO GAME FRANCHISES",
+      "words": [
+        "MADDEN",
+        "CIVILIZATION",
+        "HALO",
+        "METROID"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:41:06.924Z"
+}

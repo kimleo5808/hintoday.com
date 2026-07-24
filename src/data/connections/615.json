@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 615,
+  "nytId": 646,
+  "date": "2025-02-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DIVULGE",
+      "words": [
+        "DISH",
+        "SPILL",
+        "TELL",
+        "BLAB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS ON A MAC KEYBOARD",
+      "words": [
+        "RETURN",
+        "COMMAND",
+        "OPTION",
+        "CONTROL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS SHORTENED IN ROCK GENRES",
+      "words": [
+        "POPULAR",
+        "EMOTIONAL",
+        "ALTERNATIVE",
+        "PROGRESSIVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___CAKE",
+      "words": [
+        "CHEESE",
+        "PAN",
+        "CUP",
+        "SHORT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:47:16.960Z"
+}

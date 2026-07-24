@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 475,
+  "nytId": 504,
+  "date": "2024-09-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPOSITE",
+      "words": [
+        "HYBRID",
+        "COMPOUND",
+        "CROSS",
+        "BLEND"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EMBED",
+      "words": [
+        "PLANT",
+        "LODGE",
+        "STICK",
+        "WEDGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ITEMS IN A MONOPOLY BOX",
+      "words": [
+        "HOUSE",
+        "HOTEL",
+        "TOKEN",
+        "DEED"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CONTROL",
+      "words": [
+        "QUALITY",
+        "BIRTH",
+        "REMOTE",
+        "CRUISE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:40:07.343Z"
+}

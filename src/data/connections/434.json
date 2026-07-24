@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 434,
+  "nytId": 455,
+  "date": "2024-08-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ALARM CLOCK BUTTONS",
+      "words": [
+        "SNOOZE",
+        "ALARM",
+        "HOUR",
+        "TIME SET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "“HERE’S A THOUGHT ...”",
+      "words": [
+        "WHAT IF",
+        "SAY",
+        "SUPPOSE",
+        "PERHAPS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CANDY PIECES",
+      "words": [
+        "NERD",
+        "RUNT",
+        "KISS",
+        "WHOPPER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SEVEN DWARFS MINUS LAST LETTER",
+      "words": [
+        "GRUMP",
+        "DO",
+        "DOPE",
+        "SLEEP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:59.872Z"
+}

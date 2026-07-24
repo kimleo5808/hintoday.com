@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 108,
+  "nytId": 108,
+  "date": "2023-09-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PRODUCED BY TREES",
+      "words": [
+        "CONE",
+        "POLLEN",
+        "ACORN",
+        "SAP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CANDY STORE TREATS",
+      "words": [
+        "GUM",
+        "CHOCOLATE",
+        "LICORICE",
+        "LOLLIPOP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TARGET OF A SCHEME",
+      "words": [
+        "FOOL",
+        "MARK",
+        "CHUMP",
+        "SUCKER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH EYE(S)",
+      "words": [
+        "POTATO",
+        "FACE",
+        "NEEDLE",
+        "HURRICANE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:16:23.948Z"
+}

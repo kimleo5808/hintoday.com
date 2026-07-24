@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1113,
+  "nytId": 1200,
+  "date": "2026-06-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HIGH-QUALITY",
+      "words": [
+        "SELECT",
+        "CHOICE",
+        "PRIME",
+        "FINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SIGNALS TO COMMENCE",
+      "words": [
+        "START",
+        "GO",
+        "BEGIN",
+        "NOW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ACCESSORIES FOR A GUITARIST",
+      "words": [
+        "PICK",
+        "SLIDE",
+        "STRAP",
+        "CAPO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THEY HAVE BOARDS",
+      "words": [
+        "CHESS",
+        "CORPORATION",
+        "SURFER",
+        "DARTS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:32.508Z"
+}

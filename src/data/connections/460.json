@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 460,
+  "nytId": 489,
+  "date": "2024-09-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VITALITY",
+      "words": [
+        "JUICE",
+        "ENERGY",
+        "ZIP",
+        "LIFE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PALINDROMES FEATURING “E”",
+      "words": [
+        "LEVEL",
+        "PEP",
+        "TENET",
+        "REFER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURED IN “JACK AND THE BEANSTALK”",
+      "words": [
+        "COW",
+        "BEANS",
+        "JACK",
+        "GIANT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CAR MODELS",
+      "words": [
+        "BEETLE",
+        "FOCUS",
+        "VOLT",
+        "CIVIC"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:22.145Z"
+}

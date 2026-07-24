@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 267,
+  "nytId": 272,
+  "date": "2024-03-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROOMS IN THE GAME CLUE",
+      "words": [
+        "STUDY",
+        "HALL",
+        "LOUNGE",
+        "LIBRARY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COLLEAGUE",
+      "words": [
+        "FELLOW",
+        "PEER",
+        "ASSOCIATE",
+        "PARTNER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN DURING EASTER",
+      "words": [
+        "PEEP",
+        "BUNNY",
+        "EGG",
+        "JELLY BEAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT A MOLE CAN BE",
+      "words": [
+        "SPY",
+        "BIRTHMARK",
+        "ANIMAL",
+        "UNIT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:29:41.381Z"
+}

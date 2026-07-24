@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 425,
+  "nytId": 442,
+  "date": "2024-08-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NOT PRESENT",
+      "words": [
+        "MIA",
+        "ELSEWHERE",
+        "GONE",
+        "ABSENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SUPPORTER",
+      "words": [
+        "CHEERLEADER",
+        "CHAMPION",
+        "EXPONENT",
+        "ADVOCATE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ROCK GENRES",
+      "words": [
+        "PUNK",
+        "GOTH",
+        "GLAM",
+        "METAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SHOCK ___",
+      "words": [
+        "HORROR",
+        "JOCK",
+        "WAVE",
+        "VALUE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:37:30.189Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 378,
+  "nytId": 404,
+  "date": "2024-06-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "“SETTLE DOWN!”",
+      "words": [
+        "QUIET",
+        "EASY",
+        "ENOUGH",
+        "RELAX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MINOR AILMENTS",
+      "words": [
+        "COLD",
+        "BUG",
+        "COUGH",
+        "CHILL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT HUMPBACK WHALES DO",
+      "words": [
+        "BREACH",
+        "SING",
+        "DIVE",
+        "SPOUT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CITY NICKNAMES",
+      "words": [
+        "MAGIC",
+        "SIN",
+        "WINDY",
+        "MOTOR"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:35:10.548Z"
+}

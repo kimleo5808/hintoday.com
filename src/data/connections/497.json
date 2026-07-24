@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 497,
+  "nytId": 528,
+  "date": "2024-10-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIT OF NEWSPAPER WRITING",
+      "words": [
+        "STORY",
+        "COLUMN",
+        "FEATURE",
+        "ARTICLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NOISY DISTURBANCE",
+      "words": [
+        "ROW",
+        "RACKET",
+        "CLATTER",
+        "RUCKUS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TABLE TENNIS NEEDS",
+      "words": [
+        "PADDLE",
+        "NET",
+        "BALL",
+        "TABLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF COORDINATING CONJUNCTIONS",
+      "words": [
+        "SEW",
+        "OAR",
+        "FORE",
+        "BUTT"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:41:10.245Z"
+}

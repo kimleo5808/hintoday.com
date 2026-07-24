@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 199,
+  "nytId": 199,
+  "date": "2023-12-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INDICATION OF THINGS TO COME",
+      "words": [
+        "SIGN",
+        "WARNING",
+        "MESSAGE",
+        "OMEN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NAME PREFIXES",
+      "words": [
+        "MS",
+        "REV",
+        "GEN",
+        "PROF"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ART MEDIUMS",
+      "words": [
+        "PAINT",
+        "PASTEL",
+        "INK",
+        "CHARCOAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PEPPER",
+      "words": [
+        "GHOST",
+        "BELL",
+        "BLACK",
+        "DR"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:26:10.233Z"
+}

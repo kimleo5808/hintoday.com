@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 509,
+  "nytId": 533,
+  "date": "2024-11-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PROGRESS SLOWLY",
+      "words": [
+        "DRAG",
+        "CRAWL",
+        "INCH",
+        "CREEP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO ORDER A BEER",
+      "words": [
+        "DRAFT",
+        "BOTTLE",
+        "TAP",
+        "CAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHEESY CORN SNACK UNIT",
+      "words": [
+        "DOODLE",
+        "BALL",
+        "CURL",
+        "PUFF"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ EFFECT",
+      "words": [
+        "DOMINO",
+        "BUTTERFLY",
+        "HALO",
+        "PLACEBO"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:44.355Z"
+}

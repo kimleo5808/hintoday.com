@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 745,
+  "nytId": 780,
+  "date": "2025-06-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF CHEESES",
+      "words": [
+        "GOAT",
+        "BLUE",
+        "JACK",
+        "SWISS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BEVERAGE SELF-SERVICE ITEMS",
+      "words": [
+        "CUP",
+        "STRAW",
+        "LID",
+        "NAPKIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WOODWORKING HAND TOOLS",
+      "words": [
+        "RASP",
+        "PLANE",
+        "SAW",
+        "CHISEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BIRDS MINUS LAST LETTER",
+      "words": [
+        "CRAN",
+        "RAVE",
+        "HERO",
+        "FLAMING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:35.091Z"
+}

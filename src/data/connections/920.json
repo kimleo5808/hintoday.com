@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 920,
+  "nytId": 956,
+  "date": "2025-12-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HUMAN-POWERED WATERCRAFT",
+      "words": [
+        "KAYAK",
+        "SHELL",
+        "DUGOUT",
+        "RAFT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FLUSH",
+      "words": [
+        "PLANE",
+        "EVEN",
+        "LEVEL",
+        "FLAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HONDA MODELS",
+      "words": [
+        "PILOT",
+        "CIVIC",
+        "ODYSSEY",
+        "ACCORD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BIBLICAL FIGURES PLUS STARTING LETTER",
+      "words": [
+        "MADAM",
+        "TRUTH",
+        "FLUKE",
+        "LABEL"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:26:55.161Z"
+}

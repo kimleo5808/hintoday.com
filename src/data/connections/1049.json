@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1049,
+  "nytId": 1126,
+  "date": "2026-04-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BODY COVERINGS",
+      "words": [
+        "ENAMEL",
+        "NAIL",
+        "HAIR",
+        "SKIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MASSES, IN IDIOMS",
+      "words": [
+        "HAYSTACK",
+        "OCEAN",
+        "CROWD",
+        "MILLION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OLD TIMEY SLANG FOR LAW ENFORCEMENT",
+      "words": [
+        "COPPER",
+        "DICK",
+        "GUMSHOE",
+        "FLATFOOT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SYNONYMS FOR \"THROW\"",
+      "words": [
+        "PITCHFORK",
+        "CAST IRON",
+        "HURLY-BURLY",
+        "CHUCK E. CHEESE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:37:44.198Z"
+}

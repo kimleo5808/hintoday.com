@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 853,
+  "nytId": 899,
+  "date": "2025-10-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EQUIPMENT",
+      "words": [
+        "TACKLE",
+        "KIT",
+        "GEAR",
+        "STUFF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DRESS IN",
+      "words": [
+        "SPORT",
+        "DON",
+        "WEAR",
+        "PUT ON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STREET SUFFIXES",
+      "words": [
+        "ALLEY",
+        "LANE",
+        "COURT",
+        "WAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NICKNAMES THAT HAVE OTHER MEANINGS",
+      "words": [
+        "TOM",
+        "BOB",
+        "BILL",
+        "PAT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:08:36.561Z"
+}

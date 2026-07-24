@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 940,
+  "nytId": 1003,
+  "date": "2026-01-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "APARTMENT",
+      "words": [
+        "QUARTERS",
+        "PAD",
+        "FLAT",
+        "DIGS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SONOROUS",
+      "words": [
+        "CLEAR",
+        "RICH",
+        "DEEP",
+        "FULL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "POKER HANDS, FAMILIARLY",
+      "words": [
+        "BOAT",
+        "QUADS",
+        "FLUSH",
+        "STRAIGHT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ ANIMAL",
+      "words": [
+        "PARTY",
+        "BALLOON",
+        "STUFFED",
+        "PACK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:27:49.954Z"
+}

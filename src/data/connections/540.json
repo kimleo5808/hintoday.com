@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 540,
+  "nytId": 566,
+  "date": "2024-12-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ANNOUNCE",
+      "words": [
+        "TRUMPET",
+        "HERALD",
+        "BROADCAST",
+        "DECLARE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS INVOLVING MALLETS",
+      "words": [
+        "CROQUET",
+        "WHAC-A-MOLE",
+        "XYLOPHONE",
+        "CARPENTRY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ICON EMBROIDERED ON A POLO SHIRT",
+      "words": [
+        "CROCODILE",
+        "POLO PLAYER",
+        "LAUREL",
+        "SWOOSH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CLIP",
+      "words": [
+        "PAPER",
+        "ALLIGATOR",
+        "HAIR",
+        "VIDEO"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:43:12.470Z"
+}

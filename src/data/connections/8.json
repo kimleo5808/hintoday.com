@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 8,
+  "nytId": 8,
+  "date": "2023-06-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BOARD GAMES",
+      "words": [
+        "CHESS",
+        "GO",
+        "CHECKERS",
+        "BACKGAMMON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MATTRESS SIZES",
+      "words": [
+        "KING",
+        "TWIN",
+        "QUEEN",
+        "FULL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT ARE RED",
+      "words": [
+        "FIRE TRUCK",
+        "RUBY",
+        "CHERRY",
+        "STOP SIGN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH KEYS",
+      "words": [
+        "LOCKSMITH",
+        "PIANO",
+        "FLORIDA",
+        "CRYPTOGRAPHY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:01:14.158Z"
+}

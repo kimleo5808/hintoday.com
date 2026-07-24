@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1004,
+  "nytId": 1084,
+  "date": "2026-03-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STEAL",
+      "words": [
+        "PALM",
+        "LIFT",
+        "POCKET",
+        "PINCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAKE NICER, WITH \"UP\"",
+      "words": [
+        "DRESS",
+        "JAZZ",
+        "SPRUCE",
+        "SPIFF"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CONES",
+      "words": [
+        "SNOW",
+        "TRAFFIC",
+        "PINE",
+        "ICE CREAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PRONOUN HOMOPHONES",
+      "words": [
+        "YEW",
+        "OUI",
+        "HEE",
+        "MI"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:30:39.619Z"
+}

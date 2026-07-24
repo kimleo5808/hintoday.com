@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 221,
+  "nytId": 223,
+  "date": "2024-01-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHOW OFF",
+      "words": [
+        "PEACOCK",
+        "POSTURE",
+        "GRANDSTAND",
+        "STRUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOREMOST",
+      "words": [
+        "PRIME",
+        "SUPREME",
+        "PARAMOUNT",
+        "MAIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COLORS IN BRAZIL’S FLAG",
+      "words": [
+        "GREEN",
+        "BLUE",
+        "WHITE",
+        "YELLOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ LETTER",
+      "words": [
+        "LOVE",
+        "COVER",
+        "SCARLET",
+        "CHAIN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:27:18.568Z"
+}

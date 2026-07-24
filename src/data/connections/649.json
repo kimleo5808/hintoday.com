@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 649,
+  "nytId": 680,
+  "date": "2025-03-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MILIEU",
+      "words": [
+        "WORLD",
+        "SCENE",
+        "CIRCLE",
+        "SPHERE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LUMINARY",
+      "words": [
+        "ICON",
+        "LEGEND",
+        "GREAT",
+        "LION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ARCHITECTURAL DRAWING TOOLS",
+      "words": [
+        "COMPASS",
+        "STENCIL",
+        "RULER",
+        "T-SQUARE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BAR ___",
+      "words": [
+        "SOAP",
+        "EXAM",
+        "CHART",
+        "MITZVAH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:02.441Z"
+}

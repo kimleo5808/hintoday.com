@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 517,
+  "nytId": 546,
+  "date": "2024-11-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONTORTED",
+      "words": [
+        "GNARLY",
+        "TWISTED",
+        "BENT",
+        "WARPED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SMALLEST AMOUNT",
+      "words": [
+        "SHRED",
+        "LICK",
+        "TRACE",
+        "OUNCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ALGEBRA TERMS",
+      "words": [
+        "RADICAL",
+        "POWER",
+        "ROOT",
+        "EXPONENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “ROOM” TO MEAN LAVATORY",
+      "words": [
+        "THRONE",
+        "POWDER",
+        "BATH",
+        "REST"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:04.481Z"
+}

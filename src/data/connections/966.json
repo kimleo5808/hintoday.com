@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 966,
+  "nytId": 1015,
+  "date": "2026-02-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PUBLICIZE",
+      "words": [
+        "PITCH",
+        "BOOST",
+        "PLUG",
+        "HYPE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF SHOES",
+      "words": [
+        "FLAT",
+        "CLOG",
+        "WEDGE",
+        "MULE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANTHEM",
+      "words": [
+        "HEATER",
+        "JAM",
+        "BOP",
+        "BANGER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MUSICAL INSTRUMENTS PLUS STARTING LETTER",
+      "words": [
+        "SHARP",
+        "GLUTE",
+        "THORN",
+        "MORGAN"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:28:59.856Z"
+}

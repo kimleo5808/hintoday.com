@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 700,
+  "nytId": 755,
+  "date": "2025-05-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MAKE HAPPY",
+      "words": [
+        "TICKLE",
+        "SUIT",
+        "PLEASE",
+        "DELIGHT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EVADE",
+      "words": [
+        "DUCK",
+        "SHAKE",
+        "SKIRT",
+        "DODGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMON VIDEO GAME FEATURES",
+      "words": [
+        "BOSS",
+        "HEALTH",
+        "LEVEL",
+        "POWER-UP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MOTHER ___",
+      "words": [
+        "GOOSE",
+        "MAY I",
+        "SUPERIOR",
+        "EARTH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:56:25.264Z"
+}

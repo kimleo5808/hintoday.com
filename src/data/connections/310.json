@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 310,
+  "nytId": 323,
+  "date": "2024-04-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FLABBERGAST",
+      "words": [
+        "SURPRISE",
+        "ROCK",
+        "FLOOR",
+        "SHOCK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIT OF JOURNALISM",
+      "words": [
+        "STORY",
+        "FEATURE",
+        "REPORT",
+        "ARTICLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ON THE SAME PLANE",
+      "words": [
+        "LEVEL",
+        "FLAT",
+        "FLUSH",
+        "EVEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THEATER SECTIONS",
+      "words": [
+        "BOX",
+        "STAGE",
+        "ORCHESTRA",
+        "BALCONY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:50.446Z"
+}

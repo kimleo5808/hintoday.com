@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1134,
+  "nytId": 1210,
+  "date": "2026-07-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CIRCUIT COMPONENTS",
+      "words": [
+        "SWITCH",
+        "RELAY",
+        "FUSE",
+        "BREAKER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DIGITAL COUPLING VERBS",
+      "words": [
+        "PAIR",
+        "SYNC",
+        "CONNECT",
+        "JOIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS TOILETS DO",
+      "words": [
+        "SWIRL",
+        "FLUSH",
+        "DRAIN",
+        "REFILL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ FACE EXPRESSIONS",
+      "words": [
+        "LONG",
+        "GAME",
+        "POKER",
+        "STRAIGHT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T14:51:16.388Z"
+}

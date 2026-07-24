@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 141,
+  "nytId": 141,
+  "date": "2023-10-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIRD FEATURES",
+      "words": [
+        "TALON",
+        "WING",
+        "FEATHER",
+        "BEAK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BLINK OF AN EYE",
+      "words": [
+        "HEARTBEAT",
+        "FLASH",
+        "SECOND",
+        "WINK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MAHJONG TILES",
+      "words": [
+        "DRAGON",
+        "SEASON",
+        "BAMBOO",
+        "WIND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BUTTON",
+      "words": [
+        "HOT",
+        "BELLY",
+        "SNOOZE",
+        "PANIC"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:23:07.370Z"
+}

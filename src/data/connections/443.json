@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 443,
+  "nytId": 472,
+  "date": "2024-08-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXPLOSIVE SOUND",
+      "words": [
+        "THUNDER",
+        "ROAR",
+        "BOOM",
+        "CRASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CHILI PEPPER QUALITY",
+      "words": [
+        "KICK",
+        "HEAT",
+        "FIRE",
+        "SPICE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSIC BARBERSHOP SUPPLIES",
+      "words": [
+        "BRUSH",
+        "GEL",
+        "CLIPPERS",
+        "CAPE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF CARDS",
+      "words": [
+        "SET",
+        "MAGIC",
+        "TAROT",
+        "BASEBALL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:32.405Z"
+}

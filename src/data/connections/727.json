@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 727,
+  "nytId": 769,
+  "date": "2025-06-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TIPS FOR WORKING OUT SAFELY",
+      "words": [
+        "STRETCH",
+        "REST",
+        "BREATHE",
+        "HYDRATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ESTABLISH",
+      "words": [
+        "FOUND",
+        "LAUNCH",
+        "START",
+        "INSTITUTE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DITTY",
+      "words": [
+        "NUMBER",
+        "STRAIN",
+        "AIR",
+        "SONG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPRING ___",
+      "words": [
+        "ONION",
+        "FLING",
+        "CHICKEN",
+        "EQUINOX"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:57:46.974Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1022,
+  "nytId": 1105,
+  "date": "2026-03-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IMAGES SEEN ON THE STREET",
+      "words": [
+        "GRAFFITI",
+        "STENCIL",
+        "POSTER",
+        "MURAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RETRO DANCE CRAZES",
+      "words": [
+        "HUSTLE",
+        "ROBOT",
+        "TWIST",
+        "MASHED POTATO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SILENT \"P\"",
+      "words": [
+        "RECEIPT",
+        "PSYCHO",
+        "CORPS",
+        "COUP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ MARK",
+      "words": [
+        "STRETCH",
+        "BEAUTY",
+        "QUESTION",
+        "CHECK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:31:29.470Z"
+}

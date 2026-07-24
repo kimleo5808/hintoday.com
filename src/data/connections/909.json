@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 909,
+  "nytId": 964,
+  "date": "2025-12-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NORM",
+      "words": [
+        "AVERAGE",
+        "MEAN",
+        "STANDARD",
+        "PAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOLLIFY",
+      "words": [
+        "MODERATE",
+        "TEMPER",
+        "COOL",
+        "SETTLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MEMBER OF A TITULAR GROUP IN AN ANIMATION FRANCHISE",
+      "words": [
+        "CAR",
+        "INCREDIBLE",
+        "MINION",
+        "MONSTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH HERPETOFAUNA",
+      "words": [
+        "MONITORSHIP",
+        "NEWTON",
+        "TOADY",
+        "ADDERALL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:28.303Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 435,
+  "nytId": 459,
+  "date": "2024-08-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MUSIC GENRES",
+      "words": [
+        "FOLK",
+        "ROCK",
+        "COUNTRY",
+        "BLUES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BRATWURST GO-WITHS",
+      "words": [
+        "BUN",
+        "MUSTARD",
+        "SAUERKRAUT",
+        "BRAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "YOGA POSES",
+      "words": [
+        "WARRIOR",
+        "TREE",
+        "CHAIR",
+        "MOUNTAIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH PIXAR MOVIES",
+      "words": [
+        "COCONUT",
+        "SOULMATE",
+        "UPDO",
+        "WALLET"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:03.341Z"
+}

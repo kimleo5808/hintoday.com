@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 944,
+  "nytId": 999,
+  "date": "2026-01-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOLLOW CYLINDERS",
+      "words": [
+        "TUBE",
+        "STRAW",
+        "PIPE",
+        "HOSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOFTWARE PLATFORMS",
+      "words": [
+        "WEB",
+        "APP",
+        "DESKTOP",
+        "MOBILE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TAKE OFF",
+      "words": [
+        "BOOK",
+        "SPLIT",
+        "JET",
+        "DIP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "UNITS OF MEASURE",
+      "words": [
+        "BAR",
+        "GRAM",
+        "MOLE",
+        "VOLT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:59.212Z"
+}

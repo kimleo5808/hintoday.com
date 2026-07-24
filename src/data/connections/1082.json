@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1082,
+  "nytId": 1166,
+  "date": "2026-05-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GET LOW",
+      "words": [
+        "HUNCH",
+        "STOOP",
+        "SQUAT",
+        "DUCK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOURTH ESTATE",
+      "words": [
+        "PRESS",
+        "MEDIA",
+        "NEWS",
+        "PAPERS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A COURTROOM",
+      "words": [
+        "BAR",
+        "BENCH",
+        "STAND",
+        "PODIUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SKI ___",
+      "words": [
+        "JUMP",
+        "LODGE",
+        "LIFT",
+        "SLOPE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:39:11.644Z"
+}

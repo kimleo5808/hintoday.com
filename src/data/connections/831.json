@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 831,
+  "nytId": 866,
+  "date": "2025-09-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EVALUATE",
+      "words": [
+        "RATE",
+        "SCORE",
+        "RANK",
+        "GRADE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXHIBIT NERVOUSNESS",
+      "words": [
+        "PACE",
+        "BLUSH",
+        "SWEAT",
+        "FIDGET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT CAN RUN, ANNOYINGLY",
+      "words": [
+        "NOSE",
+        "MASCARA",
+        "DYE",
+        "STOCKINGS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PAPER ___",
+      "words": [
+        "TIGER",
+        "CLIP",
+        "TOWEL",
+        "TRAIL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:07:33.938Z"
+}

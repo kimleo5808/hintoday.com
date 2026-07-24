@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 804,
+  "nytId": 841,
+  "date": "2025-08-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LIQUIDS YOU PUT INTO CARS",
+      "words": [
+        "OIL",
+        "COOLANT",
+        "FUEL",
+        "BRAKE FLUID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ARENA",
+      "words": [
+        "BOWL",
+        "HIPPODROME",
+        "COLISEUM",
+        "STADIUM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SKULDUGGERY",
+      "words": [
+        "CHICANERY",
+        "LEGERDEMAIN",
+        "DECEIT",
+        "SUBTERFUGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MODERN INVENTIONS",
+      "words": [
+        "SMARTWATCH",
+        "PODCAST",
+        "VAPE",
+        "CRYPTO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:20.967Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 225,
+  "nytId": 227,
+  "date": "2024-01-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SYMBOLIC RODS",
+      "words": [
+        "STAFF",
+        "SCEPTER",
+        "WAND",
+        "BATON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DENTAL TERMS",
+      "words": [
+        "CROWN",
+        "FILLING",
+        "CAVITY",
+        "PLAQUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RUBBER STAMP WORDS",
+      "words": [
+        "APPROVED",
+        "VOID",
+        "PAID",
+        "URGENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ YEAR",
+      "words": [
+        "SCHOOL",
+        "GAP",
+        "LIGHT",
+        "LEAP"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:27:30.738Z"
+}

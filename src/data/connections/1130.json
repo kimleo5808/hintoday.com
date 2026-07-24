@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1130,
+  "nytId": 1217,
+  "date": "2026-07-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TERMS FOR THE LEGAL SYSTEM",
+      "words": [
+        "BAR",
+        "BENCH",
+        "COURT",
+        "TRIBUNAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH LACES",
+      "words": [
+        "FOOTBALL",
+        "SHOE",
+        "CORSET",
+        "BASEBALL GLOVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF SPORTS",
+      "words": [
+        "RACKET",
+        "EXTREME",
+        "MOTOR",
+        "WATER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE \"ROOM\" TO INDICATE EXTRA SPACE",
+      "words": [
+        "WIGGLE",
+        "HEAD",
+        "ELBOW",
+        "BREATHING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:14.296Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 936,
+  "nytId": 970,
+  "date": "2026-01-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WRITE",
+      "words": [
+        "RECORD",
+        "LOG",
+        "JOT",
+        "NOTE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHTICK",
+      "words": [
+        "ROUTINE",
+        "NUMBER",
+        "BIT",
+        "GAG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BENCHMARK",
+      "words": [
+        "STANDARD",
+        "BAR",
+        "METRIC",
+        "EXAMPLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "VEGETABLES MINUS STARTING LETTER",
+      "words": [
+        "HIVE",
+        "QUASH",
+        "EEK",
+        "ALE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:38.555Z"
+}

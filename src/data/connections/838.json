@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 838,
+  "nytId": 878,
+  "date": "2025-09-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STIR VIGOROUSLY",
+      "words": [
+        "CREAM",
+        "BEAT",
+        "WHISK",
+        "WHIP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HARD TO MAKE OUT",
+      "words": [
+        "PALE",
+        "DIM",
+        "LIGHT",
+        "FAINT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BEARS",
+      "words": [
+        "SUN",
+        "BROWN",
+        "BLACK",
+        "POLAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DIRTY ___",
+      "words": [
+        "BLONDE",
+        "WORD",
+        "RICE",
+        "POOL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:07:52.968Z"
+}

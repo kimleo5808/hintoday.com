@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 808,
+  "nytId": 845,
+  "date": "2025-08-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RESTAURANT WATER OPTIONS",
+      "words": [
+        "TAP",
+        "SPARKLING",
+        "STILL",
+        "BOTTLED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ATM OPTIONS",
+      "words": [
+        "CHECKING",
+        "DEPOSIT",
+        "SAVINGS",
+        "WITHDRAWAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BINARY QUESTION OPTIONS",
+      "words": [
+        "FALSE",
+        "YES",
+        "TRUE",
+        "NO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ROULETTE OPTIONS",
+      "words": [
+        "ODD",
+        "RED",
+        "EVEN",
+        "BLACK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:30.230Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 449,
+  "nytId": 475,
+  "date": "2024-09-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PECULIAR",
+      "words": [
+        "WEIRD",
+        "FUNNY",
+        "OFF",
+        "CURIOUS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSIGNMENT",
+      "words": [
+        "STATION",
+        "POST",
+        "POSITION",
+        "JOB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSIC COLLECTION ITEMS",
+      "words": [
+        "RECORD",
+        "STAMP",
+        "COMIC",
+        "COIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CHAIN ___",
+      "words": [
+        "STORE",
+        "REACTION",
+        "LETTER",
+        "MAIL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:38:50.004Z"
+}

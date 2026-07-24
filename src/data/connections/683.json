@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 683,
+  "nytId": 716,
+  "date": "2025-04-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT ARE WHITE",
+      "words": [
+        "MILK",
+        "BABY POWDER",
+        "POLAR BEAR",
+        "SNOW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF LETTUCE",
+      "words": [
+        "ICEBERG",
+        "BUTTER",
+        "LEAF",
+        "ROMAINE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“BATMAN” VILLAINS",
+      "words": [
+        "SCARECROW",
+        "PENGUIN",
+        "BANE",
+        "JOKER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THEY HAVE LITERAL/IDIOMATIC EARS",
+      "words": [
+        "CORNFIELD",
+        "PITCHERS",
+        "MUSICIANS",
+        "WALLS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:38.514Z"
+}

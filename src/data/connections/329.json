@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 329,
+  "nytId": 354,
+  "date": "2024-05-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SOMETHING GAINED FROM HARD WORK",
+      "words": [
+        "FRUIT",
+        "RETURN",
+        "REWARD",
+        "BENEFIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF BAGELS",
+      "words": [
+        "EGG",
+        "PLAIN",
+        "EVERYTHING",
+        "POPPY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONTRIBUTE TO A MOVIE",
+      "words": [
+        "DIRECT",
+        "PRODUCE",
+        "WRITE",
+        "ACT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF MONSTERS",
+      "words": [
+        "FRANK",
+        "MUM",
+        "VAMP",
+        "WERE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:53.489Z"
+}

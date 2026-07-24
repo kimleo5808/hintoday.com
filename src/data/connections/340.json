@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 340,
+  "nytId": 359,
+  "date": "2024-05-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PHOTO",
+      "words": [
+        "STILL",
+        "SHOT",
+        "SNAP",
+        "PIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSURE, AS A VICTORY",
+      "words": [
+        "ICE",
+        "LOCK",
+        "SECURE",
+        "CINCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOVE IN AN EFFORTLESS WAY",
+      "words": [
+        "COAST",
+        "BREEZE",
+        "SAIL",
+        "GLIDE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BLANKET",
+      "words": [
+        "WET",
+        "SECURITY",
+        "PICNIC",
+        "THROW"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:26.018Z"
+}

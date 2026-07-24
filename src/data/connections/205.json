@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 205,
+  "nytId": 205,
+  "date": "2024-01-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "B.L.T. INGREDIENTS",
+      "words": [
+        "BREAD",
+        "TOMATO",
+        "BACON",
+        "LETTUCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OBSTRUCT",
+      "words": [
+        "JAM",
+        "BLOCK",
+        "STOP",
+        "CLOG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BASEBALL STATS",
+      "words": [
+        "WALK",
+        "HIT",
+        "DOUBLE",
+        "RUN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SMALL ___",
+      "words": [
+        "WONDER",
+        "TALK",
+        "WORLD",
+        "FRY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:26:26.418Z"
+}

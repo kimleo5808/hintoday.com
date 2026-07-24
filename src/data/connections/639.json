@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 639,
+  "nytId": 671,
+  "date": "2025-03-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VARIATION FROM THE NORM",
+      "words": [
+        "BREAK",
+        "ALTERNATIVE",
+        "CHANGE",
+        "DEPARTURE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT RING",
+      "words": [
+        "PHONE",
+        "BELL",
+        "INTERCOM",
+        "ALARM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS TRADITIONALLY MADE OF LEATHER",
+      "words": [
+        "FOOTBALL",
+        "SADDLE",
+        "WALLET",
+        "MOCCASINS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SINGER-SONGWRITER PIANISTS",
+      "words": [
+        "LEGEND",
+        "KEYS",
+        "KING",
+        "WONDER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:48:27.607Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 254,
+  "nytId": 247,
+  "date": "2024-02-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTY POOPER",
+      "words": [
+        "DRAG",
+        "DRIP",
+        "BORE",
+        "DUD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MUSICAL SECTIONS",
+      "words": [
+        "WIND",
+        "STRING",
+        "RHYTHM",
+        "BRASS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BIT OF LIQUID",
+      "words": [
+        "DROP",
+        "TEAR",
+        "BEAD",
+        "GLOB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "VEGETABLE HOMOPHONES",
+      "words": [
+        "LEAK",
+        "BEAT",
+        "CHARRED",
+        "PEE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:28:57.934Z"
+}

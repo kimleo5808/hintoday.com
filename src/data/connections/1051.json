@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1051,
+  "nytId": 1090,
+  "date": "2026-04-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SALAD INGREDIENTS",
+      "words": [
+        "RED ONION",
+        "ROASTED CHICKEN",
+        "ROMAINE LETTUCE",
+        "RANCH DRESSING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CLASSIC FILMS",
+      "words": [
+        "RESERVOIR DOGS",
+        "ROMAN HOLIDAY",
+        "REAR WINDOW",
+        "RAIN MAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "\"THE SIMPSONS\" CHARACTERS",
+      "words": [
+        "RADIOACTIVE MAN",
+        "REVEREND LOVEJOY",
+        "ROD FLANDERS",
+        "RALPH WIGGUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN NBA PLAYERS",
+      "words": [
+        "RAGING BULL",
+        "REGINA KING",
+        "ROE BUCK",
+        "ROTARY CLIPPER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:37:49.456Z"
+}

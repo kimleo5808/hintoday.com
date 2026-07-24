@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 424,
+  "nytId": 435,
+  "date": "2024-08-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPLASHY WAYS TO ENTER A POOL",
+      "words": [
+        "CANNONBALL",
+        "JACKKNIFE",
+        "BACKFLIP",
+        "BELLYFLOP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REITERATE",
+      "words": [
+        "PARROT",
+        "QUOTE",
+        "ECHO",
+        "REPEAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MAINSTAY",
+      "words": [
+        "PILLAR",
+        "ANCHOR",
+        "CORNERSTONE",
+        "BACKBONE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ RADIO",
+      "words": [
+        "TALK",
+        "PIRATE",
+        "HAM",
+        "SATELLITE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:37:28.031Z"
+}

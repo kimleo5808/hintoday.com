@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 307,
+  "nytId": 299,
+  "date": "2024-04-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SEEN AT THE CIRCUS",
+      "words": [
+        "RING",
+        "CLOWN",
+        "TENT",
+        "TRAPEZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "“THE WIZARD OF OZ” FIGURES",
+      "words": [
+        "WITCH",
+        "LION",
+        "SCARECROW",
+        "WIZARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FILM DEPARTMENTS",
+      "words": [
+        "HAIR",
+        "WARDROBE",
+        "MAKEUP",
+        "PROPS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“I’M A ___” (LYRICS IN “THE JOKER”)",
+      "words": [
+        "JOKER",
+        "SINNER",
+        "SMOKER",
+        "LOVER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:31:41.409Z"
+}

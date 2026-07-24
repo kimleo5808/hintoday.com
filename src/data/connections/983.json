@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 983,
+  "nytId": 1064,
+  "date": "2026-02-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RETRO HAIR DIRECTIVES",
+      "words": [
+        "FEATHER",
+        "TEASE",
+        "CURL",
+        "CRIMP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RETRO SLANG FOR COOL",
+      "words": [
+        "BAD",
+        "FLY",
+        "WICKED",
+        "RAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHICKEN DESCRIPTORS",
+      "words": [
+        "CRESTED",
+        "BANTAM",
+        "LEGHORN",
+        "FREE-RANGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CREAM",
+      "words": [
+        "HEAVY",
+        "TOPICAL",
+        "SOUR",
+        "SHAVING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:29:41.077Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 715,
+  "nytId": 749,
+  "date": "2025-05-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ITEMS IN A LINEN CLOSET",
+      "words": [
+        "SHEET",
+        "TOWEL",
+        "WASHCLOTH",
+        "PILLOWCASE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DIAMETRIC",
+      "words": [
+        "POLAR",
+        "COUNTER",
+        "REVERSE",
+        "OPPOSITE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LINGERIE",
+      "words": [
+        "TEDDY",
+        "SLIP",
+        "HOSE",
+        "GARTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CARD GAMES WITH FIRST LETTER CHANGED",
+      "words": [
+        "JOKER",
+        "FRIDGE",
+        "GUMMY",
+        "DIN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:12.546Z"
+}

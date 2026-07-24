@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 113,
+  "nytId": 113,
+  "date": "2023-10-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WAYS TO SHOW RESPECT",
+      "words": [
+        "BOW",
+        "STAND",
+        "SALUTE",
+        "KNEEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IPHONE APPS",
+      "words": [
+        "CLOCK",
+        "NOTES",
+        "MAIL",
+        "MAPS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANIMAL COVERINGS",
+      "words": [
+        "SHELL",
+        "DOWN",
+        "SCALES",
+        "FUR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“POINTERS”",
+      "words": [
+        "DOG",
+        "ARROW",
+        "FINGER",
+        "HINT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:16:37.147Z"
+}

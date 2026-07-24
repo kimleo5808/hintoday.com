@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1018,
+  "nytId": 1101,
+  "date": "2026-03-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OBFUSCATE",
+      "words": [
+        "CLOUD",
+        "OBSCURE",
+        "BLUR",
+        "MUDDY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAGAZINES",
+      "words": [
+        "SPIN",
+        "FORTUNE",
+        "TIME",
+        "PEOPLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PAYMENT METHODS",
+      "words": [
+        "WIRE",
+        "CHARGE",
+        "CHECK",
+        "CASH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "UNITS OF VOLUME WITH LAST LETTER CHANGED",
+      "words": [
+        "QUARK",
+        "PING",
+        "GALLOP",
+        "CUR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:19.937Z"
+}

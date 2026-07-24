@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 117,
+  "nytId": 117,
+  "date": "2023-10-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LAUGHTER, IN A TEXT",
+      "words": [
+        "HAHA",
+        "DEAD",
+        "LOL",
+        "ROFL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ART MOVEMENTS",
+      "words": [
+        "DECO",
+        "DADA",
+        "POP",
+        "GOTHIC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“PETER PAN” CHARACTERS",
+      "words": [
+        "HOOK",
+        "NANA",
+        "PETER",
+        "WENDY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LADY ___",
+      "words": [
+        "GAGA",
+        "LUCK",
+        "MACBETH",
+        "BIRD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:16:49.159Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 476,
+  "nytId": 508,
+  "date": "2024-09-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MAKE GOOD ON, AS A PROMISE",
+      "words": [
+        "HONOR",
+        "KEEP",
+        "FULFILL",
+        "UPHOLD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BEDDING",
+      "words": [
+        "THROW",
+        "SHAM",
+        "SHEET",
+        "BLANKET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ACTIONS IN CARD GAMES",
+      "words": [
+        "PLAY",
+        "PASS",
+        "DISCARD",
+        "DRAW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CABINET DEPARTMENTS",
+      "words": [
+        "JUSTICE",
+        "ENERGY",
+        "STATE",
+        "LABOR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:09.461Z"
+}

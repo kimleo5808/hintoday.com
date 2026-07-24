@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 832,
+  "nytId": 865,
+  "date": "2025-09-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CAR BRANDS",
+      "words": [
+        "DODGE",
+        "RAM",
+        "FORD",
+        "LINCOLN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIT OF SPORTS BAR FARE",
+      "words": [
+        "WING",
+        "DIP",
+        "FRY",
+        "CHIP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "N.H.L. TEAM MEMBER",
+      "words": [
+        "DUCK",
+        "STAR",
+        "SENATOR",
+        "FLYER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SKY___",
+      "words": [
+        "ROCKET",
+        "LARK",
+        "DIVE",
+        "SCRAPER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:07:36.200Z"
+}

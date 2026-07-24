@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 899,
+  "nytId": 945,
+  "date": "2025-11-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VERBS EXPRESSING POSSIBILITY",
+      "words": [
+        "MAY",
+        "CAN",
+        "COULD",
+        "MIGHT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WOMEN’S NICKNAMES",
+      "words": [
+        "JAN",
+        "KAT",
+        "DEB",
+        "SUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FINANCIAL ABBREVIATIONS",
+      "words": [
+        "SEC",
+        "IRA",
+        "APR",
+        "CFO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BACKWARDS ANIMALS",
+      "words": [
+        "MAR",
+        "GOD",
+        "FLOW",
+        "TAB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:59.549Z"
+}

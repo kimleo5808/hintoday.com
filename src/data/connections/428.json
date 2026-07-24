@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 428,
+  "nytId": 449,
+  "date": "2024-08-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "METAL ELEMENTS",
+      "words": [
+        "LEAD",
+        "MERCURY",
+        "GOLD",
+        "TIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MATTRESS SIZES",
+      "words": [
+        "FULL",
+        "KING",
+        "QUEEN",
+        "TWIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR TOILET",
+      "words": [
+        "HEAD",
+        "THRONE",
+        "JOHN",
+        "CAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF KNIVES",
+      "words": [
+        "BOWIE",
+        "BUTTER",
+        "BUTTERFLY",
+        "BUTCHER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:39.627Z"
+}

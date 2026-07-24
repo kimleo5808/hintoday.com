@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 865,
+  "nytId": 908,
+  "date": "2025-10-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PEACHY",
+      "words": [
+        "FINE",
+        "DUCKY",
+        "SWELL",
+        "DANDY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WINNINGS",
+      "words": [
+        "PRIZE",
+        "KITTY",
+        "PURSE",
+        "POT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PIECES OF OLYMPIC SPORTS EQUIPMENT",
+      "words": [
+        "STONE",
+        "BALL",
+        "BIRDIE",
+        "PUCK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BAG",
+      "words": [
+        "DOGGY",
+        "SWAG",
+        "GO",
+        "MIXED"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:19:24.141Z"
+}

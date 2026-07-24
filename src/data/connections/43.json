@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 43,
+  "nytId": 43,
+  "date": "2023-07-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SYNONYMS FOR ANGRY",
+      "words": [
+        "IRATE",
+        "FURIOUS",
+        "LIVID",
+        "INCENSED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT ARE YELLOW",
+      "words": [
+        "CANARY",
+        "SCHOOL BUS",
+        "BANANA",
+        "SUNFLOWER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MARINE BIRDS",
+      "words": [
+        "GULL",
+        "BOOBY",
+        "PELICAN",
+        "PUFFIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BOYS",
+      "words": [
+        "LOST",
+        "BEACH",
+        "BEASTIE",
+        "HARDY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:13:03.507Z"
+}

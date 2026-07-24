@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 648,
+  "nytId": 681,
+  "date": "2025-03-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OUTSPOKEN",
+      "words": [
+        "VOCAL",
+        "DIRECT",
+        "LOUD",
+        "FRANK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BODIES OF WATER",
+      "words": [
+        "STRAIT",
+        "SOUND",
+        "CHANNEL",
+        "BAY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CORDS",
+      "words": [
+        "BUNGEE",
+        "EXTENSION",
+        "SPINAL",
+        "UMBILICAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS IN BOTTLES",
+      "words": [
+        "GENIE",
+        "SHIP",
+        "MESSAGE",
+        "LIGHTNING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:53:59.544Z"
+}

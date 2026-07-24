@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 38,
+  "nytId": 38,
+  "date": "2023-07-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TREES",
+      "words": [
+        "OAK",
+        "POPLAR",
+        "ASH",
+        "CEDAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LAND FORMATIONS",
+      "words": [
+        "MOUNTAIN",
+        "VALLEY",
+        "CANYON",
+        "PLATEAU"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BAGEL FLAVORS",
+      "words": [
+        "ONION",
+        "PLAIN",
+        "POPPY",
+        "EVERYTHING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STREETS ON SCREEN",
+      "words": [
+        "ELM",
+        "JUMP",
+        "SESAME",
+        "FEAR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:12:49.094Z"
+}

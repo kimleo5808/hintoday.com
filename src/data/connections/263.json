@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 263,
+  "nytId": 268,
+  "date": "2024-02-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PROPEL INTO THE AIR",
+      "words": [
+        "LEAP",
+        "JUMP",
+        "SPRING",
+        "HOP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACE TO STORE VALUABLES",
+      "words": [
+        "SAFE",
+        "VAULT",
+        "CHEST",
+        "COFFER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PERIOD",
+      "words": [
+        "DAY",
+        "AGE",
+        "TIME",
+        "ERA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BACKWARDS ANIMALS",
+      "words": [
+        "TANG",
+        "FLOW",
+        "DRIB",
+        "REED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:29:27.545Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 170,
+  "nytId": 170,
+  "date": "2023-11-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROOMS IN A HOUSE",
+      "words": [
+        "STUDY",
+        "KITCHEN",
+        "DEN",
+        "BEDROOM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LAND SURROUNDED BY WATER",
+      "words": [
+        "KEY",
+        "ISLAND",
+        "BAR",
+        "ATOLL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FILL TO EXCESS",
+      "words": [
+        "STUFF",
+        "PACK",
+        "JAM",
+        "CRAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEAN ___",
+      "words": [
+        "BAG",
+        "COUNTER",
+        "DIP",
+        "SPROUT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:24:33.561Z"
+}

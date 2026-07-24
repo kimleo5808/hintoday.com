@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 28,
+  "nytId": 28,
+  "date": "2023-07-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SEVEN DWARFS",
+      "words": [
+        "DOC",
+        "HAPPY",
+        "GRUMPY",
+        "BASHFUL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FILE EXTENSIONS",
+      "words": [
+        "ZIP",
+        "TIFF",
+        "GIF",
+        "PDF"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FLIGHTLESS BIRDS",
+      "words": [
+        "PENGUIN",
+        "KIWI",
+        "EMU",
+        "OSTRICH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TROPICAL FRUITS",
+      "words": [
+        "COCONUT",
+        "BANANA",
+        "MANGO",
+        "PINEAPPLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:12:22.297Z"
+}

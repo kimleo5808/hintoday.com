@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 696,
+  "nytId": 733,
+  "date": "2025-05-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GET BETTER, AS A BROKEN BONE",
+      "words": [
+        "KNIT",
+        "RECOVER",
+        "MEND",
+        "HEAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NOT INCLUDING",
+      "words": [
+        "SAVE",
+        "BUT",
+        "BESIDES",
+        "EXCEPT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TAROT MINOR ARCANA SUITS",
+      "words": [
+        "CUPS",
+        "SWORDS",
+        "PENTACLES",
+        "WANDS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF GEMSTONES",
+      "words": [
+        "CHORAL",
+        "PURL",
+        "QUARTS",
+        "OPEL"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:56:16.312Z"
+}

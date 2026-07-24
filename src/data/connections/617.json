@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 617,
+  "nytId": 655,
+  "date": "2025-02-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TIME OFF",
+      "words": [
+        "BREAK",
+        "LEAVE",
+        "REST",
+        "VACATION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOLLOW A MEANDERING COURSE",
+      "words": [
+        "SNAKE",
+        "WIND",
+        "WEAVE",
+        "CURVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BOWLING RESULTS",
+      "words": [
+        "DOUBLE",
+        "STRIKE",
+        "SPARE",
+        "TURKEY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___FISH",
+      "words": [
+        "BLOW",
+        "CAT",
+        "SWORD",
+        "GOLD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:47:21.309Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1122,
+  "nytId": 1191,
+  "date": "2026-07-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROOMS IN CLUE",
+      "words": [
+        "KITCHEN",
+        "HALL",
+        "STUDY",
+        "CONSERVATORY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STUDENT-ATHLETE DESIGNATIONS",
+      "words": [
+        "JOCK",
+        "LETTERMAN",
+        "TEAM CAPTAIN",
+        "ALL-AMERICAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___ TWIST",
+      "words": [
+        "PLOT",
+        "FRENCH",
+        "LEMON",
+        "OLIVER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN \"SESAME STREET\" CHARACTERS",
+      "words": [
+        "DISCOUNT",
+        "COLBERT",
+        "BERNIE",
+        "SAN ANSELMO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:55.519Z"
+}

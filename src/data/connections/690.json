@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 690,
+  "nytId": 727,
+  "date": "2025-05-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WINNINGS",
+      "words": [
+        "PURSE",
+        "POT",
+        "PRIZE",
+        "REWARD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STOP, AS A HABIT",
+      "words": [
+        "SHAKE",
+        "BREAK",
+        "KICK",
+        "DROP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOVIE CAMERA VERBS",
+      "words": [
+        "PAN",
+        "DOLLY",
+        "ZOOM",
+        "TILT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT PRECEDE \"-SIZE\" TO MEAN SMALL",
+      "words": [
+        "POCKET",
+        "FUN",
+        "TRAVEL",
+        "BITE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:54.737Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 482,
+  "nytId": 516,
+  "date": "2024-10-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STEAK CUTS",
+      "words": [
+        "HANGER",
+        "T-BONE",
+        "SKIRT",
+        "FILET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF UNDERWEAR",
+      "words": [
+        "BIKINI",
+        "G-STRING",
+        "HIPSTER",
+        "THONG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INVOLVED IN A DENTIST VISIT",
+      "words": [
+        "X-RAY",
+        "TOOTHBRUSH",
+        "DRILL",
+        "SINK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BRANDS THAT HAVE BECOME GENERIC TERMS",
+      "words": [
+        "JACUZZI",
+        "Q-TIP",
+        "CHAPSTICK",
+        "XEROX"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:24.711Z"
+}

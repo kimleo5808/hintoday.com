@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 159,
+  "nytId": 159,
+  "date": "2023-11-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BODYWEIGHT EXERCISES",
+      "words": [
+        "DIPS",
+        "PLANKS",
+        "LUNGES",
+        "SQUATS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EMAIL SIGN-OFFS",
+      "words": [
+        "CHEERS",
+        "THANKS",
+        "REGARDS",
+        "BEST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "M.L.B. TEAMS, FOR SHORT",
+      "words": [
+        "CARDS",
+        "YANKS",
+        "JAYS",
+        "NATS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ELIZABETHS (AND ONE ELISABETH)",
+      "words": [
+        "MOSS",
+        "BANKS",
+        "TAYLOR",
+        "WARREN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:24:03.695Z"
+}

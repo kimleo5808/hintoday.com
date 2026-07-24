@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 694,
+  "nytId": 730,
+  "date": "2025-05-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GLIDE",
+      "words": [
+        "COAST",
+        "CRUISE",
+        "FLOAT",
+        "DRIFT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSOCIATED WITH COUNT DRACULA",
+      "words": [
+        "BAT",
+        "CAPE",
+        "CASTLE",
+        "FANG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STOP CHANGING",
+      "words": [
+        "LEVEL",
+        "PLATEAU",
+        "SETTLE",
+        "FLATTEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT ARE LONG AND CYLINDRICAL",
+      "words": [
+        "TORPEDO",
+        "BATON",
+        "HOAGIE",
+        "CIGAR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:09.564Z"
+}

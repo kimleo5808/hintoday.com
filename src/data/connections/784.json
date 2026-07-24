@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 784,
+  "nytId": 822,
+  "date": "2025-08-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EMULATE",
+      "words": [
+        "MIRROR",
+        "PARROT",
+        "ECHO",
+        "COPY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPORTS",
+      "words": [
+        "POLO",
+        "GOLF",
+        "CRICKET",
+        "SQUASH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MANIA",
+      "words": [
+        "FEVER",
+        "BUG",
+        "FAD",
+        "CRAZE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME",
+      "words": [
+        "BEETLE",
+        "BIRD",
+        "GORILLA",
+        "MONKEY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:00:23.770Z"
+}

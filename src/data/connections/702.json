@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 702,
+  "nytId": 740,
+  "date": "2025-05-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLACES TO SHOP",
+      "words": [
+        "BAZAAR",
+        "FAIR",
+        "OUTLET",
+        "MARKET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF PIZZA",
+      "words": [
+        "SUPREME",
+        "VEGGIE",
+        "HAWAIIAN",
+        "PLAIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENDING WITH COLORS",
+      "words": [
+        "EVERGREEN",
+        "INFRARED",
+        "MARIGOLD",
+        "QUICKSILVER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CLEANER",
+      "words": [
+        "VACUUM",
+        "BATHROOM",
+        "PIPE",
+        "DRY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:56:30.526Z"
+}

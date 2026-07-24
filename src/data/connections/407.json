@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 407,
+  "nytId": 429,
+  "date": "2024-07-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REALM OF EXPERTISE",
+      "words": [
+        "FIELD",
+        "SPHERE",
+        "DOMAIN",
+        "AREA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MUSICAL INSTRUMENTS",
+      "words": [
+        "HORN",
+        "RECORDER",
+        "TRIANGLE",
+        "FIDDLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "USED TO REDIRECT TRAFFIC",
+      "words": [
+        "CONE",
+        "FLAG",
+        "FLARE",
+        "BARRIER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FOOD ___",
+      "words": [
+        "PYRAMID",
+        "CHAIN",
+        "FIGHT",
+        "PROCESSOR"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:36:36.882Z"
+}

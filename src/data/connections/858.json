@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 858,
+  "nytId": 896,
+  "date": "2025-10-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FRUIT DESSERTS",
+      "words": [
+        "TART",
+        "CRUMBLE",
+        "CRISP",
+        "COBBLER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CRABBY",
+      "words": [
+        "SOUR",
+        "CROSS",
+        "SORE",
+        "PRICKLY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FISH",
+      "words": [
+        "PIKE",
+        "SKATE",
+        "CHAR",
+        "FLUKE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BANANA ___",
+      "words": [
+        "BREAD",
+        "SPLIT",
+        "BOAT",
+        "SLUG"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:13:59.401Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 890,
+  "nytId": 916,
+  "date": "2025-11-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"YOU BET\"",
+      "words": [
+        "SURE THING",
+        "OKEY-DOKE",
+        "ABSOLUTELY",
+        "OF COURSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FORBIDDEN",
+      "words": [
+        "TABOO",
+        "PROSCRIBED",
+        "VERBOTEN",
+        "OFF-LIMITS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BASKETBALL SHOTS",
+      "words": [
+        "SLAM DUNK",
+        "ALLEY-OOP",
+        "FADEAWAY",
+        "FINGER ROLL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SYNONYMS FOR \"SCRAM!\"",
+      "words": [
+        "GO-GETTER",
+        "SHOO-IN",
+        "SCATTERGORIES",
+        "LEAVENING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:37.027Z"
+}

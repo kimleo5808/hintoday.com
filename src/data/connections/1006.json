@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1006,
+  "nytId": 1088,
+  "date": "2026-03-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"NO THANKS\"",
+      "words": [
+        "PASS",
+        "NAH",
+        "NEXT TIME",
+        "LATER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF NUMBERS",
+      "words": [
+        "PERFECT",
+        "PRIME",
+        "EVEN",
+        "IRRATIONAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF WALLS",
+      "words": [
+        "BRICK",
+        "GREAT",
+        "FOURTH",
+        "BERLIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF NON-NUMERIC AMOUNTS",
+      "words": [
+        "NUN",
+        "AWL",
+        "SUM",
+        "PHEW"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:30:44.170Z"
+}

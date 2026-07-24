@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 503,
+  "nytId": 535,
+  "date": "2024-10-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FLUSTER",
+      "words": [
+        "THROW",
+        "RATTLE",
+        "RUFFLE",
+        "FAZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SERIES OF MESSAGES",
+      "words": [
+        "THREAD",
+        "CHAT",
+        "CONVERSATION",
+        "CHAIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLACES TO LIE/SIT THAT MOVE",
+      "words": [
+        "SWING",
+        "ROCKER",
+        "CRADLE",
+        "HAMMOCK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CYLINDER-SHAPED THINGS",
+      "words": [
+        "ROLLER",
+        "SPOOL",
+        "CAN",
+        "SILO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:41:28.083Z"
+}

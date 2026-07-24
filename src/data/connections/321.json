@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 321,
+  "nytId": 327,
+  "date": "2024-04-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TRUST AS REAL",
+      "words": [
+        "BUY",
+        "SWALLOW",
+        "BELIEVE",
+        "ACCEPT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "POWER ISSUES",
+      "words": [
+        "SHORT",
+        "SPIKE",
+        "SURGE",
+        "OUTAGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUMMARY",
+      "words": [
+        "DIGEST",
+        "OUTLINE",
+        "BRIEF",
+        "ABSTRACT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NAME HOMOPHONES",
+      "words": [
+        "CURT",
+        "HAIRY",
+        "WANE",
+        "KNEEL"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:32:30.436Z"
+}

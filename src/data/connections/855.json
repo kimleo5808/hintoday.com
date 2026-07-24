@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 855,
+  "nytId": 884,
+  "date": "2025-10-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "METAPHORS FOR POTENTIALLY VOLATILE SITUATIONS",
+      "words": [
+        "PANDORA’S BOX",
+        "HORNET’S NEST",
+        "MINEFIELD",
+        "CAN OF WORMS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BAR EVENTS",
+      "words": [
+        "LIVE MUSIC",
+        "HAPPY HOUR",
+        "KARAOKE",
+        "TRIVIA NIGHT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS AFTER A WELCOME DEPARTURE",
+      "words": [
+        "GOOD RIDDANCE",
+        "SAYONARA",
+        "FINALLY",
+        "ABOUT TIME"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH SYNONYMS FOR \"SWINDLE\"",
+      "words": [
+        "LUCKY STIFF",
+        "GOLDEN FLEECE",
+        "COMIC CON",
+        "AMERICAN HUSTLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:08:47.205Z"
+}

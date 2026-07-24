@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 510,
+  "nytId": 542,
+  "date": "2024-11-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SEEN IN A KITCHEN",
+      "words": [
+        "SINK",
+        "RANGE",
+        "COUNTER",
+        "FRIDGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GROUP OF ADVISORS",
+      "words": [
+        "BOARD",
+        "PANEL",
+        "CABINET",
+        "COUNCIL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CORE EXERCISES",
+      "words": [
+        "PLANK",
+        "BOAT",
+        "CRUNCH",
+        "MOUNTAIN CLIMBER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF EARRINGS",
+      "words": [
+        "DROP",
+        "STUD",
+        "CHANDELIER",
+        "HOOP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:41:46.433Z"
+}

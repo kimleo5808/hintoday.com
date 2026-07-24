@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 608,
+  "nytId": 640,
+  "date": "2025-02-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INFO ON A BASEBALL CARD",
+      "words": [
+        "TEAM",
+        "PLAYER",
+        "STAT",
+        "BIO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCRUNCH, AS FABRIC",
+      "words": [
+        "BUNCH",
+        "RUFFLE",
+        "GATHER",
+        "PUCKER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TIME ADVERBS",
+      "words": [
+        "SOON",
+        "LATER",
+        "NOW",
+        "THEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ FOOD",
+      "words": [
+        "FAST",
+        "SOUL",
+        "FINGER",
+        "JUNK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:46:55.361Z"
+}

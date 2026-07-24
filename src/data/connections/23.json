@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 23,
+  "nytId": 23,
+  "date": "2023-07-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "'60S BAND MEMBERS",
+      "words": [
+        "BEACH BOY",
+        "BEATLE",
+        "BYRD",
+        "MONKEE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DANCE FADS",
+      "words": [
+        "TWIST",
+        "MASHED POTATO",
+        "DOUGIE",
+        "MACARENA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MAGAZINES",
+      "words": [
+        "ROLLING STONE",
+        "WIRED",
+        "FORTUNE",
+        "VOGUE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH LINKS",
+      "words": [
+        "CHAIN",
+        "WEBSITE",
+        "SAUSAGE",
+        "GOLF COURSE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:12:07.884Z"
+}

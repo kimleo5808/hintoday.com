@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 57,
+  "nytId": 57,
+  "date": "2023-08-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVIE GENRES",
+      "words": [
+        "ROMANCE",
+        "HORROR",
+        "MUSICAL",
+        "WESTERN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PATTERNS",
+      "words": [
+        "STRIPES",
+        "PAISLEY",
+        "PLAID",
+        "HOUNDSTOOTH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SYNONYMS FOR FALSEHOOD",
+      "words": [
+        "FICTION",
+        "LIE",
+        "FIB",
+        "TALE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CANDY PIECES",
+      "words": [
+        "KISS",
+        "DOT",
+        "WHOPPER",
+        "GOOBER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:45.565Z"
+}

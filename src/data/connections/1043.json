@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1043,
+  "nytId": 1122,
+  "date": "2026-04-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHEEKY",
+      "words": [
+        "ARCH",
+        "FRESH",
+        "WISE",
+        "SASSY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DRESS MEASUREMENTS",
+      "words": [
+        "BUST",
+        "WAIST",
+        "LENGTH",
+        "HIPS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CARDS IN TEXAS HOLD 'EM",
+      "words": [
+        "HOLE",
+        "FLOP",
+        "RIVER",
+        "TURN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LAST WORDS OF CANDY BRANDS IN THE SINGULAR",
+      "words": [
+        "MINT",
+        "DUD",
+        "KID",
+        "CAP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:37:28.490Z"
+}

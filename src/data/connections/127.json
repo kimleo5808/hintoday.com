@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 127,
+  "nytId": 127,
+  "date": "2023-10-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DAYS OF THE WEEK",
+      "words": [
+        "SUNDAY",
+        "SATURDAY",
+        "FRIDAY",
+        "THURSDAY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GO BAD",
+      "words": [
+        "TURN",
+        "SOUR",
+        "SPOIL",
+        "ROT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“THE ADDAMS FAMILY” CHARACTERS",
+      "words": [
+        "THING",
+        "LURCH",
+        "WEDNESDAY",
+        "FESTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FAT ___",
+      "words": [
+        "CAT",
+        "CHANCE",
+        "LIP",
+        "TUESDAY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:17:18.873Z"
+}

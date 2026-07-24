@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 222,
+  "nytId": 224,
+  "date": "2024-01-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SUNDAE TOPPINGS",
+      "words": [
+        "NUTS",
+        "CHERRY",
+        "FUDGE",
+        "SPRINKLES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LEAVE HIGH AND DRY",
+      "words": [
+        "DESERT",
+        "MAROON",
+        "STRAND",
+        "DITCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“PHOOEY!”",
+      "words": [
+        "RATS",
+        "SHOOT",
+        "DARN",
+        "CURSES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS IN TONGUE TWISTERS",
+      "words": [
+        "PEPPERS",
+        "FUZZY",
+        "SEASHELLS",
+        "WOODCHUCK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:21.214Z"
+}

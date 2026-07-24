@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 474,
+  "nytId": 496,
+  "date": "2024-09-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AREA OF HIGH GROUND",
+      "words": [
+        "BANK",
+        "DUNE",
+        "MOUND",
+        "HILL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SIGNIFICANCE",
+      "words": [
+        "IMPORT",
+        "GRAVITY",
+        "WEIGHT",
+        "SUBSTANCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ACTIONS IN FANTASY SPORTS",
+      "words": [
+        "START",
+        "TRADE",
+        "DRAFT",
+        "BENCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SCI-FI MOVIES, WITH “THE”",
+      "words": [
+        "THING",
+        "MATRIX",
+        "ABYSS",
+        "FLY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:04.409Z"
+}

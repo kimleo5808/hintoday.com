@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 532,
+  "nytId": 564,
+  "date": "2024-11-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CAREEN",
+      "words": [
+        "LURCH",
+        "REEL",
+        "PITCH",
+        "HEAVE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WHAT A NOUN MIGHT BE",
+      "words": [
+        "THING",
+        "IDEA",
+        "PERSON",
+        "PLACE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ELECTRONIC DANCE MUSIC GENRES",
+      "words": [
+        "TRANCE",
+        "JUNGLE",
+        "HOUSE",
+        "AMBIENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “ASH”",
+      "words": [
+        "TREE",
+        "TRAY",
+        "WEDNESDAY",
+        "BLOND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:47.917Z"
+}

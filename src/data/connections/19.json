@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 19,
+  "nytId": 19,
+  "date": "2023-06-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OFF-WHITE SHADES",
+      "words": [
+        "CREAM",
+        "EGGSHELL",
+        "VANILLA",
+        "IVORY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANTI-VAMPIRE",
+      "words": [
+        "GARLIC",
+        "MIRROR",
+        "STAKE",
+        "CRUCIFIX"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF MEAT",
+      "words": [
+        "PORK",
+        "BEEF",
+        "POULTRY",
+        "VENISON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SYNONYMS FOR ARGUMENT",
+      "words": [
+        "ROW",
+        "SPAT",
+        "TIFF",
+        "QUARREL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:06:51.510Z"
+}

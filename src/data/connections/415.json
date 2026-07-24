@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 415,
+  "nytId": 437,
+  "date": "2024-07-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PEACHY KEEN",
+      "words": [
+        "SUPER",
+        "SWELL",
+        "NEAT",
+        "NIFTY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PROVIDE MORE DETAILS",
+      "words": [
+        "EXPAND",
+        "ELABORATE",
+        "EXPLAIN",
+        "SPECIFY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ABILITY TO DO SOMETHING WELL",
+      "words": [
+        "FACILITY",
+        "GIFT",
+        "FLAIR",
+        "KNACK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GROUP OF BUILDINGS",
+      "words": [
+        "COMPLEX",
+        "BLOCK",
+        "COMPOUND",
+        "DEVELOPMENT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:01.068Z"
+}

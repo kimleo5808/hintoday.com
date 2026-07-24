@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 458,
+  "nytId": 484,
+  "date": "2024-09-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LARGE AMOUNT OF MONEY",
+      "words": [
+        "MINT",
+        "PILE",
+        "FORTUNE",
+        "BUNDLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BITS OF WISDOM",
+      "words": [
+        "PEARL",
+        "NUGGET",
+        "TIDBIT",
+        "KERNEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURED IN “JURASSIC PARK”",
+      "words": [
+        "DINOSAUR",
+        "AMBER",
+        "MOSQUITO",
+        "PALEONTOLOGIST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT ARE PURPLE",
+      "words": [
+        "EGGPLANT",
+        "LAVENDER",
+        "AMETHYST",
+        "GRIMACE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:16.920Z"
+}

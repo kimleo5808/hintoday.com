@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 766,
+  "nytId": 804,
+  "date": "2025-07-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A COLLEGE CAMPUS",
+      "words": [
+        "QUAD",
+        "LIBRARY",
+        "DORM",
+        "CAFETERIA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXAGGERATED, AS A PERFORMANCE",
+      "words": [
+        "HAMMY",
+        "OVERDONE",
+        "CAMP",
+        "DRAMATIC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLOSE IN ON",
+      "words": [
+        "CORNER",
+        "TREE",
+        "SURROUND",
+        "TRAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF GREEK LETTERS",
+      "words": [
+        "LAMB",
+        "DELT",
+        "THE",
+        "BET"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:34.979Z"
+}

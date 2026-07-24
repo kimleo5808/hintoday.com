@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1093,
+  "nytId": 1174,
+  "date": "2026-06-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LANDFORMS BY WATER",
+      "words": [
+        "ISLAND",
+        "DELTA",
+        "PENINSULA",
+        "ISTHMUS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SLANG FOR HEAD",
+      "words": [
+        "COCONUT",
+        "PATE",
+        "MELON",
+        "DOME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT CAN BE SPIKED",
+      "words": [
+        "MOHAWK",
+        "PUNCH",
+        "VOLLEYBALL",
+        "SEA URCHIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "\"THE ___ MAN\" MOVIES",
+      "words": [
+        "INVISIBLE",
+        "ELEPHANT",
+        "OMEGA",
+        "RUNNING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:39:39.090Z"
+}

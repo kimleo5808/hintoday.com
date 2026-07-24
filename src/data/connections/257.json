@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 257,
+  "nytId": 264,
+  "date": "2024-02-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PROCESSION",
+      "words": [
+        "PARADE",
+        "TRAIN",
+        "FLEET",
+        "CARAVAN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHADES OF GREEN",
+      "words": [
+        "FOREST",
+        "OLIVE",
+        "MINT",
+        "LIME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT “BLUE” MIGHT MEAN",
+      "words": [
+        "EROTIC",
+        "DEMOCRATIC",
+        "NOBLE",
+        "SAD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH SPINES",
+      "words": [
+        "SKELETON",
+        "HEDGEHOG",
+        "BOOK",
+        "CACTUS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:29:06.440Z"
+}

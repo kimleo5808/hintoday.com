@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1104,
+  "nytId": 1188,
+  "date": "2026-06-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UMAMI-RICH FOODS",
+      "words": [
+        "SOY SAUCE",
+        "VEGEMITE",
+        "MISO PASTE",
+        "PARMESAN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS A BEGINNER MIGHT LEARN ON THE PIANO",
+      "words": [
+        "CHOPSTICKS",
+        "HEART AND SOUL",
+        "THE ENTERTAINER",
+        "FÜR ELISE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STARTING WITH MAGAZINES",
+      "words": [
+        "TIME MACHINE",
+        "SPINDERELLA",
+        "FORTUNE COOKIE",
+        "PEOPLE PERSON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR \"AGGREGATE\"",
+      "words": [
+        "TEETOTAL",
+        "DIM SUM",
+        "VISCOUNT",
+        "COINCIDENTALLY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:07.518Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 334,
+  "nytId": 353,
+  "date": "2024-05-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHUTZPAH",
+      "words": [
+        "BRASS",
+        "CHEEK",
+        "NERVE",
+        "GALL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ACCESSORIES FOR DOG WALKING",
+      "words": [
+        "LEAD",
+        "HARNESS",
+        "HALTER",
+        "COLLAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT SPIN",
+      "words": [
+        "GLOBE",
+        "TOP",
+        "RECORD",
+        "CAROUSEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LEAD SINGERS OF ’70S ROCK BANDS",
+      "words": [
+        "MERCURY",
+        "FERRY",
+        "PLANT",
+        "NICKS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:33:09.447Z"
+}

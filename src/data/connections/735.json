@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 735,
+  "nytId": 757,
+  "date": "2025-06-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SLANG FOR COFFEE",
+      "words": [
+        "MUD",
+        "BREW",
+        "ROCKET FUEL",
+        "JAVA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "\"AW, HECK!\"",
+      "words": [
+        "BLAST",
+        "CRUD",
+        "FUDGE",
+        "CURSES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONSIDERATIONS FOR MOVIE RATINGS",
+      "words": [
+        "LANGUAGE",
+        "SMOKING",
+        "ACTION",
+        "NUDITY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “POP” MIGHT MEAN",
+      "words": [
+        "FATHER",
+        "SODA",
+        "BURST",
+        "POPULAR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:07.841Z"
+}

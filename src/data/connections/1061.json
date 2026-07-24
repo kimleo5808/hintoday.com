@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1061,
+  "nytId": 1146,
+  "date": "2026-05-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FISHING GEAR",
+      "words": [
+        "LINE",
+        "FLY",
+        "NET",
+        "HOOK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MULTITUDE",
+      "words": [
+        "MASS",
+        "DROVE",
+        "PACK",
+        "HOST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMIT A BASKETBALL INFRACTION",
+      "words": [
+        "TRAVEL",
+        "CARRY",
+        "GOALTEND",
+        "DOUBLE DRIBBLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CONTROLLED WITH UP/DOWN BUTTONS",
+      "words": [
+        "CHANNEL",
+        "VOLUME",
+        "CAR WINDOW",
+        "ELEVATOR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:16.706Z"
+}

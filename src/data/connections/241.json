@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 241,
+  "nytId": 249,
+  "date": "2024-02-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SEA CREATURES",
+      "words": [
+        "SPONGE",
+        "RAY",
+        "CRAB",
+        "SQUID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BASIC TWO-DIMENSIONAL SHAPES",
+      "words": [
+        "SQUARE",
+        "CIRCLE",
+        "DIAMOND",
+        "TRIANGLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BOXING MANEUVERS",
+      "words": [
+        "BOB",
+        "HOOK",
+        "CROSS",
+        "WEAVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FANCY ___",
+      "words": [
+        "PANTS",
+        "FREE",
+        "THAT",
+        "FEAST"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:28:23.948Z"
+}

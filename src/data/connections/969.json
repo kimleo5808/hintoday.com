@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 969,
+  "nytId": 1031,
+  "date": "2026-02-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONTENTION",
+      "words": [
+        "FRICTION",
+        "RIVALRY",
+        "CONFLICT",
+        "DISCORD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GAMES OF CHANCE",
+      "words": [
+        "WAR",
+        "BINGO",
+        "LOTTERY",
+        "CRAPS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MORE OR LESS, COLLOQUIALLY",
+      "words": [
+        "BOUT",
+        "LIKE",
+        "ROUND",
+        "APPROX"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH NBA TEAMS",
+      "words": [
+        "MAGICAL",
+        "HEATED",
+        "NETSCAPE",
+        "BULLSEYE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:06.524Z"
+}

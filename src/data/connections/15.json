@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 15,
+  "nytId": 15,
+  "date": "2023-06-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIRD SOUNDS",
+      "words": [
+        "TWEET",
+        "CAW",
+        "CHIRP",
+        "CLUCK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COLORS",
+      "words": [
+        "BROWN",
+        "PINK",
+        "VIOLET",
+        "TURQUOISE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FISHING GEAR",
+      "words": [
+        "ROD",
+        "TACKLE",
+        "REEL",
+        "LURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FICTIONAL PIRATES",
+      "words": [
+        "SILVER",
+        "SPARROW",
+        "HOOK",
+        "JONES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:01:38.608Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 820,
+  "nytId": 858,
+  "date": "2025-09-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NONSENSE",
+      "words": [
+        "BULL",
+        "BUNK",
+        "BALONEY",
+        "RUBBISH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INCREASE, WITH \"UP\"",
+      "words": [
+        "HIKE",
+        "JACK",
+        "CRANK",
+        "RAISE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FICTIONAL SPIES",
+      "words": [
+        "HUNT",
+        "PEEL",
+        "ARCHER",
+        "POWERS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CAT___",
+      "words": [
+        "FISH",
+        "TAIL",
+        "WALK",
+        "NAP"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:07:02.934Z"
+}

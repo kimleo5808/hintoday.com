@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 124,
+  "nytId": 124,
+  "date": "2023-10-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BEANS",
+      "words": [
+        "LIMA",
+        "PINTO",
+        "KIDNEY",
+        "FAVA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CITIES BEGINNING WITH “L”",
+      "words": [
+        "LIMERICK",
+        "LINCOLN",
+        "LAGOS",
+        "LUXOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "POETRY TERMS",
+      "words": [
+        "LINE",
+        "VERSE",
+        "RHYME",
+        "METER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“THE(E) ___” RAPPERS",
+      "words": [
+        "CREATOR",
+        "RAPPER",
+        "STALLION",
+        "DUDE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:17:12.045Z"
+}

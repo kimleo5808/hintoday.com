@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 651,
+  "nytId": 690,
+  "date": "2025-03-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CAPTIVATE",
+      "words": [
+        "GRAB",
+        "ENTRANCE",
+        "RIVET",
+        "ABSORB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH WINGS",
+      "words": [
+        "AIRPLANE",
+        "FLY",
+        "FAIRY",
+        "HOSPITAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS THAT MODIFY “WATCH”",
+      "words": [
+        "SMART",
+        "POCKET",
+        "STOP",
+        "WRIST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS REPEATED IN “MISS MARY MACK”",
+      "words": [
+        "BACK",
+        "BUTTONS",
+        "BLACK",
+        "MACK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:54:08.897Z"
+}

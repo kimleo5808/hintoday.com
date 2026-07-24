@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 514,
+  "nytId": 540,
+  "date": "2024-11-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DVR BUTTONS",
+      "words": [
+        "STOP",
+        "PLAY",
+        "RECORD",
+        "PAUSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GROUNDBREAKING",
+      "words": [
+        "DIFFERENT",
+        "NEW",
+        "NOVEL",
+        "ORIGINAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMUNICATE THROUGH WRITING",
+      "words": [
+        "MESSAGE",
+        "TEXT",
+        "CORRESPOND",
+        "WRITE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH FEET",
+      "words": [
+        "POEM",
+        "YARDSTICK",
+        "FURNITURE",
+        "BIPED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:41:56.779Z"
+}

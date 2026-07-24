@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 404,
+  "nytId": 428,
+  "date": "2024-07-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROMANTIC PARTNER",
+      "words": [
+        "STEADY",
+        "FLAME",
+        "LOVER",
+        "SWEETHEART"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INSULT",
+      "words": [
+        "SLIGHT",
+        "BURN",
+        "DIG",
+        "JAB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GAS PUMP OPTIONS",
+      "words": [
+        "REGULAR",
+        "PLUS",
+        "DIESEL",
+        "PREMIUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TABLE",
+      "words": [
+        "COFFEE",
+        "WATER",
+        "POOL",
+        "PERIODIC"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:36:27.974Z"
+}

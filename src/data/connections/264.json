@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 264,
+  "nytId": 263,
+  "date": "2024-03-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GARLIC BREAD INGREDIENTS",
+      "words": [
+        "BUTTER",
+        "GARLIC",
+        "BREAD",
+        "PARSLEY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAGER",
+      "words": [
+        "STAKE",
+        "BET",
+        "RISK",
+        "GAMBLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DISNEYLAND LANDS",
+      "words": [
+        "FANTASY",
+        "TOMORROW",
+        "FRONTIER",
+        "ADVENTURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BAT",
+      "words": [
+        "FRUIT",
+        "BASEBALL",
+        "CRICKET",
+        "VAMPIRE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:29:31.013Z"
+}

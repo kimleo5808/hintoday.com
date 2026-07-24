@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 739,
+  "nytId": 782,
+  "date": "2025-06-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPONENTS OF ONE’S GRADE",
+      "words": [
+        "FINAL",
+        "PAPERS",
+        "ATTENDANCE",
+        "HOMEWORK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAP APP OPTIONS",
+      "words": [
+        "DESTINATION",
+        "STOPS",
+        "ROUTE",
+        "STARTING POINT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSIC TOYS",
+      "words": [
+        "TRAIN",
+        "BLOCKS",
+        "BALL",
+        "JACKS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FENCING GEAR",
+      "words": [
+        "MASKS",
+        "FOILS",
+        "JACKETS",
+        "GLOVES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:20.241Z"
+}

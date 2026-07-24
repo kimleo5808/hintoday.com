@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 528,
+  "nytId": 553,
+  "date": "2024-11-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SOUND LIKE A DOG",
+      "words": [
+        "BAY",
+        "BARK",
+        "HOWL",
+        "SNARL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BROADCAST, AS ONLINE MEDIA",
+      "words": [
+        "PLAY",
+        "STREAM",
+        "RUN",
+        "AIR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COCKTAIL-MAKING VERBS",
+      "words": [
+        "STIR",
+        "GARNISH",
+        "MUDDLE",
+        "STRAIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ORGANIZATIONAL STRUCTURES, METAPHORICALLY",
+      "words": [
+        "CHAIN",
+        "TREE",
+        "PYRAMID",
+        "LADDER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:35.133Z"
+}

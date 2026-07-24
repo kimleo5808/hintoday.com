@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 96,
+  "nytId": 96,
+  "date": "2023-09-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BOVIDS",
+      "words": [
+        "COW",
+        "GOAT",
+        "BUFFALO",
+        "SHEEP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EMIT LIGHT",
+      "words": [
+        "SHINE",
+        "GLOW",
+        "BEAM",
+        "RADIATE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GYMNASTICS APPARATUS",
+      "words": [
+        "FLOOR",
+        "HORSE",
+        "VAULT",
+        "RINGS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT SOUND LIKE TWO LETTERS",
+      "words": [
+        "CUTIE",
+        "SEEDY",
+        "EXCEL",
+        "ENVY"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:15:42.070Z"
+}

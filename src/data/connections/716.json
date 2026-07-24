@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 716,
+  "nytId": 748,
+  "date": "2025-05-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROUND FLAT THINGS",
+      "words": [
+        "COASTER",
+        "RECORD",
+        "PANCAKE",
+        "FRISBEE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AIRPORT FEATURES",
+      "words": [
+        "CAROUSEL",
+        "GATE",
+        "LOUNGE",
+        "FOOD COURT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GUITAR PLAYING TECHNIQUES",
+      "words": [
+        "SLIDE",
+        "PICK",
+        "STRUM",
+        "BEND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT CHARACTERS WERE TRANSFORMED INTO IN “BEAUTY AND THE BEAST”",
+      "words": [
+        "CANDELABRA",
+        "CLOCK",
+        "TEACUP",
+        "BEAST"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:15.538Z"
+}

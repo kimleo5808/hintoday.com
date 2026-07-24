@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 335,
+  "nytId": 349,
+  "date": "2024-05-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ONE WITH TOP BILLING",
+      "words": [
+        "STAR",
+        "LEAD",
+        "PRINCIPAL",
+        "HEADLINER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VAMPIRE VULNERABILITIES",
+      "words": [
+        "SILVER",
+        "CROSS",
+        "SUN",
+        "GARLIC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SATIRICAL PUBLICATIONS, FAMILIARLY",
+      "words": [
+        "MAD",
+        "ONION",
+        "LAMPOON",
+        "CRACKED"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CLUB ___",
+      "words": [
+        "MUSIC",
+        "MED",
+        "SANDWICH",
+        "SODA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:13.165Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 823,
+  "nytId": 857,
+  "date": "2025-09-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BLEMISH",
+      "words": [
+        "SCRATCH",
+        "MAR",
+        "DING",
+        "DENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BEHEMOTH",
+      "words": [
+        "WHOPPER",
+        "WHALE",
+        "MAMMOTH",
+        "COLOSSUS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RUDE THINGS TO DO",
+      "words": [
+        "POINT",
+        "SNICKER",
+        "STARE",
+        "WHISPER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ON A BASEBALL FIELD",
+      "words": [
+        "BOX",
+        "PLATE",
+        "MOUND",
+        "BASE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:07:09.720Z"
+}

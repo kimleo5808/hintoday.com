@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 303,
+  "nytId": 300,
+  "date": "2024-04-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BREADTH",
+      "words": [
+        "SCOPE",
+        "REACH",
+        "RANGE",
+        "EXTENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HAIR TOOLS",
+      "words": [
+        "IRON",
+        "BRUSH",
+        "COMB",
+        "DRYER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HERALDRY TERMS",
+      "words": [
+        "CREST",
+        "ARMS",
+        "COAT",
+        "SHIELD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “DRUM”",
+      "words": [
+        "EAR",
+        "OIL",
+        "KETTLE",
+        "STEEL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:29.590Z"
+}

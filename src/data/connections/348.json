@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 348,
+  "nytId": 368,
+  "date": "2024-05-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONDUITS FOR WATER REMOVAL",
+      "words": [
+        "PIPE",
+        "DRAIN",
+        "DUCT",
+        "SEWER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOOD PRODUCTS ASSOCIATED WITH SENTIMENTALITY",
+      "words": [
+        "CORN",
+        "CHEESE",
+        "SAP",
+        "SCHMALTZ"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS TO CRACK",
+      "words": [
+        "SMILE",
+        "EGG",
+        "KNUCKLES",
+        "WINDOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CHANGE",
+      "words": [
+        "SEA",
+        "CHUMP",
+        "LOOSE",
+        "CLIMATE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:50.792Z"
+}

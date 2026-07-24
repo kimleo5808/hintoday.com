@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 308,
+  "nytId": 314,
+  "date": "2024-04-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PULL USING FORCE",
+      "words": [
+        "WRENCH",
+        "YANK",
+        "TEAR",
+        "RIP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIT OF REPETITIVE TRAINING",
+      "words": [
+        "DRILL",
+        "ROUTINE",
+        "EXERCISE",
+        "PRACTICE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "U.S.-BASED AIRLINES",
+      "words": [
+        "SPIRIT",
+        "AMERICAN",
+        "UNITED",
+        "FRONTIER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEGINNING WITH DAY ABBREVIATIONS",
+      "words": [
+        "WEDDING",
+        "FRIAR",
+        "SUNDRY",
+        "MONKEY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:44.947Z"
+}

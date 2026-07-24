@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 774,
+  "nytId": 809,
+  "date": "2025-07-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COLOSSAL",
+      "words": [
+        "GIANT",
+        "TITANIC",
+        "GREAT",
+        "MAMMOTH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LEAVE QUICKLY",
+      "words": [
+        "SPLIT",
+        "JET",
+        "BOUNCE",
+        "DIP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A BASKETBALL HOOP",
+      "words": [
+        "POLE",
+        "RIM",
+        "NET",
+        "BACKBOARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF SYNONYMS FOR “NAB”",
+      "words": [
+        "STEEL",
+        "LUTE",
+        "KNICK",
+        "RABE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:59:56.349Z"
+}

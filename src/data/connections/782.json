@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 782,
+  "nytId": 826,
+  "date": "2025-08-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "APTITUDE",
+      "words": [
+        "FACULTY",
+        "BENT",
+        "GIFT",
+        "FLAIR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SILENT “W”",
+      "words": [
+        "PLAYWRIGHT",
+        "WREATH",
+        "SWORD",
+        "WRAP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LEGENDS OF CLASSIC HOLLYWOOD",
+      "words": [
+        "DEAN",
+        "TEMPLE",
+        "GARLAND",
+        "GABLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HIT THE ___",
+      "words": [
+        "ROOF",
+        "HAY",
+        "JACKPOT",
+        "ROAD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:00:18.481Z"
+}

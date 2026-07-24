@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 461,
+  "nytId": 494,
+  "date": "2024-09-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WINE BOTTLE INFO",
+      "words": [
+        "VINTAGE",
+        "GRAPE",
+        "REGION",
+        "WINERY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONSOLE INPUTS",
+      "words": [
+        "SWITCH",
+        "SLIDER",
+        "BUTTON",
+        "KNOB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PREFIXES",
+      "words": [
+        "RETRO",
+        "SUB",
+        "SUPER",
+        "PRO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ KING",
+      "words": [
+        "LION",
+        "BURGER",
+        "PROM",
+        "CALIFORNIA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:39:24.475Z"
+}

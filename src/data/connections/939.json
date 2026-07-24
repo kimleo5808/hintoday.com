@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 939,
+  "nytId": 997,
+  "date": "2026-01-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS YOU CAN DO ON SOCIAL MEDIA",
+      "words": [
+        "LIKE",
+        "POST",
+        "COMMENT",
+        "LURK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FURTHEST POINT",
+      "words": [
+        "POLE",
+        "EXTREME",
+        "END",
+        "OPPOSITE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ART MOVEMENTS, WITH \"-ISM\"",
+      "words": [
+        "BRUTAL",
+        "IMPRESSION",
+        "REAL",
+        "MANNER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"V\" MIGHT MEAN",
+      "words": [
+        "VERY",
+        "FIVE",
+        "VERSUS",
+        "VOLT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:47.843Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 934,
+  "nytId": 991,
+  "date": "2025-12-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HAPPY NEW YEAR!",
+      "words": [
+        "CHAMPAGNE FLUTE",
+        "NOISEMAKER",
+        "FIREWORKS",
+        "BALL DROP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACES WHERE THINGS DISAPPEAR",
+      "words": [
+        "BERMUDA TRIANGLE",
+        "DRYER",
+        "COUCH CUSHIONS",
+        "BLACK HOLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH PHILADELPHIA",
+      "words": [
+        "ROCKY",
+        "LIBERTY BELL",
+        "CHEESESTEAK",
+        "BROTHERLY LOVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH BODIES OF WATER",
+      "words": [
+        "SOUND BARRIER",
+        "SEA BASS",
+        "CHANNEL SURF",
+        "BAY LEAF"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:34.045Z"
+}

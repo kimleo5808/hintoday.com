@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 994,
+  "nytId": 1075,
+  "date": "2026-03-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LITTLE BITE",
+      "words": [
+        "FINGER FOOD",
+        "TAPA",
+        "CANAPÉ",
+        "HORS D'OEUVRE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONSTRUCTION EQUIPMENT",
+      "words": [
+        "LADDER",
+        "HARD HAT",
+        "NAIL GUN",
+        "TOOL BELT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "VACATION EMOJI",
+      "words": [
+        "PALM TREE",
+        "AIRPLANE",
+        "LUGGAGE",
+        "SMILING FACE WITH SUNGLASSES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS YOU DON'T EAT THAT END IN FOODS",
+      "words": [
+        "KNUCKLE SANDWICH",
+        "JOHANNESBURGER",
+        "LICORICE PIZZA",
+        "COPYPASTA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:12.760Z"
+}

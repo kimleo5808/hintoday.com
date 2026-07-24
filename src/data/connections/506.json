@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 506,
+  "nytId": 532,
+  "date": "2024-10-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IN PRISTINE CONDITION",
+      "words": [
+        "NEW",
+        "ORIGINAL",
+        "MINT",
+        "UNUSED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MEDICAL ROLES",
+      "words": [
+        "FELLOW",
+        "ATTENDING",
+        "RESIDENT",
+        "INTERN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SINGULAR NOUN IN A FAMOUS “JULIUS CAESAR” LINE",
+      "words": [
+        "ROMAN",
+        "EAR",
+        "FRIEND",
+        "COUNTRYMAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ SQUARE",
+      "words": [
+        "TIMES",
+        "TOWN",
+        "POCKET",
+        "PERFECT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:36.978Z"
+}

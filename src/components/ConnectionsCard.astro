@@ -1,0 +1,44 @@
+---
+// Recent-answer card for Connections (word game — no flag/country). Shows the
+// puzzle number, the four difficulty-colour dots, editor + date, and a CTA.
+// Spoiler-light: no group titles or words. Reused on money / yesterday / hub.
+import { formatShortDate, COLOUR_HEX, type ConnectionsPuzzle } from '../lib/connections';
+
+export interface Props {
+  puzzle: ConnectionsPuzzle;
+  href: string;
+  isToday?: boolean;
+  accent?: string;
+}
+const { puzzle, href, isToday = false, accent = '#4f46e5' } = Astro.props;
+const dateLabel = formatShortDate(`${puzzle.date}T12:00:00Z`);
+const order: Array<'yellow' | 'green' | 'blue' | 'purple'> = ['yellow', 'green', 'blue', 'purple'];
+---
+
+<a class:list={['ccard', { today: isToday }]} href={href} style={`--accent:${accent}`}>
+  <div class="cc-head">
+    <span class="cc-num">Connections #{puzzle.puzzleNumber}</span>
+    {isToday && <span class="cc-today">Today</span>}
+  </div>
+  <div class="cc-dots" aria-hidden="true">
+    {order.map((c) => (<span class="cc-dot" style={`--c:${COLOUR_HEX[c]}`}></span>))}
+  </div>
+  <div class="cc-foot">
+    <span class="cc-date">{dateLabel}{puzzle.editor ? ` · ${puzzle.editor}` : ''}</span>
+    <span class="cc-cta">View answer →</span>
+  </div>
+</a>
+
+<style>
+  .ccard { display: flex; flex-direction: column; gap: 0.75rem; padding: 1.2rem 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; height: 100%; }
+  .ccard:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
+  .ccard.today { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); background: color-mix(in srgb, var(--accent) 5%, var(--card)); }
+  .cc-head { display: flex; align-items: center; gap: 0.6rem; }
+  .cc-num { font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; color: var(--fg); }
+  .cc-today { margin-left: auto; font-size: 0.6rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #fff; background: var(--accent); padding: 0.2rem 0.5rem; border-radius: 6px; }
+  .cc-dots { display: flex; gap: 0.45rem; }
+  .cc-dot { width: 22px; height: 22px; border-radius: 7px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.12); }
+  .cc-foot { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: auto; padding-top: 0.7rem; border-top: 1px solid var(--line); }
+  .cc-date { font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cc-cta { font-size: 0.84rem; font-weight: 700; color: var(--accent); flex: 0 0 auto; }
+</style>

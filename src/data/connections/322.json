@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 322,
+  "nytId": 329,
+  "date": "2024-04-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PASSIONATE, AS A FEELING",
+      "words": [
+        "FIERCE",
+        "DEEP",
+        "INTENSE",
+        "EXTREME"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BANG INTO",
+      "words": [
+        "RAM",
+        "BUMP",
+        "BUTT",
+        "KNOCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANALOG TV INTERFERENCE",
+      "words": [
+        "SNOW",
+        "NOISE",
+        "FUZZ",
+        "STATIC"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ MARY",
+      "words": [
+        "PROUD",
+        "VIRGIN",
+        "HAIL",
+        "BLOODY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:32:33.705Z"
+}

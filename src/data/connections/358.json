@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 358,
+  "nytId": 382,
+  "date": "2024-06-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REMOVE, AS BODY HAIR",
+      "words": [
+        "WAX",
+        "THREAD",
+        "LASER",
+        "PLUCK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TWIST AROUND",
+      "words": [
+        "SPOOL",
+        "WIND",
+        "WRAP",
+        "COIL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS MADE OF CELLS",
+      "words": [
+        "SOLAR PANEL",
+        "HONEYCOMB",
+        "SPREADSHEET",
+        "ORGANISM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "B-___",
+      "words": [
+        "SCHOOL",
+        "MOVIE",
+        "BALL",
+        "VITAMIN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:34:14.818Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 991,
+  "nytId": 1073,
+  "date": "2026-02-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PIVOTAL POINT",
+      "words": [
+        "MILESTONE",
+        "WATERSHED",
+        "LANDMARK",
+        "CROSSROADS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GREEN THINGS",
+      "words": [
+        "SHAMROCK",
+        "GRASSHOPPER",
+        "STATUE OF LIBERTY",
+        "WASABI"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ELEMENTS OF JOKE-TELLING",
+      "words": [
+        "PUNCHLINE",
+        "TIMING",
+        "SETUP",
+        "CALLBACK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "\"___ PLEASE\"",
+      "words": [
+        "DRUMROLL",
+        "PRETTY",
+        "CHECK",
+        "ATTENTION"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:30:03.738Z"
+}

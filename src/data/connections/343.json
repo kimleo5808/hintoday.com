@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 343,
+  "nytId": 356,
+  "date": "2024-05-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AFFLUENT",
+      "words": [
+        "LOADED",
+        "FLUSH",
+        "RICH",
+        "WEALTHY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CUT INTO PIECES",
+      "words": [
+        "DICE",
+        "CUBE",
+        "CHOP",
+        "MINCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OLD-FASHIONED",
+      "words": [
+        "SQUARE",
+        "STRAIGHT",
+        "STUFFY",
+        "TRADITIONAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FRUIT HOMOPHONES",
+      "words": [
+        "PAIR",
+        "BURY",
+        "CURRENT",
+        "LEACHY"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:33:36.154Z"
+}

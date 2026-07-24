@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 70,
+  "nytId": 70,
+  "date": "2023-08-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CAMPING SUPPLIES",
+      "words": [
+        "COOLER",
+        "TENT",
+        "LANTERN",
+        "SLEEPING BAG"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INSULT",
+      "words": [
+        "DIG",
+        "BARB",
+        "JAB",
+        "DISS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TINY",
+      "words": [
+        "MINUTE",
+        "SLIGHT",
+        "SMALL",
+        "WEE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HAPPY ___",
+      "words": [
+        "MEAL",
+        "HOUR",
+        "MEDIUM",
+        "CAMPER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:14:23.248Z"
+}

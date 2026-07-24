@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 132,
+  "nytId": 132,
+  "date": "2023-10-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TABLEWARE",
+      "words": [
+        "PLATE",
+        "DISH",
+        "SAUCER",
+        "BOWL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NONSENSE",
+      "words": [
+        "BALONEY",
+        "CROCK",
+        "BUNK",
+        "TRIPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BRA PARTS",
+      "words": [
+        "HOOK",
+        "WIRE",
+        "CUP",
+        "STRAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ACRONYMS",
+      "words": [
+        "SPAM",
+        "RADAR",
+        "LASER",
+        "SCUBA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:42:14.944Z"
+}

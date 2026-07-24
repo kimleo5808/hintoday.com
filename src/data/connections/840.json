@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 840,
+  "nytId": 880,
+  "date": "2025-09-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BACKING",
+      "words": [
+        "AEGIS",
+        "SHIELD",
+        "GUARD",
+        "PROTECTION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MALICIOUS SOFTWARE",
+      "words": [
+        "WORM",
+        "TROJAN HORSE",
+        "BACKDOOR",
+        "VIRUS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GUM BRANDS",
+      "words": [
+        "TRIDENT",
+        "EXTRA",
+        "ORBIT",
+        "ICE BREAKERS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "N.F.L. TEAM LOGOS",
+      "words": [
+        "BUFFALO",
+        "LIGHTNING BOLT",
+        "HORSESHOE",
+        "FLEUR-DE-LIS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:07:59.543Z"
+}

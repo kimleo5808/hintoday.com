@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 230,
+  "nytId": 233,
+  "date": "2024-01-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HURT",
+      "words": [
+        "SMART",
+        "STING",
+        "BURN",
+        "ACHE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LOOK AFTER",
+      "words": [
+        "MIND",
+        "WATCH",
+        "GUARD",
+        "TEND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SOUGHT AFTER IN \"THE WIZARD OF OZ\"",
+      "words": [
+        "HEART",
+        "COURAGE",
+        "BRAIN",
+        "HOME"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SILENT \"W\"",
+      "words": [
+        "WRIST",
+        "WRONG",
+        "ANSWER",
+        "TWO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:44.646Z"
+}

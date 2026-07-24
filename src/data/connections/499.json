@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 499,
+  "nytId": 529,
+  "date": "2024-10-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BRAND-NAME",
+      "words": [
+        "DESIGNER",
+        "LUXURY",
+        "HAUTE",
+        "HIGH-END"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DEVISE",
+      "words": [
+        "ENGINEER",
+        "HATCH",
+        "MASTERMIND",
+        "CONCOCT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NASA SPACECRAFT",
+      "words": [
+        "GALILEO",
+        "VIKING",
+        "PIONEER",
+        "VOYAGER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GAMES WHERE YOU SAY THE GAME’S NAME",
+      "words": [
+        "TAG",
+        "MARCO POLO",
+        "BINGO",
+        "UNO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:41:16.231Z"
+}

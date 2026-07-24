@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 291,
+  "nytId": 296,
+  "date": "2024-03-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXITED",
+      "words": [
+        "DEPARTED",
+        "LEFT",
+        "SPLIT",
+        "WENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONE FLYING AN AIRPLANE",
+      "words": [
+        "AVIATOR",
+        "ACE",
+        "FLIER",
+        "PILOT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF WHALES",
+      "words": [
+        "BLUE",
+        "GRAY",
+        "RIGHT",
+        "FIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH SLOTS",
+      "words": [
+        "CASINO",
+        "SPATULA",
+        "ATM",
+        "SCHEDULE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:30:55.570Z"
+}

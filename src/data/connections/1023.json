@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1023,
+  "nytId": 1110,
+  "date": "2026-03-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IMITATION",
+      "words": [
+        "ERSATZ",
+        "DUMMY",
+        "MOCK",
+        "FAUX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLAY AROUND (WITH)",
+      "words": [
+        "TINKER",
+        "TOY",
+        "FUTZ",
+        "MESS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CAR RENTAL COMPANIES",
+      "words": [
+        "DOLLAR",
+        "HERTZ",
+        "BUDGET",
+        "AVIS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SNACK BRANDS PLUS STARTING LETTER",
+      "words": [
+        "FRITZ",
+        "YUTZ",
+        "PLAYS",
+        "TRUFFLES"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:31:31.687Z"
+}

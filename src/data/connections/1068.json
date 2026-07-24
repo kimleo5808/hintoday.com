@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1068,
+  "nytId": 1147,
+  "date": "2026-05-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PREMONITION",
+      "words": [
+        "SIXTH SENSE",
+        "INTUITION",
+        "GUT FEELING",
+        "HUNCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CELLPHONE MODES",
+      "words": [
+        "SILENT",
+        "RING",
+        "DO NOT DISTURB",
+        "VIBRATE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BAD THINGS TO DO IN MODERN DATING",
+      "words": [
+        "GHOST",
+        "BREADCRUMB",
+        "CATFISH",
+        "LOVE BOMB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PHRASES WHOSE SECOND WORDS INCLUDE THEIR FIRST WORD",
+      "words": [
+        "THE OTHERS",
+        "ALL HALLOWS",
+        "ARM WARMER",
+        "AIR CAIRO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:34.789Z"
+}

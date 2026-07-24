@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 812,
+  "nytId": 853,
+  "date": "2025-08-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CRITICIZE HARSHLY",
+      "words": [
+        "ROAST",
+        "FLAME",
+        "BLAST",
+        "BASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMMON COMPONENTS OF BOARD GAMES",
+      "words": [
+        "CARDS",
+        "DICE",
+        "PIECES",
+        "BOARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HETERONYMS",
+      "words": [
+        "BASS",
+        "DOES",
+        "AXES",
+        "COORDINATE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___STICKS",
+      "words": [
+        "DRUM",
+        "FISH",
+        "FIDDLE",
+        "CHOP"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:06:41.678Z"
+}

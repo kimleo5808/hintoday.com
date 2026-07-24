@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 165,
+  "nytId": 165,
+  "date": "2023-11-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOODS WITH CRUSTS",
+      "words": [
+        "TURNOVER",
+        "PIE",
+        "TART",
+        "PASTY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ENDING IN A SILENT “T”",
+      "words": [
+        "BOUQUET",
+        "PARFAIT",
+        "RAPPORT",
+        "RAGOUT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COUNTRIES WITH RED AND WHITE FLAGS",
+      "words": [
+        "TURKEY",
+        "POLAND",
+        "TUNISIA",
+        "JAPAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "N.B.A. GREATS",
+      "words": [
+        "CURRY",
+        "BIRD",
+        "JORDAN",
+        "JAMES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:24:19.838Z"
+}

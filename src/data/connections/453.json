@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 453,
+  "nytId": 483,
+  "date": "2024-09-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUANTITY",
+      "words": [
+        "COUNT",
+        "NUMBER",
+        "TOTAL",
+        "AMOUNT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INCIDENT",
+      "words": [
+        "EPISODE",
+        "MATTER",
+        "AFFAIR",
+        "EVENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS RECEIVED IN THE MAIL",
+      "words": [
+        "CATALOG",
+        "LETTER",
+        "BILL",
+        "CARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “SPRING” MIGHT REFER TO",
+      "words": [
+        "COIL",
+        "SEASON",
+        "BOUNCE",
+        "GEYSER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:03.954Z"
+}

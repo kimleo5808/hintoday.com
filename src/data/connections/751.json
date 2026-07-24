@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 751,
+  "nytId": 789,
+  "date": "2025-07-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STEAL",
+      "words": [
+        "NICK",
+        "POCKET",
+        "PALM",
+        "PINCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DO SOME GROOMING",
+      "words": [
+        "SHAVE",
+        "DRESS",
+        "BRUSH",
+        "SHOWER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DAPPER",
+      "words": [
+        "TIDY",
+        "SMART",
+        "SHARP",
+        "NEAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___STONE",
+      "words": [
+        "KEY",
+        "TOUCH",
+        "MILE",
+        "BIRTH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:58:50.562Z"
+}

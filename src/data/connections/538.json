@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 538,
+  "nytId": 565,
+  "date": "2024-11-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DANCE STYLES",
+      "words": [
+        "MODERN",
+        "SWING",
+        "TAP",
+        "JAZZ"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STEAL",
+      "words": [
+        "PALM",
+        "POCKET",
+        "SWIPE",
+        "LIFT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PERFORM WELL ON",
+      "words": [
+        "ROCK",
+        "NAIL",
+        "ACE",
+        "CRUSH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BALL PITCHES",
+      "words": [
+        "FAST",
+        "SCREW",
+        "KNUCKLE",
+        "CURVE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:43:05.516Z"
+}

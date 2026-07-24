@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 998,
+  "nytId": 1078,
+  "date": "2026-03-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BITS OF HARDWARE",
+      "words": [
+        "BOLT",
+        "NUT",
+        "WASHER",
+        "SCREW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACES WHERE IDEAS ARE DEVELOPED",
+      "words": [
+        "SANDBOX",
+        "LAB",
+        "INCUBATOR",
+        "TEST BED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GO BACK AND FORTH",
+      "words": [
+        "ALTERNATE",
+        "TOGGLE",
+        "SEESAW",
+        "SWITCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"SUB\" MIGHT REFER TO",
+      "words": [
+        "HERO",
+        "REPLACEMENT",
+        "BELOW",
+        "SUBMARINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:22.438Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 60,
+  "nytId": 60,
+  "date": "2023-08-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HORROR FRANCHISES",
+      "words": [
+        "SAW",
+        "SCREAM",
+        "RING",
+        "PURGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPORTS VENUES",
+      "words": [
+        "DIAMOND",
+        "COURT",
+        "FIELD",
+        "RINK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MAKE HAPPY",
+      "words": [
+        "CHARM",
+        "PLEASE",
+        "TICKLE",
+        "DELIGHT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "JEWELRY",
+      "words": [
+        "PENDANT",
+        "BANGLE",
+        "ANKLET",
+        "BROOCH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:54.935Z"
+}

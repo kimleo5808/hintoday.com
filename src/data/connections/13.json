@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 13,
+  "nytId": 13,
+  "date": "2023-06-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AIRLINES",
+      "words": [
+        "FRONTIER",
+        "SPIRIT",
+        "VIRGIN",
+        "UNITED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GREEK LETTERS",
+      "words": [
+        "IOTA",
+        "DELTA",
+        "CHI",
+        "BETA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SILENT “G”",
+      "words": [
+        "GNOME",
+        "GNOCCHI",
+        "GNAW",
+        "GNAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES",
+      "words": [
+        "KNEW",
+        "NEW",
+        "NU",
+        "GNU"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:01:31.238Z"
+}

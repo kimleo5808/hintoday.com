@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 631,
+  "nytId": 659,
+  "date": "2025-03-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BE AT LEISURE",
+      "words": [
+        "LOAF",
+        "LOUNGE",
+        "CHILL",
+        "REST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FORMATS OF GOLD",
+      "words": [
+        "LEAF",
+        "BAR",
+        "COIN",
+        "NUGGET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CYLINDER OF MATERIAL",
+      "words": [
+        "ROLL",
+        "SCROLL",
+        "BOLT",
+        "REEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SEEN IN “THE FLINTSTONES”",
+      "words": [
+        "BONE",
+        "DINOSAUR",
+        "CLUB",
+        "RUBBLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:48:05.138Z"
+}

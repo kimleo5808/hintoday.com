@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 319,
+  "nytId": 330,
+  "date": "2024-04-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LAB EQUIPMENT",
+      "words": [
+        "MICROSCOPE",
+        "BEAKER",
+        "DROPPER",
+        "GOGGLES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NEXUS",
+      "words": [
+        "HEART",
+        "NUCLEUS",
+        "CENTER",
+        "HUB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPREADSHEET TERMS",
+      "words": [
+        "SHEET",
+        "CELL",
+        "FORMULA",
+        "SORT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ LANGUAGE",
+      "words": [
+        "BODY",
+        "SIGN",
+        "LOVE",
+        "ROMANCE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:32:22.278Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1,
+  "nytId": 1,
+  "date": "2023-06-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WET WEATHER",
+      "words": [
+        "SNOW",
+        "HAIL",
+        "RAIN",
+        "SLEET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NBA TEAMS",
+      "words": [
+        "HEAT",
+        "BUCKS",
+        "JAZZ",
+        "NETS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KEYBOARD KEYS",
+      "words": [
+        "SHIFT",
+        "TAB",
+        "RETURN",
+        "OPTION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PALINDROMES",
+      "words": [
+        "LEVEL",
+        "KAYAK",
+        "RACECAR",
+        "MOM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:00:54.579Z"
+}

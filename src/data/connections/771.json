@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 771,
+  "nytId": 810,
+  "date": "2025-07-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ADDITIONAL PERK",
+      "words": [
+        "EXTRA",
+        "ICING",
+        "BONUS",
+        "GRAVY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PHASE TRANSITIONS FOR LIQUIDS",
+      "words": [
+        "FREEZING",
+        "CONDENSATION",
+        "MELTING",
+        "VAPORIZATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONCEPTS FROM “SEINFELD”",
+      "words": [
+        "SHRINKAGE",
+        "YADA YADA",
+        "REGIFTING",
+        "FESTIVUS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT ' CAN INDICATE",
+      "words": [
+        "FOOT",
+        "CONTRACTION",
+        "POSSESSIVE",
+        "QUOTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:49.479Z"
+}

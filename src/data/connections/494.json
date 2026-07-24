@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 494,
+  "nytId": 525,
+  "date": "2024-10-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GRASSY AREA",
+      "words": [
+        "PARK",
+        "YARD",
+        "GREEN",
+        "LAWN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DEAL WITH",
+      "words": [
+        "ADDRESS",
+        "FIELD",
+        "HANDLE",
+        "ANSWER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOVIES WITH “S” REMOVED",
+      "words": [
+        "CAR",
+        "JAW",
+        "SWINGER",
+        "GOODFELLA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ LAW",
+      "words": [
+        "HARVARD",
+        "LEMON",
+        "NATURAL",
+        "CRIMINAL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:01.444Z"
+}

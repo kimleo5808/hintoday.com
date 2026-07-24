@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 297,
+  "nytId": 302,
+  "date": "2024-04-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MODEL FOR REFERENCE",
+      "words": [
+        "STANDARD",
+        "YARDSTICK",
+        "GAUGE",
+        "BENCHMARK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "POKER ACTIONS",
+      "words": [
+        "FOLD",
+        "CHECK",
+        "CALL",
+        "BET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SKIN TYPES",
+      "words": [
+        "NORMAL",
+        "DRY",
+        "OILY",
+        "COMBINATION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF U.S. STATES",
+      "words": [
+        "MASS",
+        "MARY",
+        "WASH",
+        "KENT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:14.039Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 989,
+  "nytId": 1066,
+  "date": "2026-02-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CALCIUM-BASED STRUCTURES",
+      "words": [
+        "BONES",
+        "CORAL",
+        "SHELLS",
+        "TEETH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SYMBOLS OF SCOTLAND",
+      "words": [
+        "SCOTTIE",
+        "THISTLE",
+        "TARTAN",
+        "BAGPIPES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMOUS PLAYWRIGHTS",
+      "words": [
+        "COWARD",
+        "CHEKHOV",
+        "SHAW",
+        "MILLER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BEAM",
+      "words": [
+        "LASER",
+        "JIM",
+        "BALANCE",
+        "TRACTOR"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:29:56.485Z"
+}

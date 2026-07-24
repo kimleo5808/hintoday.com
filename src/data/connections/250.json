@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 250,
+  "nytId": 258,
+  "date": "2024-02-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMFY SHOES",
+      "words": [
+        "CROC",
+        "MOCCASIN",
+        "SLIPPER",
+        "LOAFER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS MADE WITH FEATHERS",
+      "words": [
+        "PILLOW",
+        "SHUTTLECOCK",
+        "BOA",
+        "HEADDRESS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PROGRAMMING LANGUAGES",
+      "words": [
+        "RUBY",
+        "PYTHON",
+        "BASIC",
+        "JAVA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT CAN STRIKE",
+      "words": [
+        "COBRA",
+        "LIGHTNING",
+        "INSPIRATION",
+        "UNION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:28:47.106Z"
+}

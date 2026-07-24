@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1065,
+  "nytId": 1145,
+  "date": "2026-05-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVE STEALTHILY, WITH \"IN\"",
+      "words": [
+        "CREEP",
+        "SLIP",
+        "STEAL",
+        "SNEAK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF SCHEMES",
+      "words": [
+        "COLOR",
+        "PYRAMID",
+        "RHYME",
+        "PONZI"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DETECTIVE MOVIES",
+      "words": [
+        "KNIVES OUT",
+        "CHINATOWN",
+        "SEVEN",
+        "VERTIGO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BODY PARTS SURROUNDED BY TWO LETTERS",
+      "words": [
+        "SHANDY",
+        "KARMA",
+        "KEYED",
+        "ELEGY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:27.364Z"
+}

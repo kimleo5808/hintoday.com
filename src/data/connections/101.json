@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 101,
+  "nytId": 101,
+  "date": "2023-09-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REPLACEMENT",
+      "words": [
+        "EXTRA",
+        "COPY",
+        "BACKUP",
+        "SPARE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOWLING",
+      "words": [
+        "BALL",
+        "PIN",
+        "ALLEY",
+        "LANE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMON SWAG ITEMS",
+      "words": [
+        "MUG",
+        "TEE",
+        "PEN",
+        "TOTE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NUMBER HOMOPHONES",
+      "words": [
+        "WON",
+        "TOO",
+        "ATE",
+        "FOR"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:16:01.998Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 541,
+  "nytId": 569,
+  "date": "2024-12-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SOPRANOS",
+      "words": [
+        "JUNIOR",
+        "TONY",
+        "MEADOW",
+        "CARMELA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FAMILIAL NICKNAMES",
+      "words": [
+        "GRAMMY",
+        "POP",
+        "MUMMY",
+        "CUZ"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“SESAME STREET” CHARACTERS",
+      "words": [
+        "COOKIE",
+        "OSCAR",
+        "COUNT",
+        "SNUFFY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NAMES THAT SOUND LIKE TWO LETTERS",
+      "words": [
+        "EMMY",
+        "KATIE",
+        "CECE",
+        "EDIE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:43:16.238Z"
+}

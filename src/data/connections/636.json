@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 636,
+  "nytId": 666,
+  "date": "2025-03-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FAUX",
+      "words": [
+        "FAKE",
+        "MOCK",
+        "IMITATION",
+        "ARTIFICIAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WASHING MACHINE CYCLES/SETTINGS",
+      "words": [
+        "SPIN",
+        "COTTON",
+        "DELICATE",
+        "BULKY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS SAID FREQUENTLY IN THE “BILL AND TED” MOVIES",
+      "words": [
+        "EXCELLENT",
+        "TOTALLY",
+        "BOGUS",
+        "DUDE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BOX",
+      "words": [
+        "SHADOW",
+        "JUKE",
+        "SOAP",
+        "CHATTER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:48:17.886Z"
+}

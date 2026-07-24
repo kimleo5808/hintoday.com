@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 546,
+  "nytId": 577,
+  "date": "2024-12-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PUNCH",
+      "words": [
+        "SLUG",
+        "SOCK",
+        "BELT",
+        "BLOW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CRAM",
+      "words": [
+        "SANDWICH",
+        "SHOEHORN",
+        "WEDGE",
+        "SQUEEZE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMPANIES NAMED AFTER ANIMALS",
+      "words": [
+        "CATERPILLAR",
+        "PUMA",
+        "DOVE",
+        "GREYHOUND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF MUSIC GENRES",
+      "words": [
+        "SEOUL",
+        "WRAP",
+        "METTLE",
+        "INDY"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:43:33.273Z"
+}

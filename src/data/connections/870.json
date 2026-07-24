@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 870,
+  "nytId": 914,
+  "date": "2025-10-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BANALITY",
+      "words": [
+        "CHESTNUT",
+        "TROPE",
+        "CLICHÉ",
+        "PLATITUDE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IN THE KNOW",
+      "words": [
+        "HIP",
+        "WISE",
+        "AWARE",
+        "SAVVY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "REMOTE CONTROL BUTTONS",
+      "words": [
+        "HOME",
+        "SELECT",
+        "BACK",
+        "MENU"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ONE-NAMED SINGER PLUS STARTING LETTER",
+      "words": [
+        "PELVIS",
+        "GUSHER",
+        "KENYA",
+        "OCHER"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:19:36.215Z"
+}

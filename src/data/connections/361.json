@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 361,
+  "nytId": 388,
+  "date": "2024-06-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVE TO ACTION",
+      "words": [
+        "DRIVE",
+        "PUSH",
+        "PROMPT",
+        "PROPEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UNO CARDS",
+      "words": [
+        "WILD",
+        "REVERSE",
+        "DRAW",
+        "SKIP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HAIL SIZE COMPARISONS",
+      "words": [
+        "MARBLE",
+        "BASEBALL",
+        "PEA",
+        "GRAPEFRUIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PLACES WITH BENCHES",
+      "words": [
+        "GYM",
+        "PARK",
+        "DUGOUT",
+        "COURTROOM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:26.274Z"
+}

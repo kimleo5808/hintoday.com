@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 277,
+  "nytId": 277,
+  "date": "2024-03-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BOX OFFICE VICTORY",
+      "words": [
+        "WINNER",
+        "HIT",
+        "SUCCESS",
+        "SMASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VOLLEYBALL MOVES",
+      "words": [
+        "SPIKE",
+        "BUMP",
+        "SET",
+        "SERVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HOMOPHONES OF GREEK LETTERS",
+      "words": [
+        "PIE",
+        "NEW",
+        "ROW",
+        "MOO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___-O",
+      "words": [
+        "DAY",
+        "JELL",
+        "JACKIE",
+        "DADDY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:30:14.982Z"
+}

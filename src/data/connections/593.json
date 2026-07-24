@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 593,
+  "nytId": 623,
+  "date": "2025-01-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONTEMPLATE",
+      "words": [
+        "BROOD",
+        "REFLECT",
+        "MUSE",
+        "PONDER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RUDE THINGS TO DO",
+      "words": [
+        "LITTER",
+        "POINT",
+        "STARE",
+        "INTERRUPT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "VOCATION",
+      "words": [
+        "TRADE",
+        "LINE",
+        "WORK",
+        "CRAFT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PATCH",
+      "words": [
+        "NICOTINE",
+        "ROUGH",
+        "CABBAGE",
+        "SOUL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:46:16.176Z"
+}

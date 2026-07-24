@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 717,
+  "nytId": 762,
+  "date": "2025-05-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONNECT",
+      "words": [
+        "BRIDGE",
+        "LINK",
+        "UNITE",
+        "JOIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A BIKE",
+      "words": [
+        "WHEEL",
+        "CHAIN",
+        "PEDAL",
+        "SADDLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BEST PICTURE WINNERS SINCE 2000",
+      "words": [
+        "CHICAGO",
+        "MOONLIGHT",
+        "GLADIATOR",
+        "CRASH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MUSIC GENRES PLUS A LETTER",
+      "words": [
+        "POPE",
+        "ROCKY",
+        "BLUEST",
+        "SKAT"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:57:17.857Z"
+}

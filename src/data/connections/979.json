@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 979,
+  "nytId": 1033,
+  "date": "2026-02-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UPTICK",
+      "words": [
+        "SPIKE",
+        "JUMP",
+        "HIKE",
+        "RISE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PROTUBERANCE",
+      "words": [
+        "LUMP",
+        "BUMP",
+        "MOUND",
+        "HUMP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TOM HANKS ROLES",
+      "words": [
+        "GUMP",
+        "SULLY",
+        "WOODY",
+        "PHILLIPS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE \"MINT\"",
+      "words": [
+        "SPEAR",
+        "JUNIOR",
+        "BREATH",
+        "PEPPER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:32.083Z"
+}

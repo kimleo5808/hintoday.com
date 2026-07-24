@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 36,
+  "nytId": 36,
+  "date": "2023-07-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MARSUPIALS",
+      "words": [
+        "WOMBAT",
+        "KANGAROO",
+        "KOALA",
+        "WALLABY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CHOCOLATE BARS",
+      "words": [
+        "MARS",
+        "CHUNKY",
+        "CRUNCH",
+        "MOUNDS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR MONEY",
+      "words": [
+        "PAPER",
+        "CHEDDAR",
+        "DOUGH",
+        "STACKS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NAKED ___",
+      "words": [
+        "EYE",
+        "TRUTH",
+        "GUN",
+        "MOLE RAT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:12:43.153Z"
+}

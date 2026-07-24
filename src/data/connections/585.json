@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 585,
+  "nytId": 613,
+  "date": "2025-01-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BUYING AND SELLING",
+      "words": [
+        "MARKET",
+        "TRADE",
+        "BUSINESS",
+        "COMMERCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INSTALLED ON A WALL",
+      "words": [
+        "SWITCH",
+        "OUTLET",
+        "SCONCE",
+        "BASEBOARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPY",
+      "words": [
+        "PLANT",
+        "ASSET",
+        "MOLE",
+        "AGENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ RAT",
+      "words": [
+        "MALL",
+        "GYM",
+        "RUG",
+        "PACK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:45:55.842Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 848,
+  "nytId": 891,
+  "date": "2025-10-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A RECORD PLAYER SETUP",
+      "words": [
+        "TURNTABLE",
+        "PREAMP",
+        "SPEAKER",
+        "AMP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF COATS",
+      "words": [
+        "PEA",
+        "TRENCH",
+        "CAMEL",
+        "DUFFLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT COME ON SPOOLS",
+      "words": [
+        "FILM",
+        "THREAD",
+        "TAPE",
+        "WIRE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH HOMOPHONES OF GREETINGS",
+      "words": [
+        "HAYSTACK",
+        "HAIKU",
+        "YEOMAN",
+        "HELONIUM"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:08:24.154Z"
+}

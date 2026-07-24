@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 843,
+  "nytId": 881,
+  "date": "2025-10-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FAST-MOVING WATER",
+      "words": [
+        "RAPIDS",
+        "CURRENT",
+        "CATARACT",
+        "WHIRLPOOL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CRITICIZE",
+      "words": [
+        "FLAME",
+        "SLAM",
+        "SKEWER",
+        "KNOCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ECHOEY PLACES",
+      "words": [
+        "CANYON",
+        "HALLWAY",
+        "TUNNEL",
+        "ZOOM CALL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PRIZE",
+      "words": [
+        "JURY",
+        "DOOR",
+        "BOOBY",
+        "FIRST"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:08:09.268Z"
+}

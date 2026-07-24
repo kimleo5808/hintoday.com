@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 515,
+  "nytId": 541,
+  "date": "2024-11-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOOD-RELATED JUMBLES",
+      "words": [
+        "SCRAMBLE",
+        "SALAD",
+        "STEW",
+        "HASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PUBLIC STANDING",
+      "words": [
+        "NAME",
+        "CHARACTER",
+        "IMAGE",
+        "REPUTATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INFO ON A MUSEUM PLACARD",
+      "words": [
+        "ARTIST",
+        "YEAR",
+        "MEDIUM",
+        "TITLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ANAGRAMS OF FAMOUS PAINTERS",
+      "words": [
+        "EGADS",
+        "YOGA",
+        "DIAL",
+        "MONTE"
+      ]
+    }
+  ],
+  "purpleTrick": "Anagram",
+  "updatedAt": "2026-07-24T15:41:59.099Z"
+}

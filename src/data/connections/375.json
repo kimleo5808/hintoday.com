@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 375,
+  "nytId": 398,
+  "date": "2024-06-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BITS OF HARDWARE",
+      "words": [
+        "NAIL",
+        "WASHER",
+        "SCREW",
+        "NUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FISHING GEAR",
+      "words": [
+        "FLY",
+        "SINKER",
+        "LINE",
+        "HOOK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HAIR SALON FIXTURES",
+      "words": [
+        "SINK",
+        "DRYER",
+        "MIRROR",
+        "CHAIR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LIGHTNING ___",
+      "words": [
+        "BUG",
+        "BOLT",
+        "STRIKE",
+        "ROD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:35:03.733Z"
+}

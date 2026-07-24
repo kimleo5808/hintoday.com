@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 153,
+  "nytId": 153,
+  "date": "2023-11-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPARSE/LACKING",
+      "words": [
+        "SHORT",
+        "SPARE",
+        "LIGHT",
+        "THIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FUN TIME",
+      "words": [
+        "KICK",
+        "BALL",
+        "BLAST",
+        "RIOT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FILMMAKING EQUIPMENT",
+      "words": [
+        "BOOM",
+        "DOLLY",
+        "TRIPOD",
+        "LENS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“GET A ___!”",
+      "words": [
+        "ROOM",
+        "CLUE",
+        "GRIP",
+        "LIFE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:23:47.173Z"
+}

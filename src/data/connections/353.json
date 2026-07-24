@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 353,
+  "nytId": 370,
+  "date": "2024-05-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOOD",
+      "words": [
+        "EATS",
+        "FARE",
+        "CHOW",
+        "GRUB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PILOT",
+      "words": [
+        "STEER",
+        "GUIDE",
+        "LEAD",
+        "DIRECT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INTIMIDATE",
+      "words": [
+        "BULLY",
+        "RATTLE",
+        "COW",
+        "DAUNT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ MARKET",
+      "words": [
+        "BULL",
+        "MEAT",
+        "STOCK",
+        "FLEA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:34:02.713Z"
+}

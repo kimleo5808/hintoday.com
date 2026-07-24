@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1062,
+  "nytId": 1129,
+  "date": "2026-05-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CANOODLING",
+      "words": [
+        "FIRST BASE",
+        "MAKING OUT",
+        "TONSIL HOCKEY",
+        "NECKING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FIVE-SIDED THINGS",
+      "words": [
+        "SCHOOL CROSSING SIGN",
+        "HOME PLATE",
+        "THE PENTAGON",
+        "JEANS BACK POCKET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNEXPECTED PLACES TO BE \"OUT OF\"",
+      "words": [
+        "LEFT FIELD",
+        "NOWHERE",
+        "THE BLUE",
+        "THIN AIR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN CANDY BRANDS MINUS \"S\"",
+      "words": [
+        "MEMENTO",
+        "PITCHER'S MOUND",
+        "FILM NERD",
+        "BURGER KING WHOPPER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:19.833Z"
+}

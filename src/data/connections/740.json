@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 740,
+  "nytId": 778,
+  "date": "2025-06-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ITEMS IN A SEWING KIT",
+      "words": [
+        "SCISSORS",
+        "BUTTON",
+        "THREAD",
+        "NEEDLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CAPTURE ON VIDEO",
+      "words": [
+        "FILM",
+        "SHOOT",
+        "RECORD",
+        "TAPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PRO WRESTLING ICONS, WITH “THE”",
+      "words": [
+        "ROCK",
+        "SNAKE",
+        "HITMAN",
+        "UNDERTAKER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WAX ___",
+      "words": [
+        "SEAL",
+        "POETIC",
+        "PAPER",
+        "MUSEUM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:58:23.129Z"
+}

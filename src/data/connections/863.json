@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 863,
+  "nytId": 903,
+  "date": "2025-10-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLAYING CARDS",
+      "words": [
+        "QUEENS",
+        "KINGS",
+        "JACKS",
+        "ACES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TAKES ON",
+      "words": [
+        "DOES",
+        "ADDRESSES",
+        "HANDLES",
+        "TACKLES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "N.B.A. TEAMS",
+      "words": [
+        "BUCKS",
+        "BULLS",
+        "HORNETS",
+        "SPURS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS YOU CAN CONTROL WITH REMOTES",
+      "words": [
+        "DRONES",
+        "TELEVISIONS",
+        "GARAGE DOORS",
+        "WIIS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:19:18.338Z"
+}

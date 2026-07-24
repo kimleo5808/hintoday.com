@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 534,
+  "nytId": 563,
+  "date": "2024-11-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GOOD THINGS TO GET AT WORK",
+      "words": [
+        "BONUS",
+        "PROMOTION",
+        "RAISE",
+        "EQUITY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DISREGARD",
+      "words": [
+        "OVERLOOK",
+        "DISCOUNT",
+        "FORGET",
+        "IGNORE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CRACKERS",
+      "words": [
+        "CLUB",
+        "RITZ",
+        "ANIMAL",
+        "GOLDFISH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FEATURED IN “ELOISE”",
+      "words": [
+        "PLAZA",
+        "TURTLE",
+        "PUG",
+        "ELOISE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:52.857Z"
+}

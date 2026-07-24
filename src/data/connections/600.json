@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 600,
+  "nytId": 633,
+  "date": "2025-01-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STORAGE CONTAINERS",
+      "words": [
+        "CHEST",
+        "TRUNK",
+        "CASE",
+        "CRATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCHNOZZ",
+      "words": [
+        "SNOOT",
+        "BEAK",
+        "SNOUT",
+        "HONKER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ONES WITH DISCERNING TASTES",
+      "words": [
+        "SNOB",
+        "EXPERT",
+        "CRITIC",
+        "CONNOISSEUR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF SWIMMING STROKES",
+      "words": [
+        "BREAST",
+        "FREE",
+        "BUTTER",
+        "BACK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:33.550Z"
+}

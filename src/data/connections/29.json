@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 29,
+  "nytId": 29,
+  "date": "2023-07-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WINGED INSECTS",
+      "words": [
+        "FLY",
+        "MOTH",
+        "GNAT",
+        "WASP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ARITHMETIC OPERATIONS",
+      "words": [
+        "ADD",
+        "DIVIDE",
+        "SUBTRACT",
+        "MULTIPLY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FISH",
+      "words": [
+        "SKATE",
+        "TANG",
+        "SOLE",
+        "TETRA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CAT",
+      "words": [
+        "COPY",
+        "ALLEY",
+        "COOL",
+        "LAP"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:12:24.534Z"
+}

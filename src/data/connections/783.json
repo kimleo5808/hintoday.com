@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 783,
+  "nytId": 824,
+  "date": "2025-08-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ATTACH WITH ADHESIVE",
+      "words": [
+        "ADHERE",
+        "STICK",
+        "GLUE",
+        "AFFIX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "POLITE TERMS FOR SEX",
+      "words": [
+        "COMMERCE",
+        "CONGRESS",
+        "RELATIONS",
+        "INTIMACY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BOWLING RESULTS",
+      "words": [
+        "STRIKE",
+        "FOUL",
+        "SPLIT",
+        "SPARE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CONTRONYMS (WORDS THAT CAN MEAN OPPOSITE THINGS)",
+      "words": [
+        "CLEAVE",
+        "OVERSIGHT",
+        "GARNISH",
+        "SANCTION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:00:20.735Z"
+}

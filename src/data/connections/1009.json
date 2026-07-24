@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1009,
+  "nytId": 1095,
+  "date": "2026-03-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ANIMAL GROUP NAMES",
+      "words": [
+        "PRIDE",
+        "PACK",
+        "POD",
+        "GAGGLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS ASSOCIATED WITH BEING SLOW",
+      "words": [
+        "SLOTH",
+        "TRAFFIC",
+        "MOLASSES",
+        "GLACIER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SILENT \"W\"",
+      "words": [
+        "TWO",
+        "WRATH",
+        "CARTWRIGHT",
+        "WRESTLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT SOUND LIKE STATE ABBREVIATIONS",
+      "words": [
+        "OKAY",
+        "ANY",
+        "ENVY",
+        "EMMY"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:30:54.254Z"
+}

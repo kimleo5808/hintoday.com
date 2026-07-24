@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 437,
+  "nytId": 458,
+  "date": "2024-08-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COVER WITH A THICK LAYER",
+      "words": [
+        "CAKE",
+        "COAT",
+        "SMEAR",
+        "PLASTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT ARE INFLATED",
+      "words": [
+        "BALLOON",
+        "TIRE",
+        "FLOATIE",
+        "BASKETBALL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CHARTS",
+      "words": [
+        "BAR",
+        "PIE",
+        "BUBBLE",
+        "LINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CLASSIC COCKTAIL TYPES",
+      "words": [
+        "FIZZ",
+        "SLING",
+        "PUNCH",
+        "SOUR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:07.841Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 350,
+  "nytId": 363,
+  "date": "2024-05-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOUND ON A STOVE TOP",
+      "words": [
+        "PAN",
+        "KETTLE",
+        "POT",
+        "GRIDDLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ORNAMENTAL BORDER",
+      "words": [
+        "RUFFLE",
+        "TRIM",
+        "FRINGE",
+        "FRILL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DEPOSIT, WITH “DOWN”",
+      "words": [
+        "LAY",
+        "SET",
+        "PLACE",
+        "PUT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT SOUND LIKE PLURAL LETTERS",
+      "words": [
+        "TEASE",
+        "WISE",
+        "GEEZ",
+        "SEIZE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:33:55.858Z"
+}

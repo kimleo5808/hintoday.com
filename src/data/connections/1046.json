@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1046,
+  "nytId": 1128,
+  "date": "2026-04-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "POTTERY EQUIPMENT",
+      "words": [
+        "WHEEL",
+        "CLAY",
+        "GLAZE",
+        "KILN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WALLOP",
+      "words": [
+        "SLUG",
+        "DECK",
+        "SOCK",
+        "PUNCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS PRONOUNCED DIFFERENT WAYS AS PROPER NOUNS",
+      "words": [
+        "POLISH",
+        "NICE",
+        "HERB",
+        "READING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PICK-UP ___",
+      "words": [
+        "TRUCK",
+        "GAME",
+        "ARTIST",
+        "STICKS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:37:36.784Z"
+}

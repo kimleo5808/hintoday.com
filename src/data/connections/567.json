@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 567,
+  "nytId": 591,
+  "date": "2024-12-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHADES OF RED",
+      "words": [
+        "CHERRY",
+        "MAROON",
+        "BRICK",
+        "RUBY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "APPOINTMENT SPECIFICATIONS",
+      "words": [
+        "DATE",
+        "TIME",
+        "LOCATION",
+        "DURATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DIFFERENT AMOUNTS OF HAIR",
+      "words": [
+        "LOCK",
+        "STRAND",
+        "HEAD",
+        "WISP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TREE HOMOPHONES",
+      "words": [
+        "BEACH",
+        "FUR",
+        "PAIR",
+        "YOU"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:44:59.272Z"
+}

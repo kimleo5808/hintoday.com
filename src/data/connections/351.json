@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 351,
+  "nytId": 374,
+  "date": "2024-05-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AGENCY IN DECISIONMAKING",
+      "words": [
+        "VOTE",
+        "CHOICE",
+        "SAY",
+        "VOICE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DOG COMMANDS",
+      "words": [
+        "DOWN",
+        "SHAKE",
+        "HEEL",
+        "SPEAK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF NOTES",
+      "words": [
+        "FLAT",
+        "QUARTER",
+        "NATURAL",
+        "WHOLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ IRON",
+      "words": [
+        "TIRE",
+        "PUMP",
+        "WAFFLE",
+        "STEAM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:58.116Z"
+}

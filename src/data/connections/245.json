@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 245,
+  "nytId": 255,
+  "date": "2024-02-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MONOTONOUS SOUNDS",
+      "words": [
+        "PURR",
+        "BUZZ",
+        "DRONE",
+        "HUM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOATS",
+      "words": [
+        "DORY",
+        "BARGE",
+        "SCOW",
+        "SLOOP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CAPTAINS",
+      "words": [
+        "NEMO",
+        "AMERICA",
+        "HOOK",
+        "MORGAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PREFIXES WITH -CRACY",
+      "words": [
+        "PLUTO",
+        "AUTO",
+        "DEMO",
+        "BUREAU"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:28:34.692Z"
+}

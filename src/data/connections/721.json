@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 721,
+  "nytId": 759,
+  "date": "2025-06-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LOCAL WATERING HOLE",
+      "words": [
+        "DIVE",
+        "HAUNT",
+        "JOINT",
+        "ESTABLISHMENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMPETE IN A MODERN PENTATHLON",
+      "words": [
+        "FENCE",
+        "SWIM",
+        "RIDE",
+        "SHOOT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENSURE, AS A VICTORY",
+      "words": [
+        "LOCK",
+        "ICE",
+        "GUARANTEE",
+        "CINCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ FUND",
+      "words": [
+        "SLUSH",
+        "HEDGE",
+        "MUTUAL",
+        "TRUST"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:57:30.391Z"
+}

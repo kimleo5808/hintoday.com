@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1115,
+  "nytId": 1193,
+  "date": "2026-06-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DIVIDING STRUCTURES",
+      "words": [
+        "FENCE",
+        "WALL",
+        "HEDGE",
+        "GATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTICIPATE IN SOME WINTER OLYMPICS",
+      "words": [
+        "CURL",
+        "SKATE",
+        "LUGE",
+        "SKI"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMON RECYCLABLES",
+      "words": [
+        "BOX",
+        "BOTTLE",
+        "CAN",
+        "NEWSPAPER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"DRAFT\" MIGHT REFER TO",
+      "words": [
+        "BREEZE",
+        "SKETCH",
+        "ON TAP",
+        "RECRUIT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:37.228Z"
+}

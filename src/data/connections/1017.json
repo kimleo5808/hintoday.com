@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1017,
+  "nytId": 1102,
+  "date": "2026-03-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DESPICABLE",
+      "words": [
+        "LOW",
+        "BASE",
+        "MEAN",
+        "VILE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURES OF A WEDDING",
+      "words": [
+        "CAKE",
+        "RING",
+        "KISS",
+        "VOW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF TRUCKS",
+      "words": [
+        "FOOD",
+        "FIRE",
+        "TOW",
+        "DUMP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HETERONYMS",
+      "words": [
+        "WIND",
+        "ROW",
+        "BOW",
+        "SOW"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:17.525Z"
+}

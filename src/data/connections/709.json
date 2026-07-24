@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 709,
+  "nytId": 747,
+  "date": "2025-05-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ACCOUNT BOOK",
+      "words": [
+        "LEDGER",
+        "LOG",
+        "RECORD",
+        "REGISTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN IN A BARN",
+      "words": [
+        "HORSE",
+        "BALE",
+        "TROUGH",
+        "PITCHFORK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DETECTIVES OF KID-LIT",
+      "words": [
+        "BROWN",
+        "HARDY",
+        "DREW",
+        "HOLMES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “BED”",
+      "words": [
+        "DAY",
+        "WATER",
+        "MURPHY",
+        "CANOPY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:54.640Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 316,
+  "nytId": 324,
+  "date": "2024-04-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SLANG FOR FRIEND",
+      "words": [
+        "BUD",
+        "MATE",
+        "CHUM",
+        "PAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ADJECTIVES FOR A BASEMENT",
+      "words": [
+        "DARK",
+        "COLD",
+        "DANK",
+        "MUSTY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STUBBLE",
+      "words": [
+        "SHADOW",
+        "FUZZ",
+        "WHISKERS",
+        "SCRUFF"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COLLECTION OF MONEY",
+      "words": [
+        "KITTY",
+        "POT",
+        "POOL",
+        "FUND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:10.102Z"
+}

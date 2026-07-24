@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 65,
+  "nytId": 65,
+  "date": "2023-08-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STATES OF MATTER",
+      "words": [
+        "GAS",
+        "LIQUID",
+        "SOLID",
+        "PLASMA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ENERGY",
+      "words": [
+        "JUICE",
+        "STEAM",
+        "SPIRIT",
+        "VIGOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSICAL ELEMENTS",
+      "words": [
+        "WATER",
+        "EARTH",
+        "FIRE",
+        "AIR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH RINGS",
+      "words": [
+        "TREE",
+        "CIRCUS",
+        "SATURN",
+        "WEDDING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:14:08.527Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 290,
+  "nytId": 295,
+  "date": "2024-03-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UPDATE FOR ACCURACY",
+      "words": [
+        "CORRECT",
+        "AMEND",
+        "FIX",
+        "REVISE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "QUARREL",
+      "words": [
+        "ROW",
+        "FIGHT",
+        "TIFF",
+        "SCRAP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GAMES OF CHANCE",
+      "words": [
+        "BINGO",
+        "ROULETTE",
+        "LOTTERY",
+        "WAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CHIP",
+      "words": [
+        "COMPUTER",
+        "BLUE",
+        "POTATO",
+        "POKER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:30:52.552Z"
+}

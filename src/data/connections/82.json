@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 82,
+  "nytId": 82,
+  "date": "2023-09-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DRINK VESSELS",
+      "words": [
+        "STEIN",
+        "TUMBLER",
+        "GOBLET",
+        "SNIFTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WOODWINDS",
+      "words": [
+        "FLUTE",
+        "OBOE",
+        "CLARINET",
+        "SAXOPHONE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AMERICAN POETS",
+      "words": [
+        "POUND",
+        "BISHOP",
+        "FROST",
+        "OLDS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CONSECUTIVE DOUBLE LETTERS",
+      "words": [
+        "COFFEE",
+        "FRICASSEE",
+        "BASSOON",
+        "BALLOON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:15:02.221Z"
+}

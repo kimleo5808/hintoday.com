@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 577,
+  "nytId": 607,
+  "date": "2025-01-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SECTION",
+      "words": [
+        "LIMB",
+        "BRANCH",
+        "WING",
+        "DIVISION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ACCESSORIES FOR PLAYING AN INSTRUMENT",
+      "words": [
+        "PICK",
+        "DRUMSTICK",
+        "BOW",
+        "MALLET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DISTINCTIVE FEATURES OF AN ELEPHANT",
+      "words": [
+        "MEMORY",
+        "TRUNK",
+        "EAR",
+        "TUSK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS MISSPELLED IN NU METAL BAND NAMES",
+      "words": [
+        "BISCUIT",
+        "CORN",
+        "STAINED",
+        "LINCOLN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:26.727Z"
+}

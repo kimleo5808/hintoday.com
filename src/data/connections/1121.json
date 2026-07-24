@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1121,
+  "nytId": 1199,
+  "date": "2026-07-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STUNNING NEWS",
+      "words": [
+        "THUNDERBOLT",
+        "BOMBSHELL",
+        "REVELATION",
+        "SHOCKER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCIENCE FAIR MODEL SUBJECTS",
+      "words": [
+        "ATOM",
+        "VOLCANO",
+        "DNA",
+        "SOLAR SYSTEM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ACME PRODUCTS USED BY WILE E. COYOTE",
+      "words": [
+        "TNT",
+        "ROCKET SKATES",
+        "EARTHQUAKE PILLS",
+        "IRON BIRD SEED"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH DATING APPS",
+      "words": [
+        "BUMBLEBEE",
+        "TINDERBOX",
+        "MATCHA",
+        "GRIND RAIL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:52.678Z"
+}

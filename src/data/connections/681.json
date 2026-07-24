@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 681,
+  "nytId": 720,
+  "date": "2025-04-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CANCEL, AS A PROJECT",
+      "words": [
+        "AXE",
+        "SCRAP",
+        "DROP",
+        "CUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN IN A POTTERY STUDIO",
+      "words": [
+        "WHEEL",
+        "CLAY",
+        "GLAZE",
+        "KILN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT ARE SLIPPERY",
+      "words": [
+        "ICE",
+        "GREASE",
+        "EEL",
+        "BANANA PEEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NATURAL PRODUCERS OF HEAT",
+      "words": [
+        "LIGHTNING",
+        "FIRE",
+        "SUN",
+        "VOLCANO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:34.000Z"
+}

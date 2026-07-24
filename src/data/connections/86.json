@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 86,
+  "nytId": 86,
+  "date": "2023-09-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INFORMATION DISPLAYS",
+      "words": [
+        "MAP",
+        "CHART",
+        "GRAPH",
+        "DIAGRAM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ADDITIONAL BENEFIT",
+      "words": [
+        "EXTRA",
+        "ICING",
+        "BONUS",
+        "PERK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THANKSGIVING FOOD",
+      "words": [
+        "TURKEY",
+        "PIE",
+        "GRAVY",
+        "STUFFING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SONG TITLES WITH PARENTHESES",
+      "words": [
+        "SATISFACTION",
+        "ISTANBUL",
+        "I RAN",
+        "MONTERO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:15:12.703Z"
+}

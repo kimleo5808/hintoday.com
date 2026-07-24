@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1070,
+  "nytId": 1149,
+  "date": "2026-05-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GLASSWARE",
+      "words": [
+        "FLUTE",
+        "STEIN",
+        "TUMBLER",
+        "COUPE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MESS AROUND (WITH)",
+      "words": [
+        "PLAY",
+        "FIDDLE",
+        "MESS",
+        "TINKER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSIC PERFORMANCE DIRECTIONS",
+      "words": [
+        "PIANO",
+        "FORTE",
+        "LARGO",
+        "ALLEGRO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR \"ASAP\"",
+      "words": [
+        "THERMOSTAT",
+        "BASSOON",
+        "BELFAST",
+        "NESQUICK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:39.070Z"
+}

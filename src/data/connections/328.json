@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 328,
+  "nytId": 335,
+  "date": "2024-05-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENJOY",
+      "words": [
+        "LOVE",
+        "FANCY",
+        "RELISH",
+        "SAVOR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FILLER WORDS",
+      "words": [
+        "WELL",
+        "LIKE",
+        "LITERALLY",
+        "UM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMPONENTS OF A LOCK",
+      "words": [
+        "SPRING",
+        "PIN",
+        "CYLINDER",
+        "TUMBLER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF UNITS OF MEASURE",
+      "words": [
+        "JEWEL",
+        "CARROT",
+        "HURTS",
+        "OM"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:32:51.253Z"
+}

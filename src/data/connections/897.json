@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 897,
+  "nytId": 924,
+  "date": "2025-11-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SMALL KITCHEN APPLIANCES",
+      "words": [
+        "MICROWAVE",
+        "TOASTER",
+        "RICE COOKER",
+        "BLENDER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURES OF A CAR'S CENTER CONSOLE",
+      "words": [
+        "AIR CONDITIONER",
+        "RADIO",
+        "CUP HOLDER",
+        "SHIFTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN WHILE GOING THROUGH AIRPORT SECURITY",
+      "words": [
+        "BIN",
+        "X-RAY",
+        "CARRY-ON",
+        "METAL DETECTOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN COLORS",
+      "words": [
+        "INFRARED",
+        "STINGRAY",
+        "ULTRAVIOLET",
+        "MARIGOLD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:54.420Z"
+}

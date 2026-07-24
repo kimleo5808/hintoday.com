@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 345,
+  "nytId": 367,
+  "date": "2024-05-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SMIDGEN",
+      "words": [
+        "PINCH",
+        "TOUCH",
+        "DASH",
+        "BIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BARGAIN",
+      "words": [
+        "DEAL",
+        "BUY",
+        "STEAL",
+        "VALUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BILLIARDS EQUIPMENT",
+      "words": [
+        "CHALK",
+        "RACK",
+        "BALL",
+        "CUE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BOOK (THAT’S NOT A BOOK)",
+      "words": [
+        "MATCH",
+        "FACE",
+        "POCKET",
+        "MAC"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:43.054Z"
+}

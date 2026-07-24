@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1014,
+  "nytId": 1098,
+  "date": "2026-03-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DIRECT",
+      "words": [
+        "PLAIN",
+        "FRANK",
+        "STRAIGHT",
+        "BLUNT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TARGET",
+      "words": [
+        "OBJECT",
+        "MARK",
+        "GOAL",
+        "POINT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHECKERS TERMS",
+      "words": [
+        "CROWN",
+        "JUMP",
+        "KING",
+        "CAPTURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "20TH CENTURY AMERICAN POETS",
+      "words": [
+        "POUND",
+        "RICH",
+        "BISHOP",
+        "FROST"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:08.669Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 596,
+  "nytId": 628,
+  "date": "2025-01-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SMALL AMOUNT OF FOOD TO TRY",
+      "words": [
+        "SAMPLE",
+        "BITE",
+        "TASTE",
+        "MOUTHFUL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PROTECTIVE COVERINGS IN NATURE",
+      "words": [
+        "BARK",
+        "SCALES",
+        "SHELL",
+        "SKIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EXTRA VIRGIN OLIVE OIL",
+      "words": [
+        "OLIVE",
+        "EXTRA",
+        "OIL",
+        "VIRGIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SEEN IN \"THE SHINING\"",
+      "words": [
+        "TYPEWRITER",
+        "AXE",
+        "TWINS",
+        "HEDGE MAZE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:23.469Z"
+}

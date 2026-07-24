@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 160,
+  "nytId": 160,
+  "date": "2023-11-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUICK PEEK",
+      "words": [
+        "GANDER",
+        "LOOK",
+        "GLANCE",
+        "GLIMPSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DECEIT",
+      "words": [
+        "FRONT",
+        "CHARADE",
+        "BLUFF",
+        "ACT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A MOUNTAIN",
+      "words": [
+        "RIDGE",
+        "CLIFF",
+        "CRAG",
+        "LEDGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES",
+      "words": [
+        "PEEK",
+        "PEAK",
+        "PIQUE",
+        "PEKE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:24:06.404Z"
+}

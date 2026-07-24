@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 473,
+  "nytId": 503,
+  "date": "2024-09-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DECORATIVE EDGE",
+      "words": [
+        "FRILL",
+        "TRIM",
+        "BORDER",
+        "FRINGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INCREASE, IN A WAY",
+      "words": [
+        "SWELL",
+        "WAX",
+        "GROW",
+        "MOUNT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPECIFICATIONS FOR A BARTENDER",
+      "words": [
+        "NEAT",
+        "DRY",
+        "VIRGIN",
+        "STRAIGHT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STRING ___",
+      "words": [
+        "BIKINI",
+        "CHEESE",
+        "BEAN",
+        "THEORY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:40:00.208Z"
+}

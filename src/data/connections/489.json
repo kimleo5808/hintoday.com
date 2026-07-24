@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 489,
+  "nytId": 521,
+  "date": "2024-10-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DRAPED ACCESSORIES",
+      "words": [
+        "WRAP",
+        "SCARF",
+        "STOLE",
+        "SHAWL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TOLERATE",
+      "words": [
+        "SWALLOW",
+        "BEAR",
+        "STAND",
+        "TAKE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BIRD ONOMATOPOEIA",
+      "words": [
+        "COO",
+        "HONK",
+        "GOBBLE",
+        "HOOT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF CELL PHONE MAKERS",
+      "words": [
+        "GOO",
+        "APP",
+        "MOTOR",
+        "SAM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:44.988Z"
+}

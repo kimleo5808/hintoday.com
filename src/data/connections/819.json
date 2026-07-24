@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 819,
+  "nytId": 863,
+  "date": "2025-09-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GYMNASTICS MOVES",
+      "words": [
+        "AERIAL",
+        "ARABESQUE",
+        "SPLIT",
+        "ROUNDOFF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DISNEY PRINCESSES",
+      "words": [
+        "AURORA",
+        "MERIDA",
+        "ARIEL",
+        "TIANA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FONTS",
+      "words": [
+        "GEORGIA",
+        "ARIAL",
+        "IMPACT",
+        "VERDANA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GEOMETRY ADJECTIVES",
+      "words": [
+        "ANGULAR",
+        "LINEAR",
+        "AREAL",
+        "VOLUMETRIC"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:59.423Z"
+}

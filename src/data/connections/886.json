@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 886,
+  "nytId": 936,
+  "date": "2025-11-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ATTIRE",
+      "words": [
+        "THREADS",
+        "FIT",
+        "GETUP",
+        "DUDS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOAMY THINGS",
+      "words": [
+        "FIRE EXTINGUISHER",
+        "BEER",
+        "SHAVING CREAM",
+        "SEA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT USE FILTERS",
+      "words": [
+        "AIR PURIFIER",
+        "INSTAGRAM",
+        "CIGARETTE",
+        "COFFEE MAKER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ OFFICE",
+      "words": [
+        "MICROSOFT",
+        "BOX",
+        "OVAL",
+        "POST"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:42:42.544Z"
+}

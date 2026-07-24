@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1094,
+  "nytId": 1179,
+  "date": "2026-06-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SYMBOLS OF INNOCENCE",
+      "words": [
+        "ANGEL",
+        "DOVE",
+        "LAMB",
+        "BABE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS YOU'RE NOT SUPPOSED TO REVEAL",
+      "words": [
+        "SURPRISE",
+        "SECRET",
+        "PASSWORD",
+        "SPOILER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS REPRESENTED IN SUPERSCRIPT",
+      "words": [
+        "ASTERISK",
+        "TRADEMARK",
+        "DEGREE",
+        "EXPONENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SLANG FOR MUSICAL INSTRUMENTS",
+      "words": [
+        "AXE",
+        "BONE",
+        "KEYS",
+        "SKINS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:41.951Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 395,
+  "nytId": 414,
+  "date": "2024-07-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FUTURE LIKELIHOOD",
+      "words": [
+        "CHANCE",
+        "OUTLOOK",
+        "FORECAST",
+        "PROSPECT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BACK TALK",
+      "words": [
+        "LIP",
+        "SASS",
+        "CHEEK",
+        "ATTITUDE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FISH",
+      "words": [
+        "BASS",
+        "FLUKE",
+        "PERCH",
+        "PIKE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COMPONENTS OF EYEGLASSES",
+      "words": [
+        "TEMPLE",
+        "RIM",
+        "BRIDGE",
+        "LENS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:03.355Z"
+}

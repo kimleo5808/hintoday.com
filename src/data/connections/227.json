@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 227,
+  "nytId": 229,
+  "date": "2024-01-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SMARTPHONE FEATURES BEGINNING WITH “C”",
+      "words": [
+        "CLOCK",
+        "CAMERA",
+        "CALCULATOR",
+        "CALENDAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF THE EYE",
+      "words": [
+        "CONE",
+        "IRIS",
+        "LENS",
+        "PUPIL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMILIAL NICKNAMES",
+      "words": [
+        "POPPY",
+        "MUM",
+        "GRAMMY",
+        "DADA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS PRONOUNCED DIFFERENTLY WITH ACCENT MARKS",
+      "words": [
+        "ROSE",
+        "EXPOSE",
+        "RESUME",
+        "PATE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:37.739Z"
+}

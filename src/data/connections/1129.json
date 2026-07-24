@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1129,
+  "nytId": 1218,
+  "date": "2026-07-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONTRACT",
+      "words": [
+        "DEAL",
+        "BARGAIN",
+        "UNDERSTANDING",
+        "AGREEMENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EDIT MENU OPTIONS",
+      "words": [
+        "CUT",
+        "COPY",
+        "PASTE",
+        "DELETE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BASKETS",
+      "words": [
+        "PICNIC",
+        "LAUNDRY",
+        "GROCERY",
+        "EASTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SYMBOLIZED WITH ARROWS",
+      "words": [
+        "U-TURN",
+        "SHUFFLE",
+        "RECYCLING",
+        "THIS SIDE UP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:12.007Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 967,
+  "nytId": 1022,
+  "date": "2026-02-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DURATION",
+      "words": [
+        "PERIOD",
+        "SPAN",
+        "STRETCH",
+        "INTERVAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CREDENTIALS FOR ENTRY",
+      "words": [
+        "STAMP",
+        "PASS",
+        "LANYARD",
+        "WRISTBAND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MODERN CRIME SERIES PROTAGONISTS",
+      "words": [
+        "CROSS",
+        "RYAN",
+        "REACHER",
+        "BOSCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TREES PLUS A LETTER",
+      "words": [
+        "POPULAR",
+        "PSALM",
+        "MARPLE",
+        "FAIR"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:29:02.016Z"
+}

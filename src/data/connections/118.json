@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 118,
+  "nytId": 118,
+  "date": "2023-10-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RHYMES",
+      "words": [
+        "AARON",
+        "KAREN",
+        "SHARON",
+        "DARREN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NATURAL FEATURES",
+      "words": [
+        "DALE",
+        "CLIFF",
+        "SAVANNA",
+        "BROOK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "IRREGULAR VERBS",
+      "words": [
+        "ROSE",
+        "MAY",
+        "WILL",
+        "DREW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PALINDROMES",
+      "words": [
+        "HANNAH",
+        "NATAN",
+        "EVE",
+        "OTTO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:16:55.973Z"
+}

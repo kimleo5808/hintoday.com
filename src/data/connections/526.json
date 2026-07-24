@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 526,
+  "nytId": 555,
+  "date": "2024-11-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "USED IN HAIR CARE",
+      "words": [
+        "DRYER",
+        "HAIRSPRAY",
+        "COMB",
+        "ROLLERS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MONTHLY EXPENSES",
+      "words": [
+        "INTERNET",
+        "RENT",
+        "GAS",
+        "PHONE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH SPOTS",
+      "words": [
+        "DOMINO",
+        "LADYBUG",
+        "DALMATIAN",
+        "DIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CRAB",
+      "words": [
+        "FIDDLER",
+        "HORSESHOE",
+        "SPIDER",
+        "HERMIT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:30.976Z"
+}

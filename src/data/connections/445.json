@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 445,
+  "nytId": 473,
+  "date": "2024-08-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF PIANOS",
+      "words": [
+        "PLAYER",
+        "UPRIGHT",
+        "GRAND",
+        "ELECTRONIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DEEM",
+      "words": [
+        "COUNT",
+        "CONSIDER",
+        "JUDGE",
+        "REGARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "U.S. COLLEGES/UNIVERSITIES",
+      "words": [
+        "BROWN",
+        "SMITH",
+        "DUKE",
+        "HOWARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SECOND NAMES IN COMPANIES WITH AMPERSANDS",
+      "words": [
+        "GAMBLE",
+        "YOUNG",
+        "NOBLE",
+        "JOHNSON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:40.355Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 196,
+  "nytId": 196,
+  "date": "2023-12-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GENTLE",
+      "words": [
+        "SOFT",
+        "LIGHT",
+        "MELLOW",
+        "MILD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CUTS OF PORK",
+      "words": [
+        "SHOULDER",
+        "CHOP",
+        "BELLY",
+        "HOCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STATUE OF LIBERTY FEATURES",
+      "words": [
+        "CROWN",
+        "ROBE",
+        "TORCH",
+        "TABLET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS TO BLOW ON FOR WISHES/LUCK",
+      "words": [
+        "DICE",
+        "CANDLE",
+        "EYELASH",
+        "DANDELION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:25:59.347Z"
+}

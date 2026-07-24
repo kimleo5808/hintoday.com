@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 349,
+  "nytId": 365,
+  "date": "2024-05-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ADVERTISING FORMATS",
+      "words": [
+        "SIGN",
+        "BANNER",
+        "POSTER",
+        "BILLBOARD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INAUGURAL",
+      "words": [
+        "INITIAL",
+        "MAIDEN",
+        "PREMIER",
+        "FIRST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ADVOCATE FOR",
+      "words": [
+        "ENDORSE",
+        "CHAMPION",
+        "SUPPORT",
+        "BACK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PRONOUNS PLUS \"E\"",
+      "words": [
+        "HERE",
+        "WEE",
+        "THEME",
+        "USE"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:33:53.687Z"
+}

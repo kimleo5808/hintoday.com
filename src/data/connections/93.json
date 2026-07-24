@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 93,
+  "nytId": 93,
+  "date": "2023-09-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOT DRINKS",
+      "words": [
+        "TEA",
+        "COFFEE",
+        "COCOA",
+        "CHAI"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANIMAL SOUNDS",
+      "words": [
+        "BUZZ",
+        "MEOW",
+        "OINK",
+        "CLUCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TREE FEATURES",
+      "words": [
+        "BARK",
+        "ROOT",
+        "TRUNK",
+        "BRANCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "INSIDE INFO",
+      "words": [
+        "DIRT",
+        "DISH",
+        "SKINNY",
+        "SCOOP"
+      ]
+    }
+  ],
+  "purpleTrick": "Hidden word",
+  "updatedAt": "2026-07-24T15:15:32.754Z"
+}

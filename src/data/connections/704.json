@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 704,
+  "nytId": 745,
+  "date": "2025-05-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RATIONALE",
+      "words": [
+        "GROUNDS",
+        "FOUNDATION",
+        "REASON",
+        "BASIS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TYPES OF SNOW",
+      "words": [
+        "ICE",
+        "POWDER",
+        "CRUST",
+        "SLUSH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LAST WORDS OF FAMOUS OPERA TITLES",
+      "words": [
+        "FLUTE",
+        "SEVILLE",
+        "BUTTERFLY",
+        "BESS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "REAL ___",
+      "words": [
+        "MADRID",
+        "ESTATE",
+        "WORLD",
+        "DEAL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:56:35.654Z"
+}

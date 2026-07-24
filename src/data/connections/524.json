@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 524,
+  "nytId": 557,
+  "date": "2024-11-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT PREVENT LEAKS",
+      "words": [
+        "CAP",
+        "SEAL",
+        "COVER",
+        "PLUG"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF HATS",
+      "words": [
+        "BERET",
+        "DERBY",
+        "PILLBOX",
+        "SNAPBACK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COLLEGE FOOTBALL TEAM MEMBERS",
+      "words": [
+        "GATOR",
+        "WOLVERINE",
+        "VOLUNTEER",
+        "SOONER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GO ___",
+      "words": [
+        "ROGUE",
+        "COMMANDO",
+        "FIGURE",
+        "BANANAS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:26.270Z"
+}

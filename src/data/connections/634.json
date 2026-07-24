@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 634,
+  "nytId": 667,
+  "date": "2025-03-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WANE",
+      "words": [
+        "PETER",
+        "TAPER",
+        "FADE",
+        "DWINDLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DO SOME TASKS IN THE GARDEN",
+      "words": [
+        "WATER",
+        "WEED",
+        "PLANT",
+        "PRUNE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SHOES",
+      "words": [
+        "FLAT",
+        "MARY JANE",
+        "SLIDE",
+        "MULE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SAND___",
+      "words": [
+        "STONE",
+        "PIPER",
+        "PAPER",
+        "CASTLE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:48:13.407Z"
+}

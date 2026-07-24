@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 226,
+  "nytId": 228,
+  "date": "2024-01-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BRING INTO BEING",
+      "words": [
+        "DEVISE",
+        "COIN",
+        "CREATE",
+        "INVENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXCELLENT",
+      "words": [
+        "PRIME",
+        "FINE",
+        "QUALITY",
+        "STERLING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SYMBOLS ABOVE NUMBERS ON A KEYBOARD",
+      "words": [
+        "AT",
+        "DOLLAR",
+        "POUND",
+        "PERCENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PASS THE ___",
+      "words": [
+        "TIME",
+        "BAR",
+        "TORCH",
+        "BUCK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:27:35.463Z"
+}

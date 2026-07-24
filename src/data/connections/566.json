@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 566,
+  "nytId": 596,
+  "date": "2024-12-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "“NOTHING TO IT!”",
+      "words": [
+        "PIECE OF CAKE",
+        "SURE THING",
+        "EASY",
+        "NO SWEAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OBJECTS FROM GREEK MYTH",
+      "words": [
+        "PANDORA’S BOX",
+        "AEGIS",
+        "APPLE OF DISCORD",
+        "GOLDEN FLEECE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PROVERBIAL THINGS TO KICK",
+      "words": [
+        "HABIT",
+        "HORNETS’ NEST",
+        "TIRES",
+        "CAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH POSSESSIVE PRONOUNS",
+      "words": [
+        "MINEFIELD",
+        "ITSY",
+        "HERSHEY",
+        "HISTAMINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:44:55.833Z"
+}

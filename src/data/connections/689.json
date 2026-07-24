@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 689,
+  "nytId": 728,
+  "date": "2025-04-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A SHOE",
+      "words": [
+        "HEEL",
+        "UPPER",
+        "SOLE",
+        "TONGUE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ACCOMMODATION",
+      "words": [
+        "ROOM",
+        "SEATING",
+        "CHAIRS",
+        "CAPACITY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "REPUTATION",
+      "words": [
+        "FACE",
+        "STANDING",
+        "REGARD",
+        "IMAGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH SYNONYMS FOR “YUCK”",
+      "words": [
+        "DYNASTY",
+        "GIMMICK",
+        "MILDEW",
+        "ENGROSS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:52.220Z"
+}

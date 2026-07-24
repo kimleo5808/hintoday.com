@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 710,
+  "nytId": 754,
+  "date": "2025-05-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PROHIBIT, AS ENTRY",
+      "words": [
+        "BAR",
+        "REFUSE",
+        "BLOCK",
+        "DENY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOLDERS ON A MAC",
+      "words": [
+        "TRASH",
+        "MUSIC",
+        "DESKTOP",
+        "PICTURES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MEDICINE FORMATS",
+      "words": [
+        "PATCH",
+        "TABLET",
+        "CREAM",
+        "SPRAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT OPEN LIKE A CLAM",
+      "words": [
+        "LAPTOP",
+        "COMPACT",
+        "CLAM",
+        "WAFFLE IRON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:56.950Z"
+}

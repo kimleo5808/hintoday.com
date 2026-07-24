@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 625,
+  "nytId": 651,
+  "date": "2025-02-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENTHUSIASM",
+      "words": [
+        "GUSTO",
+        "RELISH",
+        "ZEST",
+        "PASSION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "“MANY” IN DIFFERENT LANGUAGES",
+      "words": [
+        "MUCHO",
+        "MULTI",
+        "BEAUCOUP",
+        "MOLTO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RECTANGULAR PRISMS",
+      "words": [
+        "BRICK",
+        "SHOEBOX",
+        "MICROWAVE",
+        "FISH TANK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RHYME WITH U.S. COINS",
+      "words": [
+        "MORTAR",
+        "PICKLE",
+        "LIME",
+        "JENNY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:47.359Z"
+}

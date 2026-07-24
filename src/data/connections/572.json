@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 572,
+  "nytId": 602,
+  "date": "2025-01-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A FOOT",
+      "words": [
+        "SOLE",
+        "BALL",
+        "ARCH",
+        "HEEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONE DOLLAR",
+      "words": [
+        "SINGLE",
+        "CLAM",
+        "BUCK",
+        "SMACKER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF MUSHROOMS",
+      "words": [
+        "BUTTON",
+        "OYSTER",
+        "TRUMPET",
+        "MOREL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "POT___",
+      "words": [
+        "STICKER",
+        "BELLY",
+        "HOLE",
+        "LUCK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:45:12.382Z"
+}

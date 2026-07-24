@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1137,
+  "nytId": 1225,
+  "date": "2026-07-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SYMPTOMS OF AN ALLERGIC REACTION",
+      "words": [
+        "HIVES",
+        "RASH",
+        "REDNESS",
+        "ITCHING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ON A GOLF SCORECARD",
+      "words": [
+        "HOLE",
+        "STROKES",
+        "SCORE",
+        "PAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLATFORM-SPECIFIC POSTS",
+      "words": [
+        "PINS",
+        "VINES",
+        "SNAPS",
+        "TWEETS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FEATURES OF A ZEBRA",
+      "words": [
+        "WHITE STRIPES",
+        "HOOVES",
+        "MANE",
+        "TAIL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T14:51:28.494Z"
+}

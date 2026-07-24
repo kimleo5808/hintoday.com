@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 752,
+  "nytId": 784,
+  "date": "2025-07-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KNOCKOFF",
+      "words": [
+        "FAKE",
+        "COPY",
+        "BOOTLEG",
+        "REPLICA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSOCIATED WITH FREUD",
+      "words": [
+        "OEDIPUS",
+        "ID",
+        "SLIP",
+        "DREAMS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS AFTER “T-”",
+      "words": [
+        "REX",
+        "MOBILE",
+        "SHIRT",
+        "PAIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH HIGH SCHOOL/COLLEGE ABBREVIATIONS",
+      "words": [
+        "FRESHWATER",
+        "SOPHOCLES",
+        "JUNIPER",
+        "SENECA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:52.779Z"
+}

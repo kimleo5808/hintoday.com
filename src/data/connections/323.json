@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 323,
+  "nytId": 341,
+  "date": "2024-04-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXERCISES",
+      "words": [
+        "BRIDGE",
+        "CRUNCH",
+        "SQUAT",
+        "DIP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURED IN WESTERNS",
+      "words": [
+        "COWBOY",
+        "BOUNTY",
+        "DUEL",
+        "SALOON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LEADERS WHO RECEIVED THE NOBEL PEACE PRIZE",
+      "words": [
+        "CARTER",
+        "KING",
+        "TUTU",
+        "GORE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BEE",
+      "words": [
+        "QUEEN",
+        "HONEY",
+        "BUSY",
+        "SPELLING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:32:37.225Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1099,
+  "nytId": 1175,
+  "date": "2026-06-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CLASSIC SLAPSTICK PROPS",
+      "words": [
+        "CREAM PIE",
+        "SELTZER BOTTLE",
+        "BANANA PEEL",
+        "RUBBER CHICKEN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT SPIN",
+      "words": [
+        "GRINDSTONE",
+        "GYROSCOPE",
+        "GLOBE",
+        "ROULETTE WHEEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURED IN \"ALICE'S ADVENTURES IN WONDERLAND\"",
+      "words": [
+        "CATERPILLAR",
+        "TEA PARTY",
+        "POCKET WATCH",
+        "RABBIT HOLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"MA\" MIGHT REFER TO",
+      "words": [
+        "MOTHER",
+        "MASSACHUSETTS",
+        "MILLIAMPERE",
+        "MASTER OF ARTS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:55.351Z"
+}

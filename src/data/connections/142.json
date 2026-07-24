@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 142,
+  "nytId": 142,
+  "date": "2023-10-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FLOWERS",
+      "words": [
+        "DAISY",
+        "TULIP",
+        "ROSE",
+        "VIOLET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN ON A FARM",
+      "words": [
+        "FARMER",
+        "TRACTOR",
+        "BARN",
+        "CHICKEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HORROR DIRECTORS",
+      "words": [
+        "CARPENTER",
+        "CRAVEN",
+        "WAN",
+        "ASTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ JACKET",
+      "words": [
+        "YELLOW",
+        "SPORTS",
+        "LIFE",
+        "DUST"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:23:13.362Z"
+}

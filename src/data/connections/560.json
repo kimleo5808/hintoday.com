@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 560,
+  "nytId": 585,
+  "date": "2024-12-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SLANG FOR HEAD",
+      "words": [
+        "CROWN",
+        "DOME",
+        "COCONUT",
+        "SKULL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PALINDROMES",
+      "words": [
+        "STATS",
+        "NUN",
+        "ABBA",
+        "KAYAK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "POLICE PROCEDURALS",
+      "words": [
+        "ELEMENTARY",
+        "MONK",
+        "BONES",
+        "KOJAK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FIRST IN A COMEDY DUO",
+      "words": [
+        "ABBOTT",
+        "KEY",
+        "LAUREL",
+        "FRY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:44:38.644Z"
+}

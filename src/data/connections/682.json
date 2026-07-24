@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 682,
+  "nytId": 719,
+  "date": "2025-04-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A TREE",
+      "words": [
+        "TRUNK",
+        "ROOT",
+        "BRANCH",
+        "LEAF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CANINE/FELINE FEATURES",
+      "words": [
+        "MUZZLE",
+        "TAIL",
+        "PAW",
+        "FUR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMEDIC ROUTINE",
+      "words": [
+        "GAG",
+        "ACT",
+        "BIT",
+        "SKETCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___POLE",
+      "words": [
+        "BEAN",
+        "MAY",
+        "TAD",
+        "FLAG"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:55:36.262Z"
+}

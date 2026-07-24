@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 152,
+  "nytId": 152,
+  "date": "2023-11-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPICES",
+      "words": [
+        "DILL",
+        "SAGE",
+        "NUTMEG",
+        "ANISE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INTELLIGENT",
+      "words": [
+        "QUICK",
+        "BRIGHT",
+        "SHARP",
+        "SMART"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DEODORANTS",
+      "words": [
+        "SECRET",
+        "DEGREE",
+        "AXE",
+        "OLD SPICE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEDIEVAL WEAPONS",
+      "words": [
+        "SPEAR",
+        "CLUB",
+        "MACE",
+        "SWORD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:44.549Z"
+}

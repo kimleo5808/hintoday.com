@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 864,
+  "nytId": 907,
+  "date": "2025-10-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UTILITIES",
+      "words": [
+        "WATER",
+        "GAS",
+        "ELECTRIC",
+        "TELEPHONE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ADAPT TO FIT ONE'S NEEDS",
+      "words": [
+        "FASHION",
+        "SHAPE",
+        "TAILOR",
+        "MOLD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF ANTS",
+      "words": [
+        "PHARAOH",
+        "FIRE",
+        "CARPENTER",
+        "ARMY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COPY___",
+      "words": [
+        "WRITER",
+        "PASTA",
+        "CAT",
+        "RIGHT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:19:21.476Z"
+}

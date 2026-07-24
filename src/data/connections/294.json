@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 294,
+  "nytId": 301,
+  "date": "2024-03-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TAKE A TUMBLE",
+      "words": [
+        "SLIP",
+        "FALL",
+        "SPILL",
+        "TRIP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF WATER",
+      "words": [
+        "MINERAL",
+        "SPRING",
+        "TAP",
+        "STILL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT ARE CINCHED IN THE MIDDLE",
+      "words": [
+        "CORSET",
+        "WASP",
+        "HOURGLASS",
+        "DIABOLO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BEAR",
+      "words": [
+        "HONEY",
+        "BROWN",
+        "TEDDY",
+        "BOO-BOO"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:31:05.000Z"
+}

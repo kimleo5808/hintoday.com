@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1097,
+  "nytId": 1182,
+  "date": "2026-06-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STARTING WITH INCANTATIONS",
+      "words": [
+        "CURSE WORD",
+        "SPELL CHECKER",
+        "CHARM BRACELET",
+        "HEX KEY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STARTING WITH ANIMAL GROUP NAMES",
+      "words": [
+        "SCHOOL DAYS",
+        "PACK RAT",
+        "MURDER MYSTERY",
+        "PRIDE ROCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STARTING WITH SYNONYMS FOR \"REPEAT\"",
+      "words": [
+        "QUOTE UNQUOTE",
+        "COPY EDITOR",
+        "MIRROR SELFIE",
+        "ECHO PARK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH PARTS OF A RIVER",
+      "words": [
+        "BED HEAD",
+        "BANK TELLER",
+        "MOUTH GUARD",
+        "DELTA AIRLINES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:49.992Z"
+}

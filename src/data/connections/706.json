@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 706,
+  "nytId": 742,
+  "date": "2025-05-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MEMBER OF A KINGDOM IN TAXONOMY",
+      "words": [
+        "ANIMAL",
+        "PLANT",
+        "BACTERIA",
+        "FUNGUS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GRADUATED INSTRUMENTS",
+      "words": [
+        "RULER",
+        "BEAKER",
+        "SYRINGE",
+        "PROTRACTOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF PENGUINS",
+      "words": [
+        "MACARONI",
+        "KING",
+        "EMPEROR",
+        "CHINSTRAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“E” THINGS",
+      "words": [
+        "MAIL",
+        "SCOOTER",
+        "COMMERCE",
+        "SIGNATURE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:41.949Z"
+}

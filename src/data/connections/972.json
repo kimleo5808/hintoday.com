@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 972,
+  "nytId": 1040,
+  "date": "2026-02-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PIPS ON A DIE",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SYMBOLS USED IN ARITHMETIC",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PUNCTUATION MARKS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LOWERCASE LETTERS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:13.778Z"
+}

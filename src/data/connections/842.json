@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 842,
+  "nytId": 882,
+  "date": "2025-09-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNNATURAL, AS MANNERISMS",
+      "words": [
+        "STIFF",
+        "WOODEN",
+        "AWKWARD",
+        "STILTED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS IN A FAMOUS TONGUE TWISTER",
+      "words": [
+        "WOOD",
+        "CHUCK",
+        "COULD",
+        "WOODCHUCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CARTOON BIRDS",
+      "words": [
+        "WOODY",
+        "WOODSTOCK",
+        "FOGHORN",
+        "SCROOGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH NUMBER HOMOPHONES",
+      "words": [
+        "THEREFORE",
+        "GUTHRIE",
+        "CLASSICS",
+        "CREATE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:08:05.827Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 501,
+  "nytId": 526,
+  "date": "2024-10-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LINEUP",
+      "words": [
+        "SLATE",
+        "PROGRAM",
+        "SCHEDULE",
+        "BILL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NYT OFFERINGS",
+      "words": [
+        "AUDIO",
+        "GAMES",
+        "NEWS",
+        "COOKING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS MADE BY FOLDING PAPER",
+      "words": [
+        "FORTUNE TELLER",
+        "CRANE",
+        "AIRPLANE",
+        "FAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FRENCH WORDS",
+      "words": [
+        "ADIEU",
+        "TEMPS",
+        "PAIN",
+        "BELLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:41:22.666Z"
+}

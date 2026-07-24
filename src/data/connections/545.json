@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 545,
+  "nytId": 574,
+  "date": "2024-12-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINK OF TOGETHER",
+      "words": [
+        "ASSOCIATE",
+        "RELATE",
+        "EQUATE",
+        "AFFILIATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO ATTRACT FISH",
+      "words": [
+        "FLY",
+        "CHUM",
+        "BAIT",
+        "LURE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "W.N.B.A. TEAMS",
+      "words": [
+        "SUN",
+        "WINGS",
+        "STORM",
+        "LIBERTY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LONG___",
+      "words": [
+        "HORN",
+        "LEGS",
+        "FELLOW",
+        "BOW"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:43:29.380Z"
+}

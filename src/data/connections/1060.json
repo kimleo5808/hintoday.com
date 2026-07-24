@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1060,
+  "nytId": 1027,
+  "date": "2026-05-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOUND IN A CASINO",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO FASTEN THINGS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN IN A BOWLING ALLEY",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FLAG DESIGNS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:13.165Z"
+}

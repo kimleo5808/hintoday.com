@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 188,
+  "nytId": 186,
+  "date": "2023-12-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FARM TOOLS",
+      "words": [
+        "PLOW",
+        "SICKLE",
+        "RAKE",
+        "HOE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCHEME",
+      "words": [
+        "PLOT",
+        "PLOY",
+        "TRICK",
+        "RUSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MAKE HAPPY",
+      "words": [
+        "TICKLE",
+        "AMUSE",
+        "PLEASE",
+        "DELIGHT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ONOMATOPOEIA",
+      "words": [
+        "PLOP",
+        "BANG",
+        "SPLASH",
+        "THUD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:25:30.625Z"
+}

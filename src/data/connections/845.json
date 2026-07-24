@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 845,
+  "nytId": 886,
+  "date": "2025-10-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BOUNDARY",
+      "words": [
+        "EDGE",
+        "LIMIT",
+        "BORDER",
+        "EXTREMITY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THEY MOVE IN A SPIRAL",
+      "words": [
+        "FOOTBALL",
+        "TORNADO",
+        "EDDY",
+        "TASMANIAN DEVIL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SONGS FROM MUSICALS",
+      "words": [
+        "MEMORY",
+        "EDELWEISS",
+        "CABARET",
+        "MAMMA MIA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"ED\" MIGHT INDICATE",
+      "words": [
+        "EDITOR",
+        "EDWARD",
+        "EDUCATION",
+        "PAST TENSE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:08:14.191Z"
+}

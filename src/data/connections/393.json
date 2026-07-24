@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 393,
+  "nytId": 419,
+  "date": "2024-07-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIT OF ADVICE",
+      "words": [
+        "TRICK",
+        "POINTER",
+        "TIP",
+        "SUGGESTION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FORTITUDE",
+      "words": [
+        "SPIRIT",
+        "WILL",
+        "RESOLVE",
+        "GRIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPEND TIME AT",
+      "words": [
+        "VISIT",
+        "FREQUENT",
+        "HAUNT",
+        "PATRONIZE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS ENDING IN NUMBERS",
+      "words": [
+        "CANINE",
+        "OZONE",
+        "OFTEN",
+        "FREIGHT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:58.002Z"
+}

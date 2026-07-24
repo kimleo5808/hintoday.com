@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 610,
+  "nytId": 639,
+  "date": "2025-02-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPRINKLE",
+      "words": [
+        "SHOWER",
+        "PEPPER",
+        "DUST",
+        "SCATTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCENTS OF WINE",
+      "words": [
+        "AROMA",
+        "BOUQUET",
+        "NOSE",
+        "NOTE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“AAH, ENOUGH!”",
+      "words": [
+        "STOP",
+        "UNCLE",
+        "TRUCE",
+        "MERCY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS FAMOUSLY PRONOUNCED DIFFERENT WAYS",
+      "words": [
+        "AUNT",
+        "VASE",
+        "TOMATO",
+        "EITHER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:00.369Z"
+}

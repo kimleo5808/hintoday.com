@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 261,
+  "nytId": 262,
+  "date": "2024-02-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "'80S FASHION TRENDS",
+      "words": [
+        "NEON",
+        "MULLET",
+        "HEADBAND",
+        "SPANDEX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GYMNASTICS POSITIONS",
+      "words": [
+        "SPLIT",
+        "TUCK",
+        "PIKE",
+        "STRADDLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CRACKERS",
+      "words": [
+        "ANIMAL",
+        "GOLDFISH",
+        "RITZ",
+        "OYSTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ LADDER",
+      "words": [
+        "SALMON",
+        "ROPE",
+        "WORD",
+        "CORPORATE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:29:20.155Z"
+}

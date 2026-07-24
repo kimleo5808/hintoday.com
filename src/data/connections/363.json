@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 363,
+  "nytId": 379,
+  "date": "2024-06-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GRAB ONE’S ATTENTION",
+      "words": [
+        "HOLD",
+        "RIVET",
+        "ABSORB",
+        "ENGROSS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DOCUMENT WITH VIDEO",
+      "words": [
+        "RECORD",
+        "FILM",
+        "TAPE",
+        "SHOOT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANAGRAMS",
+      "words": [
+        "PLEATS",
+        "PASTEL",
+        "STAPLE",
+        "PETALS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PRETTY ___",
+      "words": [
+        "PLEASE",
+        "WOMAN",
+        "GOOD",
+        "PENNY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:34:30.833Z"
+}

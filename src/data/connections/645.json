@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 645,
+  "nytId": 684,
+  "date": "2025-03-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FILAMENT",
+      "words": [
+        "FIBER",
+        "STRAND",
+        "THREAD",
+        "STRING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UNINHIBITEDNESS",
+      "words": [
+        "ABANDON",
+        "FREEDOM",
+        "SPONTANEITY",
+        "UNRESTRAINT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF TRUCKS",
+      "words": [
+        "PICKUP",
+        "GARBAGE",
+        "MONSTER",
+        "DUMP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BANDS MINUS THE NUMBER FIVE",
+      "words": [
+        "MAROON",
+        "MC",
+        "JACKSON",
+        "BEN FOLDS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:53:51.798Z"
+}

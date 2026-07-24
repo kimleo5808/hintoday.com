@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 963,
+  "nytId": 1006,
+  "date": "2026-01-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MAKEUP",
+      "words": [
+        "STAIN",
+        "LINER",
+        "FOUNDATION",
+        "BRONZER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURED IN GOLDILOCKS AND THE THREE BEARS",
+      "words": [
+        "BEAR",
+        "GOLDILOCKS",
+        "BED",
+        "PORRIDGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENDING WITH DRINKING VESSELS",
+      "words": [
+        "SILVERSTEIN",
+        "FIBERGLASS",
+        "SMUG",
+        "STUMBLER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF WORDS MEANING \"BRUTAL\"",
+      "words": [
+        "GOREY",
+        "GRIZZLY",
+        "GRIMM",
+        "SCARRY"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:28:49.636Z"
+}

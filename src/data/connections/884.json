@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 884,
+  "nytId": 927,
+  "date": "2025-11-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MAKEUP",
+      "words": [
+        "FOUNDATION",
+        "HIGHLIGHTER",
+        "POWDER",
+        "BLUSH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BREADTH",
+      "words": [
+        "SCALE",
+        "RANGE",
+        "SCOPE",
+        "EXTENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OBJECT USED FOR SUPPORT",
+      "words": [
+        "STAND",
+        "BASE",
+        "REST",
+        "HOLDER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ICONS ON AN IPHONE",
+      "words": [
+        "MUSIC NOTES",
+        "COMPASS",
+        "ENVELOPE",
+        "SPEECH BUBBLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:20:16.811Z"
+}

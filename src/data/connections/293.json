@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 293,
+  "nytId": 304,
+  "date": "2024-03-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BREATHES HEAVILY",
+      "words": [
+        "PUFFS",
+        "PANTS",
+        "GASPS",
+        "HUFFS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRESERVES, AS MEAT",
+      "words": [
+        "SMOKES",
+        "CANS",
+        "SALTS",
+        "CURES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PREDICAMENTS",
+      "words": [
+        "JAMS",
+        "SPOTS",
+        "PICKLES",
+        "BINDS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS IN “MY FAVORITE THINGS”",
+      "words": [
+        "MITTENS",
+        "KETTLES",
+        "RAINDROPS",
+        "WHISKERS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:02.458Z"
+}

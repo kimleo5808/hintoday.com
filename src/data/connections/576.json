@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 576,
+  "nytId": 609,
+  "date": "2025-01-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VOCAL MUSIC",
+      "words": [
+        "BARBERSHOP",
+        "A CAPPELLA",
+        "DOO-WOP",
+        "MADRIGAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "A HANDFUL OF",
+      "words": [
+        "A FEW",
+        "CERTAIN",
+        "VARIOUS",
+        "SOME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BOOK SUBTITLES",
+      "words": [
+        "ESSAYS",
+        "A LIFE",
+        "PART ONE",
+        "A NOVEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ IS ___ (IS ___)",
+      "words": [
+        "LOVE",
+        "A ROSE",
+        "ENOUGH",
+        "A DEAL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:45:24.186Z"
+}

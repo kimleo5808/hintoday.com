@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 491,
+  "nytId": 517,
+  "date": "2024-10-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RUMMAGE",
+      "words": [
+        "COMB",
+        "ROOT",
+        "DIG",
+        "SIFT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOUNDS OF THUNDER",
+      "words": [
+        "ROLL",
+        "CLAP",
+        "RUMBLE",
+        "PEAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WAYS TO WEAR YOUR HAIR UP",
+      "words": [
+        "PONY",
+        "BUN",
+        "TWIST",
+        "BRAID"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT CAN HAVE LEAVES",
+      "words": [
+        "BOOK",
+        "TREE",
+        "TABLE",
+        "SALAD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:51.522Z"
+}

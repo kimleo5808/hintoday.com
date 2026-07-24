@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 523,
+  "nytId": 561,
+  "date": "2024-11-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FISSURE",
+      "words": [
+        "LEAK",
+        "CRACK",
+        "HOLE",
+        "PUNCTURE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ELEMENTS OF WRITING",
+      "words": [
+        "PHRASE",
+        "LETTER",
+        "WORD",
+        "SENTENCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INSTRUMENTS YOU BLOW INTO",
+      "words": [
+        "PIPE",
+        "JUG",
+        "WHISTLE",
+        "RECORDER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ OF TIME",
+      "words": [
+        "PASSAGE",
+        "WASTE",
+        "NICK",
+        "SANDS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:23.889Z"
+}

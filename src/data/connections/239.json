@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 239,
+  "nytId": 243,
+  "date": "2024-02-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"GIVE ME A BREAK!\"",
+      "words": [
+        "BROTHER",
+        "LORD",
+        "SHEESH",
+        "PLEASE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ECCLESIASTICAL TITLES",
+      "words": [
+        "BISHOP",
+        "CARDINAL",
+        "PRIOR",
+        "PASTOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ROCK & ROLL HALL OF FAME INDUCTEES",
+      "words": [
+        "QUEEN",
+        "HEART",
+        "PRINCE",
+        "MADONNA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CITY HOMOPHONES",
+      "words": [
+        "DELI",
+        "NIECE",
+        "SOUL",
+        "ROAM"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:28:11.995Z"
+}

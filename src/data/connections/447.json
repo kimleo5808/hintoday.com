@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 447,
+  "nytId": 478,
+  "date": "2024-08-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NEWSPAPER SECTIONS",
+      "words": [
+        "SPORTS",
+        "BUSINESS",
+        "ARTS",
+        "COMICS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TREE FEATURES",
+      "words": [
+        "CROWN",
+        "RINGS",
+        "ROOTS",
+        "BARK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF SALAD",
+      "words": [
+        "GREEK",
+        "CHEF",
+        "GARDEN",
+        "WEDGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SEEN ON BACKS OF U.S. COINS",
+      "words": [
+        "MONTICELLO",
+        "EAGLE",
+        "TORCH",
+        "SHIELD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:44.856Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 738,
+  "nytId": 775,
+  "date": "2025-06-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUALITIES OF A RAINY DAY",
+      "words": [
+        "WET",
+        "GRAY",
+        "COLD",
+        "WINDY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SQUARELY",
+      "words": [
+        "SMACK",
+        "RIGHT",
+        "EXACTLY",
+        "DEAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONTENTS OF A POD",
+      "words": [
+        "PEA",
+        "ASTRONAUT",
+        "WHALE",
+        "COFFEE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BODY PART PLUS A STARTING LETTER",
+      "words": [
+        "BARM",
+        "RANKLE",
+        "SHIP",
+        "LEAR"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:58:18.028Z"
+}

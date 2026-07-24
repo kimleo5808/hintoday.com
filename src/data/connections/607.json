@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 607,
+  "nytId": 641,
+  "date": "2025-02-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BE IN CHARGE OF",
+      "words": [
+        "RUN",
+        "LEAD",
+        "HEAD",
+        "DIRECT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS MADE OF RUBBER",
+      "words": [
+        "TIRE",
+        "BALLOON",
+        "ERASER",
+        "GALOSH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH THE GENIE IN “ALADDIN”",
+      "words": [
+        "BLUE",
+        "LAMP",
+        "WISHES",
+        "EARRING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RED ___",
+      "words": [
+        "VELVET",
+        "BULL",
+        "CROSS",
+        "HERRING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:46:51.813Z"
+}

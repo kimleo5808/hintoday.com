@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1059,
+  "nytId": 1131,
+  "date": "2026-05-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GLIMMER",
+      "words": [
+        "HINT",
+        "SUGGESTION",
+        "WHIFF",
+        "FLICKER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INVOLUNTARY ACTIONS",
+      "words": [
+        "HICCUP",
+        "BLINK",
+        "SNEEZE",
+        "SHIVER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF KNOTS",
+      "words": [
+        "HITCH",
+        "BEND",
+        "SHEEPSHANK",
+        "BOWLINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH UNITS IN COMPETITIONS",
+      "words": [
+        "POINTER",
+        "SETBACK",
+        "GAMELAN",
+        "MATCHSTICK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:10.269Z"
+}

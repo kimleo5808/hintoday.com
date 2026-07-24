@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 962,
+  "nytId": 1026,
+  "date": "2026-01-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IMITATION",
+      "words": [
+        "MOCK",
+        "SHAM",
+        "PRETEND",
+        "DUMMY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CLEANING SUPPLIES",
+      "words": [
+        "RAG",
+        "GLOVES",
+        "BUCKET",
+        "SOAP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMPONENTS OF A RECORD PLAYER",
+      "words": [
+        "MOTOR",
+        "PLATTER",
+        "NEEDLE",
+        "TONEARM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPARE ___",
+      "words": [
+        "RIB",
+        "TIRE",
+        "TIME",
+        "ME"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:28:47.342Z"
+}

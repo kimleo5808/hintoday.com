@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 236,
+  "nytId": 240,
+  "date": "2024-02-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TIME OFF",
+      "words": [
+        "LEAVE",
+        "BREAK",
+        "HOLIDAY",
+        "RECESS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURES OF A BELT",
+      "words": [
+        "BUCKLE",
+        "LOOP",
+        "HOLE",
+        "STRAP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HOMOPHONES",
+      "words": [
+        "HOLI",
+        "HOLY",
+        "HOLEY",
+        "WHOLLY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___WOOD",
+      "words": [
+        "DRIFT",
+        "SANDAL",
+        "HOLLY",
+        "DOG"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:28:01.675Z"
+}

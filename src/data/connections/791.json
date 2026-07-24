@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 791,
+  "nytId": 828,
+  "date": "2025-08-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INFLUENCE",
+      "words": [
+        "PULL",
+        "JUICE",
+        "SWAY",
+        "WEIGHT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AMASS",
+      "words": [
+        "CONCENTRATE",
+        "GROUP",
+        "COLLECT",
+        "CLUSTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF FICTION",
+      "words": [
+        "PULP",
+        "FAN",
+        "SCIENCE",
+        "HISTORICAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH MATH AND SCIENCE CLASSES, FOR SHORT",
+      "words": [
+        "BIOPIC",
+        "CALCIUM",
+        "CHEMISE",
+        "TRIGLYCERIDE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:05:47.209Z"
+}

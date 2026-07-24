@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 158,
+  "nytId": 158,
+  "date": "2023-11-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BALDERDASH",
+      "words": [
+        "BULL",
+        "ROT",
+        "NONSENSE",
+        "HOGWASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HELM",
+      "words": [
+        "LEAD",
+        "STEER",
+        "DIRECT",
+        "GUIDE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SINGLE/PLURAL ANIMALS",
+      "words": [
+        "FISH",
+        "MOOSE",
+        "DEER",
+        "BUFFALO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GREAT ___",
+      "words": [
+        "WHITE",
+        "LAKE",
+        "SEAL",
+        "DANE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:24:01.466Z"
+}

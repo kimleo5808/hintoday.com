@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 306,
+  "nytId": 313,
+  "date": "2024-04-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ORDERLY",
+      "words": [
+        "NEAT",
+        "CLEAN",
+        "TIDY",
+        "TRIM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AUGMENTATIVE PREFIXES",
+      "words": [
+        "SUPER",
+        "UBER",
+        "HYPER",
+        "ULTRA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BECOME LARGER",
+      "words": [
+        "BALLOON",
+        "SWELL",
+        "SNOWBALL",
+        "MUSHROOM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ITEMS IN CLASSIC KIDS’ GAMES",
+      "words": [
+        "STICK",
+        "DOMINO",
+        "JACK",
+        "MARBLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:38.459Z"
+}

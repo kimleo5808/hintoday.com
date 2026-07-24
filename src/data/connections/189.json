@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 189,
+  "nytId": 182,
+  "date": "2023-12-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RESERVE FOR LATER",
+      "words": [
+        "BANK",
+        "SAVE",
+        "STORE",
+        "STASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOLDNESS, FIGURATIVELY",
+      "words": [
+        "STONES",
+        "NERVE",
+        "GUTS",
+        "GALL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "USED TO BUILD A SNOWMAN",
+      "words": [
+        "STICKS",
+        "COAL",
+        "CARROT",
+        "SNOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FUNNY ___",
+      "words": [
+        "PAGES",
+        "BONE",
+        "BUSINESS",
+        "GIRL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:25:34.951Z"
+}

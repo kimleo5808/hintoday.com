@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 258,
+  "nytId": 260,
+  "date": "2024-02-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MANUFACTURING LOCATIONS",
+      "words": [
+        "MILL",
+        "PLANT",
+        "SHOP",
+        "FACTORY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WIN + LETTER",
+      "words": [
+        "WIND",
+        "WING",
+        "WINE",
+        "WINK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF FRUIT YOU MIGHT NOT EAT",
+      "words": [
+        "CORE",
+        "SEED",
+        "STEM",
+        "RIND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WEIGHTS IN BOXING",
+      "words": [
+        "FEATHER",
+        "MIDDLE",
+        "LIGHT",
+        "HEAVY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:29:08.603Z"
+}

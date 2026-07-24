@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 736,
+  "nytId": 772,
+  "date": "2025-06-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXPRESSIONLESS",
+      "words": [
+        "INANIMATE",
+        "WOODEN",
+        "FLAT",
+        "BLANK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DRAPERY HANGING ITEMS",
+      "words": [
+        "ROD",
+        "BRACKET",
+        "HOOK",
+        "CURTAIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT A DRINK IS SERVED WITH",
+      "words": [
+        "GLASS",
+        "GARNISH",
+        "STRAW",
+        "COASTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH METHODS OF TRANSPORTATION",
+      "words": [
+        "SHIPSHAPE",
+        "CARBON",
+        "BUSBOY",
+        "TRAINEE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:11.097Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 249,
+  "nytId": 254,
+  "date": "2024-02-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOLLOW ATTENTIVELY",
+      "words": [
+        "WATCH",
+        "MONITOR",
+        "TRACK",
+        "SURVEY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WHERE YOU MIGHT FIND SAND",
+      "words": [
+        "DESERT",
+        "HOURGLASS",
+        "BEACH",
+        "PLAYGROUND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OVEN BUTTONS",
+      "words": [
+        "LIGHT",
+        "BAKE",
+        "TIMER",
+        "BROIL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BRITPOP BANDS",
+      "words": [
+        "OASIS",
+        "BLUR",
+        "PULP",
+        "SUEDE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:28:44.917Z"
+}

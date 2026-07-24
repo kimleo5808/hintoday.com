@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1107,
+  "nytId": 1181,
+  "date": "2026-06-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DOMINANT",
+      "words": [
+        "HEAD",
+        "ALPHA",
+        "LEAD",
+        "PRIMARY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MULTIPLICATION INDICATORS",
+      "words": [
+        "X",
+        "TIMES",
+        "●",
+        "BY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PRONUNCIATION DESCRIPTORS",
+      "words": [
+        "STRESSED",
+        "SOFT",
+        "SILENT",
+        "SHORT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH EXPLOSIVE ONOMATOPOEIA",
+      "words": [
+        "BOOMER",
+        "POWDER",
+        "POPSICLE",
+        "BANGKOK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:17.672Z"
+}

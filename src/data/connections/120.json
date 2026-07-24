@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 120,
+  "nytId": 120,
+  "date": "2023-10-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CROPS",
+      "words": [
+        "CORN",
+        "PEPPER",
+        "TOMATO",
+        "CUCUMBER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SLANG FOR HEAD",
+      "words": [
+        "NOODLE",
+        "CROWN",
+        "DOME",
+        "MELON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SONG",
+      "words": [
+        "NUMBER",
+        "SINGLE",
+        "TRACK",
+        "CUT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT WHISTLE",
+      "words": [
+        "KETTLE",
+        "TRAIN",
+        "BIRD",
+        "REFEREE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:17:01.001Z"
+}

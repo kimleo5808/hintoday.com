@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 912,
+  "nytId": 942,
+  "date": "2025-12-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BEAR IN MIND",
+      "words": [
+        "COUNT",
+        "FACTOR",
+        "CONSIDER",
+        "INCLUDE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STRIPED ANIMALS",
+      "words": [
+        "CLOWNFISH",
+        "HONEYBEE",
+        "TIGER",
+        "ZEBRA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH RAINBOWS",
+      "words": [
+        "DOROTHY GALE",
+        "PRIDE",
+        "LEPRECHAUN",
+        "UNICORN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEGINNING WITH NUMBER HOMOPHONES",
+      "words": [
+        "TOUCAN",
+        "WONDER",
+        "FOREHEAD",
+        "FIEVEL"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:26:35.009Z"
+}

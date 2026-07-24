@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 867,
+  "nytId": 906,
+  "date": "2025-10-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SWINDLE",
+      "words": [
+        "SHAFT",
+        "FLEECE",
+        "HOSE",
+        "HUSTLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DIGITAL WATCH FEATURES",
+      "words": [
+        "DATE",
+        "LIGHT",
+        "ALARM",
+        "STOPWATCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONFER",
+      "words": [
+        "VEST",
+        "GRANT",
+        "AWARD",
+        "ACCORD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEST ACTOR-WINNING BIOPICS",
+      "words": [
+        "RAY",
+        "LINCOLN",
+        "MILK",
+        "CAPOTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:19:28.472Z"
+}

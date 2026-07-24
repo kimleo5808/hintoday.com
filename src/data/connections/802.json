@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 802,
+  "nytId": 842,
+  "date": "2025-08-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BLUNDER",
+      "words": [
+        "NO-NO",
+        "BOO-BOO",
+        "FLUB",
+        "GAFFE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LANDS OF THE IMAGINATION",
+      "words": [
+        "DREAM",
+        "LA-LA",
+        "NEVER NEVER",
+        "FANTASY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH ANTENNA/E",
+      "words": [
+        "SATELLITE DISH",
+        "TELETUBBY",
+        "RADIO TOWER",
+        "INSECT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DOODLE",
+      "words": [
+        "DIPSY",
+        "CHEESE",
+        "GOOGLE",
+        "YANKEE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:06:15.871Z"
+}

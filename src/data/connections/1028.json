@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1028,
+  "nytId": 1109,
+  "date": "2026-04-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"LET SLEEPING DOGS LIE\"",
+      "words": [
+        "LIE",
+        "LET",
+        "SLEEPING",
+        "DOGS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OBSCURE",
+      "words": [
+        "MASK",
+        "SHIELD",
+        "COVER",
+        "SCREEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COASTAL LANDFORMS",
+      "words": [
+        "CAPE",
+        "BLUFF",
+        "SPIT",
+        "POINT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CAMP",
+      "words": [
+        "BAND",
+        "BOOT",
+        "BASE",
+        "SUMMER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:31:46.058Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 314,
+  "nytId": 316,
+  "date": "2024-04-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BALDERDASH",
+      "words": [
+        "HOGWASH",
+        "BUNK",
+        "HORSEFEATHERS",
+        "CROCK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TRACK AND FIELD EQUIPMENT",
+      "words": [
+        "HAMMER",
+        "HURDLE",
+        "POLE",
+        "BATON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A DEVIL COSTUME",
+      "words": [
+        "GOATEE",
+        "PITCHFORK",
+        "TAIL",
+        "HORNS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TYPES OF KNOTS",
+      "words": [
+        "HITCH",
+        "BEND",
+        "SHEEPSHANK",
+        "BOWLINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:04.543Z"
+}

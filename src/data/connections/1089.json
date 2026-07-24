@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1089,
+  "nytId": 1162,
+  "date": "2026-06-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PAINTING MEDIA",
+      "words": [
+        "OIL",
+        "TEMPERA",
+        "GOUACHE",
+        "ACRYLIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ESPRIT",
+      "words": [
+        "VINEGAR",
+        "PANACHE",
+        "VERVE",
+        "GUSTO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STARTS OF CLASSIC HIP-HOP GROUPS",
+      "words": [
+        "PUBLIC",
+        "SALT",
+        "RUN",
+        "BEASTIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GHOST ___",
+      "words": [
+        "WRITER",
+        "PEPPER",
+        "KITCHEN",
+        "TOWN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:39:29.439Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 626,
+  "nytId": 664,
+  "date": "2025-02-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXPENDITURE",
+      "words": [
+        "CHARGE",
+        "RATE",
+        "COST",
+        "PRICE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONETIME",
+      "words": [
+        "PAST",
+        "LATE",
+        "PRIOR",
+        "FORMER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MADE WITH HORIZONTAL LINES",
+      "words": [
+        "DASH",
+        "UNDERSCORE",
+        "MINUS",
+        "HYPHEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SIMPSON FAMILY MEMBERS WITH FIRST LETTER CHANGED",
+      "words": [
+        "COMER",
+        "BARGE",
+        "BAGGIE",
+        "PISA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:52.855Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 618,
+  "nytId": 648,
+  "date": "2025-02-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CRATER",
+      "words": [
+        "CAVITY",
+        "HOLE",
+        "HOLLOW",
+        "PIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ACCESSIBLE",
+      "words": [
+        "READY",
+        "HANDY",
+        "AVAILABLE",
+        "NEARBY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUBSTANTIAL, AS A MEAL",
+      "words": [
+        "HEARTY",
+        "SQUARE",
+        "FILLING",
+        "SOLID"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BRITISHISMS",
+      "words": [
+        "BUTTY",
+        "FOOTY",
+        "CHIPPY",
+        "TELLY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:25.257Z"
+}

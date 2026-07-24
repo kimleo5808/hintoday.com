@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 679,
+  "nytId": 707,
+  "date": "2025-04-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GLIMPSE",
+      "words": [
+        "PEEP",
+        "GANDER",
+        "LOOK",
+        "GLANCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NEEDS FOR TIE-DYEING A SHIRT",
+      "words": [
+        "SHIRT",
+        "DYE",
+        "RUBBER BANDS",
+        "BASIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS YOU CAN CRACK",
+      "words": [
+        "JOKE",
+        "WHIP",
+        "EGG",
+        "CODE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “HOP”",
+      "words": [
+        "BAR",
+        "BUNNY",
+        "SOCK",
+        "HIP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:27.186Z"
+}

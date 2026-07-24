@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 72,
+  "nytId": 72,
+  "date": "2023-08-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERFORMING ARTISTS",
+      "words": [
+        "SINGER",
+        "DANCER",
+        "STAND-UP",
+        "ACTOR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SANTA’S REINDEER",
+      "words": [
+        "COMET",
+        "CUPID",
+        "VIXEN",
+        "DASHER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN ON VALENTINE’S DAY",
+      "words": [
+        "HEART",
+        "CARD",
+        "ROSE",
+        "CHOCOLATE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“BAD ___” MOVIES",
+      "words": [
+        "TASTE",
+        "SANTA",
+        "BOYS",
+        "LIEUTENANT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:14:28.000Z"
+}

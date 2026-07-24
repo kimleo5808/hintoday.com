@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 360,
+  "nytId": 381,
+  "date": "2024-06-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "“AWESOME!”",
+      "words": [
+        "NICE",
+        "SWEET",
+        "SICK",
+        "COOL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VARIETY",
+      "words": [
+        "STYLE",
+        "KIND",
+        "TYPE",
+        "SORT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GIST",
+      "words": [
+        "POINT",
+        "MESSAGE",
+        "DRIFT",
+        "IDEA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FRIED APPETIZER, INFORMALLY",
+      "words": [
+        "RING",
+        "STICK",
+        "TENDER",
+        "WING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:23.430Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 146,
+  "nytId": 146,
+  "date": "2023-11-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WAYS TO PREPARE",
+      "words": [
+        "TRAIN",
+        "STUDY",
+        "DRILL",
+        "PRACTICE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HOLLOW CYLINDERS",
+      "words": [
+        "STRAW",
+        "TUBE",
+        "PIPE",
+        "HOSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WEAPONS IN THE GAME CLUE",
+      "words": [
+        "ROPE",
+        "KNIFE",
+        "WRENCH",
+        "CANDLESTICK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“E-” THINGS",
+      "words": [
+        "TICKET",
+        "BIKE",
+        "SPORTS",
+        "CIGARETTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:27.706Z"
+}

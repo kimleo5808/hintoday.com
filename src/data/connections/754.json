@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 754,
+  "nytId": 805,
+  "date": "2025-07-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WHAT “ID” MIGHT REFER TO",
+      "words": [
+        "DRIVER LICENSE",
+        "IDAHO",
+        "FREUDIAN CONCEPT",
+        "RECOGNIZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WHAT “IN” MIGHT REFER TO",
+      "words": [
+        "TRENDY",
+        "INDIANA",
+        "INCH",
+        "INSIDE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT “LA” MIGHT REFER TO",
+      "words": [
+        "LOUISIANA",
+        "MUSICAL NOTE",
+        "LOS ANGELES",
+        "LANTHANUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “OK” MIGHT REFER TO",
+      "words": [
+        "GREENLIGHT",
+        "BRITISH MAGAZINE",
+        "OKLAHOMA",
+        "MEDIOCRE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:58.221Z"
+}

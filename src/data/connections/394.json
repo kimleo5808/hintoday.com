@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 394,
+  "nytId": 416,
+  "date": "2024-07-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHRONICLE",
+      "words": [
+        "REGISTER",
+        "LOG",
+        "RECORD",
+        "JOURNAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MESS OF HAIR",
+      "words": [
+        "SHOCK",
+        "MOP",
+        "TANGLE",
+        "MANE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TV SHOWS MINUS “S”",
+      "words": [
+        "SCRUB",
+        "CHEER",
+        "WEED",
+        "FRIEND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “HEDGE”",
+      "words": [
+        "MAZE",
+        "HOG",
+        "FUND",
+        "TRIMMER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:00.459Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1050,
+  "nytId": 1140,
+  "date": "2026-04-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STIPULATION",
+      "words": [
+        "CATCH",
+        "STRINGS",
+        "FINE PRINT",
+        "CAVEAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VOCAL CHARACTERISTICS",
+      "words": [
+        "PITCH",
+        "REGISTER",
+        "TONE",
+        "RANGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHARACTERS IN \"DICK AND JANE\"",
+      "words": [
+        "SPOT",
+        "MOTHER",
+        "JANE",
+        "DICK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH FACES",
+      "words": [
+        "CLIFF",
+        "BUILDING",
+        "CLOCK",
+        "POLYHEDRON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:37:46.504Z"
+}

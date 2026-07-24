@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1035,
+  "nytId": 1118,
+  "date": "2026-04-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOUND IN THE TRUNK OF A CAR",
+      "words": [
+        "JACK",
+        "ICE SCRAPER",
+        "SPARE TIRE",
+        "JUMPER CABLES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BENEFACTOR",
+      "words": [
+        "ANGEL",
+        "PATRON",
+        "CHAMPION",
+        "SPONSOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STRUCTURAL SUPPORTS",
+      "words": [
+        "STRUT",
+        "BEAM",
+        "COLUMN",
+        "BRACE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN BODIES OF WATER",
+      "words": [
+        "SNOWFLAKE",
+        "SCREWDRIVER",
+        "BOMBAY",
+        "CHELSEA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:32:04.689Z"
+}

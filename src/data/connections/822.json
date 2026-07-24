@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 822,
+  "nytId": 860,
+  "date": "2025-09-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"YOU SHOULD KNOW BETTER!\"",
+      "words": [
+        "BAD",
+        "TSK",
+        "TUT TUT",
+        "SHAME"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOVE QUICKLY",
+      "words": [
+        "BARREL",
+        "RACE",
+        "FLY",
+        "ZIP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EDDIE MURPHY ROLES",
+      "words": [
+        "DONKEY",
+        "FOLEY",
+        "DOLITTLE",
+        "AKEEM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KING ___",
+      "words": [
+        "KONG",
+        "COBRA",
+        "TUT",
+        "CAKE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:07:07.457Z"
+}

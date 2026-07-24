@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 746,
+  "nytId": 785,
+  "date": "2025-06-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPONENTS OF A SALAD",
+      "words": [
+        "DRESSING",
+        "PROTEIN",
+        "CHEESE",
+        "LETTUCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF MACHINES",
+      "words": [
+        "ENIGMA",
+        "SEWING",
+        "VENDING",
+        "PINBALL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LEGAL DRAMAS",
+      "words": [
+        "SUITS",
+        "GOLIATH",
+        "DAMAGES",
+        "MATLOCK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH PLAYING CARDS",
+      "words": [
+        "LOVELACE",
+        "HAWKING",
+        "MCQUEEN",
+        "BOJACK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:37.436Z"
+}

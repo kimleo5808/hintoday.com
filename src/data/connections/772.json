@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 772,
+  "nytId": 811,
+  "date": "2025-07-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SASSINESS",
+      "words": [
+        "CHEEK",
+        "ATTITUDE",
+        "LIP",
+        "MOUTH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MITIGATE",
+      "words": [
+        "CUSHION",
+        "TEMPER",
+        "SOFTEN",
+        "DAMPEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PATTERNS",
+      "words": [
+        "CHECKERS",
+        "HONEYCOMB",
+        "CAMO",
+        "STRIPES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PIE",
+      "words": [
+        "CHESS",
+        "WHOOPIE",
+        "HUMBLE",
+        "CUTIE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:59:51.798Z"
+}

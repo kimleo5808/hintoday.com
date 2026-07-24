@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 699,
+  "nytId": 756,
+  "date": "2025-05-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LETTER SIGN-OFFS",
+      "words": [
+        "LOVE",
+        "BEST",
+        "SINCERELY",
+        "CHEERS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WITHOUT",
+      "words": [
+        "MINUS",
+        "SANS",
+        "WANTING",
+        "ABSENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "VIGOR",
+      "words": [
+        "BEANS",
+        "ENERGY",
+        "ZIP",
+        "PEP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ STRIP",
+      "words": [
+        "COMIC",
+        "BACON",
+        "SUNSET",
+        "LANDING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:56:23.100Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 533,
+  "nytId": 549,
+  "date": "2024-11-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ATTAIN",
+      "words": [
+        "SCORE",
+        "LAND",
+        "WIN",
+        "EARN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LARGE GROUP",
+      "words": [
+        "SEA",
+        "HOST",
+        "FLOCK",
+        "CROWD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A SHIP",
+      "words": [
+        "BOW",
+        "ANCHOR",
+        "DECK",
+        "BRIDGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ASSOCIATED PRINCIPLES IN CHINESE PHILOSOPHY",
+      "words": [
+        "LIGHT",
+        "YANG",
+        "MASCULINE",
+        "EXPANSIVE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:49.999Z"
+}

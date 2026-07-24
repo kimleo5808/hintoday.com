@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 813,
+  "nytId": 850,
+  "date": "2025-09-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FIRST APPEARANCE",
+      "words": [
+        "PREMIERE",
+        "INTRODUCTION",
+        "LAUNCH",
+        "DEBUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONES CELEBRATED WITH HOLIDAYS",
+      "words": [
+        "PRESIDENT",
+        "MOTHER",
+        "SAINT VALENTINE",
+        "SAINT PATRICK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMOUS POETS",
+      "words": [
+        "BISHOP",
+        "POPE",
+        "LORDE",
+        "BURNS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"CARDINAL\" MIGHT REFER TO",
+      "words": [
+        "BIRD",
+        "CLERGY MEMBER",
+        "M.L.B. PLAYER",
+        "N.F.L. PLAYER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:43.941Z"
+}

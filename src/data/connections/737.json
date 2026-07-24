@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 737,
+  "nytId": 774,
+  "date": "2025-06-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS TO BOOK FOR A VACATION",
+      "words": [
+        "FLIGHT",
+        "TOUR",
+        "HOTEL",
+        "CAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "METTLE",
+      "words": [
+        "FIGHT",
+        "RESOLVE",
+        "SPIRIT",
+        "GRIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BAD THINGS FOR A WEBSITE TO DO",
+      "words": [
+        "QUIT",
+        "FREEZE",
+        "TIMEOUT",
+        "GLITCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FIGURES IN CLASSIC DISNEY ANIMATED FILMS",
+      "words": [
+        "MARIONETTE",
+        "FAWN",
+        "MOUSE",
+        "ELEPHANT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:14.163Z"
+}

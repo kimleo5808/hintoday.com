@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 692,
+  "nytId": 731,
+  "date": "2025-05-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AWESOME",
+      "words": [
+        "FIRE",
+        "LIT",
+        "SICK",
+        "DOPE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DEFEAT SOUNDLY",
+      "words": [
+        "SMOKE",
+        "CREAM",
+        "LICK",
+        "PASTE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“WILL” CONTRACTIONS WITHOUT THE APOSTROPHE",
+      "words": [
+        "SHELL",
+        "HELL",
+        "ILL",
+        "WELL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "URL ENDINGS PLUS A LETTER",
+      "words": [
+        "MILK",
+        "COMP",
+        "NETI",
+        "ORGO"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:56:03.336Z"
+}

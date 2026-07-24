@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 411,
+  "nytId": 432,
+  "date": "2024-07-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BASIC DIRECTIONS",
+      "words": [
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ADVOCATE FOR",
+      "words": [
+        "BACK",
+        "SUPPORT",
+        "CHAMPION",
+        "ENDORSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DRAWBACK",
+      "words": [
+        "CON",
+        "MINUS",
+        "STRIKE",
+        "DING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "INSTRUMENT HOMOPHONES",
+      "words": [
+        "LIAR",
+        "SYMBOL",
+        "LOOT",
+        "BASE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:36:48.173Z"
+}

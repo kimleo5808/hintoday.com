@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 563,
+  "nytId": 595,
+  "date": "2024-12-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CELESTIAL OBJECTS",
+      "words": [
+        "STAR",
+        "COMET",
+        "MOON",
+        "PLANET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ARCHERS",
+      "words": [
+        "CUPID",
+        "SAGITTARIUS",
+        "ROBIN HOOD",
+        "HAWKEYE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEMALE ANIMALS",
+      "words": [
+        "QUEEN",
+        "NANNY",
+        "VIXEN",
+        "JENNY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“S.N.L.” CAST MEMBERS",
+      "words": [
+        "STRONG",
+        "RUDOLPH",
+        "SHANNON",
+        "FEY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:44:46.221Z"
+}

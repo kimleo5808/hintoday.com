@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 292,
+  "nytId": 297,
+  "date": "2024-03-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ESPECIALLY",
+      "words": [
+        "PRETTY",
+        "REALLY",
+        "MIGHTY",
+        "VERY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DISNEY CHARACTERS",
+      "words": [
+        "HAPPY",
+        "LADY",
+        "DAISY",
+        "GOOFY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BLUE",
+      "words": [
+        "SKY",
+        "BABY",
+        "NAVY",
+        "TIFFANY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BODY PARTS PLUS \"Y\"",
+      "words": [
+        "SHINY",
+        "ARMY",
+        "LIVERY",
+        "COLONY"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:31:00.210Z"
+}

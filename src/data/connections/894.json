@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 894,
+  "nytId": 921,
+  "date": "2025-11-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS WORN ON LAPELS",
+      "words": [
+        "LAPEL PIN",
+        "LAVALIER",
+        "AWARENESS RIBBON",
+        "BOUTONNIÈRE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COCKTAILS",
+      "words": [
+        "SCREWDRIVER",
+        "GREYHOUND",
+        "COSMOPOLITAN",
+        "SEA BREEZE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PIXAR PROTAGONISTS",
+      "words": [
+        "RACECAR",
+        "GRUMPY OLD MAN",
+        "CLOWNFISH",
+        "TALKING DOLL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SYNONYMS FOR \"EAT\"",
+      "words": [
+        "WOLF EEL",
+        "BOLT CUTTER",
+        "SCARF RING",
+        "CHOW MEIN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:45.818Z"
+}

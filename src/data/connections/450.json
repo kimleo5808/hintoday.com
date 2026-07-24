@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 450,
+  "nytId": 480,
+  "date": "2024-09-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ABSOLVE",
+      "words": [
+        "SPARE",
+        "EXCUSE",
+        "SAVE",
+        "PARDON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXCESSIVELY",
+      "words": [
+        "TOO",
+        "EXTRA",
+        "OVER",
+        "BEYOND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GLOBAL CURRENCIES",
+      "words": [
+        "REAL",
+        "WON",
+        "POUND",
+        "YEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___HEAD",
+      "words": [
+        "FORE",
+        "ARROW",
+        "KNUCKLE",
+        "BLOCK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:38:55.576Z"
+}

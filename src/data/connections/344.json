@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 344,
+  "nytId": 364,
+  "date": "2024-05-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SORCERER’S OUTPUT",
+      "words": [
+        "MAGIC",
+        "CHARM",
+        "SPELL",
+        "HEX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONE BEING MANIPULATED",
+      "words": [
+        "PUPPET",
+        "TOOL",
+        "PAWN",
+        "INSTRUMENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSIC SUPERHERO WEAR",
+      "words": [
+        "UNDERWEAR",
+        "CAPE",
+        "MASK",
+        "TIGHTS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ACTION MOVIE DIRECTORS",
+      "words": [
+        "CARPENTER",
+        "WOO",
+        "BAY",
+        "SCOTT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:33:39.494Z"
+}

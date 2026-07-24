@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 647,
+  "nytId": 685,
+  "date": "2025-03-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SIGNIFY",
+      "words": [
+        "MEAN",
+        "EXPRESS",
+        "SPELL",
+        "CONVEY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WEB BROWSER BUTTONS",
+      "words": [
+        "BACK",
+        "EXTENSIONS",
+        "REFRESH",
+        "FORWARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A ROAD",
+      "words": [
+        "SHOULDER",
+        "MEDIAN",
+        "DIVIDER",
+        "LANE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "À/A LA ___",
+      "words": [
+        "KING",
+        "CARTE",
+        "MODE",
+        "PLANCHA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:53:56.318Z"
+}

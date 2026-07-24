@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 370,
+  "nytId": 387,
+  "date": "2024-06-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BASKETBALL SHOTS",
+      "words": [
+        "FLOATER",
+        "THREE",
+        "DUNK",
+        "LAYUP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FISH",
+      "words": [
+        "SOLE",
+        "SKATE",
+        "PERCH",
+        "PIKE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "QUALITIES OF THICK HAIR",
+      "words": [
+        "BOUNCE",
+        "BODY",
+        "LIFT",
+        "VOLUME"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CHILD",
+      "words": [
+        "FLOWER",
+        "PROBLEM",
+        "POSTER",
+        "ONLY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:34:49.013Z"
+}

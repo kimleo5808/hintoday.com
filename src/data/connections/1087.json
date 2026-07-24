@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1087,
+  "nytId": 1173,
+  "date": "2026-06-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CLANDESTINE",
+      "words": [
+        "CLOAK-AND-DAGGER",
+        "TOP SECRET",
+        "HUSH-HUSH",
+        "COVERT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BRITISH POTATO DISHES",
+      "words": [
+        "JACKET POTATO",
+        "MASH",
+        "CHIPS",
+        "BUBBLE AND SQUEAK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HERALDIC ACHIEVEMENTS",
+      "words": [
+        "COAT OF ARMS",
+        "CREST",
+        "HELMET",
+        "SHIELD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN MODAL AUXILIARY VERBS",
+      "words": [
+        "TIN CAN",
+        "CAPE MAY",
+        "FREE WILL",
+        "GRAPE MUST"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:24.310Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 125,
+  "nytId": 125,
+  "date": "2023-10-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BUTT",
+      "words": [
+        "TAIL",
+        "SEAT",
+        "BUNS",
+        "BOTTOM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROTARY PHONE PARTS",
+      "words": [
+        "CRADLE",
+        "CORD",
+        "DIAL",
+        "HANDSET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR HOME",
+      "words": [
+        "PAD",
+        "CRIB",
+        "DIGS",
+        "JOINT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PLUNDER",
+      "words": [
+        "SWAG",
+        "BOOTY",
+        "SPOILS",
+        "LOOT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:17:14.332Z"
+}

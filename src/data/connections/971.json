@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 971,
+  "nytId": 1017,
+  "date": "2026-02-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ITEMS AT A COFFEE STATION",
+      "words": [
+        "STRAW",
+        "CUP",
+        "LID",
+        "STIRRER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH STRIPES",
+      "words": [
+        "TIGER",
+        "REFEREE",
+        "CROSSWALK",
+        "CANDY CANE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS BEFORE \"FLY\" IN INSECT NAMES",
+      "words": [
+        "DRAGON",
+        "FIRE",
+        "HORSE",
+        "BUTTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF GREETINGS",
+      "words": [
+        "CHOW",
+        "YEOH",
+        "HAY",
+        "HIGH"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:29:11.083Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 959,
+  "nytId": 1024,
+  "date": "2026-01-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ACT AS A BACKUP",
+      "words": [
+        "SUB",
+        "COVER",
+        "FILL IN",
+        "TEMP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PC KEYBOARD KEYS",
+      "words": [
+        "MENU",
+        "ENTER",
+        "WINDOWS",
+        "ALT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PASTA SHAPES",
+      "words": [
+        "RIBBON",
+        "SHELL",
+        "TUBE",
+        "BOWTIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SUFFIXES",
+      "words": [
+        "HOOD",
+        "SHIP",
+        "DOM",
+        "ATE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:39.530Z"
+}

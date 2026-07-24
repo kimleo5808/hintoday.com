@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 463,
+  "nytId": 491,
+  "date": "2024-09-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOREMOST",
+      "words": [
+        "SUPREME",
+        "PRINCIPAL",
+        "CHIEF",
+        "PREMIER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPIKY THINGS",
+      "words": [
+        "CACTUS",
+        "HEDGEHOG",
+        "PINEAPPLE",
+        "MACE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OVERLY SENTIMENTAL WORK",
+      "words": [
+        "CHEESE",
+        "CORN",
+        "PAP",
+        "MUSH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT ARE CAPPED",
+      "words": [
+        "BOTTLE",
+        "MUSHROOM",
+        "GRADUATE",
+        "SALARY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:32.181Z"
+}

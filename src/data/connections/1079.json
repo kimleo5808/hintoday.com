@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1079,
+  "nytId": 1163,
+  "date": "2026-05-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMMON PROMO ITEMS",
+      "words": [
+        "CAP",
+        "PIN",
+        "SHIRT",
+        "STICKER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TINY BIT",
+      "words": [
+        "WHIT",
+        "JOT",
+        "SCRAP",
+        "SHRED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TEXTING ABBREVIATIONS",
+      "words": [
+        "CYA",
+        "ATM",
+        "LOL",
+        "TIA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "EYE___",
+      "words": [
+        "BROW",
+        "LID",
+        "LASH",
+        "BALL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:39:02.311Z"
+}

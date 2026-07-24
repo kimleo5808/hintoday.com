@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 440,
+  "nytId": 468,
+  "date": "2024-08-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HEARSAY",
+      "words": [
+        "TALK",
+        "WHISPERS",
+        "SPECULATION",
+        "RUMBLING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOVE STEALTHILY",
+      "words": [
+        "SLIP",
+        "STEAL",
+        "TIPTOE",
+        "CREEP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CAR RENTAL COMPANIES",
+      "words": [
+        "NATIONAL",
+        "BUDGET",
+        "ENTERPRISE",
+        "THRIFTY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH CHEMICAL ELEMENTS",
+      "words": [
+        "LATIN",
+        "JARGON",
+        "ENVIRON",
+        "PLEAD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:16.101Z"
+}

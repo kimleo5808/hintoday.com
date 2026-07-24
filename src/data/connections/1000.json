@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1000,
+  "nytId": 1028,
+  "date": "2026-03-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "$1",
+      "words": [
+        "ONE",
+        "SINGLE",
+        "BUCK",
+        "DOLLAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "\"WHEREFORE ART THOU ROMEO?\"",
+      "words": [
+        "THOU",
+        "ROMEO",
+        "ART",
+        "WHEREFORE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS BEFORE \"CASTLE\"",
+      "words": [
+        "SAND",
+        "NEW",
+        "BOUNCY",
+        "WHITE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHERE YOU MIGHT MAKE A CONNECTION",
+      "words": [
+        "",
+        "DATING APP",
+        "AIRPORT",
+        "INTERNET CAFE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:27.449Z"
+}

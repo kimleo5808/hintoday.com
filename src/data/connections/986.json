@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 986,
+  "nytId": 1067,
+  "date": "2026-02-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXPERIENCE",
+      "words": [
+        "PAST",
+        "LIFE",
+        "BACKGROUND",
+        "HISTORY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ATTENDANCE STATUS",
+      "words": [
+        "LATE",
+        "PRESENT",
+        "EXCUSED",
+        "ABSENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMENTARY ABOUT YOUR CONNECTIONS RESULTS",
+      "words": [
+        "GREAT",
+        "PERFECT",
+        "SOLID",
+        "PHEW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CAR BRANDS PLUS TWO LETTERS",
+      "words": [
+        "MINION",
+        "INFINITIVE",
+        "DODGERS",
+        "AUDITS"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:29:49.140Z"
+}

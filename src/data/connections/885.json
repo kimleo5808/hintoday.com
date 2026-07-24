@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 885,
+  "nytId": 928,
+  "date": "2025-11-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPORTS",
+      "words": [
+        "POLO",
+        "JUDO",
+        "SUMO",
+        "GOLF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DOOFUS",
+      "words": [
+        "DODO",
+        "BOZO",
+        "YO-YO",
+        "DOPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ACRONYMS",
+      "words": [
+        "YOLO",
+        "FOMO",
+        "BOGO",
+        "GOAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPANISH WORDS",
+      "words": [
+        "LOCO",
+        "COMO",
+        "ROJO",
+        "POCO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:20:19.723Z"
+}

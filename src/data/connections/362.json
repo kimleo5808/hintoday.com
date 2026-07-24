@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 362,
+  "nytId": 389,
+  "date": "2024-06-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DREAM UP",
+      "words": [
+        "PICTURE",
+        "IMAGINE",
+        "CONCEIVE",
+        "ENVISION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THIN COVERING",
+      "words": [
+        "COAT",
+        "FILM",
+        "SKIN",
+        "LAYER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "REMOVE, AS CRUMBS",
+      "words": [
+        "BRUSH",
+        "SWEEP",
+        "FLICK",
+        "WIPE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "VERBS FOR A SOFTWARE ENGINEER",
+      "words": [
+        "DEVELOP",
+        "PROGRAM",
+        "CODE",
+        "HACK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:28.517Z"
+}

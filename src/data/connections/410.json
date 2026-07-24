@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 410,
+  "nytId": 430,
+  "date": "2024-07-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ANCIENT WRITING SURFACES",
+      "words": [
+        "WAX",
+        "CLAY",
+        "PAPYRUS",
+        "PARCHMENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LEAD, AS A TV PROGRAM",
+      "words": [
+        "ANCHOR",
+        "PRESENT",
+        "MODERATE",
+        "HOST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NATURAL ABILITY",
+      "words": [
+        "FLAIR",
+        "TALENT",
+        "INSTINCT",
+        "FACULTY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WRAPPED THINGS",
+      "words": [
+        "MUMMY",
+        "GIFT",
+        "BURRITO",
+        "SPRAIN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:45.946Z"
+}

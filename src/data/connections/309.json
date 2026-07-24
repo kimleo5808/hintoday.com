@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 309,
+  "nytId": 321,
+  "date": "2024-04-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INVENT AS YOU GO",
+      "words": [
+        "FREESTYLE",
+        "MAKE UP",
+        "AD-LIB",
+        "IMPROV"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS BABIES DO",
+      "words": [
+        "CRAWL",
+        "BABBLE",
+        "COO",
+        "NURSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUPERFICIAL",
+      "words": [
+        "SURFACE",
+        "COSMETIC",
+        "EXTERNAL",
+        "SHALLOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ EFFECT",
+      "words": [
+        "SIDE",
+        "BUTTERFLY",
+        "DOMINO",
+        "PLACEBO"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:31:48.255Z"
+}

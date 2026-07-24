@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 676,
+  "nytId": 713,
+  "date": "2025-04-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CENTRAL SECTION OF THE BODY",
+      "words": [
+        "CORE",
+        "TRUNK",
+        "TORSO",
+        "MIDRIFF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMPONENTS OF A PIZZA",
+      "words": [
+        "SAUCE",
+        "CRUST",
+        "CHEESE",
+        "TOPPINGS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNITS OF BEER",
+      "words": [
+        "CASE",
+        "FORTY",
+        "SIX-PACK",
+        "GROWLER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BASEBALL GREATS",
+      "words": [
+        "MANTLE",
+        "TROUT",
+        "YOUNG",
+        "BONDS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:19.287Z"
+}

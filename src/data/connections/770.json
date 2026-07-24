@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 770,
+  "nytId": 807,
+  "date": "2025-07-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVE TO THE MUSIC",
+      "words": [
+        "BOP",
+        "SWAY",
+        "BOUNCE",
+        "GROOVE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INHALATION",
+      "words": [
+        "DRAW",
+        "PULL",
+        "DRAG",
+        "PUFF"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MARTINI SPECIFICATIONS",
+      "words": [
+        "DRY",
+        "TWIST",
+        "SHAKEN",
+        "GIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___WORD",
+      "words": [
+        "CROSS",
+        "BUZZ",
+        "LOAN",
+        "PASS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:59:46.268Z"
+}

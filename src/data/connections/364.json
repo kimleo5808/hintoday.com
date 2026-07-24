@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 364,
+  "nytId": 394,
+  "date": "2024-06-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FEELING SOME TYPE OF WAY",
+      "words": [
+        "SALTY",
+        "BITTER",
+        "UPSET",
+        "SORE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THROW HERE AND THERE",
+      "words": [
+        "PEPPER",
+        "SPRINKLE",
+        "SCATTER",
+        "STREW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH LAYERS",
+      "words": [
+        "CAKE",
+        "ONION",
+        "EARTH",
+        "PLYWOOD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ POTATO",
+      "words": [
+        "BAKED",
+        "SWEET",
+        "COUCH",
+        "HOT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:34:33.747Z"
+}

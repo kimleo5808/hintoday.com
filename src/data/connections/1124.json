@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1124,
+  "nytId": 1206,
+  "date": "2026-07-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NON-ALCOHOLIC DESIGNATORS",
+      "words": [
+        "VIRGIN",
+        "NA",
+        "ZERO-PROOF",
+        "SPIRIT-FREE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MUSIC PUBLICATIONS",
+      "words": [
+        "SPIN",
+        "ROLLING STONE",
+        "BILLBOARD",
+        "PITCHFORK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF RUGS",
+      "words": [
+        "THROW",
+        "PRAYER",
+        "PERSIAN",
+        "SHAG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PONTIAC MODELS",
+      "words": [
+        "FIREBIRD",
+        "G6",
+        "GRAND PRIX",
+        "TRANS AM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:00.467Z"
+}

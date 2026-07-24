@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 490,
+  "nytId": 522,
+  "date": "2024-10-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MADE OF KERATIN",
+      "words": [
+        "CLAW",
+        "HORN",
+        "HOOF",
+        "NAIL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROAD RUNNER CARTOON STAPLES",
+      "words": [
+        "BOULDER",
+        "ANVIL",
+        "COYOTE",
+        "TNT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF PANTS",
+      "words": [
+        "CARGO",
+        "HAMMER",
+        "STIRRUP",
+        "CAPRI"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ ROLL",
+      "words": [
+        "CALIFORNIA",
+        "EGG",
+        "DRUM",
+        "HONOR"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:40:48.068Z"
+}

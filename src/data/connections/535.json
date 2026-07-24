@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 535,
+  "nytId": 559,
+  "date": "2024-11-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NOT WORKING RELIABLY",
+      "words": [
+        "BUGGY",
+        "ERRATIC",
+        "SPOTTY",
+        "GLITCHY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CAR PARTS",
+      "words": [
+        "BUMPER",
+        "MIRROR",
+        "GRILLE",
+        "RIM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT A SITTER MIGHT SIT",
+      "words": [
+        "BABY",
+        "HOUSE",
+        "PLANT",
+        "PET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BAND",
+      "words": [
+        "RUBBER",
+        "TRIBUTE",
+        "WEDDING",
+        "BOY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:56.151Z"
+}

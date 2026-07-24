@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 859,
+  "nytId": 897,
+  "date": "2025-10-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "USED DURING A PRESENTATION",
+      "words": [
+        "CLICKER",
+        "LASER POINTER",
+        "SLIDES",
+        "PROJECTOR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ITEMS IN A SOUVENIR SHOP",
+      "words": [
+        "MAGNET",
+        "POSTCARD",
+        "KEY RING",
+        "FIGURINE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FOLKTALE CHARACTERS",
+      "words": [
+        "TOM THUMB",
+        "JACK",
+        "CHICKEN LITTLE",
+        "THUMBELINA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WEATHER TERMS",
+      "words": [
+        "HEAT INDEX",
+        "WIND CHILL",
+        "BEAUFORT SCALE",
+        "DEWPOINT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:14:02.749Z"
+}

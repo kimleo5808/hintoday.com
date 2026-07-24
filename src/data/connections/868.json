@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 868,
+  "nytId": 910,
+  "date": "2025-10-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF INSTRUMENTS",
+      "words": [
+        "BRASS",
+        "WIND",
+        "STRING",
+        "PERCUSSION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS IN A FAMOUS MUHAMMAD ALI QUOTE",
+      "words": [
+        "BEE",
+        "FLOAT",
+        "BUTTERFLY",
+        "STING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CONTESTS",
+      "words": [
+        "BEAUTY",
+        "STARING",
+        "TALENT",
+        "POPULARITY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS WITH DIMINUTIVE SUFFIXES",
+      "words": [
+        "STARLING",
+        "DROPLET",
+        "KITCHENETTE",
+        "DOGGY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:19:31.337Z"
+}

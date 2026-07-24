@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 656,
+  "nytId": 699,
+  "date": "2025-03-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HURL",
+      "words": [
+        "CHUCK",
+        "PITCH",
+        "SLING",
+        "PELT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BE ON BOTH SIDES OF",
+      "words": [
+        "BRACKET",
+        "FLANK",
+        "BOOKEND",
+        "SURROUND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A CLASSIC GIRL SCOUT UNIFORM",
+      "words": [
+        "SKIRT",
+        "BADGE",
+        "SASH",
+        "BERET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ HALL",
+      "words": [
+        "MONTY",
+        "CITY",
+        "STUDY",
+        "BINGO"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:22.648Z"
+}

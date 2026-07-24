@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 487,
+  "nytId": 511,
+  "date": "2024-10-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BODY PARTS",
+      "words": [
+        "HIP",
+        "EYE",
+        "LEG",
+        "ARM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COOL, IN ’80S SLANG",
+      "words": [
+        "BAD",
+        "FLY",
+        "ILL",
+        "RAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOVIES",
+      "words": [
+        "BIG",
+        "SAW",
+        "ELF",
+        "HER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS IN “DO-RE-MI”",
+      "words": [
+        "TEA",
+        "SEW",
+        "FAR",
+        "DOE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:38.365Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 282,
+  "nytId": 287,
+  "date": "2024-03-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVIE SUMMARY INFO",
+      "words": [
+        "PLOT",
+        "TITLE",
+        "CAST",
+        "GENRE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRETENSE",
+      "words": [
+        "CHARADE",
+        "FRONT",
+        "AIRS",
+        "AFFECT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMOUS GUITARISTS",
+      "words": [
+        "KING",
+        "BERRY",
+        "PAGE",
+        "WATERS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SECOND ___",
+      "words": [
+        "GUESS",
+        "WIND",
+        "NATURE",
+        "FIDDLE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:30:29.475Z"
+}

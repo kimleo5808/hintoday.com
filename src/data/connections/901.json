@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 901,
+  "nytId": 954,
+  "date": "2025-11-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FITTING",
+      "words": [
+        "JUST",
+        "FAIR",
+        "RIGHT",
+        "PROPER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ACHIEVE VICTORY OVER",
+      "words": [
+        "BEST",
+        "BEAT",
+        "TAKE",
+        "WORST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF AN ELECTRIC GUITAR",
+      "words": [
+        "STRING",
+        "FRET",
+        "PEG",
+        "PICKUP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PHONETIC ELEMENTS OF SPEECH",
+      "words": [
+        "INTONATION",
+        "STRESS",
+        "RHYTHM",
+        "LOUDNESS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:06.653Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 359,
+  "nytId": 383,
+  "date": "2024-06-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TAKE HOME, AS INCOME",
+      "words": [
+        "MAKE",
+        "NET",
+        "CLEAR",
+        "EARN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A WIZARD COSTUME",
+      "words": [
+        "STAFF",
+        "HAT",
+        "ROBE",
+        "BEARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FOUND ON A SHIP",
+      "words": [
+        "BRIDGE",
+        "HATCH",
+        "KEEL",
+        "DECK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "C-___",
+      "words": [
+        "SPAN",
+        "CLEF",
+        "SECTION",
+        "SUITE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:34:21.143Z"
+}

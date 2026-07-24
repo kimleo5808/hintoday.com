@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 318,
+  "nytId": 325,
+  "date": "2024-04-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TACO TOPPINGS",
+      "words": [
+        "LIME",
+        "SALSA",
+        "ONION",
+        "CILANTRO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "METRIC PREFIXES",
+      "words": [
+        "PICO",
+        "MICRO",
+        "MEGA",
+        "KILO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF SKIRTS",
+      "words": [
+        "MINI",
+        "POODLE",
+        "PENCIL",
+        "WRAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS WITH “HILL”",
+      "words": [
+        "FAITH",
+        "MOLE",
+        "FOOT",
+        "CAPITOL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:17.352Z"
+}

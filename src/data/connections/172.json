@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 172,
+  "nytId": 172,
+  "date": "2023-11-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AVOID",
+      "words": [
+        "ESCAPE",
+        "DUCK",
+        "SKIRT",
+        "DODGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HITCHCOCK MOVIES",
+      "words": [
+        "REBECCA",
+        "BIRDS",
+        "ROPE",
+        "NOTORIOUS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SIDEKICKS",
+      "words": [
+        "ROBIN",
+        "GOOSE",
+        "HOBBES",
+        "WATSON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CHEESE",
+      "words": [
+        "COTTAGE",
+        "CREAM",
+        "STRING",
+        "SAY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:24:43.019Z"
+}

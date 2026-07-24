@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 952,
+  "nytId": 1012,
+  "date": "2026-01-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FEATURES OF A DUCK",
+      "words": [
+        "BILL",
+        "WINGS",
+        "WEBBING",
+        "FEATHERS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DESTROY",
+      "words": [
+        "TOTAL",
+        "DAMAGE",
+        "BREAK",
+        "WRECK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FOUND ON A BOOK JACKET",
+      "words": [
+        "QUOTE",
+        "TITLE",
+        "AUTHOR",
+        "SYNOPSIS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CLASSIC HOLLYWOOD ACTORS",
+      "words": [
+        "PECK",
+        "PRICE",
+        "GRANT",
+        "COOPER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:22.599Z"
+}

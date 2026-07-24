@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 633,
+  "nytId": 670,
+  "date": "2025-03-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERIPHERY",
+      "words": [
+        "SKIRT",
+        "EDGE",
+        "BORDER",
+        "FRINGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS PEOPLE DO TO FINGERNAILS",
+      "words": [
+        "BITE",
+        "PAINT",
+        "CLIP",
+        "FILE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT MIGHT BRING TEARS TO YOUR EYES",
+      "words": [
+        "ONION",
+        "ALLERGY",
+        "RELIEF",
+        "MELODRAMA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BALL RECREATIONAL SPORTS",
+      "words": [
+        "SOFT",
+        "KICK",
+        "PICKLE",
+        "DODGE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:48:11.172Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 436,
+  "nytId": 462,
+  "date": "2024-08-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RUSH OF WIND",
+      "words": [
+        "BLOW",
+        "DRAFT",
+        "PUFF",
+        "GUST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROTATE",
+      "words": [
+        "CRANK",
+        "WIND",
+        "REEL",
+        "TURN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ZODIAC SYMBOLS",
+      "words": [
+        "LION",
+        "CRAB",
+        "RAM",
+        "BULL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DR. SEUSS TITLE FIGURES",
+      "words": [
+        "CAT",
+        "POP",
+        "GRINCH",
+        "TURTLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:05.572Z"
+}

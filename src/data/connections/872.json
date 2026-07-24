@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 872,
+  "nytId": 893,
+  "date": "2025-10-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TERMS OF ENDEARMENT",
+      "words": [
+        "PUMPKIN",
+        "ANGEL",
+        "SUGAR",
+        "LOVE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FICTION GENRES",
+      "words": [
+        "HORROR",
+        "MYSTERY",
+        "ROMANCE",
+        "FANTASY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COLLECTIVE NOUNS FOR BIRDS",
+      "words": [
+        "MURDER",
+        "CHARM",
+        "PARLIAMENT",
+        "GAGGLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PEOPLE WHOSE FIRST NAMES ARE U.S. CITIES",
+      "words": [
+        "BUTLER",
+        "BLOOM",
+        "LEVY",
+        "GUTHRIE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:19:41.513Z"
+}

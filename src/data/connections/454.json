@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 454,
+  "nytId": 486,
+  "date": "2024-09-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WAYS TO TRANSFORM AN IMAGE",
+      "words": [
+        "SCALE",
+        "CROP",
+        "ROTATE",
+        "FLIP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS USED IN GOLF",
+      "words": [
+        "GLOVE",
+        "TEE",
+        "BALL",
+        "DRIVER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AQUARIUM PURCHASES",
+      "words": [
+        "TANK",
+        "ROCKS",
+        "FILTER",
+        "PUMP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LOGOS WITH HORSES",
+      "words": [
+        "COACH",
+        "POLO",
+        "MUSTANG",
+        "GODIVA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:06.160Z"
+}

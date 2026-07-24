@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 459,
+  "nytId": 471,
+  "date": "2024-09-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MARK ONLINE FOR LATER",
+      "words": [
+        "SAVE",
+        "LIKE",
+        "FAVORITE",
+        "BOOKMARK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BEHALF",
+      "words": [
+        "SAKE",
+        "ADVANTAGE",
+        "INTEREST",
+        "BENEFIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NBA LEGENDS, FAMILIARLY",
+      "words": [
+        "CURRY",
+        "BIRD",
+        "MAGIC",
+        "KOBE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH GREEK LETTERS",
+      "words": [
+        "PEPSI",
+        "MOCHI",
+        "FETA",
+        "BIOTA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:19.121Z"
+}

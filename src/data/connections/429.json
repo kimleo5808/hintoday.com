@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 429,
+  "nytId": 457,
+  "date": "2024-08-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STATED",
+      "words": [
+        "SAID",
+        "SPOKE",
+        "TOLD",
+        "VOICED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NICKNAME",
+      "words": [
+        "HANDLE",
+        "DESIGNATION",
+        "MONIKER",
+        "SOBRIQUET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OBVIOUS",
+      "words": [
+        "MARKED",
+        "CLEAR",
+        "PRONOUNCED",
+        "STRIKING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___HOUSE (THAT AREN’T HOUSES)",
+      "words": [
+        "WHEEL",
+        "PORTER",
+        "ROUGH",
+        "POWER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:37:42.103Z"
+}

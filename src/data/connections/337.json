@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 337,
+  "nytId": 362,
+  "date": "2024-05-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FASHION DESIGNER'S OUTPUT",
+      "words": [
+        "LINE",
+        "LABEL",
+        "COLLECTION",
+        "BRAND"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLAYGROUND VERBS",
+      "words": [
+        "TAG",
+        "HOP",
+        "DODGE",
+        "HIDE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LOONEY TUNES FIGURES",
+      "words": [
+        "BUNNY",
+        "DUCK",
+        "PIG",
+        "MARTIAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF MUSICALS",
+      "words": [
+        "GREECE",
+        "HARE",
+        "KATZ",
+        "MAIM"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:33:17.830Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 171,
+  "nytId": 171,
+  "date": "2023-11-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOOT PARTS",
+      "words": [
+        "SOLE",
+        "BALL",
+        "TOE",
+        "ARCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MUSICAL INSTRUMENTS",
+      "words": [
+        "HORN",
+        "BASS",
+        "HARP",
+        "ORGAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DOG COMMANDS",
+      "words": [
+        "DOWN",
+        "COME",
+        "SIT",
+        "STAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BADDIE",
+      "words": [
+        "DOG",
+        "SNAKE",
+        "HEEL",
+        "JERK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:24:40.793Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 466,
+  "nytId": 499,
+  "date": "2024-09-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PREFIX MEANING “VERY”",
+      "words": [
+        "SUPER",
+        "EXTRA",
+        "HYPER",
+        "OVER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF PARTIES",
+      "words": [
+        "BIRTHDAY",
+        "COCKTAIL",
+        "SURPRISE",
+        "DINNER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PBS SHOWS",
+      "words": [
+        "NOVA",
+        "NATURE",
+        "MASTERPIECE",
+        "FRONTLINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PLACES IN FRANCE",
+      "words": [
+        "CHAMPAGNE",
+        "REUNION",
+        "NICE",
+        "ANGERS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:42.710Z"
+}

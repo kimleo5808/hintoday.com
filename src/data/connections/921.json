@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 921,
+  "nytId": 966,
+  "date": "2025-12-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIT OF WISHFUL THINKING",
+      "words": [
+        "FANCY",
+        "FANTASY",
+        "DAYDREAM",
+        "ILLUSION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PROTAGONIST",
+      "words": [
+        "HERO",
+        "STAR",
+        "PRINCIPAL",
+        "LEAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMPONENT OF AN ARTS AND CRAFTS PROJECT",
+      "words": [
+        "FELT",
+        "GLITTER",
+        "POMPOM",
+        "PIPE CLEANER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SOCIAL ___",
+      "words": [
+        "BUTTERFLY",
+        "MEDIA",
+        "WORKER",
+        "SECURITY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:26:58.529Z"
+}

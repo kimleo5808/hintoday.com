@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 74,
+  "nytId": 74,
+  "date": "2023-08-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXTINCT ANIMALS",
+      "words": [
+        "MASTODON",
+        "DODO",
+        "MAMMOTH",
+        "TRILOBITE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FAILURES",
+      "words": [
+        "BUSTS",
+        "FLOPS",
+        "MISSES",
+        "TURKEYS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR CLOTHES",
+      "words": [
+        "THREADS",
+        "DUDS",
+        "OUTFIT",
+        "GETUP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KISS",
+      "words": [
+        "X",
+        "SMACK",
+        "PECK",
+        "SMOOCH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:14:33.174Z"
+}

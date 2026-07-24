@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 579,
+  "nytId": 611,
+  "date": "2025-01-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BE CONTINGENT (ON)",
+      "words": [
+        "REST",
+        "HINGE",
+        "DEPEND",
+        "RELY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "“CALM DOWN”",
+      "words": [
+        "RELAX",
+        "EASY",
+        "CHILL",
+        "ENOUGH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INGREDIENTS IN AN OLD FASHIONED",
+      "words": [
+        "SUGAR",
+        "ORANGE",
+        "RYE",
+        "BITTERS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FEATURED IN THE MONTY HALL PROBLEM",
+      "words": [
+        "GOAT",
+        "HOST",
+        "DOOR",
+        "CAR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:31.948Z"
+}

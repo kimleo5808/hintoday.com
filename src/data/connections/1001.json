@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1001,
+  "nytId": 1083,
+  "date": "2026-03-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CITIES",
+      "words": [
+        "NICE",
+        "OSAKA",
+        "PHOENIX",
+        "LIMA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PALINDROMES",
+      "words": [
+        "SELES",
+        "EYE",
+        "REFER",
+        "ROTATOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HORROR MOVIES MINUS \"S\"",
+      "words": [
+        "JAW",
+        "SINNER",
+        "GREMLIN",
+        "TREMOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SLANG FOR ZERO",
+      "words": [
+        "NADAL",
+        "ZIPPER",
+        "JACKET",
+        "SQUATTER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:29.622Z"
+}

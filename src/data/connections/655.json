@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 655,
+  "nytId": 696,
+  "date": "2025-03-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AFFECT",
+      "words": [
+        "SWAY",
+        "TOUCH",
+        "MOVE",
+        "REACH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "YOU GOT IT!",
+      "words": [
+        "RIGHT",
+        "DING",
+        "CORRECT",
+        "BINGO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR MONEY",
+      "words": [
+        "SCRATCH",
+        "PAPER",
+        "GREEN",
+        "CHANGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "OBJECTS WITH THE PREFIX “MICRO-”",
+      "words": [
+        "PHONE",
+        "WAVE",
+        "CHIP",
+        "SCOPE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:54:19.162Z"
+}

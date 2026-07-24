@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 999,
+  "nytId": 1080,
+  "date": "2026-03-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FREELOADER",
+      "words": [
+        "SPONGE",
+        "PARASITE",
+        "LEECH",
+        "MOOCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONCEALING COVER",
+      "words": [
+        "LAYER",
+        "CURTAIN",
+        "BLANKET",
+        "CLOAK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WAYS ONE MIGHT REFER TO #",
+      "words": [
+        "SHARP",
+        "POUND",
+        "HASH",
+        "NUMBER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS FOR LUCIDITY, IN THE SINGULAR",
+      "words": [
+        "MARBLE",
+        "WIT",
+        "FACULTY",
+        "SENSE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:24.562Z"
+}

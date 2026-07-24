@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 275,
+  "nytId": 283,
+  "date": "2024-03-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SECTION",
+      "words": [
+        "RANK",
+        "CLASS",
+        "DIVISION",
+        "TIER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INCLUDING",
+      "words": [
+        "AND",
+        "PLUS",
+        "WITH",
+        "ALSO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DOG BREEDS, INFORMALLY",
+      "words": [
+        "GOLDEN",
+        "PIT",
+        "BOSTON",
+        "LAB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FAMOUS POEMS",
+      "words": [
+        "HOWL",
+        "IF",
+        "HARLEM",
+        "DADDY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:30:10.443Z"
+}

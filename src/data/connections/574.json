@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 574,
+  "nytId": 601,
+  "date": "2025-01-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HARDLY BUSTLING",
+      "words": [
+        "SLOW",
+        "QUIET",
+        "SLEEPY",
+        "CALM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EARN",
+      "words": [
+        "GROSS",
+        "MAKE",
+        "YIELD",
+        "NET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "REMOTE CONTROL FUNCTIONS",
+      "words": [
+        "STOP",
+        "HOME",
+        "VOLUME",
+        "MUTE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “DRUM”",
+      "words": [
+        "SNARE",
+        "KETTLE",
+        "EAR",
+        "OIL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:19.714Z"
+}

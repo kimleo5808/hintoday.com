@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1138,
+  "nytId": 1222,
+  "date": "2026-07-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPHERICAL THINGS",
+      "words": [
+        "ORANGE",
+        "BASEBALL",
+        "MARBLE",
+        "GLOBE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IN AN ANXIOUS STATE",
+      "words": [
+        "INTENSE",
+        "FEBRILE",
+        "EXCITED",
+        "FRENETIC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF AN AIRPORT",
+      "words": [
+        "APRON",
+        "TERMINAL",
+        "RUNWAY",
+        "HANGAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN GEOMETRY TERMS",
+      "words": [
+        "JANGLE",
+        "FELINE",
+        "APPOINT",
+        "DEPLANE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T14:51:32.773Z"
+}

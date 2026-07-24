@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 539,
+  "nytId": 567,
+  "date": "2024-12-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SANCTUARY",
+      "words": [
+        "HAVEN",
+        "PORT",
+        "RETREAT",
+        "SHELTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOOTBALL GEAR",
+      "words": [
+        "JERSEY",
+        "PADS",
+        "HELMET",
+        "CLEATS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CANDY NAMES",
+      "words": [
+        "WONKA",
+        "YORK",
+        "KINDER",
+        "CHARMS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“FREE ___”",
+      "words": [
+        "SOLO",
+        "WILLY",
+        "BIRD",
+        "FALLIN’"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:43:10.141Z"
+}

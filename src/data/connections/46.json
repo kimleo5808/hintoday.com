@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 46,
+  "nytId": 46,
+  "date": "2023-07-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVIE TITLE CITIES",
+      "words": [
+        "CHICAGO",
+        "PHILADELPHIA",
+        "RIO",
+        "MUNICH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FASHION MAGAZINES",
+      "words": [
+        "W",
+        "GLAMOUR",
+        "ALLURE",
+        "ELLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STORMS",
+      "words": [
+        "CYCLONE",
+        "TORNADO",
+        "SQUALL",
+        "BLIZZARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COCKTAILS",
+      "words": [
+        "HURRICANE",
+        "MANHATTAN",
+        "COSMOPOLITAN",
+        "SCREWDRIVER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:14.332Z"
+}

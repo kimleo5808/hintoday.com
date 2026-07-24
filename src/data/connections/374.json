@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 374,
+  "nytId": 392,
+  "date": "2024-06-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "POSITIONS IN FAVOR",
+      "words": [
+        "AYE",
+        "PRO",
+        "FOR",
+        "YEA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GO OUT WITH",
+      "words": [
+        "SEE",
+        "COURT",
+        "DATE",
+        "WOO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MULTITUDE",
+      "words": [
+        "SEA",
+        "DROVE",
+        "PACK",
+        "HOST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS READ IN DIVINATION",
+      "words": [
+        "TEA",
+        "PALM",
+        "TAROT",
+        "AURA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:01.435Z"
+}

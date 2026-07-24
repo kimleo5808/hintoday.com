@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 792,
+  "nytId": 832,
+  "date": "2025-08-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ORDINARY",
+      "words": [
+        "VANILLA",
+        "PLAIN",
+        "STANDARD",
+        "NORMAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ABANDON",
+      "words": [
+        "DESERT",
+        "STRAND",
+        "DUMP",
+        "MAROON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPECS ON CONSUMER PACKAGING",
+      "words": [
+        "COUNT",
+        "VOLUME",
+        "WEIGHT",
+        "MEASURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DARK ___",
+      "words": [
+        "MATTER",
+        "HORSE",
+        "CHOCOLATE",
+        "AGES"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:05:50.780Z"
+}

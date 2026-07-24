@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 78,
+  "nytId": 78,
+  "date": "2023-08-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STATES OF ELATION",
+      "words": [
+        "CLOUD NINE",
+        "BLISS",
+        "HEAVEN",
+        "PARADISE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCAM",
+      "words": [
+        "RACKET",
+        "HUSTLE",
+        "CON",
+        "FAST ONE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GREETING GESTURES",
+      "words": [
+        "WAVE",
+        "SHAKE",
+        "HIGH FIVE",
+        "HUG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ LIST",
+      "words": [
+        "TOP TEN",
+        "GUEST",
+        "BUCKET",
+        "WISH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:14:46.994Z"
+}

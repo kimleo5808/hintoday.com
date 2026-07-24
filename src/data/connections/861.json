@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 861,
+  "nytId": 900,
+  "date": "2025-10-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TOPPLE",
+      "words": [
+        "FALL",
+        "SPILL",
+        "TUMBLE",
+        "WIPEOUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A BOOK",
+      "words": [
+        "LEAVES",
+        "COVER",
+        "JACKET",
+        "SPINE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LOSE IT, WITH \"OUT\"",
+      "words": [
+        "BUG",
+        "WIG",
+        "FLIP",
+        "FREAK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CHOCOLATE BARS PLUS A LETTER",
+      "words": [
+        "CRUNCHY",
+        "MARSH",
+        "SKORT",
+        "DOVER"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:14:10.152Z"
+}

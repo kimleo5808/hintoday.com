@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 162,
+  "nytId": 162,
+  "date": "2023-11-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RELIGIOUS FIGURES",
+      "words": [
+        "CARDINAL",
+        "PASTOR",
+        "LAMA",
+        "MONK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRIMATES",
+      "words": [
+        "GORILLA",
+        "GIBBON",
+        "BABOON",
+        "BONOBO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHUTNEY VARIETIES",
+      "words": [
+        "MINT",
+        "TOMATO",
+        "MANGO",
+        "TAMARIND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "IMITATE",
+      "words": [
+        "MIRROR",
+        "PARROT",
+        "APE",
+        "MIME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:24:10.864Z"
+}

@@ -40,6 +40,16 @@ export const games: Game[] = [
     accent: '#16a34a',
   },
   {
+    slug: 'connections',
+    name: 'Connections',
+    category: 'Word games',
+    descriptor: 'Sort 16 words into 4 groups',
+    status: 'live',
+    href: '/connections-answer-today',
+    icon: 'grid',
+    accent: '#4f46e5',
+  },
+  {
     slug: 'globle',
     name: 'Globle',
     category: 'Geography games',

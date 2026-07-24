@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1118,
+  "nytId": 1209,
+  "date": "2026-07-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "POSITIVE FEELINGS",
+      "words": [
+        "FELICITY",
+        "WARM FUZZIES",
+        "HAPPINESS",
+        "BLISS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RETRO EXPRESSIONS OF APPROVAL",
+      "words": [
+        "COOL BEANS",
+        "RIGHT ON",
+        "FAR OUT",
+        "GROOVY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BAD THINGS TO GIVE SOMEONE",
+      "words": [
+        "RUNAROUND",
+        "DIRTY LOOK",
+        "COLD SHOULDER",
+        "HARD TIME"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT THINGS PRONOUNCED \"T\" MIGHT REFER TO",
+      "words": [
+        "HOT DRINK",
+        "SHIRT",
+        "GOSSIP",
+        "GOLF ACCESSORY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:44.360Z"
+}

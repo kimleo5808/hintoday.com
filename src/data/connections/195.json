@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 195,
+  "nytId": 195,
+  "date": "2023-12-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MEANS OF TRANSPORTATION",
+      "words": [
+        "CAR",
+        "BOAT",
+        "TRAIN",
+        "PLANE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WILLING TO PARTICIPATE",
+      "words": [
+        "GAME",
+        "IN",
+        "DOWN",
+        "ON BOARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LITTLE BIT, IN A RECIPE",
+      "words": [
+        "DASH",
+        "SPLASH",
+        "DROP",
+        "PINCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BERRY",
+      "words": [
+        "BLUE",
+        "STRAW",
+        "GOOSE",
+        "RASP"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:25:56.433Z"
+}

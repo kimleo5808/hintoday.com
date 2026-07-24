@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 557,
+  "nytId": 584,
+  "date": "2024-12-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DEFER",
+      "words": [
+        "TABLE",
+        "SHELVE",
+        "DELAY",
+        "POSTPONE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BAR FIXTURES",
+      "words": [
+        "TAP",
+        "KEG",
+        "COUNTER",
+        "STOOL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WATERCRAFT",
+      "words": [
+        "TUG",
+        "SUB",
+        "BARGE",
+        "JUNK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SEEN IN “DONKEY KONG”",
+      "words": [
+        "BARREL",
+        "HAMMER",
+        "LADDER",
+        "GORILLA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:42:23.483Z"
+}

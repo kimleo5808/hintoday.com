@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 17,
+  "nytId": 17,
+  "date": "2023-06-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NECKWEAR",
+      "words": [
+        "SCARF",
+        "ASCOT",
+        "BOLO",
+        "TIE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHIP DIRECTIONS",
+      "words": [
+        "STERN",
+        "BOW",
+        "PORT",
+        "STARBOARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DETERGENTS",
+      "words": [
+        "TIDE",
+        "GAIN",
+        "ERA",
+        "ALL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TRIANGLE",
+      "words": [
+        "BERMUDA",
+        "LOVE",
+        "RIGHT",
+        "ACUTE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:06:46.782Z"
+}

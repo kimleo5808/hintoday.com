@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 925,
+  "nytId": 951,
+  "date": "2025-12-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INFLUX",
+      "words": [
+        "RUSH",
+        "RASH",
+        "WAVE",
+        "SURGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SUBSEQUENT",
+      "words": [
+        "LATER",
+        "COMING",
+        "FUTURE",
+        "FOLLOWING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CARDS",
+      "words": [
+        "PLAYING",
+        "GREETING",
+        "BUSINESS",
+        "MEMBERSHIP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COLORS MINUS LAST LETTER",
+      "words": [
+        "PIN",
+        "CYA",
+        "BROW",
+        "WHIT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:10.964Z"
+}

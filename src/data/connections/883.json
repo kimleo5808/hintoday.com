@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 883,
+  "nytId": 937,
+  "date": "2025-11-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERCUSSION INSTRUMENTS",
+      "words": [
+        "TRIANGLE",
+        "BELL",
+        "DRUM",
+        "RATTLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SATISFY, AS DEBTS",
+      "words": [
+        "CLEAR",
+        "SQUARE",
+        "PAY",
+        "SETTLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS IN A FAMOUS QUOTE BY CAESAR",
+      "words": [
+        "SAW",
+        "I",
+        "CAME",
+        "CONQUERED"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LATIN PREPOSITIONS",
+      "words": [
+        "SINE",
+        "PRO",
+        "AB",
+        "SUB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:20:13.766Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 479,
+  "nytId": 510,
+  "date": "2024-10-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PUT ON THE LINE",
+      "words": [
+        "CHANCE",
+        "GAMBLE",
+        "BET",
+        "RISK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "USE A KITCHEN KNIFE",
+      "words": [
+        "DICE",
+        "CUBE",
+        "SLICE",
+        "JULIENNE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ROBERT DE NIRO FILMS",
+      "words": [
+        "JOKER",
+        "CASINO",
+        "HEAT",
+        "TAXI DRIVER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DISTINCTIVE NUMBER OF ARMS (OR LACK THEREOF)",
+      "words": [
+        "OCTOPUS",
+        "SLOT MACHINE",
+        "SHIVA",
+        "VENUS DE MILO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:17.052Z"
+}

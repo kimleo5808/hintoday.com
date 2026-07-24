@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 381,
+  "nytId": 401,
+  "date": "2024-06-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ARMY RANKS",
+      "words": [
+        "MAJOR",
+        "PRIVATE",
+        "CAPTAIN",
+        "GENERAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACE TO PLUG SOMETHING IN",
+      "words": [
+        "PORT",
+        "OUTLET",
+        "JACK",
+        "SOCKET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONSUMER DESIRE, COLLECTIVELY",
+      "words": [
+        "DEMAND",
+        "MARKET",
+        "AUDIENCE",
+        "APPETITE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ AD",
+      "words": [
+        "PERSONAL",
+        "POP-UP",
+        "WANT",
+        "ATTACK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:35:21.407Z"
+}

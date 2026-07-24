@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 620,
+  "nytId": 656,
+  "date": "2025-02-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ALERT",
+      "words": [
+        "SOS",
+        "FLARE",
+        "SIGNAL",
+        "ALARM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPEND THE NIGHT (AT)",
+      "words": [
+        "SLEEP",
+        "STAY",
+        "BUNK",
+        "CRASH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH EARLY MORNING",
+      "words": [
+        "ROOSTER",
+        "SUNRISE",
+        "DEW",
+        "WORM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COOKIE CUTTER SHAPES IN “SQUID GAME”",
+      "words": [
+        "UMBRELLA",
+        "STAR",
+        "CIRCLE",
+        "TRIANGLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:29.489Z"
+}

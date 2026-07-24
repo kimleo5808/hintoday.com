@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 414,
+  "nytId": 438,
+  "date": "2024-07-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STADIUMS",
+      "words": [
+        "DOME",
+        "BOWL",
+        "COLISEUM",
+        "ARENA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STREET SUFFIXES",
+      "words": [
+        "ALLEY",
+        "COURT",
+        "LANE",
+        "DRIVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH SCALES",
+      "words": [
+        "FISH",
+        "JUSTICE",
+        "SOLFEGE",
+        "LIBRA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH SPOUTS",
+      "words": [
+        "GUTTER",
+        "WHALE",
+        "TEAPOT",
+        "FOUNTAIN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:58.800Z"
+}

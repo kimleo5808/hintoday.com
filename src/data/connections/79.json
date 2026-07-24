@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 79,
+  "nytId": 79,
+  "date": "2023-08-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DEPART QUICKLY",
+      "words": [
+        "BOOK",
+        "BOUNCE",
+        "RUN",
+        "SPLIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANIMALS THAT END WITH “X”",
+      "words": [
+        "FOX",
+        "LYNX",
+        "ORYX",
+        "IBEX"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SHADES OF BLACK",
+      "words": [
+        "JET",
+        "ONYX",
+        "RAVEN",
+        "EBONY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE DAYS OF THE WEEK",
+      "words": [
+        "ASH",
+        "BLACK",
+        "CYBER",
+        "FAT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:14:49.703Z"
+}

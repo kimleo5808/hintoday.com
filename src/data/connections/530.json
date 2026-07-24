@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 530,
+  "nytId": 558,
+  "date": "2024-11-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PUBLICITY",
+      "words": [
+        "ATTENTION",
+        "EXPOSURE",
+        "PRESS",
+        "COVERAGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "POINT OF VIEW",
+      "words": [
+        "LENS",
+        "POSITION",
+        "ANGLE",
+        "PERSPECTIVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORK COMMUNICATION PLATFORMS",
+      "words": [
+        "TEAMS",
+        "MEET",
+        "ZOOM",
+        "SLACK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "“___ ISLAND”",
+      "words": [
+        "FANTASY",
+        "LOVE",
+        "SHUTTER",
+        "TREASURE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:40.948Z"
+}

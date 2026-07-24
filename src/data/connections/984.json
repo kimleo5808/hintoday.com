@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 984,
+  "nytId": 1029,
+  "date": "2026-02-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EASTER SUPPLIES",
+      "words": [
+        "PEEPS",
+        "BASKET",
+        "DYE",
+        "EGGS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FIREPLACE ACCESSORIES",
+      "words": [
+        "POKER",
+        "SHOVEL",
+        "BELLOWS",
+        "TONGS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ELEMENTS OF \"SATURDAY NIGHT FEVER\"",
+      "words": [
+        "DISCO",
+        "JOHN TRAVOLTA",
+        "PLATFORM SHOES",
+        "POLYESTER SUIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF WAYS TO COOK SOMETHING",
+      "words": [
+        "STU",
+        "BRAYS",
+        "BOYLE",
+        "SEER"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:29:43.382Z"
+}

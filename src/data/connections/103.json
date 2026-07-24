@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 103,
+  "nytId": 103,
+  "date": "2023-09-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SODA FOUNTAIN ORDERS",
+      "words": [
+        "FLOAT",
+        "SUNDAE",
+        "SHAKE",
+        "MALT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SET, AS PLANS",
+      "words": [
+        "FIRM",
+        "CONCRETE",
+        "SOLID",
+        "TANGIBLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "M. NIGHT SHYAMALAN MOVIES",
+      "words": [
+        "SPLIT",
+        "GLASS",
+        "OLD",
+        "SIGNS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BOARD",
+      "words": [
+        "STAR",
+        "HOVER",
+        "KEY",
+        "DASH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:16:07.036Z"
+}

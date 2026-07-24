@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1096,
+  "nytId": 1180,
+  "date": "2026-06-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A WORKOUT ROUTINE",
+      "words": [
+        "CARDIO",
+        "BALANCE",
+        "WEIGHTS",
+        "STRETCHING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH HORNS",
+      "words": [
+        "DEVIL",
+        "BRASS BAND",
+        "RHINO",
+        "VIKING HELMET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HOMOPHONES OF SUVS",
+      "words": [
+        "BRONCHO",
+        "UCONN",
+        "TROUPER",
+        "FORERUNNER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PAYMENT APPS MINUS A LETTER",
+      "words": [
+        "STRIP",
+        "PAPAL",
+        "VENO",
+        "ELLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:47.669Z"
+}

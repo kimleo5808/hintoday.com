@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 977,
+  "nytId": 1034,
+  "date": "2026-02-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONSTRUCT",
+      "words": [
+        "PRODUCE",
+        "MAKE",
+        "FORM",
+        "MOLD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FIXED IN PLACE",
+      "words": [
+        "FROZEN",
+        "FAST",
+        "FIRM",
+        "TIGHT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MLB PLAYER, FOR SHORT",
+      "words": [
+        "YANK",
+        "A",
+        "CARD",
+        "JAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ QUEEN",
+      "words": [
+        "MAY",
+        "DANCING",
+        "DAIRY",
+        "DRAG"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:29:25.977Z"
+}

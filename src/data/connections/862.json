@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 862,
+  "nytId": 909,
+  "date": "2025-10-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AFFLICTION",
+      "words": [
+        "DEMON",
+        "COMPLEX",
+        "BUGBEAR",
+        "HANG-UP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REPRESENTED BY CONSTELLATIONS",
+      "words": [
+        "HUNTER",
+        "CENTAUR",
+        "BIG BEAR",
+        "LYRE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PERIODIC TABLE SYMBOLS",
+      "words": [
+        "K",
+        "AS",
+        "BE",
+        "I"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___CORN",
+      "words": [
+        "POP",
+        "A",
+        "UNI",
+        "CAPRI"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:42:39.936Z"
+}

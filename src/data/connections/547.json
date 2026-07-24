@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 547,
+  "nytId": 578,
+  "date": "2024-12-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DELIBERATION",
+      "words": [
+        "CONSIDERATION",
+        "REFLECTION",
+        "THOUGHT",
+        "SCRUTINY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "USED IN STARTING A FIRE",
+      "words": [
+        "LIGHTER",
+        "MAGNIFYING GLASS",
+        "MATCHES",
+        "FLINT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "USED TO VIEW A BIOLOGICAL SAMPLE",
+      "words": [
+        "STAIN",
+        "MICROSCOPE",
+        "SLIDE",
+        "SPECIMEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “X”",
+      "words": [
+        "RAY",
+        "FACTOR",
+        "GAMES",
+        "FILES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:43:35.652Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 149,
+  "nytId": 149,
+  "date": "2023-11-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DIGITAL NOTIFICATION SOUNDS",
+      "words": [
+        "PING",
+        "CHIME",
+        "DING",
+        "RING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TATTLE",
+      "words": [
+        "RAT",
+        "SING",
+        "SNITCH",
+        "SQUEAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GROUP WITHIN A GROUP",
+      "words": [
+        "CAMP",
+        "DIVISION",
+        "WING",
+        "FACTION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MICROSOFT PRODUCTS",
+      "words": [
+        "BING",
+        "WORD",
+        "EDGE",
+        "SURFACE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:36.825Z"
+}

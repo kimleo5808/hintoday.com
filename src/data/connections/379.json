@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 379,
+  "nytId": 399,
+  "date": "2024-06-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SORE TO THE TOUCH",
+      "words": [
+        "RAW",
+        "DELICATE",
+        "SENSITIVE",
+        "TENDER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RESTAURANT COURSES",
+      "words": [
+        "DESSERT",
+        "SIDE",
+        "STARTER",
+        "MAIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANIMAL HOMOPHONES",
+      "words": [
+        "BARE",
+        "NEW",
+        "MOUSSE",
+        "DEAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RED ___",
+      "words": [
+        "CARPET",
+        "MEAT",
+        "DELICIOUS",
+        "TAPE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:35:15.264Z"
+}

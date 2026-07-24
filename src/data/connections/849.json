@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 849,
+  "nytId": 890,
+  "date": "2025-10-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GOSSIP",
+      "words": [
+        "BUZZ",
+        "TALK",
+        "DIRT",
+        "DISH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN AT A WEDDING",
+      "words": [
+        "RING",
+        "CAKE",
+        "BOUQUET",
+        "ALTAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TEAM",
+      "words": [
+        "CREW",
+        "PACK",
+        "GROUP",
+        "BUNCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MUSICALS PLUS STARTING LETTER",
+      "words": [
+        "FANNIE",
+        "CHAIR",
+        "BRENT",
+        "SCATS"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:08:26.474Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 279,
+  "nytId": 280,
+  "date": "2024-03-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GET SMALLER",
+      "words": [
+        "SHRINK",
+        "CONTRACT",
+        "REDUCE",
+        "LESSEN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AIRLINE CLASSES",
+      "words": [
+        "BUSINESS",
+        "COACH",
+        "PREMIUM",
+        "FIRST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EXAMINE, AS AN APPLICANT",
+      "words": [
+        "VET",
+        "REVIEW",
+        "SCREEN",
+        "CHECK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NOTABLE TV EPISODES",
+      "words": [
+        "PILOT",
+        "SPECIAL",
+        "PREMIERE",
+        "FINALE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:30:21.339Z"
+}

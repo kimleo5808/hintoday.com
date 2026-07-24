@@ -1,0 +1,45 @@
+---
+// Connections progressive hints (3 spoiler-safe tiers): difficulty & the trap
+// group → the four group themes → one word from each group. The full colour grid
+// reveal lives in ConnectionsGrid. Indigo ramp (Connections' motif).
+import { difficulty, purpleGroup, type ConnectionsPuzzle } from '../lib/connections';
+
+export interface Props {
+  puzzle: ConnectionsPuzzle;
+}
+const { puzzle } = Astro.props;
+const diff = difficulty(puzzle);
+const purple = purpleGroup(puzzle);
+const label: Record<string, string> = { yellow: 'Yellow', green: 'Green', blue: 'Blue', purple: 'Purple' };
+const trap = puzzle.purpleTrick ? `a ${puzzle.purpleTrick.toLowerCase()} twist` : 'the usual purple-group misdirection';
+---
+
+<ol class="steps">
+  <li><details class="hint"><summary><span class="step-num">1</span><span class="step-label"><span class="step-kicker">Hint 1</span>Difficulty &amp; the trap</span></summary><div class="hint-body">Today's grid rates <strong>{diff.score}/10 ({diff.label})</strong>. The <strong>purple</strong> group is the trap, with <strong>{trap}</strong> — sort the other three first.</div></details></li>
+  <li><details class="hint"><summary><span class="step-num">2</span><span class="step-label"><span class="step-kicker">Hint 2</span>The four themes</span></summary><div class="hint-body"><ul class="theme-list">{puzzle.groups.map((g) => (<li><span class="theme-c" style={`--c:${g.colour === 'yellow' ? '#e9c93d' : g.colour === 'green' ? '#8fb84e' : g.colour === 'blue' ? '#8aa8e0' : '#b072c0'}`}></span><span class="theme-k">{label[g.colour]}</span> — {g.title}</li>))}</ul><p class="theme-note">Knowing the four connections still leaves you to place all sixteen words.</p></div></details></li>
+  <li><details class="hint"><summary><span class="step-num">3</span><span class="step-label"><span class="step-kicker">Hint 3</span>One word per group</span></summary><div class="hint-body"><ul class="theme-list">{puzzle.groups.map((g) => (<li><span class="theme-k">{label[g.colour]}</span> — starts you off with <strong>{g.words[0]}</strong></li>))}</ul></div></details></li>
+</ol>
+
+<style>
+  .steps { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+  details.hint { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); box-shadow: var(--shadow-sm); border-left: 5px solid var(--line); }
+  details.hint[open] { box-shadow: var(--shadow-md); }
+  .steps li:nth-child(1) details.hint { border-left-color: #a5b4fc; }
+  .steps li:nth-child(2) details.hint { border-left-color: #818cf8; }
+  .steps li:nth-child(3) details.hint { border-left-color: #4f46e5; }
+  summary { cursor: pointer; padding: 0.9rem 1.1rem; font-weight: 700; list-style: none; display: flex; align-items: center; gap: 0.9rem; }
+  summary::-webkit-details-marker { display: none; }
+  .step-num { flex: 0 0 auto; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: #e0e7ff; color: #4338ca; font-weight: 800; font-size: 0.98rem; }
+  .step-label { display: flex; flex-direction: column; line-height: 1.2; }
+  .step-kicker { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+  summary::after { content: '＋'; margin-left: auto; color: var(--muted); font-weight: 700; }
+  details[open] > summary::after { content: '－'; }
+  summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: var(--radius-sm); }
+  .hint-body { padding: 0 1.1rem 1.1rem 4.1rem; color: var(--fg); }
+  .theme-list { list-style: none; margin: 0.2rem 0 0; padding: 0; display: grid; gap: 0.4rem; }
+  .theme-list li { display: flex; align-items: center; gap: 0.5rem; font-size: 0.98rem; flex-wrap: wrap; }
+  .theme-c { width: 12px; height: 12px; border-radius: 50%; background: var(--c); flex: 0 0 auto; }
+  .theme-k { font-weight: 800; }
+  .theme-note { margin: 0.7rem 0 0; font-size: 0.9rem; color: var(--muted); }
+  @media (max-width: 520px) { .hint-body { padding-left: 1.1rem; } }
+</style>

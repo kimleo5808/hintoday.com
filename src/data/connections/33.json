@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 33,
+  "nytId": 33,
+  "date": "2023-07-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BOATS",
+      "words": [
+        "TUG",
+        "JUNK",
+        "FERRY",
+        "YACHT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SANDWICHES",
+      "words": [
+        "CLUB",
+        "SUB",
+        "CUBAN",
+        "MELT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CUTS OF BEEF",
+      "words": [
+        "SHANK",
+        "FLANK",
+        "LOIN",
+        "ROUND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NICKNAMES THAT ARE VERBS",
+      "words": [
+        "CHUCK",
+        "ROB",
+        "SUE",
+        "JOSH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:12:34.754Z"
+}

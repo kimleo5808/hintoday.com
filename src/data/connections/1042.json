@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1042,
+  "nytId": 1114,
+  "date": "2026-04-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LOOK AT WITH AWE",
+      "words": [
+        "MARVEL",
+        "WONDER",
+        "STARE",
+        "GOGGLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BASIC ELECTRICITY TERMS",
+      "words": [
+        "DC",
+        "POWER",
+        "VOLTAGE",
+        "AC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNEXPECTED WINNER",
+      "words": [
+        "DARK HORSE",
+        "SLEEPER",
+        "LONG SHOT",
+        "UNDERDOG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SODA BRANDS",
+      "words": [
+        "CRUSHWORTHY",
+        "FANTAGRAPHICS",
+        "FRESCADE",
+        "PEPSINOGEN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:42:45.006Z"
+}

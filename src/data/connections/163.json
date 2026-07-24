@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 163,
+  "nytId": 163,
+  "date": "2023-11-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TYPES OF TEETH",
+      "words": [
+        "TUSK",
+        "FANG",
+        "CANINE",
+        "MOLAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FASHIONABLE",
+      "words": [
+        "HIP",
+        "HOT",
+        "CHIC",
+        "IN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DANCE MOVES",
+      "words": [
+        "FLOSS",
+        "VOGUE",
+        "ROBOT",
+        "WORM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT SUCK",
+      "words": [
+        "STRAW",
+        "VAMPIRE",
+        "VACUUM",
+        "LEECH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:24:13.939Z"
+}

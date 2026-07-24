@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 622,
+  "nytId": 653,
+  "date": "2025-02-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MEMBER OF A TEAM WITH THE MOST CHAMPIONSHIPS IN THEIR RESPECTIVE SPORTS",
+      "words": [
+        "YANKEE",
+        "PACKER",
+        "CANADIEN",
+        "CELTIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CREATE SOME VOLUME/TEXTURE IN HAIR",
+      "words": [
+        "FEATHER",
+        "CURL",
+        "TEASE",
+        "CRIMP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUPPLIES FOR MACARONI ART",
+      "words": [
+        "GLITTER",
+        "PAPER",
+        "MACARONI",
+        "GLUE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “GOLDEN”",
+      "words": [
+        "DOODLE",
+        "GOOSE",
+        "ROD",
+        "PARACHUTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:39.508Z"
+}

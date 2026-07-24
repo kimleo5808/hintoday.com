@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 970,
+  "nytId": 1016,
+  "date": "2026-02-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CULTURAL SYMBOLS OF THE U.S.",
+      "words": [
+        "AMERICAN FLAG",
+        "BALD EAGLE",
+        "BASEBALL",
+        "APPLE PIE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COLLIDE WITH",
+      "words": [
+        "BUMP",
+        "BUTT",
+        "RAM",
+        "KNOCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BLUE THINGS",
+      "words": [
+        "JEANS",
+        "OCEAN",
+        "LAPIS LAZULI",
+        "SKY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LEES OF HOLLYWOOD",
+      "words": [
+        "BRUCE",
+        "SPIKE",
+        "ANG",
+        "CHRISTOPHER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:08.836Z"
+}

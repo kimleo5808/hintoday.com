@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 879,
+  "nytId": 929,
+  "date": "2025-11-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COST",
+      "words": [
+        "FIGURE",
+        "PRICE",
+        "VALUE",
+        "AMOUNT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO UNLOCK A DEVICE",
+      "words": [
+        "FACE",
+        "PIN",
+        "FINGERPRINT",
+        "PASSWORD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A SHIP",
+      "words": [
+        "FORE",
+        "MAST",
+        "DECK",
+        "AFT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FEATURES OF A CARTOON CUPID",
+      "words": [
+        "ARROW",
+        "DIAPER",
+        "BOW",
+        "WINGS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:20:02.208Z"
+}

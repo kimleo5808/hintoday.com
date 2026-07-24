@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 916,
+  "nytId": 941,
+  "date": "2025-12-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WIDE-LEGGED PANT STYLES",
+      "words": [
+        "GAUCHO",
+        "PALAZZO",
+        "CULOTTE",
+        "HAREM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SILENT \"T\"",
+      "words": [
+        "POIROT",
+        "APOSTLE",
+        "DEPOT",
+        "MORTGAGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NEW YORK METS LEGENDS",
+      "words": [
+        "PIAZZA",
+        "STRAWBERRY",
+        "GOODEN",
+        "SEAVER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GREEK MYTHOLOGICAL FIGURES MINUS A LETTER",
+      "words": [
+        "HERCULE",
+        "AJA",
+        "ARE",
+        "HER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:43.929Z"
+}

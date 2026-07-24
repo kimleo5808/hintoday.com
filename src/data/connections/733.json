@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 733,
+  "nytId": 776,
+  "date": "2025-06-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERSPECTIVE",
+      "words": [
+        "LENS",
+        "BENT",
+        "POINT OF VIEW",
+        "ANGLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN AT AN ICE CREAM SHOP",
+      "words": [
+        "LITTLE SPOON",
+        "CONE",
+        "CUP",
+        "SCOOP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HIT SONGS OF 1998",
+      "words": [
+        "IRIS",
+        "TOO CLOSE",
+        "ONE WEEK",
+        "CLOSING TIME"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOT ___",
+      "words": [
+        "DOG",
+        "WATER BOTTLE",
+        "ROD",
+        "POTATO"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:58:02.394Z"
+}

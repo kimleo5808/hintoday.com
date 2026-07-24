@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 102,
+  "nytId": 102,
+  "date": "2023-09-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RESTAURANT WORKERS",
+      "words": [
+        "CHEF",
+        "HOST",
+        "BARTENDER",
+        "SERVER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOTOR VEHICLES",
+      "words": [
+        "CAR",
+        "BUS",
+        "TRUCK",
+        "MOTORCYCLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUPPETS",
+      "words": [
+        "ANIMAL",
+        "SCOOTER",
+        "BEAKER",
+        "GONZO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HAND- AND FOOT-RELATED SLANG",
+      "words": [
+        "DOG",
+        "MITT",
+        "DIGIT",
+        "PIGGY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:16:04.063Z"
+}

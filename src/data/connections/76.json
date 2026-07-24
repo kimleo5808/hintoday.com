@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 76,
+  "nytId": 76,
+  "date": "2023-08-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BOARD GAMES",
+      "words": [
+        "TROUBLE",
+        "RISK",
+        "SORRY",
+        "TABOO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NEWSPAPER SECTIONS",
+      "words": [
+        "STYLE",
+        "NATIONAL",
+        "BUSINESS",
+        "OPINION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FIGURES IN GREEK MYTH",
+      "words": [
+        "PARIS",
+        "ATLAS",
+        "NIKE",
+        "HERMES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FIRST WORDS IN RAPPERS’ NAMES",
+      "words": [
+        "FOXY",
+        "KILLER",
+        "GUCCI",
+        "NOTORIOUS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:14:40.602Z"
+}

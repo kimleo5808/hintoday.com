@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 787,
+  "nytId": 825,
+  "date": "2025-08-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ACCESSORY WITH A POINTY FASTENER",
+      "words": [
+        "PIN",
+        "BADGE",
+        "BUTTON",
+        "BROOCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TEASE",
+      "words": [
+        "BAIT",
+        "NEEDLE",
+        "RAG",
+        "RIB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BOXING PUNCHES",
+      "words": [
+        "CROSS",
+        "HOOK",
+        "UPPERCUT",
+        "JAB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MUSCLE NICKNAMES PLUS “S”",
+      "words": [
+        "SQUAD",
+        "SPEC",
+        "STRAP",
+        "SHAMMY"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:05:36.802Z"
+}

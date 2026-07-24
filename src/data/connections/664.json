@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 664,
+  "nytId": 693,
+  "date": "2025-04-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EMPLOY",
+      "words": [
+        "SIGN",
+        "CONTRACT",
+        "ENGAGE",
+        "RETAIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A WEBSITE",
+      "words": [
+        "MENU",
+        "BANNER",
+        "HEADER",
+        "SIDEBAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MAGAZINES",
+      "words": [
+        "TIME",
+        "STAR",
+        "BILLBOARD",
+        "PEOPLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH MEDIEVAL WEAPONS",
+      "words": [
+        "CROSSWORD",
+        "RAINBOW",
+        "GRIMACE",
+        "SEMBLANCE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:54:44.759Z"
+}

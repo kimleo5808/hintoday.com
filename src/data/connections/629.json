@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 629,
+  "nytId": 661,
+  "date": "2025-03-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ASSOCIATED WITH GOOD LUCK",
+      "words": [
+        "LADYBUG",
+        "SHAMROCK",
+        "HORSESHOE",
+        "PENNY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TO-BO- COMPOUND WORDS",
+      "words": [
+        "TOLLBOOTH",
+        "TOOLBOX",
+        "TOMBOY",
+        "TOWBOAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BROADWAY MUSICALS, FAMILIARLY",
+      "words": [
+        "PHANTOM",
+        "SUNSET",
+        "FIDDLER",
+        "MERRILY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “COWBOY” IN FILM AND MUSIC",
+      "words": [
+        "MIDNIGHT",
+        "RHINESTONE",
+        "DRUGSTORE",
+        "SPACE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:59.811Z"
+}

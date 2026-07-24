@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 472,
+  "nytId": 502,
+  "date": "2024-09-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TRIO OF SPORTS ACHIEVEMENTS",
+      "words": [
+        "HAT TRICK",
+        "TRIPLE CROWN",
+        "TRIFECTA",
+        "THREEPEAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NEEDS FOR PAINTING A ROOM",
+      "words": [
+        "PAINT",
+        "DROP CLOTH",
+        "ROLLER",
+        "TAPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FOOD NAMED AFTER CITIES",
+      "words": [
+        "BROIL",
+        "WINGS",
+        "SPROUTS",
+        "CHEESESTEAK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DERBY",
+      "words": [
+        "HOME RUN",
+        "SOAP BOX",
+        "KENTUCKY",
+        "DEMOLITION"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:39:57.246Z"
+}

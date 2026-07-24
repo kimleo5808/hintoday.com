@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 602,
+  "nytId": 630,
+  "date": "2025-02-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DEJECTED",
+      "words": [
+        "SORRY",
+        "BLUE",
+        "DOWN",
+        "HANGDOG"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIRDS THAT ARE VERBS",
+      "words": [
+        "SWALLOW",
+        "HAWK",
+        "DUCK",
+        "GROUSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TV COMEDY FAMILIES",
+      "words": [
+        "MUNSTER",
+        "PARTRIDGE",
+        "GRIFFIN",
+        "PICKLES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “K”",
+      "words": [
+        "SWISS",
+        "STREET",
+        "MART",
+        "POP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:37.971Z"
+}

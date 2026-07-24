@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 91,
+  "nytId": 91,
+  "date": "2023-09-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AMAZON ANIMALS",
+      "words": [
+        "JAGUAR",
+        "TOUCAN",
+        "ANACONDA",
+        "CAPYBARA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LOWEST POINT",
+      "words": [
+        "BOTTOM",
+        "FOOT",
+        "FOUNDATION",
+        "BASE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSICALS",
+      "words": [
+        "COMPANY",
+        "HAIR",
+        "GREASE",
+        "RENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SEA ___",
+      "words": [
+        "LEGS",
+        "LION",
+        "CUCUMBER",
+        "CHANGE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:15:25.449Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 941,
+  "nytId": 996,
+  "date": "2026-01-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DOPPELGÄNGER",
+      "words": [
+        "MIRROR",
+        "DOUBLE",
+        "CLONE",
+        "RINGER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PORTION",
+      "words": [
+        "STAKE",
+        "INTEREST",
+        "SHARE",
+        "CONCERN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMON FLAG SYMBOLS",
+      "words": [
+        "STAR",
+        "STRIPE",
+        "CROSS",
+        "CRESCENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PRESSED USING A PRESS",
+      "words": [
+        "WINE",
+        "GARLIC",
+        "CIDER",
+        "TROUSERS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:52.208Z"
+}

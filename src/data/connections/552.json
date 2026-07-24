@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 552,
+  "nytId": 581,
+  "date": "2024-12-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FISH",
+      "words": [
+        "SOLE",
+        "FLUKE",
+        "TANG",
+        "MULLET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS IN AN AUCTION-ENDING PHRASE",
+      "words": [
+        "GOING",
+        "SOLD",
+        "ONCE",
+        "TWICE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GLOBAL CURRENCIES",
+      "words": [
+        "REAL",
+        "SOL",
+        "YUAN",
+        "POUND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “CUP”",
+      "words": [
+        "BUTTER",
+        "DIVA",
+        "SOLO",
+        "WORLD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:43:47.922Z"
+}

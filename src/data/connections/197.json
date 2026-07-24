@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 197,
+  "nytId": 197,
+  "date": "2023-12-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DARLING",
+      "words": [
+        "BABY",
+        "LOVE",
+        "BOO",
+        "DEAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BASIC GEOMETRIC OBJECTS",
+      "words": [
+        "LINE",
+        "POINT",
+        "RAY",
+        "SEGMENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OOMPH",
+      "words": [
+        "ZIP",
+        "ENERGY",
+        "JUICE",
+        "FIRE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SECRET ___",
+      "words": [
+        "SANTA",
+        "SAUCE",
+        "CODE",
+        "AGENT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:26:01.654Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 932,
+  "nytId": 959,
+  "date": "2025-12-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TENDENCY",
+      "words": [
+        "COURSE",
+        "TIDE",
+        "DIRECTION",
+        "TREND"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIOLOGICAL STRUCTURES",
+      "words": [
+        "GENE",
+        "TISSUE",
+        "CELL",
+        "PROTEIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUMMER OLYMPIC EVENTS",
+      "words": [
+        "SWIMMING",
+        "ATHLETICS",
+        "EQUESTRIAN",
+        "TRIATHLON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CAR BRAND HOMOPHONES",
+      "words": [
+        "OPAL",
+        "INFINITY",
+        "OUTIE",
+        "MINNIE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:27:29.591Z"
+}

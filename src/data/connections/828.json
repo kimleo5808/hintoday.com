@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 828,
+  "nytId": 871,
+  "date": "2025-09-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KEEP TABS ON",
+      "words": [
+        "MONITOR",
+        "WATCH",
+        "FOLLOW",
+        "TRACK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONE IN A DOZEN",
+      "words": [
+        "ROSE",
+        "MONTH",
+        "DONUT",
+        "JUROR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH INK",
+      "words": [
+        "PEN",
+        "SQUID",
+        "PRINTER",
+        "TATTOO MACHINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ RABBIT",
+      "words": [
+        "ROGER",
+        "TRIX",
+        "WHITE",
+        "VELVETEEN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:07:22.702Z"
+}

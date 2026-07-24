@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 583,
+  "nytId": 618,
+  "date": "2025-01-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OPERATING",
+      "words": [
+        "WORKING",
+        "RUNNING",
+        "ACTIVE",
+        "FUNCTIONAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TERM",
+      "words": [
+        "SESSION",
+        "SITTING",
+        "PERIOD",
+        "MEETING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS IN A CAMERA KIT",
+      "words": [
+        "BODY",
+        "FLASH",
+        "STRAP",
+        "LENS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BIRD PLUS LETTER",
+      "words": [
+        "CROWD",
+        "PUFFING",
+        "SWANK",
+        "GULLY"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:45:44.983Z"
+}

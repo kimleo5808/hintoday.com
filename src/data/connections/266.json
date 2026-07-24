@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 266,
+  "nytId": 269,
+  "date": "2024-03-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LARGE AMOUNT",
+      "words": [
+        "SEA",
+        "TON",
+        "MASS",
+        "SLEW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FALL IN UNDER PRESSURE",
+      "words": [
+        "CAVE",
+        "BUCKLE",
+        "GIVE",
+        "COLLAPSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WAYS TO GET ATTENTION",
+      "words": [
+        "WAVE",
+        "SNAP",
+        "WHISTLE",
+        "SHOUT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BELLY ___",
+      "words": [
+        "DANCE",
+        "FLOP",
+        "BUTTON",
+        "LAUGH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:29:39.127Z"
+}

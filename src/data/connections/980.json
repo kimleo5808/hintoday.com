@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 980,
+  "nytId": 1025,
+  "date": "2026-02-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REFERENCE BOOKS",
+      "words": [
+        "ATLAS",
+        "DICTIONARY",
+        "THESAURUS",
+        "ENCYCLOPEDIA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOMETHING THAT BRINGS BACK MEMORIES",
+      "words": [
+        "ECHO",
+        "TRACE",
+        "REMINDER",
+        "VESTIGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF COMPLEXES",
+      "words": [
+        "SUPERIORITY",
+        "OEDIPUS",
+        "ELECTRA",
+        "INFERIORITY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH WAYS TO REACH SOMEONE VIA PHONE",
+      "words": [
+        "CALLIOPE",
+        "RINGMASTER",
+        "BUZZARD",
+        "DIALECT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:34.256Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 714,
+  "nytId": 750,
+  "date": "2025-05-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLAYING CARDS",
+      "words": [
+        "KING",
+        "QUEEN",
+        "ACE",
+        "JACK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DOPPELGÄNGER",
+      "words": [
+        "DOUBLE",
+        "TWIN",
+        "RINGER",
+        "CLONE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EAR PIERCING SITES",
+      "words": [
+        "HELIX",
+        "CONCH",
+        "ROOK",
+        "LOBE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ MAIL",
+      "words": [
+        "SNAIL",
+        "ELECTRONIC",
+        "JUNK",
+        "CHAIN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:57:09.370Z"
+}

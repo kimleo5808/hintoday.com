@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 850,
+  "nytId": 888,
+  "date": "2025-10-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FINEST",
+      "words": [
+        "CREAM",
+        "BEST",
+        "SELECT",
+        "ELITE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROCK MUSIC SUBGENRES",
+      "words": [
+        "ALTERNATIVE",
+        "GARAGE",
+        "ARENA",
+        "CLASSIC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PAINT FINISHES",
+      "words": [
+        "PEARL",
+        "EGGSHELL",
+        "GLOSS",
+        "MATTE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF BEDS",
+      "words": [
+        "RIVER",
+        "OYSTER",
+        "NAIL",
+        "FLOWER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:08:28.682Z"
+}

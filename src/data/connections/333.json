@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 333,
+  "nytId": 348,
+  "date": "2024-05-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONTAINER CLOSURES",
+      "words": [
+        "TAB",
+        "CAP",
+        "CORK",
+        "LID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DURATION",
+      "words": [
+        "SPELL",
+        "PERIOD",
+        "TIME",
+        "STRETCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "REGULATE",
+      "words": [
+        "CHECK",
+        "LIMIT",
+        "CONTAIN",
+        "CURB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TRADEMARKS OF A PLATYPUS",
+      "words": [
+        "EGG",
+        "BILL",
+        "FUR",
+        "VENOM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:33:06.856Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 996,
+  "nytId": 1072,
+  "date": "2026-03-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"BIG\" THINGS",
+      "words": [
+        "APPLE",
+        "MAC",
+        "BROTHER",
+        "DIPPER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BE ADJACENT TO",
+      "words": [
+        "FLANK",
+        "TOUCH",
+        "NEIGHBOR",
+        "ABUT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN IN A CLOSET",
+      "words": [
+        "HANGER",
+        "HOOK",
+        "SHELF",
+        "ROD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SYNONYMS FOR \"SPEEDY\"",
+      "words": [
+        "FLEETWOOD",
+        "BRISKET",
+        "FASTIDIOUS",
+        "QUICKSAND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:17.207Z"
+}

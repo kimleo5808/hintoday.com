@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 84,
+  "nytId": 84,
+  "date": "2023-09-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FEMALE ANIMALS",
+      "words": [
+        "DOE",
+        "HEN",
+        "COW",
+        "MARE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRONOUNS",
+      "words": [
+        "I",
+        "WE",
+        "IT",
+        "THEY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ROMAN NUMERALS",
+      "words": [
+        "L",
+        "V",
+        "D",
+        "M"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES",
+      "words": [
+        "U",
+        "YOU",
+        "EWE",
+        "YEW"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:15:06.921Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 493,
+  "nytId": 518,
+  "date": "2024-10-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AT SOME FUTURE POINT",
+      "words": [
+        "LATER",
+        "NEXT",
+        "SOON",
+        "EVENTUALLY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A TOURNAMENT SETUP",
+      "words": [
+        "ROUND",
+        "BYE",
+        "BRACKET",
+        "SEED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BIT OF BREAKFAST CEREAL",
+      "words": [
+        "PEBBLE",
+        "CHEERIO",
+        "FLAKE",
+        "PUFF"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT THE OUTSTRETCHED INDEX AND MIDDLE FINGERS CAN REPRESENT",
+      "words": [
+        "PEACE",
+        "SCISSORS",
+        "VICTORY",
+        "TWO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:58.492Z"
+}

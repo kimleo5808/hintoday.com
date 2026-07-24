@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 233,
+  "nytId": 236,
+  "date": "2024-01-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HIT HARD",
+      "words": [
+        "HAMMER",
+        "POUND",
+        "BANG",
+        "SLAM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NEWSPAPER NAMES",
+      "words": [
+        "REGISTER",
+        "SUN",
+        "HERALD",
+        "CHRONICLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CRESCENT-SHAPED THINGS",
+      "words": [
+        "BANANA",
+        "SICKLE",
+        "MOON",
+        "CROISSANT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "POWER-UPS IN SUPER MARIO WORLD",
+      "words": [
+        "FLOWER",
+        "FEATHER",
+        "STAR",
+        "MUSHROOM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:53.562Z"
+}

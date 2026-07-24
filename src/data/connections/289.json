@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 289,
+  "nytId": 294,
+  "date": "2024-03-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MUSICAL INSTRUMENTS",
+      "words": [
+        "HARP",
+        "BASS",
+        "RECORDER",
+        "BASSOON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLANT GROWTHS",
+      "words": [
+        "BUD",
+        "SHOOT",
+        "BLOOM",
+        "SPROUT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BRING UP",
+      "words": [
+        "REAR",
+        "FOSTER",
+        "NURSE",
+        "RAISE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SOLAR EMANATIONS",
+      "words": [
+        "LIGHT",
+        "CORONA",
+        "FLARE",
+        "RADIATION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:30:50.232Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 115,
+  "nytId": 115,
+  "date": "2023-10-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHRISTMAS-RELATED",
+      "words": [
+        "STOCKING",
+        "SNOWMAN",
+        "REINDEER",
+        "MISTLETOE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAKE PUBLIC",
+      "words": [
+        "SHOW",
+        "PRESENT",
+        "EXHIBIT",
+        "DISPLAY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TORUS-SHAPED FOOD",
+      "words": [
+        "DONUT",
+        "LIFESAVER",
+        "CHEERIO",
+        "BAGEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH STRIPES",
+      "words": [
+        "TIGER",
+        "CANDY CANE",
+        "REFEREE",
+        "CROSSWALK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:16:42.797Z"
+}

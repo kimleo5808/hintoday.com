@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 660,
+  "nytId": 672,
+  "date": "2025-04-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CURRENCY SYMBOLS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AND/TOGETHER WITH",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EMOTICON MOUTHS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "\"RIGHT\"",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:54:33.720Z"
+}

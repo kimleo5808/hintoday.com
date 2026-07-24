@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 48,
+  "nytId": 48,
+  "date": "2023-07-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FABRICS",
+      "words": [
+        "TWEED",
+        "LINEN",
+        "DENIM",
+        "CORDUROY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "APPARITIONS",
+      "words": [
+        "SPECTER",
+        "SPIRIT",
+        "GHOST",
+        "PHANTOM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SYNONYMS FOR BOTHER",
+      "words": [
+        "RIB",
+        "NEEDLE",
+        "POKE",
+        "TEASE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DISNEY CHARACTERS",
+      "words": [
+        "SCAR",
+        "BEAST",
+        "STITCH",
+        "GENIE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:20.342Z"
+}

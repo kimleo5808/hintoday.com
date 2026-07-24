@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 603,
+  "nytId": 638,
+  "date": "2025-02-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMMENT AFTER AN INSULT",
+      "words": [
+        "SNAP",
+        "BURN",
+        "ZING",
+        "OUCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TINY AMOUNT, WITH “A”",
+      "words": [
+        "MITE",
+        "BIT",
+        "LITTLE",
+        "TAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BIT OF CITRUS GARNISH",
+      "words": [
+        "ZEST",
+        "WEDGE",
+        "SLICE",
+        "TWIST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BUNGLE, WITH “UP”",
+      "words": [
+        "SCREW",
+        "LOUSE",
+        "MUCK",
+        "FOUL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:40.147Z"
+}

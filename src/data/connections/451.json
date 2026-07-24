@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 451,
+  "nytId": 479,
+  "date": "2024-09-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VERY SMALL AMOUNT",
+      "words": [
+        "TRACE",
+        "SHRED",
+        "TOUCH",
+        "HINT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PUPPY PURCHASES",
+      "words": [
+        "BOWL",
+        "CRATE",
+        "BED",
+        "COLLAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HELP PUT ON A PARTY",
+      "words": [
+        "CATER",
+        "THROW",
+        "PLAN",
+        "HOST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SYMBOLS ON A KEYBOARD",
+      "words": [
+        "STAR",
+        "CARET",
+        "HASH",
+        "BRACE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:38:58.279Z"
+}

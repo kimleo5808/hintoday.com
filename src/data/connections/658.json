@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 658,
+  "nytId": 692,
+  "date": "2025-03-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AVERAGE",
+      "words": [
+        "MEAN",
+        "STANDARD",
+        "PAR",
+        "NORM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PICTURED ON THE U.S. GREAT SEAL",
+      "words": [
+        "EAGLE",
+        "ARROWS",
+        "SHIELD",
+        "OLIVE BRANCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PROPER NOUNS IN BROADWAY MUSICAL TITLES THAT ARE SPOKEN PHRASES",
+      "words": [
+        "BIRDIE",
+        "YANKEES",
+        "DOLLY",
+        "KATE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___MAN",
+      "words": [
+        "SPOKES",
+        "GENTLE",
+        "CRAFTS",
+        "BOGEY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:28.887Z"
+}

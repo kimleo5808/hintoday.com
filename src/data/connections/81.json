@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 81,
+  "nytId": 81,
+  "date": "2023-08-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "APPETIZER UNIT",
+      "words": [
+        "FRY",
+        "WING",
+        "NACHO",
+        "POPPER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RESPONSE TO A CORRECT ANSWER",
+      "words": [
+        "RIGHT",
+        "BINGO",
+        "YES",
+        "CORRECT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MAR",
+      "words": [
+        "CHIP",
+        "DING",
+        "SCRATCH",
+        "NICK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___JACK",
+      "words": [
+        "APPLE",
+        "CRACKER",
+        "FLAP",
+        "LUMBER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:14:59.896Z"
+}

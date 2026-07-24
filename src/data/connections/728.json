@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 728,
+  "nytId": 766,
+  "date": "2025-06-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERSIST",
+      "words": [
+        "LAST",
+        "STAND",
+        "HOLD",
+        "STAY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANIMAL METAPHORS IN ECONOMICS",
+      "words": [
+        "BULL",
+        "BEAR",
+        "DOVE",
+        "HAWK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SIDEBAR INFO ON A PERSON’S WIKIPEDIA PAGE",
+      "words": [
+        "BORN",
+        "SPOUSE",
+        "EDUCATION",
+        "OCCUPATION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF SLANG FOR MONEY",
+      "words": [
+        "BRED",
+        "DOE",
+        "CACHE",
+        "LUTE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:57:49.227Z"
+}

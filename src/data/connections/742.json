@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 742,
+  "nytId": 781,
+  "date": "2025-06-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NEWS ANNOUNCEMENT",
+      "words": [
+        "FLASH",
+        "WIRE",
+        "BULLETIN",
+        "REPORT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NOUNS FROM A FAMOUS LINE IN THE DECLARATION OF INDEPENDENCE",
+      "words": [
+        "PURSUIT",
+        "HAPPINESS",
+        "LIBERTY",
+        "LIFE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HBO SHOWS",
+      "words": [
+        "SUCCESSION",
+        "EUPHORIA",
+        "ENTOURAGE",
+        "INSECURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “LEFT” MIGHT MEAN",
+      "words": [
+        "PORT",
+        "PROGRESSIVE",
+        "DEPARTED",
+        "REMAINING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:28.238Z"
+}

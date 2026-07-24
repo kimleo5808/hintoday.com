@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 155,
+  "nytId": 155,
+  "date": "2023-11-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNIT OF LANGUAGE",
+      "words": [
+        "WORD",
+        "LETTER",
+        "SENTENCE",
+        "PARAGRAPH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TRADEMARK",
+      "words": [
+        "STAMP",
+        "FEATURE",
+        "HALLMARK",
+        "TRAIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FUNNY PERSON",
+      "words": [
+        "CLOWN",
+        "CARD",
+        "JOKER",
+        "CUTUP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH LEAVES",
+      "words": [
+        "TEA",
+        "BOOK",
+        "TREE",
+        "TABLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:52.968Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 121,
+  "nytId": 121,
+  "date": "2023-10-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ORIGIN",
+      "words": [
+        "SOURCE",
+        "GERM",
+        "GENESIS",
+        "SEED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIBLE BOOKS",
+      "words": [
+        "JOB",
+        "ACTS",
+        "MARK",
+        "KINGS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "N.H.L. TEAMS",
+      "words": [
+        "WILD",
+        "STARS",
+        "KRAKEN",
+        "FLAMES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "POWER ___",
+      "words": [
+        "NAP",
+        "PLANT",
+        "RANGER",
+        "TRIP"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:17:03.294Z"
+}

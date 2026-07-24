@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 260,
+  "nytId": 261,
+  "date": "2024-02-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BASIC TASTES",
+      "words": [
+        "SOUR",
+        "BITTER",
+        "SWEET",
+        "SALTY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STAND UP TO, AS A CHALLENGE",
+      "words": [
+        "BRAVE",
+        "FACE",
+        "MEET",
+        "CONFRONT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ILK",
+      "words": [
+        "TYPE",
+        "KIND",
+        "VARIETY",
+        "SORT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ART MOVEMENTS, WITH -ISM",
+      "words": [
+        "ROMANTIC",
+        "EXPRESSION",
+        "SURREAL",
+        "MANNER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:29:17.846Z"
+}

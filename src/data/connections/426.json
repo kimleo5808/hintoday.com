@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 426,
+  "nytId": 441,
+  "date": "2024-08-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT ARE RED",
+      "words": [
+        "STRAWBERRY",
+        "ROSE",
+        "MARS",
+        "DEVIL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BE IN COMMISSION",
+      "words": [
+        "RUN",
+        "WORK",
+        "FUNCTION",
+        "OPERATE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MICROSOFT PRODUCTS",
+      "words": [
+        "OFFICE",
+        "TEAMS",
+        "EDGE",
+        "WINDOWS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BIOPICS",
+      "words": [
+        "MILK",
+        "BLONDE",
+        "JOBS",
+        "VICE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:33.159Z"
+}

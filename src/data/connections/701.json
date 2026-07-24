@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 701,
+  "nytId": 735,
+  "date": "2025-05-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLACES TO FIND PAPER MONEY",
+      "words": [
+        "WALLET",
+        "ATM",
+        "CASH REGISTER",
+        "TIP JAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REBOUND",
+      "words": [
+        "BANK",
+        "BOUNCE",
+        "CAROM",
+        "RICOCHET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS TRACKED BY WEB ANALYTICS",
+      "words": [
+        "VISIT",
+        "HIT",
+        "CLICK",
+        "PAGE VIEW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS YOU CAN DO WITH YOUR LIPS",
+      "words": [
+        "SMACK",
+        "PURSE",
+        "CURL",
+        "PUCKER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:28.257Z"
+}

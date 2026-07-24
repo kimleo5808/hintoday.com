@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 224,
+  "nytId": 226,
+  "date": "2024-01-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RIP OFF",
+      "words": [
+        "HOSE",
+        "FLEECE",
+        "STIFF",
+        "ROB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS MADE OF WAX",
+      "words": [
+        "CANDLE",
+        "CRAYON",
+        "SEAL",
+        "HONEYCOMB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF AN AIRPLANE",
+      "words": [
+        "WING",
+        "CABIN",
+        "NOSE",
+        "ENGINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "UNITS OF VEGETABLES",
+      "words": [
+        "HEAD",
+        "BULB",
+        "EAR",
+        "STALK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:27.438Z"
+}

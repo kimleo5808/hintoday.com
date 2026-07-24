@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 670,
+  "nytId": 701,
+  "date": "2025-04-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SOURCES OF VITAMINS",
+      "words": [
+        "CITRUS",
+        "SUNSHINE",
+        "LEAFY GREENS",
+        "SUPPLEMENTS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACES USED IN RETAIL SUFFIXES",
+      "words": [
+        "CITY",
+        "WORLD",
+        "LAND",
+        "TOWN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLACES TO FIND STARS",
+      "words": [
+        "RED CARPET",
+        "AMERICAN FLAG",
+        "GALAXY",
+        "UBER RATING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “GO”",
+      "words": [
+        "ALL OUT",
+        "KART",
+        "BETWEEN",
+        "STEADY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:01.832Z"
+}

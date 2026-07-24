@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 468,
+  "nytId": 500,
+  "date": "2024-09-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CLAIRVOYANT",
+      "words": [
+        "MEDIUM",
+        "MYSTIC",
+        "ORACLE",
+        "PSYCHIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPECIAL EDITION ADJECTIVES",
+      "words": [
+        "EXCLUSIVE",
+        "RARE",
+        "LIMITED",
+        "COLLECTIBLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“GREAT JOB!”",
+      "words": [
+        "IMPRESSIVE",
+        "NICE",
+        "WELL DONE",
+        "PROPS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "EXTREMELY",
+      "words": [
+        "REAL",
+        "AWFUL",
+        "WAY",
+        "BLOODY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:48.326Z"
+}

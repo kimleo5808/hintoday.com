@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 732,
+  "nytId": 765,
+  "date": "2025-06-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GETTING COZY",
+      "words": [
+        "SPOONING",
+        "HUGGING",
+        "SNUGGLING",
+        "CUDDLING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GOSSIPING",
+      "words": [
+        "DISHING",
+        "BUZZING",
+        "SPILLING",
+        "WHISPERING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENGAGING IN AN ACTIVITY WITH PINS OR NEEDLES",
+      "words": [
+        "BOWLING",
+        "WRESTLING",
+        "SEWING",
+        "ACUPUNCTURING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH TITLES",
+      "words": [
+        "MISSING",
+        "SIRING",
+        "LORDING",
+        "DOCTORING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:00.104Z"
+}

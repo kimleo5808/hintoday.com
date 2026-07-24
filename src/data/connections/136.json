@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 136,
+  "nytId": 136,
+  "date": "2023-10-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GRAMMAR TENSE TERMS",
+      "words": [
+        "PERFECT",
+        "FUTURE",
+        "PRESENT",
+        "PAST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "“GRACIOUS ME!”",
+      "words": [
+        "GOODNESS",
+        "MERCY",
+        "HEAVENS",
+        "LORD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "12 DAYS OF CHRISTMAS",
+      "words": [
+        "LADY",
+        "DRUMMER",
+        "RING",
+        "SWAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ SYRUP",
+      "words": [
+        "MAPLE",
+        "SIMPLE",
+        "COUGH",
+        "CORN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:22:52.990Z"
+}

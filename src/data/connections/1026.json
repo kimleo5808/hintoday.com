@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1026,
+  "nytId": 1106,
+  "date": "2026-04-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SUPPORT",
+      "words": [
+        "CHAMPION",
+        "SECOND",
+        "BACK",
+        "ENDORSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OPPORTUNITY",
+      "words": [
+        "CHANCE",
+        "MOMENT",
+        "OPENING",
+        "WINDOW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MALE ANIMALS",
+      "words": [
+        "STALLION",
+        "DRAKE",
+        "BUCK",
+        "DRONE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDS OF LIQUOR BRANDS",
+      "words": [
+        "MIGOS",
+        "CARDI",
+        "EATER",
+        "MESON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:40.880Z"
+}

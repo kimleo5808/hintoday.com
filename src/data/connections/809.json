@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 809,
+  "nytId": 851,
+  "date": "2025-08-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLACES TO GET TRAPPED",
+      "words": [
+        "SNARE",
+        "WEB",
+        "NET",
+        "TANGLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "USED FOR TEA",
+      "words": [
+        "KETTLE",
+        "WATER",
+        "CUP",
+        "TEABAG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH HARDNESS",
+      "words": [
+        "ROCK",
+        "STEEL",
+        "DIAMOND",
+        "NAILS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH KEYBOARD KEYS",
+      "words": [
+        "CYBERSPACE",
+        "MAKESHIFT",
+        "ICECAPS",
+        "CANTAB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:32.690Z"
+}

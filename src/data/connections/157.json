@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 157,
+  "nytId": 157,
+  "date": "2023-11-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "“GROSS!”",
+      "words": [
+        "EW",
+        "PU",
+        "UGH",
+        "ICK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAGAZINES",
+      "words": [
+        "OK",
+        "O",
+        "US",
+        "W"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“YES” IN DIFFERENT LANGUAGES",
+      "words": [
+        "SI",
+        "DA",
+        "JA",
+        "HAI"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES",
+      "words": [
+        "WE",
+        "WII",
+        "WEE",
+        "OUI"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:23:58.096Z"
+}

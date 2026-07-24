@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 505,
+  "nytId": 537,
+  "date": "2024-10-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AUDIO APPS",
+      "words": [
+        "SHAZAM",
+        "AUDIBLE",
+        "TIDAL",
+        "PANDORA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INDICATE",
+      "words": [
+        "SPELL",
+        "MEAN",
+        "SIGNIFY",
+        "SUGGEST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHURCH OF ENGLAND WEDDING VOW VERBS",
+      "words": [
+        "LOVE",
+        "HOLD",
+        "HAVE",
+        "CHERISH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MAGIC WORDS",
+      "words": [
+        "PLEASE",
+        "PRESTO",
+        "THANK YOU",
+        "ABRACADABRA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:41:33.366Z"
+}

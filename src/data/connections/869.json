@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 869,
+  "nytId": 920,
+  "date": "2025-10-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EMANATE",
+      "words": [
+        "BRANCH",
+        "FAN",
+        "SPREAD",
+        "RADIATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IN THE SLIGHTEST",
+      "words": [
+        "ONLY",
+        "JUST",
+        "SIMPLY",
+        "MERELY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COCKTAIL GARNISHES",
+      "words": [
+        "OLIVE",
+        "TWIST",
+        "CHERRY",
+        "MINT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ FOUR",
+      "words": [
+        "CONNECT",
+        "FAB",
+        "FANTASTIC",
+        "PETIT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:19:33.828Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1041,
+  "nytId": 1132,
+  "date": "2026-04-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VEGETABLE PARTS",
+      "words": [
+        "ROOT",
+        "STEM",
+        "BULB",
+        "LEAF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PREVAILING",
+      "words": [
+        "DOMINANT",
+        "GENERAL",
+        "COMMON",
+        "POPULAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A PIANO",
+      "words": [
+        "KEY",
+        "HAMMER",
+        "STRING",
+        "PEDAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SECOND HALVES OF DRINK NAMES",
+      "words": [
+        "TAN",
+        "TONIC",
+        "SODA",
+        "STORMY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:32:19.576Z"
+}

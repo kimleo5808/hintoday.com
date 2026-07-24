@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 760,
+  "nytId": 791,
+  "date": "2025-07-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A WHEEL",
+      "words": [
+        "SPOKE",
+        "TIRE",
+        "RIM",
+        "HUB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MILITARY CLOTHING DESCRIPTORS",
+      "words": [
+        "DRAB",
+        "FATIGUE",
+        "KHAKI",
+        "CAMO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "USED IN VENTILATION",
+      "words": [
+        "DUCT",
+        "EXHAUST",
+        "HOSE",
+        "PIPE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FAIL TO TAKE ADVANTAGE OF, AS AN OPPORTUNITY",
+      "words": [
+        "BLOW",
+        "MISS",
+        "WASTE",
+        "LOSE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:18.856Z"
+}

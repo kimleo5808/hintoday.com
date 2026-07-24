@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 943,
+  "nytId": 998,
+  "date": "2026-01-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT ARE RED",
+      "words": [
+        "CARDINAL",
+        "SOLO CUP",
+        "3 BALL",
+        "HEART EMOJI"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "USED IN METAPHORS FOR PRECARIOUS SITUATIONS",
+      "words": [
+        "8 BALL",
+        "THIN ICE",
+        "DEEP END",
+        "LIMB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSICAL ARTISTS MINUS STARTING NUMBERS",
+      "words": [
+        "DIRECTION",
+        "NON BLONDES",
+        "CHAINZ",
+        "6 MAFIA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CARDINAL DIRECTIONS WITH FIRST LETTER CHANGED",
+      "words": [
+        "FORTH",
+        "LEST",
+        "OAST",
+        "COUTH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:56.672Z"
+}

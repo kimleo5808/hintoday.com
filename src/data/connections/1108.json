@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1108,
+  "nytId": 1194,
+  "date": "2026-06-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DANCE STYLES",
+      "words": [
+        "FOXTROT",
+        "MODERN",
+        "TAP",
+        "SWING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IN A MONOPOLY BOX",
+      "words": [
+        "MONEY",
+        "HOTEL",
+        "DEED",
+        "TOKEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONTENT SORTING OPTIONS ONLINE",
+      "words": [
+        "POPULAR",
+        "FEATURED",
+        "RECENT",
+        "TRENDING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH MANTLES/MANTELS",
+      "words": [
+        "YANKEES",
+        "FIREPLACE",
+        "EMPEROR",
+        "EARTH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:21.429Z"
+}

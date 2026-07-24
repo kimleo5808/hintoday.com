@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1034,
+  "nytId": 1115,
+  "date": "2026-04-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PEPPERS",
+      "words": [
+        "CAROLINA REAPER",
+        "CHIPOTLE",
+        "BELL PEPPER",
+        "PEPPERONCINO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT POP UP",
+      "words": [
+        "JACK-IN-THE-BOX",
+        "TOASTER",
+        "EJECTOR SEAT",
+        "POP-UP BOOK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DESCRIPTORS FOR SWISS CHEESE",
+      "words": [
+        "NUTTY",
+        "FIRM",
+        "SWISS",
+        "HOLEY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BLUE CHARACTERS",
+      "words": [
+        "GONZO",
+        "SONIC",
+        "BLUE",
+        "GENIE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:32:02.484Z"
+}

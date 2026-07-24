@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1064,
+  "nytId": 1141,
+  "date": "2026-05-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MUSIC PLAYER BUTTONS",
+      "words": [
+        "SKIP",
+        "PLAY",
+        "REPEAT",
+        "SHUFFLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DESTINED",
+      "words": [
+        "BOUND",
+        "SURE",
+        "CERTAIN",
+        "FATED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "VERBS IN MAKING A MOJITO",
+      "words": [
+        "STIR",
+        "MUDDLE",
+        "POUR",
+        "GARNISH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"SPRING\" MIGHT REFER TO",
+      "words": [
+        "SEASON",
+        "LEAP",
+        "COIL",
+        "FOUNTAIN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:25.197Z"
+}

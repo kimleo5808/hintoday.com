@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1054,
+  "nytId": 1136,
+  "date": "2026-04-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNNERVE",
+      "words": [
+        "ALARM",
+        "SHOCK",
+        "SHAKE",
+        "DISTURB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REMOVE, AS AN ITEM FROM A LIST, WITH \"OFF\"",
+      "words": [
+        "CHECK",
+        "MARK",
+        "TICK",
+        "CROSS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT \"T\" MIGHT STAND FOR",
+      "words": [
+        "TRUE",
+        "TYRANNOSAURUS",
+        "TIME",
+        "TESLA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF POSSESSIVE ADJECTIVES",
+      "words": [
+        "THERE",
+        "HOUR",
+        "YORE",
+        "HUR"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:37:55.594Z"
+}

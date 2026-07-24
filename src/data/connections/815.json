@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 815,
+  "nytId": 854,
+  "date": "2025-09-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BEGINNING",
+      "words": [
+        "DAWN",
+        "GENESIS",
+        "START",
+        "BIRTH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "JOIN",
+      "words": [
+        "WED",
+        "BOND",
+        "FUSE",
+        "COMBINE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TV-RELATED ABBREVIATIONS IN THE '80S",
+      "words": [
+        "NES",
+        "ALF",
+        "MTV",
+        "VHS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MAY___",
+      "words": [
+        "DAY",
+        "FLOWER",
+        "FLY",
+        "POLE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:06:49.106Z"
+}

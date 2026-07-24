@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 391,
+  "nytId": 407,
+  "date": "2024-07-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIOLOGICAL BUILDING BLOCKS",
+      "words": [
+        "CELL",
+        "PROTEIN",
+        "ATOM",
+        "MOLECULE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PURCHASES FOR A BABY",
+      "words": [
+        "BOTTLE",
+        "MOBILE",
+        "RATTLE",
+        "CRIB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OBJECTS PLAYED AS INSTRUMENTS",
+      "words": [
+        "SAW",
+        "JUG",
+        "SPOONS",
+        "WASHBOARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TAG",
+      "words": [
+        "DOG",
+        "PHONE",
+        "FREEZE",
+        "PRICE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:35:48.584Z"
+}

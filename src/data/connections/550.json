@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 550,
+  "nytId": 583,
+  "date": "2024-12-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT SOUND LIKE \"T\"",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OBJECTS WITH TEETH",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MILD OATHS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PARTS OF A RIVER",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:43:43.293Z"
+}

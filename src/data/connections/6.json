@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 6,
+  "nytId": 6,
+  "date": "2023-06-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MONOPOLY SQUARES",
+      "words": [
+        "GO",
+        "CHANCE",
+        "JAIL",
+        "BOARDWALK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHADES OF BLUE",
+      "words": [
+        "BABY",
+        "ROYAL",
+        "MIDNIGHT",
+        "POWDER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RAPPERS",
+      "words": [
+        "FUTURE",
+        "ICE CUBE",
+        "Q-TIP",
+        "COMMON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEMBERS OF A SEPTET",
+      "words": [
+        "WONDER",
+        "SIN",
+        "SEA",
+        "SISTER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:01:09.664Z"
+}

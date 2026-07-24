@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 176,
+  "nytId": 176,
+  "date": "2023-12-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNIT OF BREAD",
+      "words": [
+        "BUN",
+        "LOAF",
+        "ROLL",
+        "BAGUETTE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSURE, AS A WIN",
+      "words": [
+        "LOCK",
+        "SECURE",
+        "CLINCH",
+        "GUARANTEE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SMALL IMPERFECTION",
+      "words": [
+        "CHIP",
+        "MARK",
+        "SCRATCH",
+        "NICK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HEAD OF ___",
+      "words": [
+        "STEAM",
+        "HAIR",
+        "LETTUCE",
+        "STATE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:24:54.834Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 817,
+  "nytId": 862,
+  "date": "2025-09-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PIQUANCY",
+      "words": [
+        "ZING",
+        "KICK",
+        "PUNCH",
+        "ZEST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AVAILABLE",
+      "words": [
+        "SOLO",
+        "FREE",
+        "STAG",
+        "SINGLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MALE ANIMALS",
+      "words": [
+        "RAM",
+        "BUCK",
+        "JACK",
+        "BILLY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CHINESE DYNASTIES",
+      "words": [
+        "HAN",
+        "SONG",
+        "TANG",
+        "MING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:54.152Z"
+}

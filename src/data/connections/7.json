@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 7,
+  "nytId": 7,
+  "date": "2023-06-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LEG PARTS",
+      "words": [
+        "KNEE",
+        "ANKLE",
+        "SHIN",
+        "THIGH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BABY ANIMALS",
+      "words": [
+        "CUB",
+        "JOEY",
+        "CALF",
+        "KID"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR TOILET",
+      "words": [
+        "JOHN",
+        "THRONE",
+        "HEAD",
+        "CAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___FISH THAT AREN’T FISH",
+      "words": [
+        "STAR",
+        "SILVER",
+        "JELLY",
+        "CRAY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:01:11.956Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 408,
+  "nytId": 426,
+  "date": "2024-07-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IMPOSTOR",
+      "words": [
+        "QUACK",
+        "SHAM",
+        "FRAUD",
+        "CHARLATAN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UTTERANCE",
+      "words": [
+        "WORD",
+        "PEEP",
+        "SOUND",
+        "NOISE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ONE WHO LIKES SHOWING OFF",
+      "words": [
+        "HOT DOG",
+        "PEACOCK",
+        "HAM",
+        "SHOWBOAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LOONEY TUNES CHARACTERS MINUS A LETTER",
+      "words": [
+        "BUG",
+        "TWEET",
+        "PORK",
+        "SPEED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:40.189Z"
+}

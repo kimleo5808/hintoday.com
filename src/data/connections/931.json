@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 931,
+  "nytId": 972,
+  "date": "2025-12-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONTAINERS FOR SHIPPING",
+      "words": [
+        "BOX",
+        "ENVELOPE",
+        "TUBE",
+        "MAILER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UNMOVING",
+      "words": [
+        "STILL",
+        "STATIONARY",
+        "STATIC",
+        "CONSTANT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MECHANICAL WATCH PARTS",
+      "words": [
+        "SPRING",
+        "GEAR",
+        "RATCHET",
+        "PAWL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DOGS WITH FIRST LETTER CHANGED",
+      "words": [
+        "DUSKY",
+        "PERRIER",
+        "NOODLE",
+        "SOXER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:27.310Z"
+}

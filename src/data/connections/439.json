@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 439,
+  "nytId": 461,
+  "date": "2024-08-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VISUAL INTERFACE",
+      "words": [
+        "MONITOR",
+        "SCREEN",
+        "TERMINAL",
+        "DISPLAY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BURLESQUE WEAR",
+      "words": [
+        "FAN",
+        "BOA",
+        "CORSET",
+        "GLOVES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BEIGE SHADES",
+      "words": [
+        "TAN",
+        "FAWN",
+        "BUFF",
+        "CREAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LANGUAGE HOMOPHONES",
+      "words": [
+        "TIE",
+        "CHECK",
+        "FINISH",
+        "BASK"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:38:12.400Z"
+}

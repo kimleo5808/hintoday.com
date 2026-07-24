@@ -1,0 +1,55 @@
+---
+// Connections' signature: the four colour-coded answer groups (yellow → purple),
+// gated behind a spoiler reveal. The colour = difficulty mapping every competitor
+// and the game itself use. Answer lives in the HTML, only visually collapsed.
+import Icon from './Icon.astro';
+import { COLOUR_HEX, type ConnectionsPuzzle } from '../lib/connections';
+
+export interface Props {
+  puzzle: ConnectionsPuzzle;
+  /** Past puzzles reveal by default. */
+  answerOpen?: boolean;
+}
+const { puzzle, answerOpen = false } = Astro.props;
+const label: Record<string, string> = { yellow: 'Yellow', green: 'Green', blue: 'Blue', purple: 'Purple' };
+---
+
+<details class="answer" id="answer" open={answerOpen}>
+  <summary><Icon name="unlock" size={20} class="answer-icon" /><span>Reveal the four groups</span></summary>
+  <div class="answer-body">
+    <p class="answer-kicker">Connections answer · #{puzzle.puzzleNumber}</p>
+    <ul class="cgrid">
+      {puzzle.groups.map((g) => (
+        <li class="crow" style={`--c:${COLOUR_HEX[g.colour]}`}>
+          <p class="crow-title"><span class="crow-dot" aria-hidden="true"></span>{label[g.colour]} · {g.title}</p>
+          <p class="crow-words">{g.words.map((w, i) => (<>{i > 0 && <span class="sep" aria-hidden="true">·</span>}<span class="cword">{w}</span></>))}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</details>
+
+<style>
+  details.answer { border: 1px solid color-mix(in srgb, var(--reveal) 40%, var(--line)); border-left: 5px solid var(--reveal); border-radius: var(--radius-sm); background: var(--card); box-shadow: var(--shadow-md); overflow: hidden; }
+  details.answer > summary { cursor: pointer; list-style: none; color: var(--reveal-ink); background: var(--reveal); padding: 1.05rem 1.2rem; font-size: 1.08rem; font-weight: 700; display: flex; align-items: center; gap: 0.6rem; }
+  details.answer > summary::-webkit-details-marker { display: none; }
+  details.answer > summary::after { content: '＋'; margin-left: auto; color: var(--reveal-ink); opacity: 0.9; font-weight: 700; }
+  details.answer[open] > summary::after { content: '－'; }
+  summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+  .answer-body { padding: 0.8rem 1.1rem 1.2rem; }
+  .answer-kicker { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0.2rem 0 0.7rem; }
+  .cgrid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+  .crow { background: var(--c); border-radius: 12px; padding: 0.75rem 0.95rem; color: #16181d; animation: crow-in 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  details.answer[open] .crow:nth-child(1) { animation-delay: 0.02s; }
+  details.answer[open] .crow:nth-child(2) { animation-delay: 0.09s; }
+  details.answer[open] .crow:nth-child(3) { animation-delay: 0.16s; }
+  details.answer[open] .crow:nth-child(4) { animation-delay: 0.23s; }
+  .crow-title { margin: 0 0 0.35rem; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 0.4rem; }
+  .crow-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(0,0,0,0.55); flex: 0 0 auto; }
+  .crow-words { margin: 0; font-weight: 800; font-size: 1.02rem; letter-spacing: -0.01em; line-height: 1.5; }
+  .cword { white-space: nowrap; }
+  .sep { opacity: 0.45; margin: 0 0.5rem; font-weight: 700; }
+  @keyframes crow-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .crow { animation: none; } }
+</style>

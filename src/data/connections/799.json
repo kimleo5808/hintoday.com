@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 799,
+  "nytId": 840,
+  "date": "2025-08-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INDICATION",
+      "words": [
+        "CUE",
+        "PROMPT",
+        "NOD",
+        "SIGNAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OPPORTUNITY",
+      "words": [
+        "SHOT",
+        "CHANCE",
+        "OPENING",
+        "BREAK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HOTEL AMENITIES",
+      "words": [
+        "BREAKFAST",
+        "POOL",
+        "PARKING",
+        "WI-FI"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE \"WATCH\"",
+      "words": [
+        "STOP",
+        "POCKET",
+        "DIGITAL",
+        "WRIST"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:07.581Z"
+}

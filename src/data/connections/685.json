@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 685,
+  "nytId": 711,
+  "date": "2025-04-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TINT",
+      "words": [
+        "COLOR",
+        "SHADE",
+        "TONE",
+        "HUE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VALLEY",
+      "words": [
+        "GLEN",
+        "HOLLOW",
+        "DELL",
+        "DALE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BOBS",
+      "words": [
+        "ROSS",
+        "HOPE",
+        "DOLE",
+        "MARLEY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COLOR ANAGRAMS",
+      "words": [
+        "GARY",
+        "LUBE",
+        "GENRE",
+        "DRE"
+      ]
+    }
+  ],
+  "purpleTrick": "Anagram",
+  "updatedAt": "2026-07-24T15:55:42.865Z"
+}

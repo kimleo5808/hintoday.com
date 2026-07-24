@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 720,
+  "nytId": 758,
+  "date": "2025-05-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ALCOVE",
+      "words": [
+        "CAVITY",
+        "RECESS",
+        "HOLLOW",
+        "NOOK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO RECOGNIZE ACHIEVEMENT",
+      "words": [
+        "PLAQUE",
+        "CERTIFICATE",
+        "MEDAL",
+        "TROPHY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "VERBS IN BREADMAKING",
+      "words": [
+        "PROOF",
+        "FERMENT",
+        "REST",
+        "RISE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS YOU CAN BLOW",
+      "words": [
+        "RASPBERRY",
+        "BUBBLE",
+        "KISS",
+        "FUSE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:28.234Z"
+}

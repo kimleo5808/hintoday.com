@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 234,
+  "nytId": 239,
+  "date": "2024-01-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MERRIMENT",
+      "words": [
+        "GLEE",
+        "FESTIVITY",
+        "CHEER",
+        "MIRTH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOOKED FOR A WEDDING",
+      "words": [
+        "FLORIST",
+        "BAND",
+        "CATERER",
+        "OFFICIANT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RHYMES",
+      "words": [
+        "CHOIR",
+        "FIRE",
+        "FRYER",
+        "LIAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PIT",
+      "words": [
+        "TAR",
+        "ORCHESTRA",
+        "SNAKE",
+        "BARBECUE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:27:55.937Z"
+}

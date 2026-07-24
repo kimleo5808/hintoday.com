@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1126,
+  "nytId": 1214,
+  "date": "2026-07-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CIRCUS EQUIPMENT",
+      "words": [
+        "STILTS",
+        "CANNON",
+        "UNICYCLE",
+        "TRAPEZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UNDISTURBED, AS WATER",
+      "words": [
+        "STILL",
+        "GLASSY",
+        "FLAT",
+        "CALM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "\"TOY STORY\" CHARACTERS",
+      "words": [
+        "SLINKY",
+        "WOODY",
+        "BO PEEP",
+        "JESSIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DOUBLE LETTERS APPEARING IN THAT LETTER'S ALPHABETICAL POSITION",
+      "words": [
+        "AARDVARK",
+        "BOCCE",
+        "EBBING",
+        "TWIDDLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:04.624Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 330,
+  "nytId": 352,
+  "date": "2024-05-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONNECT",
+      "words": [
+        "COUPLE",
+        "JOIN",
+        "TIE",
+        "LINK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NUISANCE",
+      "words": [
+        "HANDFUL",
+        "BOTHER",
+        "PAIN",
+        "PEST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "QUANTITY WORDS",
+      "words": [
+        "SOME",
+        "MANY",
+        "FEW",
+        "SEVERAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TAROT CARDS, WITH “THE”",
+      "words": [
+        "LOVERS",
+        "FOOL",
+        "MAGICIAN",
+        "TOWER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:56.035Z"
+}

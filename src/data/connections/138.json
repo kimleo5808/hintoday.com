@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 138,
+  "nytId": 138,
+  "date": "2023-10-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHAMELESS BOLDNESS",
+      "words": [
+        "CHEEK",
+        "BRASS",
+        "NERVE",
+        "GALL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "METAL ELEMENTS",
+      "words": [
+        "GOLD",
+        "SILVER",
+        "COPPER",
+        "NICKEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "W.N.B.A. TEAMS",
+      "words": [
+        "LIBERTY",
+        "MERCURY",
+        "SKY",
+        "SPARKS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH TRUNKS",
+      "words": [
+        "ELEPHANTS",
+        "CARS",
+        "TREES",
+        "SWIMMERS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:22:58.272Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 367,
+  "nytId": 376,
+  "date": "2024-06-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLACES IN NEW YORK CITY",
+      "words": [
+        "DUMBO",
+        "WALL STREET",
+        "CHINATOWN",
+        "MANHATTAN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RHYMING TITLES",
+      "words": [
+        "E.T.",
+        "KILL BILL",
+        "FRIGHT NIGHT",
+        "BE KIND REWIND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENDING IN UNITS OF MEASUREMENT",
+      "words": [
+        "MY LEFT FOOT",
+        "THE GREEN MILE",
+        "HEDWIG AND THE ANGRY INCH",
+        "THE LONGEST YARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH ANIMALS",
+      "words": [
+        "DOGMA",
+        "BEETLEJUICE",
+        "FOXY BROWN",
+        "OCTOPUSSY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:41.111Z"
+}

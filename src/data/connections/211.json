@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 211,
+  "nytId": 212,
+  "date": "2024-01-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT ARE ORANGE",
+      "words": [
+        "BASKETBALL",
+        "CARROT",
+        "GOLDFISH",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LONG, SKINNY OBJECTS",
+      "words": [
+        "STICK",
+        "POLE",
+        "STAFF",
+        "ROD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN ON A GOLF COURSE",
+      "words": [
+        "CART",
+        "CLUB",
+        "HOLE",
+        "TEE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SHAPES OF CAPITAL GREEK LETTERS",
+      "words": [
+        "TRIANGLE",
+        "HORSESHOE",
+        "PITCHFORK",
+        "CIRCLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:26:43.056Z"
+}

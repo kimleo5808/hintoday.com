@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 520,
+  "nytId": 550,
+  "date": "2024-11-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPLAIN",
+      "words": [
+        "CRAB",
+        "BELLYACHE",
+        "CARP",
+        "GRUMBLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VEGETABLE UNITS",
+      "words": [
+        "CLOVE",
+        "SPEAR",
+        "STALK",
+        "FLORET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LAPTOP SPECS",
+      "words": [
+        "RAM",
+        "SPEED",
+        "STORAGE",
+        "RESOLUTION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FEATURES OF JUSTICE PERSONIFIED",
+      "words": [
+        "ROBE",
+        "SWORD",
+        "SCALES",
+        "BLINDFOLD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:13.924Z"
+}

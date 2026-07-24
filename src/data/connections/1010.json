@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1010,
+  "nytId": 1094,
+  "date": "2026-03-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "METAPHORS FOR TROUBLE",
+      "words": [
+        "HOT WATER",
+        "JAM",
+        "BIND",
+        "PICKLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MUSIC THEORY CONCEPTS",
+      "words": [
+        "KEY",
+        "PITCH",
+        "SCALE",
+        "TONE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH STRINGS",
+      "words": [
+        "KITE",
+        "TEA BAG",
+        "BALLOON",
+        "YO-YO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "METAPHORS FOR QUICKNESS",
+      "words": [
+        "WIND",
+        "LIGHTNING",
+        "ARROW",
+        "ROCKET"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:57.521Z"
+}

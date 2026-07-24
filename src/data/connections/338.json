@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 338,
+  "nytId": 361,
+  "date": "2024-05-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EARLY ITERATION",
+      "words": [
+        "SKETCH",
+        "PLAN",
+        "DRAFT",
+        "OUTLINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ENJOY A MEAL",
+      "words": [
+        "SUP",
+        "FEAST",
+        "FEED",
+        "DINE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPANISH PRONOUNS/POSSESSIVES",
+      "words": [
+        "YO",
+        "SUS",
+        "ME",
+        "ELLA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SLIM ___",
+      "words": [
+        "JIM",
+        "SHADY",
+        "FIT",
+        "PICKINGS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:21.228Z"
+}

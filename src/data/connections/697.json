@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 697,
+  "nytId": 737,
+  "date": "2025-05-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMMIT TO PAPER",
+      "words": [
+        "PEN",
+        "AUTHOR",
+        "COMPOSE",
+        "WRITE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NEEDS FOR PLAYING YAHTZEE",
+      "words": [
+        "CUP",
+        "DICE",
+        "PENCIL",
+        "SCORECARD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HEROES OF ACTION MOVIE FRANCHISES",
+      "words": [
+        "WICK",
+        "OCEAN",
+        "BOND",
+        "JONES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___STICK",
+      "words": [
+        "JOY",
+        "CHOP",
+        "CANDLE",
+        "YARD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:56:18.488Z"
+}

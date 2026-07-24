@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 719,
+  "nytId": 760,
+  "date": "2025-05-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RODS",
+      "words": [
+        "CLUB",
+        "STICK",
+        "STAFF",
+        "BAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THEY'RE ON A ROLL!",
+      "words": [
+        "TAPE",
+        "TOILET PAPER",
+        "RIBBON",
+        "FOIL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMON SWAG ITEMS",
+      "words": [
+        "WATER BOTTLE",
+        "HAT",
+        "TEE",
+        "TOTE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “SHACK”",
+      "words": [
+        "RADIO",
+        "CADDY",
+        "SHAKE",
+        "LOVE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:23.947Z"
+}

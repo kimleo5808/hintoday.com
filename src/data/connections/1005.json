@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1005,
+  "nytId": 1086,
+  "date": "2026-03-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLACES TO FIND SAND",
+      "words": [
+        "SANDBOX",
+        "HOURGLASS",
+        "BUNKER",
+        "DESERT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT MOVE BACK AND FORTH",
+      "words": [
+        "SWING",
+        "METRONOME",
+        "WINDSHIELD WIPER",
+        "PENDULUM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "APPARATUS-BASED EXERCISE CLASSES",
+      "words": [
+        "STEP",
+        "SPIN",
+        "REFORMER",
+        "BARRE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FEATURING BIRDS",
+      "words": [
+        "CUCKOO CLOCK",
+        "MEXICAN FLAG",
+        "WEATHER VANE",
+        "FROOT LOOPS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:41.882Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 803,
+  "nytId": 843,
+  "date": "2025-08-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "U.S. PRESIDENTS",
+      "words": [
+        "ADAMS",
+        "WASHINGTON",
+        "FORD",
+        "GRANT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ACTORS WHOSE LAST NAMES ARE ALSO VERBS",
+      "words": [
+        "TOM CRUISE",
+        "CHRISTOPH WALTZ",
+        "GEOFFREY RUSH",
+        "CHEVY CHASE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF POKER",
+      "words": [
+        "STRIP",
+        "STUD",
+        "OMAHA",
+        "DRAW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PROPER NOUNS AFTER WORDS ENDING IN \"ING\" IN '90S MOVIE TITLES",
+      "words": [
+        "LAS VEGAS",
+        "AMY",
+        "PRIVATE RYAN",
+        "JOHN MALKOVICH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:18.682Z"
+}

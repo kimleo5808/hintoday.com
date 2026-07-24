@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 464,
+  "nytId": 492,
+  "date": "2024-09-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GET EXCITED, WITH \"UP\"",
+      "words": [
+        "FIRE",
+        "AMP",
+        "HYPE",
+        "PSYCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF SHOES",
+      "words": [
+        "PUMP",
+        "FLAT",
+        "SLIDE",
+        "MULE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LEGISLATIVE ROLES",
+      "words": [
+        "SPEAKER",
+        "CHAIR",
+        "WHIP",
+        "LEADER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NAME HOMOPHONES",
+      "words": [
+        "MATTE",
+        "MIC",
+        "DUG",
+        "PEAT"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:39:35.558Z"
+}

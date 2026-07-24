@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 238,
+  "nytId": 242,
+  "date": "2024-02-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DRINKS WITH CAFFEINE",
+      "words": [
+        "COFFEE",
+        "MATE",
+        "COCOA",
+        "TEA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UNEXCITING",
+      "words": [
+        "VANILLA",
+        "BORING",
+        "MUNDANE",
+        "DULL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMEDIAN’S PERFORMANCE",
+      "words": [
+        "SET",
+        "ACT",
+        "ROUTINE",
+        "BIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MARTINI SPECIFICATIONS",
+      "words": [
+        "UP",
+        "DRY",
+        "TWIST",
+        "DIRTY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:28:07.427Z"
+}

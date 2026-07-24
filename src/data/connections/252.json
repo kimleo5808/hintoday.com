@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 252,
+  "nytId": 257,
+  "date": "2024-02-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EAT A LITTLE",
+      "words": [
+        "SNACK",
+        "PECK",
+        "NIBBLE",
+        "GRAZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PURSUE",
+      "words": [
+        "STALK",
+        "HUNT",
+        "TRACK",
+        "TRAIL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INGREDIENTS IN MINESTRONE",
+      "words": [
+        "STOCK",
+        "BEANS",
+        "PASTA",
+        "VEGETABLES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___CAST",
+      "words": [
+        "POD",
+        "TYPE",
+        "BROAD",
+        "FORE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:28:52.774Z"
+}

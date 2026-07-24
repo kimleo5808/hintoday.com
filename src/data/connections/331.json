@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 331,
+  "nytId": 350,
+  "date": "2024-05-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DELI BREAD OPTIONS",
+      "words": [
+        "WRAP",
+        "BUN",
+        "HERO",
+        "ROLL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SLANG FOR MOUTH",
+      "words": [
+        "TRAP",
+        "YAP",
+        "CHOPS",
+        "KISSER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KEEP RHYTHM WITH MUSIC",
+      "words": [
+        "SNAP",
+        "CLAP",
+        "BOB",
+        "TAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ROUND OF ___",
+      "words": [
+        "APPLAUSE",
+        "GOLF",
+        "DRINKS",
+        "FUNDING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:01.044Z"
+}

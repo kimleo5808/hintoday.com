@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 483,
+  "nytId": 513,
+  "date": "2024-10-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TURN TAIL",
+      "words": [
+        "RETREAT",
+        "LEAVE",
+        "FLEE",
+        "WITHDRAW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS CATS DO",
+      "words": [
+        "SHED",
+        "SCRATCH",
+        "KNEAD",
+        "PURR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PAGES ON A WEBSITE",
+      "words": [
+        "ABOUT",
+        "LOGIN",
+        "HOME",
+        "CONTACT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CHEESE",
+      "words": [
+        "CREAM",
+        "COTTAGE",
+        "GOAT",
+        "STRING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:40:27.532Z"
+}

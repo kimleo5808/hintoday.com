@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 551,
+  "nytId": 560,
+  "date": "2024-12-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FANTASY CREATURES",
+      "words": [
+        "TROLL",
+        "GIANT",
+        "PIXIE",
+        "DRAGON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EMAIL FOLDERS",
+      "words": [
+        "TRASH",
+        "SPAM",
+        "DRAFTS",
+        "SENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CITRUS SODAS",
+      "words": [
+        "CRUSH",
+        "SQUIRT",
+        "SPRITE",
+        "STARRY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ANIMAL HOMOPHONES",
+      "words": [
+        "PHISH",
+        "BORE",
+        "LINKS",
+        "TOWED"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:43:45.563Z"
+}

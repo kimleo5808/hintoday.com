@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 465,
+  "nytId": 488,
+  "date": "2024-09-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GATHERING SPOT OUTSIDE A RESIDENCE",
+      "words": [
+        "STOOP",
+        "DECK",
+        "YARD",
+        "PORCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LOWDOWN",
+      "words": [
+        "DOPE",
+        "SCOOP",
+        "DISH",
+        "INFO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF REELS",
+      "words": [
+        "DEMO",
+        "BLOOPER",
+        "HIGHLIGHT",
+        "SIZZLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CARTOON DOGS MINUS “Y”",
+      "words": [
+        "DROOP",
+        "GOOF",
+        "SNOOP",
+        "LAD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:39.870Z"
+}

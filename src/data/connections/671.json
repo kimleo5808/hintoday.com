@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 671,
+  "nytId": 702,
+  "date": "2025-04-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHORT PERIOD OF TIME",
+      "words": [
+        "SEC",
+        "FLASH",
+        "BIT",
+        "JIFF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DO WRONG",
+      "words": [
+        "SIN",
+        "FALL",
+        "STRAY",
+        "ERR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "N.B.A. PLAYER",
+      "words": [
+        "SUN",
+        "BUCK",
+        "NET",
+        "SPUR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF AFRICAN COUNTRIES",
+      "words": [
+        "TAN",
+        "BOTS",
+        "CAME",
+        "KEN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:04.095Z"
+}

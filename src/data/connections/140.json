@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 140,
+  "nytId": 140,
+  "date": "2023-10-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MISHMASH",
+      "words": [
+        "STEW",
+        "HASH",
+        "JUMBLE",
+        "MEDLEY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GO UP AGAINST",
+      "words": [
+        "FACE",
+        "CHALLENGE",
+        "OPPOSE",
+        "CONFRONT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GROUP OF OFFSPRING",
+      "words": [
+        "CLUTCH",
+        "HATCH",
+        "BROOD",
+        "LITTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GUITAR PARTS",
+      "words": [
+        "NECK",
+        "FRET",
+        "BRIDGE",
+        "BODY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:03.531Z"
+}

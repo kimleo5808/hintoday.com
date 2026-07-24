@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 680,
+  "nytId": 718,
+  "date": "2025-04-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INFO ON A NUTRITION LABEL",
+      "words": [
+        "IRON",
+        "PROTEIN",
+        "SODIUM",
+        "FAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "METAPHOR FOR SOMETHING UNEXPECTED",
+      "words": [
+        "TWIST",
+        "WRENCH",
+        "CURVEBALL",
+        "BOMBSHELL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS YOU CAN INSERT INTO A SPREADSHEET",
+      "words": [
+        "CELL",
+        "SHEET",
+        "COLUMN",
+        "ROW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HELICAL THINGS",
+      "words": [
+        "SPRING",
+        "CORKSCREW",
+        "DNA",
+        "FUSILLI"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:31.563Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 446,
+  "nytId": 477,
+  "date": "2024-08-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPARKLING THINGS",
+      "words": [
+        "GOLD",
+        "SEQUIN",
+        "DIAMOND",
+        "GLITTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTICIPATE IN SUMMER OLYMPIC EVENTS",
+      "words": [
+        "FENCE",
+        "BOX",
+        "ROW",
+        "DIVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WONDERS OF THE WORLD",
+      "words": [
+        "TEMPLE",
+        "LIGHTHOUSE",
+        "PYRAMID",
+        "GARDENS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ICE ___",
+      "words": [
+        "CUBE",
+        "MACHINE",
+        "CREAM",
+        "STORM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:38:42.538Z"
+}

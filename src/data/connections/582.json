@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 582,
+  "nytId": 608,
+  "date": "2025-01-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TEACH",
+      "words": [
+        "TRAIN",
+        "SCHOOL",
+        "COACH",
+        "GUIDE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CACHE",
+      "words": [
+        "BANK",
+        "STORE",
+        "RESERVE",
+        "POOL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DRIVING INSTRUCTOR DIRECTIVES",
+      "words": [
+        "PARK",
+        "SIGNAL",
+        "TURN",
+        "BRAKE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___WORM",
+      "words": [
+        "BOOK",
+        "EARTH",
+        "INCH",
+        "GLOW"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:45:42.776Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 419,
+  "nytId": 448,
+  "date": "2024-08-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIT OF EXCITEMENT",
+      "words": [
+        "RUSH",
+        "KICK",
+        "HIGH",
+        "THRILL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TOLERATE",
+      "words": [
+        "STAND",
+        "BEAR",
+        "STOMACH",
+        "TAKE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NONSENSE",
+      "words": [
+        "BULL",
+        "TRIPE",
+        "BALONEY",
+        "BUNK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS TO CLICK",
+      "words": [
+        "TONGUE",
+        "HEELS",
+        "MOUSE",
+        "REMOTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:13.780Z"
+}

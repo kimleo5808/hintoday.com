@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1008,
+  "nytId": 1089,
+  "date": "2026-03-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GREEDILY CONTROL",
+      "words": [
+        "HOG",
+        "CORNER",
+        "MONOPOLIZE",
+        "BOGART"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TOOTHED WHEELS",
+      "words": [
+        "COG",
+        "GEAR",
+        "PINION",
+        "SPROCKET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PORTMANTEAUX",
+      "words": [
+        "SPORK",
+        "BLOG",
+        "SMOG",
+        "MOTEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BULL___",
+      "words": [
+        "DOG",
+        "FROG",
+        "DOZE",
+        "HORN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:30:50.291Z"
+}

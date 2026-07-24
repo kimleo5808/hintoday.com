@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 810,
+  "nytId": 848,
+  "date": "2025-08-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FAMOUS PERSON",
+      "words": [
+        "STAR",
+        "FIGURE",
+        "PERSONALITY",
+        "NAME"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INCREASE",
+      "words": [
+        "MUSHROOM",
+        "WAX",
+        "BALLOON",
+        "MOUNT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLACES THAT SELL GAS",
+      "words": [
+        "SHELL",
+        "GULF",
+        "7-ELEVEN",
+        "CHEVRON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ SPLIT",
+      "words": [
+        "BANANA",
+        "STOCK",
+        "7-10",
+        "LICKETY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:06:36.383Z"
+}

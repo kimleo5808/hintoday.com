@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1025,
+  "nytId": 1111,
+  "date": "2026-04-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BEER BRANDS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROCK BANDS",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOVIES",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "U.S. CITY NICKNAMES",
+      "words": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:36.252Z"
+}

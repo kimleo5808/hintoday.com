@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 613,
+  "nytId": 647,
+  "date": "2025-02-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TEMPLATE",
+      "words": [
+        "MOLD",
+        "GUIDE",
+        "MODEL",
+        "BLUEPRINT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DEMONSTRATION, AS OF APPRECIATION",
+      "words": [
+        "EXPRESSION",
+        "TOKEN",
+        "GESTURE",
+        "SYMBOL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MODAL VERBS",
+      "words": [
+        "MIGHT",
+        "MUST",
+        "WILL",
+        "CAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TRIP",
+      "words": [
+        "GUILT",
+        "EGO",
+        "POWER",
+        "HEAD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:47:08.829Z"
+}

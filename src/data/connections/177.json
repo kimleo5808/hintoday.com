@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 177,
+  "nytId": 177,
+  "date": "2023-12-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENORMOUS",
+      "words": [
+        "GREAT",
+        "BIG",
+        "GIANT",
+        "HUGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOOKSTORE SECTIONS",
+      "words": [
+        "POETRY",
+        "HUMOR",
+        "FICTION",
+        "TRAVEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TV SHOWS WITH HAPPY-SOUNDING NAMES",
+      "words": [
+        "GLEE",
+        "FELICITY",
+        "CHEERS",
+        "EUPHORIA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CRANE",
+      "words": [
+        "CONSTRUCTION",
+        "PAPER",
+        "WHOOPING",
+        "FRASIER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:24:57.722Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 878,
+  "nytId": 922,
+  "date": "2025-11-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MAKE A HASH OF",
+      "words": [
+        "BUTCHER",
+        "BLOW",
+        "SPOIL",
+        "BOTCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WEAPONS IN THE GAME CLUE",
+      "words": [
+        "KNIFE",
+        "CANDLESTICK",
+        "WRENCH",
+        "ROPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ICONIC SOUL SINGERS",
+      "words": [
+        "KNIGHT",
+        "BAKER",
+        "FLACK",
+        "FRANKLIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RAIN___",
+      "words": [
+        "COAT",
+        "MAKER",
+        "FOREST",
+        "BOW"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:19:59.935Z"
+}

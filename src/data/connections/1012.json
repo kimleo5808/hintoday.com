@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1012,
+  "nytId": 1085,
+  "date": "2026-03-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOLK TALE CHARACTERS",
+      "words": [
+        "CHICKEN LITTLE",
+        "GOLDILOCKS",
+        "GINGERBREAD MAN",
+        "FROG PRINCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GOOD LUCK SYMBOLS",
+      "words": [
+        "EVIL EYE",
+        "HORSESHOE",
+        "RABBIT'S FOOT",
+        "FOUR-LEAF CLOVER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT CHANGE COLOR",
+      "words": [
+        "MOOD RING",
+        "TRAFFIC LIGHT",
+        "CHAMELEON",
+        "SUNSET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN MUSIC GENRES",
+      "words": [
+        "BABY BLUES",
+        "PET ROCK",
+        "SCRAP METAL",
+        "SODA POP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:03.271Z"
+}

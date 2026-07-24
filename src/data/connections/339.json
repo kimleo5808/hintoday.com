@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 339,
+  "nytId": 360,
+  "date": "2024-05-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIT OF LEGISLATION",
+      "words": [
+        "MEASURE",
+        "ACT",
+        "BILL",
+        "RESOLUTION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GRASSLAND",
+      "words": [
+        "SAVANNA",
+        "PLAIN",
+        "PRAIRIE",
+        "MEADOW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FORTHRIGHT",
+      "words": [
+        "OPEN",
+        "DIRECT",
+        "FRANK",
+        "STRAIGHT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CAR COMPANIES MINUS LETTER",
+      "words": [
+        "AURA",
+        "HODA",
+        "DOGE",
+        "BUCK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:33:23.789Z"
+}

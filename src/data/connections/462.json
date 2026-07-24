@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 462,
+  "nytId": 474,
+  "date": "2024-09-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RESIDE",
+      "words": [
+        "DWELL",
+        "STAY",
+        "LIVE",
+        "INHABIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DECREASE",
+      "words": [
+        "DWINDLE",
+        "DECLINE",
+        "EBB",
+        "DROP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DOOFUS",
+      "words": [
+        "CLOWN",
+        "TURKEY",
+        "SAP",
+        "DWEEB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEMBER OF A SEPTET",
+      "words": [
+        "SEA",
+        "WONDER",
+        "SIN",
+        "DWARF"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:26.681Z"
+}

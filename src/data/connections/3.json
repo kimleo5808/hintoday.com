@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 3,
+  "nytId": 3,
+  "date": "2023-06-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FACIAL FEATURES",
+      "words": [
+        "MOUTH",
+        "NOSE",
+        "EYE",
+        "CHEEK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SYNONYMS FOR EAT",
+      "words": [
+        "WOLF",
+        "CHOW",
+        "SCARF",
+        "GOBBLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DOG BREEDS, INFORMALLY",
+      "words": [
+        "LAB",
+        "POM",
+        "PIT",
+        "PEKE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEMBERS OF A TRIO",
+      "words": [
+        "AMIGO",
+        "STOOGE",
+        "KING",
+        "TENOR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:01:01.165Z"
+}

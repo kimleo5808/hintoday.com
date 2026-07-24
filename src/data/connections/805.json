@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 805,
+  "nytId": 844,
+  "date": "2025-08-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WINE VESSELS",
+      "words": [
+        "GLASS",
+        "BOTTLE",
+        "CARAFE",
+        "DECANTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RIPPED",
+      "words": [
+        "TORN",
+        "RENT",
+        "SPLIT",
+        "CLEFT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF SNAKES",
+      "words": [
+        "CORAL",
+        "RATTLE",
+        "KING",
+        "GARTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CALL",
+      "words": [
+        "CURTAIN",
+        "COLD",
+        "BOOTY",
+        "CLOSE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:06:23.193Z"
+}

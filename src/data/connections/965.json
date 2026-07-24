@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 965,
+  "nytId": 1023,
+  "date": "2026-01-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF PARTIES",
+      "words": [
+        "BALL",
+        "SHOWER",
+        "MIXER",
+        "RECEPTION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO APPLY PAINT",
+      "words": [
+        "ROLLER",
+        "BRUSH",
+        "SPRAY CAN",
+        "PALETTE KNIFE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "Y-SHAPED THINGS",
+      "words": [
+        "WISHBONE",
+        "STETHOSCOPE",
+        "SLINGSHOT",
+        "TUNING FORK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"SHIFT\" MIGHT REFER TO",
+      "words": [
+        "DRESS",
+        "COMPUTER KEY",
+        "FLUCTUATION",
+        "WORK PERIOD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:55.732Z"
+}

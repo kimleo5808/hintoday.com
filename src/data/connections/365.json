@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 365,
+  "nytId": 377,
+  "date": "2024-06-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CORE",
+      "words": [
+        "SUBSTANCE",
+        "CRUX",
+        "HEART",
+        "ESSENCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMPLICATED",
+      "words": [
+        "COMPLEX",
+        "BAROQUE",
+        "INVOLVED",
+        "ELABORATE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SYMBOLS USED IN MAKING LISTS",
+      "words": [
+        "ARROW",
+        "HYPHEN",
+        "CHECKBOX",
+        "BULLET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “CROSS” MIGHT MEAN",
+      "words": [
+        "CRUCIFIX",
+        "HYBRID",
+        "ANGRY",
+        "BETRAY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:36.658Z"
+}

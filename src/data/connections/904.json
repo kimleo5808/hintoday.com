@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 904,
+  "nytId": 926,
+  "date": "2025-12-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPLETE TURN",
+      "words": [
+        "ORBIT",
+        "REVOLUTION",
+        "LAP",
+        "CIRCUIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CIRCULAR THINGS",
+      "words": [
+        "FULL MOON",
+        "PIZZA PIE",
+        "PUPIL",
+        "LP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KAFKA WORKS, WITH \"THE\"",
+      "words": [
+        "METAMORPHOSIS",
+        "CASTLE",
+        "TRIAL",
+        "JUDGMENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH LETTER HOMOPHONES",
+      "words": [
+        "EYE CONTACT",
+        "SEA CHANGE",
+        "PEA SOUP",
+        "TEA LEAVES"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:26:15.822Z"
+}

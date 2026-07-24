@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 18,
+  "nytId": 18,
+  "date": "2023-06-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MUSCLES, INFORMALLY",
+      "words": [
+        "QUAD",
+        "LAT",
+        "TRI",
+        "PEC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AWARDS",
+      "words": [
+        "CUP",
+        "RIBBON",
+        "MEDAL",
+        "TROPHY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TITLE TV DOCTORS",
+      "words": [
+        "GREY",
+        "HOUSE",
+        "QUINN",
+        "HOWSER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NFL PLAYERS",
+      "words": [
+        "BILL",
+        "BEAR",
+        "COMMANDER",
+        "BROWN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:06:49.248Z"
+}

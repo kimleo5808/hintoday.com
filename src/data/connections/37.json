@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 37,
+  "nytId": 37,
+  "date": "2023-07-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MARINE MAMMALS",
+      "words": [
+        "SEAL",
+        "DOLPHIN",
+        "OTTER",
+        "MANATEE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIKE PARTS",
+      "words": [
+        "SPOKE",
+        "CHAIN",
+        "SADDLE",
+        "BRAKE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SYNONYMS FOR SELL",
+      "words": [
+        "MOVE",
+        "HAWK",
+        "PEDDLE",
+        "VEND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COUNTRIES WHEN “A” IS ADDED",
+      "words": [
+        "CUB",
+        "CHIN",
+        "MALT",
+        "TONG"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:12:46.286Z"
+}

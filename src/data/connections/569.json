@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 569,
+  "nytId": 599,
+  "date": "2024-12-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVE QUICKLY",
+      "words": [
+        "DART",
+        "FLY",
+        "BOLT",
+        "DASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FUN TIME",
+      "words": [
+        "BALL",
+        "THRILL",
+        "BLAST",
+        "KICK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS BEFORE AN ADDRESSEE",
+      "words": [
+        "ATTENTION",
+        "DEAR",
+        "FOR",
+        "TO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NAME ___",
+      "words": [
+        "DROP",
+        "GAME",
+        "BRAND",
+        "NAMES"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:45:03.924Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 675,
+  "nytId": 708,
+  "date": "2025-04-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BURLESQUE WEAR",
+      "words": [
+        "BOA",
+        "GARTER",
+        "CORSET",
+        "STOCKINGS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MESS UP THE SURFACE OF",
+      "words": [
+        "SCORE",
+        "SCAR",
+        "SCRATCH",
+        "SCRAPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THEY ROAR",
+      "words": [
+        "CROWD",
+        "ENGINE",
+        "KATY PERRY",
+        "LION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LATIN DANCES WITH A VOWEL CHANGED",
+      "words": [
+        "MAMBA",
+        "SIMBA",
+        "MERINGUE",
+        "TANGY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:16.955Z"
+}

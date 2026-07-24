@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 846,
+  "nytId": 883,
+  "date": "2025-10-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FIX A HOLE IN CLOTHING",
+      "words": [
+        "DARN",
+        "PATCH",
+        "STITCH",
+        "MEND"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RUSH OF WIND",
+      "words": [
+        "BLOW",
+        "BLAST",
+        "GALE",
+        "GUST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANAGRAMS",
+      "words": [
+        "STAR",
+        "RATS",
+        "ARTS",
+        "TSAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF COOKIES",
+      "words": [
+        "FORTUNE",
+        "RAINBOW",
+        "SUGAR",
+        "OATMEAL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:08:16.761Z"
+}

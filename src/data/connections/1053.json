@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1053,
+  "nytId": 1137,
+  "date": "2026-04-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STEP IN A PROCESS",
+      "words": [
+        "ROUND",
+        "STAGE",
+        "LEVEL",
+        "PHASE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOUND LIKE THUNDER",
+      "words": [
+        "RUMBLE",
+        "ROLL",
+        "CLAP",
+        "BOOM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF PUPPETS",
+      "words": [
+        "SHADOW",
+        "SOCK",
+        "HAND",
+        "STRING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STANDING ___",
+      "words": [
+        "ORDERS",
+        "OVATION",
+        "JOKE",
+        "ROOM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:37:53.513Z"
+}

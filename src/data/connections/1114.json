@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1114,
+  "nytId": 1187,
+  "date": "2026-06-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OLD TIMEY TROUBLEMAKERS",
+      "words": [
+        "RUFFIAN",
+        "ROGUE",
+        "MISCREANT",
+        "SCOUNDREL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONSUME WITH GUSTO",
+      "words": [
+        "INHALE",
+        "SNARF",
+        "CRUSH",
+        "GUZZLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A SPEAKER",
+      "words": [
+        "WOOFER",
+        "MAGNET",
+        "CONE",
+        "CABINET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN PARTS OF A TREE",
+      "words": [
+        "GROOT",
+        "EMBARK",
+        "STRUNK",
+        "NUDIBRANCH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:34.687Z"
+}

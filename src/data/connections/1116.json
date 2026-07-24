@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1116,
+  "nytId": 1192,
+  "date": "2026-07-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS NAMED AFTER PLACES",
+      "words": [
+        "COLOGNE",
+        "LIMERICK",
+        "CHAMPAGNE",
+        "CHINA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BEST PICTURE WINNERS/NOMINEES",
+      "words": [
+        "CHICAGO",
+        "MUNICH",
+        "CASABLANCA",
+        "FARGO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLACES IN COCKTAIL NAMES",
+      "words": [
+        "LONG ISLAND",
+        "SINGAPORE",
+        "CUBA",
+        "MOSCOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH COUNTRIES",
+      "words": [
+        "NIGERIA",
+        "INDIANAPOLIS",
+        "DOMINICAN REPUBLIC",
+        "GUINEA-BISSAU"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:40.053Z"
+}

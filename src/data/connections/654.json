@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 654,
+  "nytId": 688,
+  "date": "2025-03-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A TABLE SETTING",
+      "words": [
+        "GLASS",
+        "PLATE",
+        "NAPKIN",
+        "FORK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INCREASED, WITH “UP”",
+      "words": [
+        "SHOT",
+        "ROSE",
+        "THRUST",
+        "FLEW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF DIGITAL STORAGE",
+      "words": [
+        "CARD",
+        "DRIVE",
+        "CLOUD",
+        "DISK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "UNITS OF VOLUME PLUS LETTER",
+      "words": [
+        "PINOT",
+        "QUARTZ",
+        "BOUNCE",
+        "GALLEON"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:54:16.918Z"
+}

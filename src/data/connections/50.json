@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 50,
+  "nytId": 50,
+  "date": "2023-07-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNITS OF LENGTH",
+      "words": [
+        "FOOT",
+        "MILE",
+        "INCH",
+        "YARD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TYPES OF PAINT",
+      "words": [
+        "OIL",
+        "WATERCOLOR",
+        "ACRYLIC",
+        "TEMPERA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DEEP-FRIED FOOD",
+      "words": [
+        "SAMOSA",
+        "KATSU",
+        "FALAFEL",
+        "SCHNITZEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF U.S. COINS",
+      "words": [
+        "DIM",
+        "QUART",
+        "PEN",
+        "NICK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:25.008Z"
+}

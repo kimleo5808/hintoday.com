@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 56,
+  "nytId": 56,
+  "date": "2023-08-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CLASSIC ARCADE GAMES",
+      "words": [
+        "BREAKOUT",
+        "ASTEROIDS",
+        "PONG",
+        "FROGGER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DANCES",
+      "words": [
+        "SALSA",
+        "SWING",
+        "HUSTLE",
+        "TANGO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TOUCHSCREEN GESTURES",
+      "words": [
+        "PINCH",
+        "SWIPE",
+        "TAP",
+        "SPREAD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RAPPERS MINUS NUMBERS",
+      "words": [
+        "SAVAGE",
+        "CENT",
+        "PAC",
+        "CHAINZ"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:43.332Z"
+}

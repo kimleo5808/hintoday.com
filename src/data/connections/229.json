@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 229,
+  "nytId": 231,
+  "date": "2024-01-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BASEBALL EQUIPMENT",
+      "words": [
+        "GLOVE",
+        "BAT",
+        "BASE",
+        "BALL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HARD HIT",
+      "words": [
+        "SOCK",
+        "STRIKE",
+        "BLOW",
+        "LICK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ORIGINAL MONOPOLY TOKENS",
+      "words": [
+        "IRON",
+        "BOOT",
+        "THIMBLE",
+        "TOP HAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BUNNY",
+      "words": [
+        "DUST",
+        "HONEY",
+        "BAD",
+        "BUGS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:27:42.068Z"
+}

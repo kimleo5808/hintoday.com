@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 296,
+  "nytId": 305,
+  "date": "2024-04-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THRUST",
+      "words": [
+        "POKE",
+        "STICK",
+        "PROD",
+        "JAB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF SNAKES",
+      "words": [
+        "MOCCASIN",
+        "BOA",
+        "MAMBA",
+        "ADDER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN IN “CINDERELLA”",
+      "words": [
+        "PRINCE",
+        "BALL",
+        "SLIPPER",
+        "PUMPKIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PASTA SHAPES",
+      "words": [
+        "ELBOW",
+        "BOWTIE",
+        "TUBE",
+        "WHEEL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:10.128Z"
+}

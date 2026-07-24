@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 87,
+  "nytId": 87,
+  "date": "2023-09-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CREATURES IN FOLKLORE",
+      "words": [
+        "GNOME",
+        "TROLL",
+        "GOBLIN",
+        "OGRE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FLOWER PARTS",
+      "words": [
+        "LEAF",
+        "STALK",
+        "PETAL",
+        "BUD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ONE INVOLVED IN ESPIONAGE",
+      "words": [
+        "MOLE",
+        "SPY",
+        "PLANT",
+        "AGENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CHINESE ZODIAC ANIMALS",
+      "words": [
+        "HORSE",
+        "DRAGON",
+        "RABBIT",
+        "TIGER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:15:14.791Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 400,
+  "nytId": 421,
+  "date": "2024-07-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REGARD AS TRUE",
+      "words": [
+        "BELIEVE",
+        "ACCEPT",
+        "TRUST",
+        "BUY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FACADE",
+      "words": [
+        "SHOW",
+        "BLUFF",
+        "FRONT",
+        "SHAM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WAYS TO SECURE A TV",
+      "words": [
+        "MOUNT",
+        "BASE",
+        "STAND",
+        "BRACKET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LIQUOR BOTTLE SIZES",
+      "words": [
+        "HANDLE",
+        "FIFTH",
+        "PINT",
+        "LITER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:17.083Z"
+}

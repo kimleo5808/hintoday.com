@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 251,
+  "nytId": 245,
+  "date": "2024-02-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIT OF HAIR",
+      "words": [
+        "LOCK",
+        "CURL",
+        "TRESS",
+        "RINGLET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MEDIA ATTENTION",
+      "words": [
+        "PRESS",
+        "EXPOSURE",
+        "COVERAGE",
+        "PUBLICITY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NOUN SUFFIXES",
+      "words": [
+        "SHIP",
+        "NESS",
+        "ION",
+        "DOM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CIRCUS",
+      "words": [
+        "FAMILY",
+        "FLEA",
+        "FLYING",
+        "MEDIA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:28:50.623Z"
+}

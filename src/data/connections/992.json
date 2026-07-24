@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 992,
+  "nytId": 1074,
+  "date": "2026-02-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BACKSTABBER",
+      "words": [
+        "JUDAS",
+        "SNAKE",
+        "TRAITOR",
+        "TURNCOAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AURA",
+      "words": [
+        "QUALITY",
+        "AIR",
+        "MANNER",
+        "IMPRESSION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CHAIN REACTION \"EFFECTS\"",
+      "words": [
+        "BUTTERFLY",
+        "RIPPLE",
+        "SNOWBALL",
+        "DOMINO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PRESS",
+      "words": [
+        "DRILL",
+        "FRENCH",
+        "BENCH",
+        "PRINTING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:30:08.222Z"
+}

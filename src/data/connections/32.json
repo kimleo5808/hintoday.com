@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 32,
+  "nytId": 32,
+  "date": "2023-07-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHOE PARTS",
+      "words": [
+        "SOLE",
+        "TONGUE",
+        "LACE",
+        "HEEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOARD GAMES",
+      "words": [
+        "TROUBLE",
+        "SORRY",
+        "CLUE",
+        "RISK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FICTIONAL SPIES",
+      "words": [
+        "HUNT",
+        "SMART",
+        "BOND",
+        "RYAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RUBBER ___",
+      "words": [
+        "CEMENT",
+        "SOUL",
+        "BAND",
+        "DUCKIE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:12:31.978Z"
+}

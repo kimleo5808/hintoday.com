@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 707,
+  "nytId": 746,
+  "date": "2025-05-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TASKS FOR A STUDENT",
+      "words": [
+        "EXERCISE",
+        "DRILL",
+        "ASSIGNMENT",
+        "LESSON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ENCOURAGING RESPONSES IN A GUESSING GAME",
+      "words": [
+        "ALMOST",
+        "CLOSE",
+        "WARM",
+        "NOT QUITE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UP FOR ANYTHING",
+      "words": [
+        "OPEN",
+        "FLEXIBLE",
+        "GAME",
+        "EASY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “A” MIGHT MEAN",
+      "words": [
+        "ATHLETIC",
+        "EXCELLENT",
+        "AREA",
+        "ONE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:46.544Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 755,
+  "nytId": 796,
+  "date": "2025-07-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CON GAME",
+      "words": [
+        "STING",
+        "SCHEME",
+        "RACKET",
+        "HUSTLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMBINE, AS BAKING INGREDIENTS",
+      "words": [
+        "FOLD",
+        "STIR",
+        "BEAT",
+        "BLEND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "YEARN",
+      "words": [
+        "PINE",
+        "LONG",
+        "BURN",
+        "ITCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF LISTS",
+      "words": [
+        "SHORT",
+        "LAUNDRY",
+        "BUCKET",
+        "TO-DO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:00.830Z"
+}

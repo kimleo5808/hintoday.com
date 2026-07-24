@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1074,
+  "nytId": 1157,
+  "date": "2026-05-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STOVE KNOB SETTINGS",
+      "words": [
+        "HIGH",
+        "MEDIUM",
+        "OFF",
+        "SIMMER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "POTENCY",
+      "words": [
+        "INTENSITY",
+        "MIGHT",
+        "FORCE",
+        "CONCENTRATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSIC THEORY CONCEPTS",
+      "words": [
+        "KEY",
+        "MODE",
+        "INTERVAL",
+        "SCALE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "\"___ DAY\" MOVIES",
+      "words": [
+        "INDEPENDENCE",
+        "TRAINING",
+        "GROUNDHOG",
+        "THE LONGEST"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:38:49.856Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 300,
+  "nytId": 310,
+  "date": "2024-04-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INTRINSIC MOTIVATORS",
+      "words": [
+        "DRIVE",
+        "WILL",
+        "DESIRE",
+        "RESOLVE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SUMMER GEAR",
+      "words": [
+        "SHORTS",
+        "TEE",
+        "SUNGLASSES",
+        "HAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COLLECTION",
+      "words": [
+        "SERIES",
+        "BATTERY",
+        "SET",
+        "ARRAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HORSE___",
+      "words": [
+        "POWER",
+        "SHOE",
+        "FLY",
+        "RADISH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:31:21.823Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 568,
+  "nytId": 594,
+  "date": "2024-12-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LUNCH ORDERS",
+      "words": [
+        "CLUB",
+        "HERO",
+        "WRAP",
+        "MELT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "USED TO MAKE COFFEE",
+      "words": [
+        "GRINDER",
+        "WATER",
+        "BEANS",
+        "FILTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PAY, WITH “UP”",
+      "words": [
+        "PONY",
+        "ANTE",
+        "SETTLE",
+        "COUGH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NAMES FEATURING \"!\"",
+      "words": [
+        "PINK",
+        "AIRPLANE",
+        "JEOPARDY",
+        "YAHOO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:01.664Z"
+}

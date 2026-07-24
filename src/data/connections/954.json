@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 954,
+  "nytId": 1010,
+  "date": "2026-01-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INTERTWINE",
+      "words": [
+        "LACE",
+        "TWIST",
+        "WIND",
+        "WEAVE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF BEES",
+      "words": [
+        "BUMBLE",
+        "CARPENTER",
+        "HONEY",
+        "KILLER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMOUS BRIDGES",
+      "words": [
+        "TOWER",
+        "BROOKLYN",
+        "RIALTO",
+        "GOLDEN GATE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SYNONYMS FOR \"HANKER FOR\"",
+      "words": [
+        "CRAVEN",
+        "NEEDLE",
+        "WANTON",
+        "DESIREE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:27.072Z"
+}

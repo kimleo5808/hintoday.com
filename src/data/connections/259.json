@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 259,
+  "nytId": 267,
+  "date": "2024-02-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WALK HEAVILY",
+      "words": [
+        "LUMBER",
+        "TRUDGE",
+        "STOMP",
+        "PLOD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FLEXIBLE",
+      "words": [
+        "PLASTIC",
+        "LIMBER",
+        "ELASTIC",
+        "SUPPLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FENCING EQUIPMENT",
+      "words": [
+        "FOIL",
+        "GLOVE",
+        "MASK",
+        "JACKET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEGINNING WITH INSTRUMENTS",
+      "words": [
+        "CELLOPHANE",
+        "ORGANISM",
+        "HARPOON",
+        "BASSINET"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:29:14.114Z"
+}

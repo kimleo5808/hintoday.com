@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 662,
+  "nytId": 697,
+  "date": "2025-04-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PRINTED NOTIFICATION",
+      "words": [
+        "POSTER",
+        "NOTICE",
+        "BULLETIN",
+        "ANNOUNCEMENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN AT A GROCERY CHECKOUT COUNTER",
+      "words": [
+        "SCANNER",
+        "REGISTER",
+        "SCALE",
+        "CONVEYOR BELT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH TABS",
+      "words": [
+        "BROWSER",
+        "FOLDER",
+        "SODA CAN",
+        "KEYBOARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PALM ___",
+      "words": [
+        "READER",
+        "BEACH",
+        "SUNDAY",
+        "TREE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:40.312Z"
+}

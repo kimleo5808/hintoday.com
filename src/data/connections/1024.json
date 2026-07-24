@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1024,
+  "nytId": 1103,
+  "date": "2026-03-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHORTAGE",
+      "words": [
+        "CRUNCH",
+        "PINCH",
+        "ABSENCE",
+        "DEFICIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A PIRATE SHIP",
+      "words": [
+        "PLANK",
+        "CANNON",
+        "CROW'S NEST",
+        "JOLLY ROGER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BRAS",
+      "words": [
+        "WIRELESS",
+        "PUSH-UP",
+        "SPORTS",
+        "PLUNGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH BABY ANIMALS",
+      "words": [
+        "KIT KAT",
+        "CHICK FLICK",
+        "CALF RAISE",
+        "FRY COOK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:33.922Z"
+}

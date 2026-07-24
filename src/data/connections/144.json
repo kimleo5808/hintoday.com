@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 144,
+  "nytId": 144,
+  "date": "2023-11-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IGNITE",
+      "words": [
+        "LIGHT",
+        "KINDLE",
+        "TORCH",
+        "BURN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INFORMATION",
+      "words": [
+        "NEWS",
+        "INTEL",
+        "DATA",
+        "INFO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LOW AREAS OF LAND",
+      "words": [
+        "VALLEY",
+        "DELL",
+        "GLEN",
+        "HOLLOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH CORES",
+      "words": [
+        "COMPUTER",
+        "APPLE",
+        "PLANET",
+        "REACTOR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:20.483Z"
+}

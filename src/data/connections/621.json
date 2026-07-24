@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 621,
+  "nytId": 652,
+  "date": "2025-02-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WAY OF SOLVING A PROBLEM",
+      "words": [
+        "SOLUTION",
+        "FIX",
+        "ANSWER",
+        "REMEDY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COLLECT, AS FROM AN ORCHARD",
+      "words": [
+        "PICK",
+        "HARVEST",
+        "REAP",
+        "GATHER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PHOTOSHOP TOOLS",
+      "words": [
+        "EYEDROPPER",
+        "ERASER",
+        "MAGIC WAND",
+        "LASSO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "OBJECTS THAT MAY BE RIGHT- OR LEFT-HANDED",
+      "words": [
+        "GUITAR",
+        "CAN OPENER",
+        "BASEBALL GLOVE",
+        "GOLF CLUB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:33.605Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 677,
+  "nytId": 682,
+  "date": "2025-04-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INTERJECTIONS",
+      "words": [
+        "BOY",
+        "MAN",
+        "GOODNESS",
+        "WOW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HORROR MOVIES, WITH “THE”",
+      "words": [
+        "BIRDS",
+        "HAUNTING",
+        "SHINING",
+        "EXORCIST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS YOU CAN PICK",
+      "words": [
+        "BANJO",
+        "NOSE",
+        "APPLE",
+        "CARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PERSONAL PROPERTY MINUS “S”",
+      "words": [
+        "GOOD",
+        "POSSESSION",
+        "BELONGING",
+        "EFFECT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:21.583Z"
+}

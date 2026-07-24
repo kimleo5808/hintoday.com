@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 578,
+  "nytId": 606,
+  "date": "2025-01-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VENDOR’S SPOT AT A MARKET",
+      "words": [
+        "TABLE",
+        "STAND",
+        "STALL",
+        "BOOTH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DOG COMMANDS",
+      "words": [
+        "SIT",
+        "STAY",
+        "COME",
+        "HEEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CORPORATE DEPARTMENTS",
+      "words": [
+        "FINANCE",
+        "IT",
+        "LEGAL",
+        "SALES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LAST WORDS IN “AMERICA THE BEAUTIFUL”",
+      "words": [
+        "SHINING",
+        "TO",
+        "SEA",
+        "FROM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:29.634Z"
+}

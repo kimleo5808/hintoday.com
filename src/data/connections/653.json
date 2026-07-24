@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 653,
+  "nytId": 687,
+  "date": "2025-03-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BLACK-AND-WHITE THINGS",
+      "words": [
+        "PANDA",
+        "TUXEDO",
+        "OREO",
+        "CROSSWORD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANAGRAMS",
+      "words": [
+        "BALE",
+        "ABLE",
+        "ABEL",
+        "BELA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "U.S. PRESIDENTIAL NICKNAMES",
+      "words": [
+        "TEDDY",
+        "CAL",
+        "ABE",
+        "DICK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CLEAR AS ___",
+      "words": [
+        "CRYSTAL",
+        "MUD",
+        "DAY",
+        "A BELL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:14.484Z"
+}

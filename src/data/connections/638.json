@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 638,
+  "nytId": 665,
+  "date": "2025-03-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CAT BREEDS",
+      "words": [
+        "SPHYNX",
+        "RUSSIAN BLUE",
+        "TURKISH ANGORA",
+        "RAGAMUFFIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FAMOUS SMILES",
+      "words": [
+        "MONA LISA",
+        "JOKER",
+        "COMEDY MASK",
+        "CHESHIRE CAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ATTRACTIONS ICONICALLY DIFFERENT FROM THEIR ORIGINAL FORMS",
+      "words": [
+        "STATUE OF LIBERTY",
+        "VENUS DE MILO",
+        "LIBERTY BELL",
+        "TOWER OF PISA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ASSOCIATED WITH “THE DUDE” LEBOWSKI",
+      "words": [
+        "BOWLING",
+        "RUG",
+        "WHITE RUSSIAN",
+        "BATHROBE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:48:23.666Z"
+}

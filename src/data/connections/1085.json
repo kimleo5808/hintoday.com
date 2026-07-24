@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1085,
+  "nytId": 1156,
+  "date": "2026-05-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT ARE YELLOW",
+      "words": [
+        "BUTTER",
+        "RUBBER DUCK",
+        "SCHOOL BUS",
+        "PIKACHU"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BILLIARDS TERMS",
+      "words": [
+        "BREAK",
+        "POCKET",
+        "RACK",
+        "CUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR A SAILOR",
+      "words": [
+        "SALT",
+        "JACK",
+        "TAR",
+        "SEA DOG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF WOOD PLUS \"S\"",
+      "words": [
+        "STEAK",
+        "SOAK",
+        "SPINE",
+        "SASH"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:39:18.230Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 573,
+  "nytId": 600,
+  "date": "2025-01-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CRUSH INTO A COMPACT SHAPE",
+      "words": [
+        "CRUMPLE",
+        "BALL",
+        "WAD",
+        "SCRUNCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FASTENERS",
+      "words": [
+        "HOOK",
+        "BUCKLE",
+        "SNAP",
+        "CLIP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MARK AS COMPLETED",
+      "words": [
+        "CHECK",
+        "CROSS",
+        "TICK",
+        "STRIKE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DEPICTED IN DALÍ’S “THE PERSISTENCE OF MEMORY”",
+      "words": [
+        "CLOCK",
+        "ANT",
+        "MELTING",
+        "BRANCH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:14.863Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 927,
+  "nytId": 969,
+  "date": "2025-12-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SLANG FOR MONEY",
+      "words": [
+        "PAPER",
+        "BACON",
+        "CHEESE",
+        "BREAD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MASTICATE",
+      "words": [
+        "MUNCH",
+        "CHAMP",
+        "BITE",
+        "CHEW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FISH",
+      "words": [
+        "POLLOCK",
+        "CHAR",
+        "TANG",
+        "SOLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WAYS TO VOCALIZE MUSICALLY PLUS A LETTER",
+      "words": [
+        "SINGE",
+        "WHISTLER",
+        "RAPT",
+        "HUMP"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:27:16.105Z"
+}

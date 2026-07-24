@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 669,
+  "nytId": 705,
+  "date": "2025-04-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHADES OF YELLOW",
+      "words": [
+        "CANARY",
+        "MUSTARD",
+        "GOLD",
+        "LEMON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SUPPLY",
+      "words": [
+        "MINE",
+        "RESERVE",
+        "WELL",
+        "STORE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANTI-SPIRIT OF CHRISTMAS",
+      "words": [
+        "NAUGHTY",
+        "COAL",
+        "GRINCH",
+        "BAH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPANISH WORDS",
+      "words": [
+        "SOY",
+        "MAYO",
+        "GUSTO",
+        "ELLA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:54:58.533Z"
+}

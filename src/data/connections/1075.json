@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1075,
+  "nytId": 1158,
+  "date": "2026-05-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF PIES",
+      "words": [
+        "CHESS",
+        "PUMPKIN",
+        "PECAN",
+        "SHOOFLY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS ASSOCIATED WITH BUTTS",
+      "words": [
+        "MOON",
+        "PEACH",
+        "CAN",
+        "CABOOSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TENNIS SCORING TERMS",
+      "words": [
+        "LOVE",
+        "ADVANTAGE",
+        "DEUCE",
+        "FORTY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ MUSTARD",
+      "words": [
+        "HONEY",
+        "HOT",
+        "YELLOW",
+        "COLONEL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:38:52.666Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 508,
+  "nytId": 523,
+  "date": "2024-10-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TERMS OF ENDEARMENT",
+      "words": [
+        "LOVE",
+        "PUMPKIN",
+        "TREASURE",
+        "DARLING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS YOU CAN DO WITH YOUR EYELIDS",
+      "words": [
+        "BAT",
+        "BLINK",
+        "FLUTTER",
+        "WINK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPORTS CARS",
+      "words": [
+        "SPIDER",
+        "DIABLO",
+        "VIPER",
+        "MUSTANG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ HUNT",
+      "words": [
+        "EGG",
+        "WITCH",
+        "JOB",
+        "SCAVENGER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:42.218Z"
+}

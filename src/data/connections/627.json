@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 627,
+  "nytId": 663,
+  "date": "2025-02-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONTACT VIA TELEPHONE",
+      "words": [
+        "RING",
+        "PHONE",
+        "DIAL",
+        "CALL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A CAR",
+      "words": [
+        "WHEEL",
+        "HORN",
+        "BELT",
+        "MIRROR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LEVELS OF BIOLOGICAL ORGANIZATION",
+      "words": [
+        "TISSUE",
+        "ORGAN",
+        "CELL",
+        "ATOM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH UNITS OF MEASURE",
+      "words": [
+        "BIGFOOT",
+        "THERMOMETER",
+        "INSTAGRAM",
+        "COMPOUND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:55.377Z"
+}

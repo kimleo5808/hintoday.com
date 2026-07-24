@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 223,
+  "nytId": 225,
+  "date": "2024-01-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DECLINE",
+      "words": [
+        "DROP",
+        "DIP",
+        "SINK",
+        "FALL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOVE WITH SPEED",
+      "words": [
+        "TEAR",
+        "FLY",
+        "BLAZE",
+        "RACE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF DANCE",
+      "words": [
+        "TAP",
+        "SALSA",
+        "MODERN",
+        "SWING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BABY ___",
+      "words": [
+        "TALK",
+        "SHOWER",
+        "CARROT",
+        "BOOM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:27:24.882Z"
+}

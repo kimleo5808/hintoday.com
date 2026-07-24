@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 513,
+  "nytId": 544,
+  "date": "2024-11-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT ARE FUZZY",
+      "words": [
+        "CATERPILLAR",
+        "PEACH",
+        "PIPE CLEANER",
+        "FLEECE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH SHELLS",
+      "words": [
+        "CLAM",
+        "TURTLE",
+        "EGG",
+        "NUT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FIGURES IN “SHREK”",
+      "words": [
+        "PRINCESS",
+        "DONKEY",
+        "DRAGON",
+        "OGRE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MAGIC ___",
+      "words": [
+        "MUSHROOM",
+        "KINGDOM",
+        "MARKER",
+        "CARPET"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:54.437Z"
+}

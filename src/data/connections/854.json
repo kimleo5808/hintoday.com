@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 854,
+  "nytId": 894,
+  "date": "2025-10-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOR ALL TIME",
+      "words": [
+        "FOREVER",
+        "PERMANENT",
+        "EVERLASTING",
+        "ETERNAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ESTABLISHES",
+      "words": [
+        "BEGINS",
+        "PIONEERS",
+        "INSTITUTES",
+        "LAUNCHES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BIRDS",
+      "words": [
+        "SWIFT",
+        "ROBIN",
+        "SWALLOW",
+        "KITE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HAPPY ___",
+      "words": [
+        "DAYS",
+        "RETURNS",
+        "ENDING",
+        "TRAILS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:08:38.700Z"
+}

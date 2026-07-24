@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1120,
+  "nytId": 1204,
+  "date": "2026-07-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GRANOLA INGREDIENTS",
+      "words": [
+        "OATS",
+        "HONEY",
+        "SEEDS",
+        "NUTS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PAYMENT METHODS",
+      "words": [
+        "WIRE",
+        "CARD",
+        "CHECK",
+        "CASH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AMEX CARD TYPES",
+      "words": [
+        "GREEN",
+        "GOLD",
+        "PLATINUM",
+        "CENTURION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"W\" MIGHT STAND FOR",
+      "words": [
+        "WIN",
+        "WEST",
+        "WITH",
+        "TUNGSTEN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:50.386Z"
+}

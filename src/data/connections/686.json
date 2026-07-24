@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 686,
+  "nytId": 712,
+  "date": "2025-04-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CALCULATOR BUTTONS",
+      "words": [
+        "TIMES",
+        "PERCENT",
+        "EQUALS",
+        "MINUS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AMOUNTS OF HAIR",
+      "words": [
+        "SHOCK",
+        "LOCK",
+        "THATCH",
+        "TUFT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SALTY SNACK UNIT",
+      "words": [
+        "RUFFLE",
+        "GOLDFISH",
+        "COMBO",
+        "TAKI"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SWEDISH ___",
+      "words": [
+        "MASSAGE",
+        "FISH",
+        "MEATBALL",
+        "CHEF"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:55:45.068Z"
+}

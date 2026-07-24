@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 795,
+  "nytId": 835,
+  "date": "2025-08-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DERRIERE",
+      "words": [
+        "CABOOSE",
+        "SEAT",
+        "TAIL",
+        "BACKSIDE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "USED TO HIT A BALL IN SPORTS",
+      "words": [
+        "RACKET",
+        "STICK",
+        "BAT",
+        "MALLET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMPONENTS OF A BRIDE’S ENSEMBLE",
+      "words": [
+        "TRAIN",
+        "BUSTLE",
+        "BOUQUET",
+        "VEIL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RHYMING COMPOUND WORDS",
+      "words": [
+        "BACKPACK",
+        "HUBBUB",
+        "COOKBOOK",
+        "NITWIT"
+      ]
+    }
+  ],
+  "purpleTrick": "Compound word",
+  "updatedAt": "2026-07-24T16:05:58.707Z"
+}

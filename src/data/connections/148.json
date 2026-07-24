@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 148,
+  "nytId": 148,
+  "date": "2023-11-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INVESTMENTS",
+      "words": [
+        "STOCK",
+        "CD",
+        "BOND",
+        "OPTION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TERMS FOR RECORDS",
+      "words": [
+        "WAX",
+        "PLATTER",
+        "VINYL",
+        "LP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CUBE-SHAPED",
+      "words": [
+        "ICE",
+        "BOUILLON",
+        "SUGAR",
+        "DIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT GO WITH “BONE”",
+      "words": [
+        "SOUP",
+        "HERRING",
+        "WISH",
+        "FUNNY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:34.621Z"
+}

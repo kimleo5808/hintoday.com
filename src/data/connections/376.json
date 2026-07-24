@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 376,
+  "nytId": 390,
+  "date": "2024-06-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AMUSEMENT PARK RIDES",
+      "words": [
+        "FERRIS WHEEL",
+        "MERRY-GO-ROUND",
+        "TILT-A-WHIRL",
+        "ROLLER COASTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "APPROVAL",
+      "words": [
+        "GREEN LIGHT",
+        "THUMBS-UP",
+        "CLEARANCE",
+        "GO-AHEAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TYPES OF COME-FROM-BEHIND STORIES",
+      "words": [
+        "CINDERELLA",
+        "DAVID-AND-GOLIATH",
+        "RAGS-TO-RICHES",
+        "UNDERDOG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEGINNING WITH SYNONYMS FOR REAR END",
+      "words": [
+        "TAILGATE",
+        "RUMPELSTILTSKIN",
+        "BUMPER-TO-BUMPER",
+        "BUTTERMILK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:06.006Z"
+}

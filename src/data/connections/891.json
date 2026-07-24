@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 891,
+  "nytId": 934,
+  "date": "2025-11-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FUNNY PERSON",
+      "words": [
+        "JOKER",
+        "RIOT",
+        "CLOWN",
+        "LAUGH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF TOMATOES",
+      "words": [
+        "GRAPE",
+        "ROMA",
+        "PLUM",
+        "CHERRY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BEST ACTRESS OSCAR WINNERS",
+      "words": [
+        "STONE",
+        "BERRY",
+        "SWANK",
+        "MADISON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR \"LOCATION\"",
+      "words": [
+        "PARASITE",
+        "NEEDLEPOINT",
+        "COMMONPLACE",
+        "SUNSPOT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:39.173Z"
+}

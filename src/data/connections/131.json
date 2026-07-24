@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 131,
+  "nytId": 131,
+  "date": "2023-10-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ANIMAL HOMES",
+      "words": [
+        "HIVE",
+        "DEN",
+        "LAIR",
+        "NEST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VIRTUAL SPACES",
+      "words": [
+        "CLOUD",
+        "WEB",
+        "NET",
+        "METAVERSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EQUITABLE",
+      "words": [
+        "EVEN",
+        "JUST",
+        "FAIR",
+        "EQUAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BURGER",
+      "words": [
+        "IMPOSSIBLE",
+        "GOOD",
+        "NOTHING",
+        "WARREN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:17:34.882Z"
+}

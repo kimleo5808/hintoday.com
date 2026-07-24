@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 431,
+  "nytId": 453,
+  "date": "2024-08-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BREADTH",
+      "words": [
+        "RANGE",
+        "REACH",
+        "SCOPE",
+        "EXTENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OTHER HALF",
+      "words": [
+        "MATCH",
+        "MATE",
+        "COMPLEMENT",
+        "PARTNER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BEERS, FAMILIARLY",
+      "words": [
+        "BUD",
+        "SIERRA",
+        "NATTY",
+        "STELLA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “PAY”",
+      "words": [
+        "PHONE",
+        "DIRT",
+        "PAL",
+        "CHECK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:50.265Z"
+}

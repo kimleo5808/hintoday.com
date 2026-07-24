@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 22,
+  "nytId": 22,
+  "date": "2023-07-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DOG BREEDS",
+      "words": [
+        "BOXER",
+        "HUSKY",
+        "DALMATIAN",
+        "POODLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANIMAL NOSES",
+      "words": [
+        "TRUNK",
+        "MUZZLE",
+        "SNOUT",
+        "BEAK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TRAFFIC SIGNS",
+      "words": [
+        "STOP",
+        "YIELD",
+        "DETOUR",
+        "SLOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SOUND ___",
+      "words": [
+        "BITE",
+        "WAVE",
+        "BARRIER",
+        "ASLEEP"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:12:05.734Z"
+}

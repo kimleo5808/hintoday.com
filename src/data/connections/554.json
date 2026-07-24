@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 554,
+  "nytId": 579,
+  "date": "2024-12-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TYPES OF RADIO",
+      "words": [
+        "HAM",
+        "WALKIE-TALKIE",
+        "SATELLITE",
+        "AM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF PLAY FIGHTS",
+      "words": [
+        "SNOWBALL",
+        "PILLOW",
+        "FOOD",
+        "WATER BALLOON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SNACK CAKES",
+      "words": [
+        "YODEL",
+        "DING DONG",
+        "DEVIL DOG",
+        "HOHO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CLASSIC JOKE STAPLES",
+      "words": [
+        "LIGHT BULB",
+        "CHICKEN",
+        "BAR",
+        "KNOCK-KNOCK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:43:54.299Z"
+}

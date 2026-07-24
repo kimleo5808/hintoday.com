@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 244,
+  "nytId": 244,
+  "date": "2024-02-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STOOL PIGEON",
+      "words": [
+        "RAT",
+        "CANARY",
+        "SNITCH",
+        "FINK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CRAM INTO A TIGHT SPACE",
+      "words": [
+        "PACK",
+        "JAM",
+        "STUFF",
+        "SQUEEZE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "YOGA POSES",
+      "words": [
+        "MOUNTAIN",
+        "CAT",
+        "COW",
+        "TRIANGLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___FLY",
+      "words": [
+        "DRAGON",
+        "BUTTER",
+        "HORSE",
+        "FIRE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:28:32.462Z"
+}

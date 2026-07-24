@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 228,
+  "nytId": 230,
+  "date": "2024-01-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OF-THE-MOMENT",
+      "words": [
+        "IN",
+        "POPULAR",
+        "HOT",
+        "BIG"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PICTOGRAPH",
+      "words": [
+        "ICON",
+        "CHARACTER",
+        "SYMBOL",
+        "GLYPH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "IMPOSE, AS A PENALTY",
+      "words": [
+        "CHARGE",
+        "FINE",
+        "LEVY",
+        "ASSESS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEGINNING WITH BODY PARTS",
+      "words": [
+        "HANDSOME",
+        "HIPPO",
+        "LEGEND",
+        "LIPID"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:39.875Z"
+}

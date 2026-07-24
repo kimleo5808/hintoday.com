@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 145,
+  "nytId": 145,
+  "date": "2023-11-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NEVERTHELESS",
+      "words": [
+        "YET",
+        "STILL",
+        "HOWEVER",
+        "THOUGH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REPEATED WORDS IN EXPRESSIONS",
+      "words": [
+        "THERE",
+        "TUT",
+        "KNOCK",
+        "HEAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS ABBREVIATED WITH LETTERS",
+      "words": [
+        "ARE",
+        "YOU",
+        "SEE",
+        "WHY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ROYAL ___",
+      "words": [
+        "WE",
+        "JELLY",
+        "FAMILY",
+        "FLUSH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:23:23.686Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 467,
+  "nytId": 495,
+  "date": "2024-09-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PRESUME",
+      "words": [
+        "FIGURE",
+        "IMAGINE",
+        "SUSPECT",
+        "THINK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOMEBODY",
+      "words": [
+        "PERSON",
+        "INDIVIDUAL",
+        "CHARACTER",
+        "PARTY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHARACTERS IN “THE EMPIRE STRIKES BACK,\" FAMILIARLY",
+      "words": [
+        "SOLO",
+        "CHEWIE",
+        "BOBA",
+        "EMPEROR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “KITTY”",
+      "words": [
+        "CAT",
+        "HAWK",
+        "CORNER",
+        "LITTER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:44.902Z"
+}

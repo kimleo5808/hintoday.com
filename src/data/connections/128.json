@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 128,
+  "nytId": 128,
+  "date": "2023-10-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TAUNTS",
+      "words": [
+        "RASPBERRY",
+        "HISS",
+        "BOO",
+        "JEER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FAILURE",
+      "words": [
+        "LEMON",
+        "BOMB",
+        "FLOP",
+        "DUD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RUDELY BREAK OFF CONTACT",
+      "words": [
+        "GHOST",
+        "DESERT",
+        "IGNORE",
+        "JILT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ROCK ___",
+      "words": [
+        "GARDEN",
+        "STAR",
+        "CANDY",
+        "BOTTOM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:17:24.126Z"
+}

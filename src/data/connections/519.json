@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 519,
+  "nytId": 547,
+  "date": "2024-11-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CANDY BARS",
+      "words": [
+        "CRUNCH",
+        "MARS",
+        "PAYDAY",
+        "DOVE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GIST",
+      "words": [
+        "SUBSTANCE",
+        "THRUST",
+        "MEAT",
+        "CORE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BRAS",
+      "words": [
+        "DEMI",
+        "SPORTS",
+        "PUSH-UP",
+        "WIRELESS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BIRD",
+      "words": [
+        "SUE",
+        "BIG",
+        "EARLY",
+        "LADY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:11.532Z"
+}

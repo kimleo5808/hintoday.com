@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 549,
+  "nytId": 572,
+  "date": "2024-12-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UTOPIA",
+      "words": [
+        "XANADU",
+        "PARADISE",
+        "SEVENTH HEAVEN",
+        "SHANGRI-LA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS YOU SHAKE",
+      "words": [
+        "HAIRSPRAY",
+        "SNOWGLOBE",
+        "SALAD DRESSING",
+        "MAGIC 8 BALL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PROPER NOUN PORTMANTEAUX",
+      "words": [
+        "POKÉMON",
+        "JAZZERCISE",
+        "PARALYMPICS",
+        "WIKIPEDIA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR “FRIEND”",
+      "words": [
+        "ROSEBUD",
+        "PRIMATE",
+        "KETCHUM",
+        "PAYPAL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:43:40.988Z"
+}

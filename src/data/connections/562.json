@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 562,
+  "nytId": 573,
+  "date": "2024-12-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "“LIONS AND TIGERS AND BEARS, OH MY!”",
+      "words": [
+        "LIONS",
+        "TIGERS",
+        "BEARS",
+        "OH MY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BELOVED, AS A FRIEND",
+      "words": [
+        "DEAR",
+        "CLOSE",
+        "TIGHT",
+        "INTIMATE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS THAT SOUND LIKE PLURAL LETTERS",
+      "words": [
+        "JAYS",
+        "USE",
+        "BEES",
+        "EASE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHEN TRIPLED, HIT SONG TITLES",
+      "words": [
+        "BILLS",
+        "BYE",
+        "PLEASE",
+        "GIMME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:44:43.761Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1036,
+  "nytId": 1125,
+  "date": "2026-04-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PANTS FEATURES",
+      "words": [
+        "FLY",
+        "POCKET",
+        "CUFF",
+        "BELT LOOP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PERSPECTIVE",
+      "words": [
+        "TAKE",
+        "ANGLE",
+        "POSITION",
+        "STANCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EMIT",
+      "words": [
+        "CAST",
+        "PROJECT",
+        "SHED",
+        "RADIATE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DOLL",
+      "words": [
+        "PAPER",
+        "TROLL",
+        "RUSSIAN",
+        "RAG"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:32:06.934Z"
+}

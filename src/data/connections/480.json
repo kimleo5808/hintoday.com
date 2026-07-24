@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 480,
+  "nytId": 482,
+  "date": "2024-10-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BEVERAGES",
+      "words": [
+        "JUICE",
+        "PUNCH",
+        "MILK",
+        "SODA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CARE FOR A PLANT",
+      "words": [
+        "PRUNE",
+        "POT",
+        "WATER",
+        "FERTILIZE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ITEM SOLD IN PAIRS",
+      "words": [
+        "SKI",
+        "SOCK",
+        "EARBUD",
+        "BOOKEND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BUGS PLUS STARTING LETTER",
+      "words": [
+        "PANT",
+        "SMITE",
+        "BLOUSE",
+        "STICK"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:40:19.396Z"
+}

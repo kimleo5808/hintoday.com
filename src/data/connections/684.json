@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 684,
+  "nytId": 717,
+  "date": "2025-04-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GUM FLAVORS",
+      "words": [
+        "WINTERGREEN",
+        "BUBBLEGUM",
+        "CINNAMON",
+        "MENTHOL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STARTING POINT",
+      "words": [
+        "SPRINGBOARD",
+        "SPARK",
+        "LAUNCHPAD",
+        "CATALYST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GREAT AMERICAN SONGBOOK SONGS",
+      "words": [
+        "SUMMERTIME",
+        "WITCHCRAFT",
+        "AUTUMN LEAVES",
+        "UNFORGETTABLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TUBE",
+      "words": [
+        "VACUUM",
+        "FALLOPIAN",
+        "INNER",
+        "TEST"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:55:40.664Z"
+}

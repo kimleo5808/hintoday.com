@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 811,
+  "nytId": 849,
+  "date": "2025-08-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MUSIC GENRES",
+      "words": [
+        "FUNK",
+        "METAL",
+        "EMO",
+        "POP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NOT BE GOOD",
+      "words": [
+        "BLOW",
+        "STINK",
+        "BITE",
+        "SUCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DO EXCEPTIONALLY WELL",
+      "words": [
+        "ROCK",
+        "EAT",
+        "RULE",
+        "SLAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CONTEMPORARY COMPOSERS",
+      "words": [
+        "GLASS",
+        "CAGE",
+        "ENO",
+        "REICH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:38.718Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 698,
+  "nytId": 734,
+  "date": "2025-05-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TV DISPLAY SETTINGS",
+      "words": [
+        "COLOR",
+        "CONTRAST",
+        "TINT",
+        "BRIGHTNESS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FUZZY, AS A MEMORY",
+      "words": [
+        "DIM",
+        "REMOTE",
+        "FAINT",
+        "VAGUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RESULTS OF SOME ARITHMETIC",
+      "words": [
+        "SUM",
+        "PRODUCT",
+        "DIFFERENCE",
+        "QUOTIENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WINDOW TREATMENTS IN THE SINGULAR",
+      "words": [
+        "SHADE",
+        "DRAPE",
+        "SHUTTER",
+        "BLIND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:20.799Z"
+}

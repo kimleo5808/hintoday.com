@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 575,
+  "nytId": 604,
+  "date": "2025-01-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BREATHE HARD",
+      "words": [
+        "PANT",
+        "HEAVE",
+        "GASP",
+        "PUFF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CATCHALL",
+      "words": [
+        "BLANKET",
+        "UMBRELLA",
+        "GENERAL",
+        "BROAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "METAPHORS FOR EASY THINGS",
+      "words": [
+        "BREEZE",
+        "PICNIC",
+        "PIE",
+        "ABC"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SYNONYMS FOR REAR END MINUS LAST LETTER",
+      "words": [
+        "BOOT",
+        "RUM",
+        "ARS",
+        "BUT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:45:21.864Z"
+}

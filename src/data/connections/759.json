@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 759,
+  "nytId": 794,
+  "date": "2025-07-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LOWEST PART",
+      "words": [
+        "FOUNDATION",
+        "FOOT",
+        "BASE",
+        "BOTTOM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF SOCKS",
+      "words": [
+        "CREW",
+        "ANKLE",
+        "DRESS",
+        "COMPRESSION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS YOU DO AT SOMEONE'S FRONT DOOR",
+      "words": [
+        "RING",
+        "SHOUT",
+        "BUZZ",
+        "KNOCK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR \"CLIP\"",
+      "words": [
+        "COMPARE",
+        "PARSNIP",
+        "CONNECTICUT",
+        "WALLOP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:15.520Z"
+}

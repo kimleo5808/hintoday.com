@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 457,
+  "nytId": 485,
+  "date": "2024-09-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VARIETIES",
+      "words": [
+        "STRIPES",
+        "SORTS",
+        "TYPES",
+        "KINDS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TRANSFER",
+      "words": [
+        "HAND",
+        "DELIVER",
+        "PASS",
+        "GIVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RATINGS SYSTEMS",
+      "words": [
+        "STARS",
+        "THUMBS",
+        "A-F",
+        "PERCENTAGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH KINGS",
+      "words": [
+        "DECK OF CARDS",
+        "MONARCHY",
+        "NHL",
+        "CHECKERS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:14.863Z"
+}

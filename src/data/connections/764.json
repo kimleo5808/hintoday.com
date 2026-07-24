@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 764,
+  "nytId": 803,
+  "date": "2025-07-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHADES OF BLUE",
+      "words": [
+        "ICE",
+        "BABY",
+        "POWDER",
+        "SKY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ADJECTIVES FOR A SPORTS CAR",
+      "words": [
+        "SPORTY",
+        "COMPACT",
+        "FAST",
+        "SLEEK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS BEFORE “ROGER/S”",
+      "words": [
+        "JOLLY",
+        "GINGER",
+        "MISTER",
+        "ROY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DISNEY ANIMATED CHARACTERS PLUS A LETTER",
+      "words": [
+        "SCARY",
+        "FLOUNDERS",
+        "BELLED",
+        "ABUT"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T15:59:29.327Z"
+}

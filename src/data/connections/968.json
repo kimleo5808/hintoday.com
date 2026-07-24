@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 968,
+  "nytId": 1020,
+  "date": "2026-02-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CUT INTO PIECES",
+      "words": [
+        "DICE",
+        "CUBE",
+        "HASH",
+        "MINCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PROVIDE WITH A PLACE TO STAY",
+      "words": [
+        "BOARD",
+        "QUARTER",
+        "HOUSE",
+        "LODGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF GOLF CLUBS",
+      "words": [
+        "WOOD",
+        "IRON",
+        "WEDGE",
+        "PUTTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEMORY ___",
+      "words": [
+        "CARD",
+        "FOAM",
+        "HOLE",
+        "LANE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:29:04.255Z"
+}

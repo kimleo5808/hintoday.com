@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 723,
+  "nytId": 738,
+  "date": "2025-06-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BE OSTENTATIOUS",
+      "words": [
+        "SHOWBOAT",
+        "POSTURE",
+        "GRANDSTAND",
+        "SWAGGER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COPACETIC",
+      "words": [
+        "HUNKY-DORY",
+        "OK",
+        "FINE",
+        "SWELL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BRACELETS",
+      "words": [
+        "TENNIS",
+        "ID",
+        "FRIENDSHIP",
+        "CHARM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS YOU CAN PRACTICE",
+      "words": [
+        "WITCHCRAFT",
+        "SELF-CARE",
+        "LAW",
+        "MEDICINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:34.770Z"
+}

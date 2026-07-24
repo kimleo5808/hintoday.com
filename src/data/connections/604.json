@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 604,
+  "nytId": 631,
+  "date": "2025-02-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONSERVE",
+      "words": [
+        "SAVE",
+        "STORE",
+        "PRESERVE",
+        "KEEP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SMOOTH USING FRICTION",
+      "words": [
+        "FILE",
+        "SAND",
+        "BUFF",
+        "GRIND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPORTS GAMBLING TERMS",
+      "words": [
+        "SPREAD",
+        "UNDER",
+        "FAVORITE",
+        "PARLAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “FINGERS”",
+      "words": [
+        "BUTTER",
+        "CHICKEN",
+        "LADY",
+        "STICKY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:44.703Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 703,
+  "nytId": 743,
+  "date": "2025-05-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ABSORB USING CAPILLARY ACTION",
+      "words": [
+        "DRAW",
+        "WICK",
+        "PULL",
+        "SUCK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GREEK PREFIXES",
+      "words": [
+        "NEO",
+        "HYPER",
+        "KILO",
+        "META"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TITULAR ANIMALS OF FILM",
+      "words": [
+        "BABE",
+        "BOLT",
+        "TED",
+        "DUMBO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SILENT LETTERS",
+      "words": [
+        "PSYCHE",
+        "MNEMONIC",
+        "KNEE",
+        "GNOME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:33.349Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 134,
+  "nytId": 134,
+  "date": "2023-10-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CELL PHONE MODES",
+      "words": [
+        "RING",
+        "FOCUS",
+        "VIBRATE",
+        "SILENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IMPEL",
+      "words": [
+        "SPUR",
+        "MOTIVATE",
+        "DRIVE",
+        "INSPIRE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ROMANTIC BEGINNINGS",
+      "words": [
+        "FEELINGS",
+        "SPARK",
+        "VIBE",
+        "CONNECTION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HARD ___",
+      "words": [
+        "CANDY",
+        "COPY",
+        "SELTZER",
+        "KNOCKS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:22:46.092Z"
+}

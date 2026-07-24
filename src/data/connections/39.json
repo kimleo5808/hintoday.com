@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 39,
+  "nytId": 39,
+  "date": "2023-07-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TIMEKEEPING DEVICES",
+      "words": [
+        "WATCH",
+        "CLOCK",
+        "SUNDIAL",
+        "HOURGLASS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HAIRSTYLES",
+      "words": [
+        "BOB",
+        "CROP",
+        "PIXIE",
+        "SHAG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNITS OF MEASURE",
+      "words": [
+        "MOLE",
+        "SECOND",
+        "NEWTON",
+        "HERTZ"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DR. ___",
+      "words": [
+        "PEPPER",
+        "EVIL",
+        "NO",
+        "J"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:12:52.293Z"
+}

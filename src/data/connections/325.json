@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 325,
+  "nytId": 332,
+  "date": "2024-05-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FEATURES ON A PAIR OF JEANS",
+      "words": [
+        "FLY",
+        "POCKET",
+        "RIVET",
+        "BUTTON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OBJECTS IN 0-, 1-, 2- AND 3-DIMENSIONAL SPACE",
+      "words": [
+        "PLANE",
+        "POINT",
+        "LINE",
+        "SOLID"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WEB BROWSER MENUS",
+      "words": [
+        "VIEW",
+        "WINDOW",
+        "HISTORY",
+        "FILE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEMBER OF A ’60S BAND",
+      "words": [
+        "ANIMAL",
+        "DOOR",
+        "KINK",
+        "SUPREME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:43.087Z"
+}

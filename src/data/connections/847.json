@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 847,
+  "nytId": 887,
+  "date": "2025-10-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "USED TO GROW A HOUSEPLANT",
+      "words": [
+        "POT",
+        "WATER",
+        "SOIL",
+        "SEED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FLABBERGAST",
+      "words": [
+        "SHOCK",
+        "FLOOR",
+        "ROCK",
+        "SHAKE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MADONNA SONGS",
+      "words": [
+        "FROZEN",
+        "HOLIDAY",
+        "MUSIC",
+        "CHERISH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CAR",
+      "words": [
+        "BUMPER",
+        "SPORTS",
+        "GETAWAY",
+        "CLOWN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:08:21.842Z"
+}

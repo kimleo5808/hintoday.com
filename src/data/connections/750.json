@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 750,
+  "nytId": 788,
+  "date": "2025-06-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DENTAL ADDITIONS",
+      "words": [
+        "BRIDGE",
+        "CROWN",
+        "FILLING",
+        "VENEER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "METAPHORS FOR A DRAMATIC AND CHAOTIC EVENT",
+      "words": [
+        "ROLLER COASTER",
+        "CIRCUS",
+        "WHIRLWIND",
+        "SOAP OPERA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SECOND WORDS IN DAVID LYNCH TITLES",
+      "words": [
+        "HIGHWAY",
+        "VELVET",
+        "DRIVE",
+        "PEAKS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “JET” MIGHT REFER TO",
+      "words": [
+        "AIRPLANE",
+        "NFL PLAYER",
+        "HOT TUB NOZZLE",
+        "BLACK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:48.292Z"
+}

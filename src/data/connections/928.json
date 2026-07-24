@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 928,
+  "nytId": 988,
+  "date": "2025-12-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ORNATE, AS PROSE",
+      "words": [
+        "PURPLE",
+        "FLOWERY",
+        "EXCESSIVE",
+        "MELODRAMATIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CREATE",
+      "words": [
+        "MAKE UP",
+        "COIN",
+        "HATCH",
+        "FASHION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH STEMS",
+      "words": [
+        "MUSICAL NOTE",
+        "WINE GLASS",
+        "FLOWER",
+        "CHERRY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COMPRISED OF SOLFEGE (DO-RE-MI)",
+      "words": [
+        "LAREDO",
+        "SOLTI",
+        "RETIRE",
+        "MIRE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:19.352Z"
+}

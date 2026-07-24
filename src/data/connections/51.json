@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 51,
+  "nytId": 51,
+  "date": "2023-08-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LONG SANDWICHES",
+      "words": [
+        "HERO",
+        "GRINDER",
+        "SUB",
+        "HOAGIE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DATING APPS",
+      "words": [
+        "MATCH",
+        "HINGE",
+        "TINDER",
+        "BUMBLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "VAMPIRE MOVIES",
+      "words": [
+        "BLADE",
+        "TWILIGHT",
+        "LOST BOYS",
+        "NEAR DARK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ADAMS",
+      "words": [
+        "DRIVER",
+        "SCOTT",
+        "WEST",
+        "ANT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:28.126Z"
+}

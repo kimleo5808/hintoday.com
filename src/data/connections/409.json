@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 409,
+  "nytId": 427,
+  "date": "2024-07-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "JOKE AROUND WITH",
+      "words": [
+        "KID",
+        "RIB",
+        "TEASE",
+        "RAZZ"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "POULTRY CUTS",
+      "words": [
+        "THIGH",
+        "TENDER",
+        "BREAST",
+        "WING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BABY ANIMALS",
+      "words": [
+        "CALF",
+        "KIT",
+        "FAWN",
+        "CUB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PUSH THROUGH A CROWD",
+      "words": [
+        "SHOULDER",
+        "MUSCLE",
+        "JOSTLE",
+        "BARGE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:43.530Z"
+}

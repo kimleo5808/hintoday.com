@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 511,
+  "nytId": 538,
+  "date": "2024-11-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HEARTWARMING",
+      "words": [
+        "MOVING",
+        "TENDER",
+        "TOUCHING",
+        "SWEET"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SNEAKING SUSPICION",
+      "words": [
+        "SENSE",
+        "FEELING",
+        "HUNCH",
+        "IMPRESSION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LEGAL SESSION",
+      "words": [
+        "HEARING",
+        "PROCEEDING",
+        "INQUIRY",
+        "TRIAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "EASY ___",
+      "words": [
+        "STREET",
+        "MONEY",
+        "LISTENING",
+        "CHAIR"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:50.147Z"
+}

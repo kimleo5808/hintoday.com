@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 206,
+  "nytId": 206,
+  "date": "2024-01-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVE THROUGH THE AIR",
+      "words": [
+        "FLY",
+        "GLIDE",
+        "FLOAT",
+        "SOAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HIDDEN LISTENING DEVICES",
+      "words": [
+        "TAP",
+        "BUG",
+        "MIKE",
+        "WIRE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SELECT, AS A BOX ON A FORM",
+      "words": [
+        "TICK",
+        "CHECK",
+        "X",
+        "MARK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RAPPERS MINUS FIRST LETTER",
+      "words": [
+        "TIP",
+        "40",
+        "PAIN",
+        "COLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:26:29.385Z"
+}

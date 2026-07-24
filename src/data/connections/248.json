@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 248,
+  "nytId": 250,
+  "date": "2024-02-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TOUCH LIGHTLY",
+      "words": [
+        "KISS",
+        "SKIM",
+        "BRUSH",
+        "GRAZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF NUMBERS",
+      "words": [
+        "WHOLE",
+        "PERFECT",
+        "ODD",
+        "PRIME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SAUCES IN CHINESE CUISINE",
+      "words": [
+        "PLUM",
+        "SOY",
+        "OYSTER",
+        "XO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEAR ___",
+      "words": [
+        "CLAW",
+        "HUG",
+        "FRUIT",
+        "WITNESS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:28:41.418Z"
+}

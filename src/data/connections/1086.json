@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1086,
+  "nytId": 1167,
+  "date": "2026-06-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROOM FEATURES",
+      "words": [
+        "CEILING",
+        "DOOR",
+        "WALL",
+        "WINDOW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OLD-TIMEY LOUNGING ACCESSORIES",
+      "words": [
+        "NEWSPAPER",
+        "SLIPPERS",
+        "PIPE",
+        "ROBE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUBJECTS IN TENNESSEE WILLIAMS TITLES",
+      "words": [
+        "MENAGERIE",
+        "CAT",
+        "TATTOO",
+        "STREETCAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ RING",
+      "words": [
+        "WEDDING",
+        "ONION",
+        "TREE",
+        "KEY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:39:20.403Z"
+}

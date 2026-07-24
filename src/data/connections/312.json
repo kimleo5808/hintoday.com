@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 312,
+  "nytId": 319,
+  "date": "2024-04-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SIDEWALK SIGHTS",
+      "words": [
+        "CURB",
+        "GUTTER",
+        "GRATE",
+        "MANHOLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HAVE IN MIND",
+      "words": [
+        "MEAN",
+        "PLAN",
+        "AIM",
+        "INTEND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNIT ABBREVIATIONS",
+      "words": [
+        "IN",
+        "OZ",
+        "GAL",
+        "CAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GOLDEN ___",
+      "words": [
+        "GIRLS",
+        "PARACHUTE",
+        "RULE",
+        "FLEECE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:31:57.371Z"
+}

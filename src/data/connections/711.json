@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 711,
+  "nytId": 753,
+  "date": "2025-05-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FINE PRINT",
+      "words": [
+        "ASTERISK",
+        "CATCH",
+        "STRINGS",
+        "CONDITION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CHARACTERS WITH GREEN SKIN",
+      "words": [
+        "SHREK",
+        "HULK",
+        "GRINCH",
+        "ELPHABA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURES OF THE NATIONAL MALL IN D.C.",
+      "words": [
+        "POOL",
+        "OBELISK",
+        "CAPITOL",
+        "MALL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FAMOUS RIDDLE-GIVERS",
+      "words": [
+        "BRIDGE TROLL",
+        "SPHINX",
+        "RIDDLER",
+        "MAD HATTER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:59.302Z"
+}

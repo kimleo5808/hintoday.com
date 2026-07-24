@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 705,
+  "nytId": 744,
+  "date": "2025-05-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF PLANTS",
+      "words": [
+        "TREE",
+        "VINE",
+        "HERB",
+        "SHRUB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DISCONTINUE",
+      "words": [
+        "SUNSET",
+        "SCRAP",
+        "END",
+        "DISSOLVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH BULLS",
+      "words": [
+        "RODEO",
+        "WALL STREET",
+        "MICHAEL JORDAN",
+        "TAURUS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH BUILDING MATERIALS",
+      "words": [
+        "HOURGLASS",
+        "KUBRICK",
+        "HOLLYWOOD",
+        "NEUROPLASTIC"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:56:39.035Z"
+}

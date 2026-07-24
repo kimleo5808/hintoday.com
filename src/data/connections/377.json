@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 377,
+  "nytId": 397,
+  "date": "2024-06-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ONE THING AFTER ANOTHER",
+      "words": [
+        "STRING",
+        "TRAIN",
+        "CHAIN",
+        "SERIES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF GOLF CLUBS",
+      "words": [
+        "WOOD",
+        "IRON",
+        "DRIVER",
+        "WEDGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HORROR MOVIES, WITH “THE”",
+      "words": [
+        "RING",
+        "FOG",
+        "BIRDS",
+        "OMEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS FOR SAUSAGE",
+      "words": [
+        "FRANK",
+        "DOG",
+        "LINK",
+        "BRAT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:08.337Z"
+}

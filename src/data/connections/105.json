@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 105,
+  "nytId": 105,
+  "date": "2023-09-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KITCHEN UTENSILS",
+      "words": [
+        "LADLE",
+        "WHISK",
+        "GRATER",
+        "PEELER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VERTEBRATES",
+      "words": [
+        "FISH",
+        "BIRD",
+        "REPTILE",
+        "MAMMAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUPER MARIO-RELATED",
+      "words": [
+        "PRINCESS",
+        "DINOSAUR",
+        "MUSHROOM",
+        "PLUMBER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SITCOM FAMILIES",
+      "words": [
+        "CLEAVER",
+        "PARTRIDGE",
+        "TANNER",
+        "BUNKER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:16:13.725Z"
+}

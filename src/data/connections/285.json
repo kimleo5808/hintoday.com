@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 285,
+  "nytId": 290,
+  "date": "2024-03-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "JUMPING ANIMALS",
+      "words": [
+        "CRICKET",
+        "FROG",
+        "KANGAROO",
+        "HARE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "APPLY PRESSURE TO",
+      "words": [
+        "SQUASH",
+        "PRESS",
+        "CRUSH",
+        "MASH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OLYMPIC SPORTS",
+      "words": [
+        "HOCKEY",
+        "BREAKING",
+        "SKELETON",
+        "TRAMPOLINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS YOU CAN SET",
+      "words": [
+        "VOLLEYBALL",
+        "TABLE",
+        "RECORD",
+        "MOOD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:30:40.552Z"
+}

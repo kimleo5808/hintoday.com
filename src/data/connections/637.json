@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 637,
+  "nytId": 668,
+  "date": "2025-03-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPUTER INPUT DEVICES",
+      "words": [
+        "MOUSE",
+        "TABLET",
+        "MICROPHONE",
+        "SCANNER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BUILDING MATERIALS",
+      "words": [
+        "METAL",
+        "CONCRETE",
+        "STONE",
+        "BRICK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HELPFUL DEED",
+      "words": [
+        "SOLID",
+        "FAVOR",
+        "KINDNESS",
+        "SERVICE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "#1 SONGS FROM 1982",
+      "words": [
+        "MICKEY",
+        "PHYSICAL",
+        "ABRACADABRA",
+        "CENTERFOLD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:48:20.814Z"
+}

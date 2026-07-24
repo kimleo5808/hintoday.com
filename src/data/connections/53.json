@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 53,
+  "nytId": 53,
+  "date": "2023-08-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ANIMAL GROUP NAMES",
+      "words": [
+        "PRIDE",
+        "SWARM",
+        "COLONY",
+        "HERD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STONED",
+      "words": [
+        "HIGH",
+        "LIT",
+        "BAKED",
+        "BLAZED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AP CLASSES",
+      "words": [
+        "GOV",
+        "CHEM",
+        "BIO",
+        "STATS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TAXONOMY RANKS",
+      "words": [
+        "CLASS",
+        "ORDER",
+        "FAMILY",
+        "DOMAIN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:34.355Z"
+}

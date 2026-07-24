@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 500,
+  "nytId": 505,
+  "date": "2024-10-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "YELLOW ___",
+      "words": [
+        "JACKET",
+        "CAB",
+        "PAGES",
+        "JOURNALISM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GREEN ___",
+      "words": [
+        "GOBLIN",
+        "BERET",
+        "THUMB",
+        "SALAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BLUE ___",
+      "words": [
+        "JEANS",
+        "JAY",
+        "MOON",
+        "WHALE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PURPLE ___",
+      "words": [
+        "RAIN",
+        "HAZE",
+        "HEART",
+        "PROSE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:19.523Z"
+}

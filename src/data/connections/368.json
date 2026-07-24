@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 368,
+  "nytId": 378,
+  "date": "2024-06-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENJOY",
+      "words": [
+        "LIKE",
+        "FANCY",
+        "DIG",
+        "APPRECIATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BLOCKBUSTER",
+      "words": [
+        "SMASH",
+        "SUCCESS",
+        "HIT",
+        "SENSATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CAMPAIGN SWAG",
+      "words": [
+        "BUTTON",
+        "SHIRT",
+        "HAT",
+        "STICKER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “COPY”",
+      "words": [
+        "THAT",
+        "CAT",
+        "EDITOR",
+        "PASTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:43.281Z"
+}

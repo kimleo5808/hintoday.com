@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1136,
+  "nytId": 1224,
+  "date": "2026-07-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF TOPS",
+      "words": [
+        "TUBE",
+        "CROP",
+        "TANK",
+        "HALTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOFTWARE DOWNLOADS",
+      "words": [
+        "DRIVER",
+        "APP",
+        "EXTENSION",
+        "PLUGIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ELEMENTS OF A MUSICAL",
+      "words": [
+        "MUSIC",
+        "BOOK",
+        "ORCHESTRATION",
+        "LYRICS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TELE___",
+      "words": [
+        "GRAM",
+        "VISION",
+        "KINESIS",
+        "PROMPTER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T14:51:25.773Z"
+}

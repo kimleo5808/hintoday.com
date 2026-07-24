@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 327,
+  "nytId": 340,
+  "date": "2024-05-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NIGHTSPOTS",
+      "words": [
+        "DISCO",
+        "LOUNGE",
+        "CLUB",
+        "BAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CAST OFF",
+      "words": [
+        "SHED",
+        "DITCH",
+        "LOSE",
+        "DROP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNITS OF LENGTH",
+      "words": [
+        "YARD",
+        "LEAGUE",
+        "FATHOM",
+        "FOOT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ SALE",
+      "words": [
+        "GARAGE",
+        "CLEARANCE",
+        "SAMPLE",
+        "BAKE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:32:47.820Z"
+}

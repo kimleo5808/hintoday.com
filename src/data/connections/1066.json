@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1066,
+  "nytId": 1154,
+  "date": "2026-05-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SUBSTANTIAL BOOK",
+      "words": [
+        "WORK",
+        "TOME",
+        "VOLUME",
+        "OPUS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "\"SAINT\" CITIES",
+      "words": [
+        "PAULO",
+        "MONICA",
+        "SALVADOR",
+        "PETERSBURG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "\"LONG\" THINGS",
+      "words": [
+        "WEEKEND",
+        "JOHNS",
+        "DIVISION",
+        "DISTANCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CURRENCIES PLUS A LETTER",
+      "words": [
+        "RANDO",
+        "FRANCI",
+        "WONK",
+        "REALM"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:38:29.724Z"
+}

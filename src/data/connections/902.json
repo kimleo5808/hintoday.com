@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 902,
+  "nytId": 950,
+  "date": "2025-11-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ABDOMINAL AREA",
+      "words": [
+        "TRUNK",
+        "TORSO",
+        "CORE",
+        "MIDSECTION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REPLACEMENT",
+      "words": [
+        "RELIEF",
+        "COVER",
+        "SUBSTITUTE",
+        "BACKUP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARK STAPLES",
+      "words": [
+        "TREE",
+        "PIGEON",
+        "STATUE",
+        "BENCH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BLACKJACK TERMS",
+      "words": [
+        "BUST",
+        "SPLIT",
+        "STAND",
+        "HIT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:10.150Z"
+}

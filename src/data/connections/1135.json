@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1135,
+  "nytId": 1211,
+  "date": "2026-07-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ANNOUNCE",
+      "words": [
+        "SOUND",
+        "TRUMPET",
+        "HERALD",
+        "BLARE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS TO CLICK",
+      "words": [
+        "BUTTON",
+        "MENU",
+        "ICON",
+        "LINK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH PEARLS",
+      "words": [
+        "OYSTER",
+        "WISDOM",
+        "BUBBLE TEA",
+        "SWINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH ALCOHOLIC BEVERAGES",
+      "words": [
+        "MEADOW",
+        "PORTOBELLO",
+        "SAKES",
+        "ALEXA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T14:51:22.608Z"
+}

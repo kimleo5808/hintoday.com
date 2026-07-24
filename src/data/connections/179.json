@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 179,
+  "nytId": 179,
+  "date": "2023-12-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STATE ABBREVIATIONS",
+      "words": [
+        "MA",
+        "LA",
+        "OK",
+        "HI"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CABLE CHANNELS",
+      "words": [
+        "BET",
+        "USA",
+        "E",
+        "HALLMARK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "IN THE NATO ALPHABET",
+      "words": [
+        "ALFA",
+        "TANGO",
+        "BRAVO",
+        "ROMEO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___-___",
+      "words": [
+        "POM",
+        "YO",
+        "BOO",
+        "TOM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:25:02.823Z"
+}

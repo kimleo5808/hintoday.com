@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 218,
+  "nytId": 220,
+  "date": "2024-01-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LIST OF CANDIDATES",
+      "words": [
+        "SLATE",
+        "TICKET",
+        "BALLOT",
+        "ROSTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PROTECTIVE BARRIER",
+      "words": [
+        "PAD",
+        "SHIELD",
+        "CUSHION",
+        "BUFFER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MEDICINE FORMATS",
+      "words": [
+        "CREAM",
+        "SYRUP",
+        "TABLET",
+        "CAPSULE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PEA ___",
+      "words": [
+        "SOUP",
+        "POD",
+        "COAT",
+        "GREEN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:27:11.148Z"
+}

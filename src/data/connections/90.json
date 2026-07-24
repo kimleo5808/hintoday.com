@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 90,
+  "nytId": 90,
+  "date": "2023-09-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BASEBALL CALLS",
+      "words": [
+        "OUT",
+        "BALL",
+        "SAFE",
+        "STRIKE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HEAT SOURCES",
+      "words": [
+        "OVEN",
+        "FORGE",
+        "KILN",
+        "FURNACE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FISH THAT ARE VERBS",
+      "words": [
+        "SMELT",
+        "CARP",
+        "CATFISH",
+        "FLOUNDER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SILENT “L”",
+      "words": [
+        "WALK",
+        "YOLK",
+        "SALMON",
+        "COLONEL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:15:23.205Z"
+}

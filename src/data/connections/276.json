@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 276,
+  "nytId": 281,
+  "date": "2024-03-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HALLOWEEN PURCHASES",
+      "words": [
+        "CANDY",
+        "PUMPKIN",
+        "COSTUME",
+        "DECORATIONS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLANTS WITH SIMILAR FLAVORS",
+      "words": [
+        "LICORICE",
+        "FENNEL",
+        "TARRAGON",
+        "ANISE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FOOD SLANG FOR HEAD",
+      "words": [
+        "BEAN",
+        "MELON",
+        "NOODLE",
+        "NUT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GEMSTONE CUTS",
+      "words": [
+        "PRINCESS",
+        "EMERALD",
+        "RADIANT",
+        "BAGUETTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:30:12.706Z"
+}

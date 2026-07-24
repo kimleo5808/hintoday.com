@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1045,
+  "nytId": 1127,
+  "date": "2026-04-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AMBLE (IN)",
+      "words": [
+        "BREEZE",
+        "WALTZ",
+        "MOSEY",
+        "STROLL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BALDERDASH",
+      "words": [
+        "BULL",
+        "BUNK",
+        "BILGE",
+        "BALONEY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BAGS",
+      "words": [
+        "MESSENGER",
+        "SADDLE",
+        "HOBO",
+        "CROSSBODY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF ONE-WORD JAMES BOND MOVIE TITLES",
+      "words": [
+        "OCTOPUS",
+        "THUNDER",
+        "MOON",
+        "GOLD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:37:33.944Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 396,
+  "nytId": 413,
+  "date": "2024-07-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SCHOOL SUPPLIES",
+      "words": [
+        "TAPE",
+        "RULER",
+        "PEN",
+        "SCISSORS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FUNDAMENTAL",
+      "words": [
+        "KEY",
+        "PRINCIPAL",
+        "STAPLE",
+        "ESSENTIAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TRANSFER",
+      "words": [
+        "HAND",
+        "SEND",
+        "PASS",
+        "GIVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LIGHT-UP SIGNS",
+      "words": [
+        "RECORDING",
+        "APPLAUSE",
+        "WALK",
+        "EXIT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:06.233Z"
+}

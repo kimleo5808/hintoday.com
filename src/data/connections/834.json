@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 834,
+  "nytId": 873,
+  "date": "2025-09-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BASIC GEOMETRIC CALCULATIONS",
+      "words": [
+        "AREA",
+        "VOLUME",
+        "LENGTH",
+        "PERIMETER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BLACK-AND-WHITE THINGS",
+      "words": [
+        "CROSSWORD",
+        "ORCA",
+        "OREO",
+        "DOMINO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LAS VEGAS CASINO HOTELS",
+      "words": [
+        "ARIA",
+        "ENCORE",
+        "EXCALIBUR",
+        "LUXOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT SOUND LIKE PLURAL LETTERS",
+      "words": [
+        "AYES",
+        "ARS",
+        "EASE",
+        "OWES"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:07:42.137Z"
+}

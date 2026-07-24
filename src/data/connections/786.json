@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 786,
+  "nytId": 821,
+  "date": "2025-08-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SUBTERRANEAN TRANSIT",
+      "words": [
+        "SUBWAY",
+        "TUBE",
+        "UNDERGROUND",
+        "METRO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAKE INTO SMALLER PIECES WHILE COOKING",
+      "words": [
+        "GRATE",
+        "CUBE",
+        "MINCE",
+        "SLICE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "USED TO DECORATE A SNOWMAN",
+      "words": [
+        "SCARF",
+        "PIPE",
+        "CARROT",
+        "COAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CODE",
+      "words": [
+        "DRESS",
+        "ZIP",
+        "HEALTH",
+        "SECRET"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:42:35.220Z"
+}

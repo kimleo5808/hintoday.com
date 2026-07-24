@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 974,
+  "nytId": 1032,
+  "date": "2026-02-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "USED IN WEAVING",
+      "words": [
+        "NEEDLE",
+        "LOOM",
+        "SCISSORS",
+        "YARN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "METHOD",
+      "words": [
+        "APPROACH",
+        "STYLE",
+        "WAY",
+        "MANNER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF PAYMENT FOR AN AUTHOR",
+      "words": [
+        "BONUS",
+        "ADVANCE",
+        "FEE",
+        "ROYALTY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DRAW ___",
+      "words": [
+        "POKER",
+        "STRAWS",
+        "NEAR",
+        "THE LINE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:29:18.286Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 544,
+  "nytId": 576,
+  "date": "2024-12-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BAFFLE",
+      "words": [
+        "PUZZLE",
+        "VEX",
+        "STUMP",
+        "PERPLEX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CURSE",
+      "words": [
+        "HEX",
+        "POX",
+        "JINX",
+        "SPELL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“TOY STORY” CHARACTERS, FAMILIARLY",
+      "words": [
+        "BUZZ",
+        "REX",
+        "SLINKY",
+        "HAMM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COLLOQUIAL SUFFIXES",
+      "words": [
+        "MANIA",
+        "GATE",
+        "CORE",
+        "PILLED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:43:26.014Z"
+}

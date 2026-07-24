@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 836,
+  "nytId": 874,
+  "date": "2025-09-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVIE",
+      "words": [
+        "PICTURE",
+        "FLICK",
+        "FEATURE",
+        "FILM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STREW",
+      "words": [
+        "PEPPER",
+        "LITTER",
+        "SPRINKLE",
+        "SCATTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WRINKLY THINGS",
+      "words": [
+        "BRAIN",
+        "PRUNE",
+        "SHAR PEI",
+        "CREPE PAPER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SWEET ___",
+      "words": [
+        "POTATO",
+        "TALK",
+        "TOOTH",
+        "SIXTEEN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:07:46.667Z"
+}

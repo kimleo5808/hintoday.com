@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 25,
+  "nytId": 25,
+  "date": "2023-07-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DESSERTS",
+      "words": [
+        "MOUSSE",
+        "FLAN",
+        "TIRAMISU",
+        "CHEESECAKE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MILD OATHS",
+      "words": [
+        "FUDGE",
+        "SHOOT",
+        "HECK",
+        "DARN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ANIMALS WITH TUSKS",
+      "words": [
+        "ELEPHANT",
+        "NARWHAL",
+        "HIPPO",
+        "WARTHOG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MUSTACHES",
+      "words": [
+        "WALRUS",
+        "HORSESHOE",
+        "PENCIL",
+        "HANDLEBAR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:12:12.707Z"
+}

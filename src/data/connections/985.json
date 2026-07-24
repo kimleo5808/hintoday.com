@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 985,
+  "nytId": 1069,
+  "date": "2026-02-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUICK FIX",
+      "words": [
+        "MAGIC WAND",
+        "SILVER BULLET",
+        "PANACEA",
+        "EASY ANSWER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSOCIATED WITH THE MOON",
+      "words": [
+        "ECLIPSE",
+        "TIDE",
+        "WEREWOLF",
+        "GREEN CHEESE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ORIGINAL MONOPOLY TOKENS",
+      "words": [
+        "TOP HAT",
+        "BOOT",
+        "IRON",
+        "THIMBLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"JACK\" MIGHT REFER TO",
+      "words": [
+        "DONKEY",
+        "PLAYING CARD",
+        "CHEESE",
+        "SOCKET"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:46.926Z"
+}

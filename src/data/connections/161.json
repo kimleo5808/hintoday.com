@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 161,
+  "nytId": 161,
+  "date": "2023-11-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ONSET",
+      "words": [
+        "DAWN",
+        "BIRTH",
+        "CREATION",
+        "START"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VENERABLE",
+      "words": [
+        "GRAND",
+        "AUGUST",
+        "NOBLE",
+        "REGAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WALK",
+      "words": [
+        "STEP",
+        "TREAD",
+        "MARCH",
+        "STRIDE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DAY HOLIDAYS",
+      "words": [
+        "MAY",
+        "LABOR",
+        "EARTH",
+        "GROUNDHOG"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:24:08.662Z"
+}

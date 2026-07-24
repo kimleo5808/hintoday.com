@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1125,
+  "nytId": 1197,
+  "date": "2026-07-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SMARTPHONE SETTINGS",
+      "words": [
+        "DO NOT DISTURB",
+        "AIRPLANE MODE",
+        "HOTSPOT",
+        "LOCATION SERVICES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DESSERT MENU DESCRIPTORS",
+      "words": [
+        "FRESH-BAKED",
+        "À LA MODE",
+        "DECADENT",
+        "MOLTEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "'80S SYNTH-POP BANDS",
+      "words": [
+        "DEPECHE MODE",
+        "ERASURE",
+        "NEW ORDER",
+        "PET SHOP BOYS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH BASEBALL CALLS",
+      "words": [
+        "OUTKAST",
+        "BALL GOWN",
+        "STRIKE A POSE",
+        "SAFE MODE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:02.534Z"
+}

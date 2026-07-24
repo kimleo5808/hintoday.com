@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 398,
+  "nytId": 418,
+  "date": "2024-07-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENORMOUS",
+      "words": [
+        "TITANIC",
+        "GIANT",
+        "MONSTER",
+        "MAMMOTH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EMBODIMENT",
+      "words": [
+        "AVATAR",
+        "FIGURE",
+        "PERSONA",
+        "CHARACTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COME ACROSS AS",
+      "words": [
+        "SOUND",
+        "LOOK",
+        "APPEAR",
+        "SEEM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SILENT “T”",
+      "words": [
+        "LISTEN",
+        "WITCH",
+        "HUSTLE",
+        "CASTLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:10.708Z"
+}

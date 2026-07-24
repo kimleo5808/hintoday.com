@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 896,
+  "nytId": 946,
+  "date": "2025-11-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LENIENT",
+      "words": [
+        "LAX",
+        "EASY",
+        "LOOSE",
+        "SLACK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANIMAL HOMES",
+      "words": [
+        "WARREN",
+        "LODGE",
+        "DEN",
+        "BURROW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OLIVER STONE MOVIES",
+      "words": [
+        "JFK",
+        "WALL STREET",
+        "NIXON",
+        "PLATOON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SECOND WORDS IN TITLES OF ABBA HITS",
+      "words": [
+        "QUEEN",
+        "MIA",
+        "TROUPER",
+        "GIMME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:52.193Z"
+}

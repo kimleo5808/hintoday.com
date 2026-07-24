@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 498,
+  "nytId": 530,
+  "date": "2024-10-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF BEANS",
+      "words": [
+        "NAVY",
+        "KIDNEY",
+        "PINTO",
+        "MUNG"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ATTRACT",
+      "words": [
+        "DRAW",
+        "HOOK",
+        "PULL",
+        "GRAB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AUTOMATIC GEAR SHIFTER POSITIONS",
+      "words": [
+        "DRIVE",
+        "NEUTRAL",
+        "LOW",
+        "REVERSE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___POOL",
+      "words": [
+        "WHIRL",
+        "LIVER",
+        "CAR",
+        "DEAD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:13.684Z"
+}

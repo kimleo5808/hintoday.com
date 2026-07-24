@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 422,
+  "nytId": 445,
+  "date": "2024-08-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FLUFFY WHITE THINGS",
+      "words": [
+        "CLOUD",
+        "COTTON BALL",
+        "DANDELION",
+        "SHEEP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONE IN A RESEARCH STUDY",
+      "words": [
+        "SUBJECT",
+        "GUINEA PIG",
+        "VOLUNTEER",
+        "PARTICIPANT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TAKE ISSUE",
+      "words": [
+        "OBJECT",
+        "MIND",
+        "PROTEST",
+        "DISAPPROVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___HORN",
+      "words": [
+        "SHOE",
+        "BULL",
+        "FOG",
+        "MATTER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:37:21.972Z"
+}

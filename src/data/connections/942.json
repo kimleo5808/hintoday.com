@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 942,
+  "nytId": 1002,
+  "date": "2026-01-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIT OF A RESPONSE TO STRONG EMOTIONS",
+      "words": [
+        "GOOSEBUMP",
+        "CHILL",
+        "SHIVER",
+        "TINGLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BREAK THE RULES",
+      "words": [
+        "JAYWALK",
+        "SPEED",
+        "LITTER",
+        "LOITER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FIRST-CLASS LEVERS",
+      "words": [
+        "SCISSORS",
+        "CLOTHESPIN",
+        "SEESAW",
+        "CROWBAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH CANDY BARS",
+      "words": [
+        "HEATHERS",
+        "DOVETAIL",
+        "AEROPLANE",
+        "MARSALA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:27:54.450Z"
+}

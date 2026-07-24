@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 876,
+  "nytId": 913,
+  "date": "2025-11-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT ARE RED",
+      "words": [
+        "CLOWN NOSE",
+        "MARASCHINO CHERRY",
+        "FIRE ENGINE",
+        "STOP SIGN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS FILLED WITH AIR",
+      "words": [
+        "BALLOON ANIMAL",
+        "WHOOPEE CUSHION",
+        "BOUNCY CASTLE",
+        "WATER WINGS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH A LOT OF PIECES",
+      "words": [
+        "JIGSAW PUZZLE",
+        "LEGO SET",
+        "PICK-UP STICKS",
+        "LITE-BRITE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH ANIMALS",
+      "words": [
+        "SEA MONKEY",
+        "FUNKY CHICKEN",
+        "JUMBO SHRIMP",
+        "DARK HORSE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:19:52.329Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 565,
+  "nytId": 592,
+  "date": "2024-12-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BREAKFAST SIDES",
+      "words": [
+        "BACON",
+        "TOAST",
+        "GRITS",
+        "HASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PUSHES, AS A BUTTON",
+      "words": [
+        "TAPS",
+        "PRESSES",
+        "HITS",
+        "CLICKS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THEY HAVE A HORN",
+      "words": [
+        "UNICORN",
+        "CAR",
+        "BUGLER",
+        "AFRICA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "OSCAR-WINNING ACTORS",
+      "words": [
+        "IRONS",
+        "PHOENIX",
+        "BRIDGES",
+        "WASHINGTON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:44:53.379Z"
+}

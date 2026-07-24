@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 725,
+  "nytId": 767,
+  "date": "2025-06-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PRECIPICE",
+      "words": [
+        "EVE",
+        "VERGE",
+        "BRINK",
+        "CUSP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLUMBING EQUIPMENT",
+      "words": [
+        "PIPE",
+        "SNAKE",
+        "PLUNGER",
+        "WRENCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WAYS TO MODIFY A CAR'S EXTERIOR",
+      "words": [
+        "RIM",
+        "BUMPER",
+        "SPOILER",
+        "GRILLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEST FEMALE ROCK PERFORMANCE GRAMMY WINNERS",
+      "words": [
+        "SUMMER",
+        "APPLE",
+        "CROW",
+        "TURNER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:41.681Z"
+}

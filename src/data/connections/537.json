@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 537,
+  "nytId": 570,
+  "date": "2024-11-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNDERTAKING",
+      "words": [
+        "ENDEAVOR",
+        "ENTERPRISE",
+        "PROJECT",
+        "VENTURE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UNITS",
+      "words": [
+        "HERTZ",
+        "MOLE",
+        "VOLT",
+        "SECOND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "M.L.B. TEAM MEMBER",
+      "words": [
+        "NATIONAL",
+        "TWIN",
+        "TIGER",
+        "RAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FIRST WORDS OF HBO SHOWS",
+      "words": [
+        "CURB",
+        "BOARDWALK",
+        "SILICON",
+        "GAME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:43:01.953Z"
+}

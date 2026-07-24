@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 354,
+  "nytId": 372,
+  "date": "2024-05-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLUNDER",
+      "words": [
+        "SACK",
+        "ROB",
+        "LOOT",
+        "RAID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INFLUENCE",
+      "words": [
+        "SWAY",
+        "PULL",
+        "WEIGHT",
+        "CLOUT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HAIRSTYLES",
+      "words": [
+        "BOB",
+        "CROP",
+        "FADE",
+        "SHAG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PIN",
+      "words": [
+        "SAFETY",
+        "PUSH",
+        "BOBBY",
+        "HAIR"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:34:05.013Z"
+}

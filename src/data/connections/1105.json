@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1105,
+  "nytId": 1203,
+  "date": "2026-06-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FEATURING SILENT AND PRONOUNCED \"K\"S",
+      "words": [
+        "KNICKS",
+        "KNAPSACK",
+        "JACKKNIFE",
+        "KNOCK-KNOCK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ENDORSE",
+      "words": [
+        "CHAMPION",
+        "BOLSTER",
+        "SUPPORT",
+        "BACK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CHAIRS",
+      "words": [
+        "ROCKER",
+        "BEANBAG",
+        "STOOL",
+        "RECLINER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS REPEATED IN HIT SONG TITLES",
+      "words": [
+        "NEW YORK",
+        "JUMPIN'",
+        "LOUIE",
+        "REBEL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:09.761Z"
+}

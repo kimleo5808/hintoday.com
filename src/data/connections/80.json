@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 80,
+  "nytId": 80,
+  "date": "2023-08-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLAYGROUND FIXTURES",
+      "words": [
+        "SWING",
+        "SLIDE",
+        "SEESAW",
+        "SANDBOX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INFLUENCE",
+      "words": [
+        "WEIGHT",
+        "PULL",
+        "SWAY",
+        "CLOUT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EGYPTIAN SYMBOLS",
+      "words": [
+        "EYE",
+        "SCARAB",
+        "CROOK",
+        "ANKH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FONTS",
+      "words": [
+        "TIMES",
+        "IMPACT",
+        "PAPYRUS",
+        "COURIER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:14:54.165Z"
+}

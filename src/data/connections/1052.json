@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1052,
+  "nytId": 1139,
+  "date": "2026-04-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENTREATY",
+      "words": [
+        "CALL",
+        "BID",
+        "APPEAL",
+        "REQUEST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LAUNDRY DAY VERBS",
+      "words": [
+        "DRY",
+        "FOLD",
+        "SORT",
+        "WASH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT COME IN \"BOOKS\"",
+      "words": [
+        "CHECK",
+        "MATCH",
+        "STAMP",
+        "COUPON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SUN___",
+      "words": [
+        "TAN",
+        "FLOWER",
+        "DIAL",
+        "SCREEN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:37:51.467Z"
+}

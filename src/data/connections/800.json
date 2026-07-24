@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 800,
+  "nytId": 839,
+  "date": "2025-08-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUITE THE TALKER",
+      "words": [
+        "BLABBERMOUTH",
+        "CHATTERBOX",
+        "WINDBAG",
+        "PRATTLER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FORTIFIED WINES",
+      "words": [
+        "VERMOUTH",
+        "PORT",
+        "MARSALA",
+        "SHERRY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___ ROCK",
+      "words": [
+        "PLYMOUTH",
+        "CLASSIC",
+        "LITTLE",
+        "THE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH WAYS TO MOVE QUICKLY",
+      "words": [
+        "DASHBOARD",
+        "DARTMOUTH",
+        "FLYWHEEL",
+        "RUSHMORE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:09.798Z"
+}

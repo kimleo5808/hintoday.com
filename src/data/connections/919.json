@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 919,
+  "nytId": 943,
+  "date": "2025-12-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DANCES",
+      "words": [
+        "FOXTROT",
+        "MAMBO",
+        "BOLERO",
+        "QUICKSTEP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DESCENDANTS",
+      "words": [
+        "POSTERITY",
+        "OFFSPRING",
+        "BROOD",
+        "FAMILY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HITCHCOCK MOVIES",
+      "words": [
+        "LIFEBOAT",
+        "SPELLBOUND",
+        "ROPE",
+        "SUSPICION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH PERCUSSION INSTRUMENTS",
+      "words": [
+        "BELLHOP",
+        "RATTLESNAKE",
+        "CHIMERA",
+        "DRUMROLL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:52.984Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 665,
+  "nytId": 698,
+  "date": "2025-04-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ALOOF",
+      "words": [
+        "REMOTE",
+        "COOL",
+        "RESERVED",
+        "DISTANT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "UTILITIES",
+      "words": [
+        "TRASH",
+        "CABLE",
+        "WATER",
+        "GAS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT AN ELECTROMETER MEASURES",
+      "words": [
+        "RESISTANCE",
+        "CURRENT",
+        "VOLTAGE",
+        "CHARGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ JOINT",
+      "words": [
+        "PIZZA",
+        "HIP",
+        "SPIKE LEE",
+        "DOVETAIL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:47.580Z"
+}

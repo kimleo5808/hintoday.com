@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 642,
+  "nytId": 674,
+  "date": "2025-03-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IMPOSE, AS A PENALTY",
+      "words": [
+        "FINE",
+        "LEVY",
+        "CHARGE",
+        "ASSESS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CHECKOUT LINE IMPULSE BUYS",
+      "words": [
+        "CANDY",
+        "CHARGING CABLE",
+        "MAGAZINE",
+        "CHAPSTICK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOVIES OF VARIOUS LENGTHS",
+      "words": [
+        "SHORT",
+        "FILM SERIES",
+        "EPIC",
+        "FEATURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ ROAD",
+      "words": [
+        "DIRT",
+        "SILK",
+        "ROCKY",
+        "HIGH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:48:35.309Z"
+}

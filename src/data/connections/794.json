@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 794,
+  "nytId": 833,
+  "date": "2025-08-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CAPTIVATE",
+      "words": [
+        "ENTRANCE",
+        "CHARM",
+        "RIVET",
+        "THRILL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXCERPT",
+      "words": [
+        "CLIP",
+        "PASSAGE",
+        "EXTRACT",
+        "QUOTE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MEMBER OF A GIRL GROUP",
+      "words": [
+        "CHICK",
+        "BANGLE",
+        "SUPREME",
+        "GO-GO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STAR___",
+      "words": [
+        "FISH",
+        "GATE",
+        "BOARD",
+        "STRUCK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:05:55.724Z"
+}

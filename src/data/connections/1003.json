@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1003,
+  "nytId": 1082,
+  "date": "2026-03-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COOK WITH DRY HEAT",
+      "words": [
+        "TOAST",
+        "BROWN",
+        "ROAST",
+        "SEAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FAMILIAL NICKNAMES",
+      "words": [
+        "GRAM",
+        "UNC",
+        "POP",
+        "CUZ"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "U.S. STATE ABBREVIATIONS",
+      "words": [
+        "MASS",
+        "WASH",
+        "PENN",
+        "MISS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PUNCH",
+      "words": [
+        "DUKE",
+        "SOCK",
+        "BOX",
+        "SLUG"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:37.442Z"
+}

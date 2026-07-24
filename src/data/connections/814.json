@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 814,
+  "nytId": 852,
+  "date": "2025-09-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CURSES",
+      "words": [
+        "SWEARING",
+        "EXPLETIVES",
+        "FOUR-LETTER WORDS",
+        "PROFANITY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IN \"A VISIT FROM ST. NICHOLAS\"",
+      "words": [
+        "STIRRING",
+        "CHRISTMAS",
+        "HOUSE",
+        "MOUSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORN BY EARRING MAGIC KEN",
+      "words": [
+        "EARRING",
+        "PLEATHER VEST",
+        "NECKLACE",
+        "MESH SHIRT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH POSSESSIVE DETERMINERS",
+      "words": [
+        "MYSTERY",
+        "HERRING",
+        "OUROBOROS",
+        "HISTAMINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:46.218Z"
+}

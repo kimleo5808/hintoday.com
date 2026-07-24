@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 982,
+  "nytId": 1065,
+  "date": "2026-02-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ZOOM",
+      "words": [
+        "FLASH",
+        "ZIP",
+        "DART",
+        "SPEED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SAUCES IN CHINESE CUISINE",
+      "words": [
+        "PLUM",
+        "OYSTER",
+        "SOY",
+        "HOISIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RIFFLE (THROUGH)",
+      "words": [
+        "LEAF",
+        "THUMB",
+        "SKIM",
+        "FLIP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SYNONYMS FOR \"DUD\"",
+      "words": [
+        "BUSTLE",
+        "FLOPPY",
+        "BOMBAY",
+        "MISSUS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:38.721Z"
+}

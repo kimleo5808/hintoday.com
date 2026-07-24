@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 389,
+  "nytId": 417,
+  "date": "2024-07-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROMANTIC RAPPORT",
+      "words": [
+        "FIREWORKS",
+        "CHEMISTRY",
+        "SPARKS",
+        "ATTRACTION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS STORED BY A WEB BROWSER",
+      "words": [
+        "COOKIES",
+        "HISTORY",
+        "DATA",
+        "CACHE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SINGLE ROTATION",
+      "words": [
+        "REVOLUTION",
+        "LAP",
+        "CYCLE",
+        "TURN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “BELL”",
+      "words": [
+        "LIBERTY",
+        "DINNER",
+        "TINKER",
+        "BAR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:43.029Z"
+}

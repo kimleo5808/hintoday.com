@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 54,
+  "nytId": 54,
+  "date": "2023-08-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLACES FOR WORSHIP",
+      "words": [
+        "TEMPLE",
+        "ALTAR",
+        "RELIQUARY",
+        "SHRINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CARTOON CATS",
+      "words": [
+        "TOM",
+        "SYLVESTER",
+        "GARFIELD",
+        "FELIX"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PRESIDENTIAL FIRST NAMES",
+      "words": [
+        "HARRY",
+        "GROVER",
+        "CALVIN",
+        "CHESTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ ROAD",
+      "words": [
+        "ROCKY",
+        "HIGH",
+        "SILK",
+        "ABBEY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:13:36.437Z"
+}

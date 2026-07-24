@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 708,
+  "nytId": 741,
+  "date": "2025-05-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FUNDRAISING EVENT",
+      "words": [
+        "BALL",
+        "FUNCTION",
+        "BENEFIT",
+        "GALA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPACES ON A MONOPOLY BOARD",
+      "words": [
+        "CHANCE",
+        "UTILITY",
+        "AVENUE",
+        "RAILROAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURES OF A TOOTHED WHALE",
+      "words": [
+        "MELON",
+        "BLUBBER",
+        "FLUKE",
+        "FLIPPER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF PARTS OF THE FOOT",
+      "words": [
+        "BAWL",
+        "SOUL",
+        "TOW",
+        "HEAL"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:56:51.243Z"
+}

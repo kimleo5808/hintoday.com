@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 895,
+  "nytId": 952,
+  "date": "2025-11-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LITTLE BIT",
+      "words": [
+        "SPLASH",
+        "DROP",
+        "DAB",
+        "TOUCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SAILOR",
+      "words": [
+        "SALTY DOG",
+        "SKIPPER",
+        "SWAB",
+        "TAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TROPICAL FRUITS/VEGETABLES",
+      "words": [
+        "BITTER MELON",
+        "SOURSOP",
+        "CHAYOTE",
+        "DURIAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DEAL",
+      "words": [
+        "RAW",
+        "SWEETHEART",
+        "PLEA",
+        "BIG"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:25:48.714Z"
+}

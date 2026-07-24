@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 471,
+  "nytId": 501,
+  "date": "2024-09-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INSPIRED",
+      "words": [
+        "NOVEL",
+        "CREATIVE",
+        "FRESH",
+        "ORIGINAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PROCURE IN ADVANCE",
+      "words": [
+        "BOOK",
+        "SECURE",
+        "RESERVE",
+        "CHARTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BIT OF PARTY DECORATION",
+      "words": [
+        "BALLOON",
+        "BANNER",
+        "CONFETTI",
+        "GARLAND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ONLINE PERSONALITY",
+      "words": [
+        "MODEL",
+        "AMBASSADOR",
+        "STREAMER",
+        "INFLUENCER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:55.035Z"
+}

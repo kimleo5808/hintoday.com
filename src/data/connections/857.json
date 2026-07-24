@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 857,
+  "nytId": 898,
+  "date": "2025-10-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TYPES OF POOLS",
+      "words": [
+        "KIDNEY",
+        "KIDDIE",
+        "OLYMPIC",
+        "INFINITY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IN THE NATO PHONETIC ALPHABET",
+      "words": [
+        "GOLF",
+        "LIMA",
+        "BRAVO",
+        "DELTA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FORD MODELS",
+      "words": [
+        "BRONCO",
+        "PINTO",
+        "FIESTA",
+        "MUSTANG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ SEAL",
+      "words": [
+        "GREAT",
+        "VACUUM",
+        "NAVY",
+        "ELEPHANT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:42:37.504Z"
+}

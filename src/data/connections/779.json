@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 779,
+  "nytId": 819,
+  "date": "2025-07-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DISCOUNT",
+      "words": [
+        "SPECIAL",
+        "PROMOTION",
+        "DEAL",
+        "SALE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IRRITATE",
+      "words": [
+        "BUG",
+        "STEAM",
+        "RUFFLE",
+        "NETTLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "POKER ACTIONS",
+      "words": [
+        "RAISE",
+        "FOLD",
+        "CHECK",
+        "CALL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS YOU CAN PUMP",
+      "words": [
+        "FIST",
+        "IRON",
+        "GAS",
+        "BRAKES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:00:10.496Z"
+}

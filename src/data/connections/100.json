@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 100,
+  "nytId": 100,
+  "date": "2023-09-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WEB BROWSER-RELATED",
+      "words": [
+        "WINDOW",
+        "TAB",
+        "HISTORY",
+        "BOOKMARK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHIRT FEATURES",
+      "words": [
+        "BUTTON",
+        "COLLAR",
+        "CUFF",
+        "POCKET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONNECTION",
+      "words": [
+        "LINK",
+        "BOND",
+        "RELATION",
+        "TIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DIRTY ___",
+      "words": [
+        "LAUNDRY",
+        "MARTINI",
+        "JOKE",
+        "DOZEN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:15:54.070Z"
+}

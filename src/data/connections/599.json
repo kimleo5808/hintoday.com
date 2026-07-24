@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 599,
+  "nytId": 634,
+  "date": "2025-01-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INTANGIBLE QUALITY",
+      "words": [
+        "HALO",
+        "AIR",
+        "VIBE",
+        "AURA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GAME DAY FARE",
+      "words": [
+        "WINGS",
+        "DIP",
+        "PIZZA",
+        "BEER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KEEP GOING ON ABOUT, WITH “ON”",
+      "words": [
+        "HARP",
+        "DWELL",
+        "LINGER",
+        "INSIST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH EUROPEAN CAPITALS",
+      "words": [
+        "RIGATONI",
+        "ROMEO",
+        "PARISH",
+        "BERNIE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:31.295Z"
+}

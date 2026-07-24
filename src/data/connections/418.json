@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 418,
+  "nytId": 434,
+  "date": "2024-08-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STRETCH, AS ONE’S PATIENCE",
+      "words": [
+        "TRY",
+        "TAX",
+        "TEST",
+        "STRAIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS A DJ DOES",
+      "words": [
+        "SAMPLE",
+        "MIX",
+        "SCRATCH",
+        "SPIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ADJECTIVES USED IN GRAMMAR",
+      "words": [
+        "PRESENT",
+        "POSSESSIVE",
+        "DIRECT",
+        "IRREGULAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “GREEN” MIGHT MEAN",
+      "words": [
+        "JEALOUS",
+        "LUSH",
+        "NAUSEOUS",
+        "ECOLOGICAL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:10.999Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 305,
+  "nytId": 312,
+  "date": "2024-04-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HAIRCUTS, WITH “CUT”",
+      "words": [
+        "PIXIE",
+        "BUZZ",
+        "BOWL",
+        "CREW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MEASURING INSTRUMENTS",
+      "words": [
+        "RULER",
+        "COMPASS",
+        "SCALE",
+        "WATCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WATER AND GAS CONDUITS",
+      "words": [
+        "MAIN",
+        "PIPE",
+        "CHANNEL",
+        "LINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FAST FOOD MASCOTS",
+      "words": [
+        "MERMAID",
+        "KING",
+        "CLOWN",
+        "COLONEL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:35.191Z"
+}

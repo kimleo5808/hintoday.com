@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 5,
+  "nytId": 5,
+  "date": "2023-06-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STREAMING SERVICES",
+      "words": [
+        "PRIME",
+        "PEACOCK",
+        "HULU",
+        "NETFLIX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONDIMENTS",
+      "words": [
+        "TARTAR",
+        "RELISH",
+        "KETCHUP",
+        "MAYO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SYNONYMS FOR SAD",
+      "words": [
+        "BLUE",
+        "GLUM",
+        "DOWN",
+        "LOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CLUE CHARACTERS",
+      "words": [
+        "MUSTARD",
+        "PLUM",
+        "GREEN",
+        "SCARLET"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:01:07.089Z"
+}

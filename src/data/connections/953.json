@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 953,
+  "nytId": 1008,
+  "date": "2026-01-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INEXPERIENCED",
+      "words": [
+        "BUDDING",
+        "FRESH",
+        "NAIVE",
+        "NEW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "🤑",
+      "words": [
+        "MINT",
+        "BUNDLE",
+        "WAD",
+        "FORTUNE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MEASURED BY SI UNITS",
+      "words": [
+        "TIME",
+        "MASS",
+        "CURRENT",
+        "LENGTH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER \"QUICK\"",
+      "words": [
+        "SILVER",
+        "STUDY",
+        "FIX",
+        "SAND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:24.791Z"
+}

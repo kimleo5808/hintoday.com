@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 247,
+  "nytId": 252,
+  "date": "2024-02-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENCOURAGE, WITH \"ON\"",
+      "words": [
+        "EGG",
+        "GOAD",
+        "SPUR",
+        "URGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPHERICAL FOODS",
+      "words": [
+        "ORANGE",
+        "MEATBALL",
+        "MOZZARELLA",
+        "JAWBREAKER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GROCERY STORE AISLES",
+      "words": [
+        "PRODUCE",
+        "DAIRY",
+        "SNACK",
+        "FROZEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GO ___",
+      "words": [
+        "FIGURE",
+        "STEADY",
+        "FISH",
+        "BANANAS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:28:39.144Z"
+}

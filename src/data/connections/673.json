@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 673,
+  "nytId": 700,
+  "date": "2025-04-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RESTRICT",
+      "words": [
+        "CHECK",
+        "STOP",
+        "BLOCK",
+        "DAM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TICKETED EVENTS",
+      "words": [
+        "GAME",
+        "PLAY",
+        "MOVIE",
+        "CONCERT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH THE GAME THE OREGON TRAIL",
+      "words": [
+        "HUNT",
+        "FORD",
+        "OXEN",
+        "DYSENTERY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “FORD” MIGHT REFER TO",
+      "words": [
+        "PRESIDENT",
+        "CAR",
+        "ACTOR",
+        "DIRECTOR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:11.167Z"
+}

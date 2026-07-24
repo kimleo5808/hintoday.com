@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 388,
+  "nytId": 408,
+  "date": "2024-07-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DEVELOP, AS IDEAS",
+      "words": [
+        "WORKSHOP",
+        "SPITBALL",
+        "BRAINSTORM",
+        "IDEATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TANGIBLE",
+      "words": [
+        "CONCRETE",
+        "MATERIAL",
+        "REAL",
+        "SOLID"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CAKE",
+      "words": [
+        "BIRTHDAY",
+        "MARBLE",
+        "POUND",
+        "CRUMB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS YOU CAN THROW, IN METAPHORS",
+      "words": [
+        "WRENCH",
+        "CURVEBALL",
+        "PARTY",
+        "TANTRUM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:40.170Z"
+}

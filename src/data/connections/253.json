@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 253,
+  "nytId": 265,
+  "date": "2024-02-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "USED IN BUILDING A FIRE",
+      "words": [
+        "MATCH",
+        "TINDER",
+        "LOG",
+        "KINDLING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MESS UP",
+      "words": [
+        "SPOIL",
+        "BUMBLE",
+        "FLUFF",
+        "BLOW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORKSHOP TOOLS",
+      "words": [
+        "DRILL",
+        "GRINDER",
+        "SAW",
+        "ROUTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PARTS OF A DOOR",
+      "words": [
+        "HINGE",
+        "LOCK",
+        "HANDLE",
+        "FRAME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:28:55.860Z"
+}

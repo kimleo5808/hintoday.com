@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 661,
+  "nytId": 695,
+  "date": "2025-04-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CAPRICE",
+      "words": [
+        "FANCY",
+        "IMPULSE",
+        "LARK",
+        "WHIM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ILK",
+      "words": [
+        "TYPE",
+        "LIKE",
+        "KIND",
+        "SORT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WILLIAMSES",
+      "words": [
+        "VENUS",
+        "ROBIN",
+        "TENNESSEE",
+        "HANK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS PRONOUNCED DIFFERENTLY AS PROPER NOUNS",
+      "words": [
+        "READING",
+        "NICE",
+        "JOB",
+        "HERB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:54:38.116Z"
+}

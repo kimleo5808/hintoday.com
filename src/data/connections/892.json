@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 892,
+  "nytId": 939,
+  "date": "2025-11-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STOCKY",
+      "words": [
+        "SQUAT",
+        "SOLID",
+        "HUSKY",
+        "THICK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STEER",
+      "words": [
+        "SHEPHERD",
+        "LEAD",
+        "DIRECT",
+        "GUIDE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SECOND WORDS IN POE STORIES, AFTER \"THE\"",
+      "words": [
+        "PIT",
+        "FALL",
+        "CASK",
+        "MASQUE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ORGAN PLUS A LETTER",
+      "words": [
+        "LUNGE",
+        "SKINK",
+        "COLONY",
+        "HEARTH"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:25:41.394Z"
+}

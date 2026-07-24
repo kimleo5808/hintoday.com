@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 643,
+  "nytId": 677,
+  "date": "2025-03-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHARP PROTRUSION",
+      "words": [
+        "NEEDLE",
+        "BARB",
+        "BRISTLE",
+        "SPINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURES OF STRINGED INSTRUMENTS",
+      "words": [
+        "PEG",
+        "NECK",
+        "BRIDGE",
+        "STRING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LITIGATION VERBS",
+      "words": [
+        "SUE",
+        "MOVE",
+        "SERVE",
+        "CHARGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "IN “STAR LIGHT, STAR BRIGHT”",
+      "words": [
+        "MAY",
+        "TONIGHT",
+        "MIGHT",
+        "WISH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:48:39.681Z"
+}

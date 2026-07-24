@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1020,
+  "nytId": 1087,
+  "date": "2026-03-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WHAT IT ALL BOILS DOWN TO",
+      "words": [
+        "BRASS TACKS",
+        "BOTTOM LINE",
+        "NITTY-GRITTY",
+        "BASIC FACTS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURES OF AN AIRPORT TERMINAL",
+      "words": [
+        "FOOD COURT",
+        "TICKET COUNTER",
+        "DUTY-FREE",
+        "BAGGAGE CLAIM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT ARE ORANGE",
+      "words": [
+        "TRAFFIC CONE",
+        "THE LORAX",
+        "MONARCH BUTTERFLY",
+        "GOLDFISH CRACKER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN WORDS FOR CELLULAR CONNECTIVITY",
+      "words": [
+        "TURN SIGNAL",
+        "LIP SERVICE",
+        "MONKEY BARS",
+        "WEDDING RECEPTION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:25.042Z"
+}

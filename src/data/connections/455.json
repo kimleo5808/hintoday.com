@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 455,
+  "nytId": 481,
+  "date": "2024-09-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VERBS IN A CAKE RECIPE",
+      "words": [
+        "FROST",
+        "BEAT",
+        "BAKE",
+        "PREHEAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WHAT A HEART DOES WHEN EXCITED",
+      "words": [
+        "PUMP",
+        "RACE",
+        "POUND",
+        "THROB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ECCLESIASTICAL TITLES",
+      "words": [
+        "POPE",
+        "BISHOP",
+        "PRIOR",
+        "PASTOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BOYS",
+      "words": [
+        "BEACH",
+        "PET SHOP",
+        "HARDY",
+        "BAD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:39:09.410Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 580,
+  "nytId": 610,
+  "date": "2025-01-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DISPLAY OF ROWS AND COLUMNS",
+      "words": [
+        "TABLE",
+        "MATRIX",
+        "GRID",
+        "ARRAY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS TO DO AT A WORK EVENT",
+      "words": [
+        "CONVERSE",
+        "NETWORK",
+        "CIRCULATE",
+        "MINGLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OLYMPIC EVENTS SINCE 2000",
+      "words": [
+        "SURFING",
+        "BREAKING",
+        "TRAMPOLINE",
+        "TAEKWONDO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ COURT",
+      "words": [
+        "SUPREME",
+        "FOOD",
+        "KANGAROO",
+        "TENNIS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:45:37.153Z"
+}

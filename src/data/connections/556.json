@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 556,
+  "nytId": 588,
+  "date": "2024-12-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DEAL WITH",
+      "words": [
+        "TACKLE",
+        "FIELD",
+        "HANDLE",
+        "MANAGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STYLES OF BEER",
+      "words": [
+        "STOUT",
+        "SOUR",
+        "BITTER",
+        "BOCK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INVESTMENT VERBS",
+      "words": [
+        "HOLD",
+        "SHORT",
+        "HEDGE",
+        "TRADE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DOME",
+      "words": [
+        "TEAPOT",
+        "ONION",
+        "CAPITOL",
+        "CHROME"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:44:01.222Z"
+}

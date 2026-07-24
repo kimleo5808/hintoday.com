@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1031,
+  "nytId": 1117,
+  "date": "2026-04-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPETITION",
+      "words": [
+        "BATTLE",
+        "MATCH",
+        "CLASH",
+        "CONTEST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ON BOARD",
+      "words": [
+        "GAME",
+        "IN",
+        "DOWN",
+        "WILLING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS FOR UNSPECIFIED CHOICES",
+      "words": [
+        "ONE",
+        "ANOTHER",
+        "NEITHER",
+        "EITHER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___LIFE",
+      "words": [
+        "AFTER",
+        "WILD",
+        "NIGHT",
+        "LOW"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:31:54.514Z"
+}

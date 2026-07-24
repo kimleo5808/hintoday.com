@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 232,
+  "nytId": 235,
+  "date": "2024-01-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DO SOME MARKETING FOR",
+      "words": [
+        "PROMOTE",
+        "PUSH",
+        "PITCH",
+        "PLUG"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROMANTIC TWOSOME",
+      "words": [
+        "THING",
+        "PAIR",
+        "ITEM",
+        "COUPLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TENNIS SCORING TERMS",
+      "words": [
+        "LOVE",
+        "AD",
+        "DEUCE",
+        "ALL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS WITH “FRUIT”",
+      "words": [
+        "DRAGON",
+        "JACK",
+        "PASSION",
+        "BREAD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:51.080Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 133,
+  "nytId": 133,
+  "date": "2023-10-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RELAX",
+      "words": [
+        "LOUNGE",
+        "LOAF",
+        "HANG",
+        "CHILL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CATCHY SONG",
+      "words": [
+        "JAM",
+        "BANGER",
+        "GROOVE",
+        "BOP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BRITISH CUISINE",
+      "words": [
+        "SCONE",
+        "TRIFLE",
+        "MASH",
+        "ROAST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STICKY SITUATION",
+      "words": [
+        "PICKLE",
+        "SCRAPE",
+        "BIND",
+        "SPOT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:22:43.522Z"
+}

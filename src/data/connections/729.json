@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 729,
+  "nytId": 764,
+  "date": "2025-06-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KEYBOARD SHORTCUT COMMANDS",
+      "words": [
+        "PRINT",
+        "SAVE",
+        "PASTE",
+        "QUIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SECURE IN ADVANCE",
+      "words": [
+        "BOOK",
+        "ORDER",
+        "RESERVE",
+        "REQUEST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CRIME ORGANIZATION",
+      "words": [
+        "RING",
+        "FAMILY",
+        "CREW",
+        "SYNDICATE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPELLING BEE RANKS MINUS A LETTER",
+      "words": [
+        "GENUS",
+        "SLID",
+        "GOO",
+        "MAZING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:52.702Z"
+}

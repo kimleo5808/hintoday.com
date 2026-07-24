@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 119,
+  "nytId": 119,
+  "date": "2023-10-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CELEBRATORY OCCASIONS",
+      "words": [
+        "BIRTHDAY",
+        "WEDDING",
+        "ANNIVERSARY",
+        "SHOWER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PHONE CONNECTIVITY",
+      "words": [
+        "BARS",
+        "RECEPTION",
+        "SERVICE",
+        "SIGNAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CITIES AND TOWNS IN ENGLAND",
+      "words": [
+        "BATH",
+        "SANDWICH",
+        "DERBY",
+        "READING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ OPERA",
+      "words": [
+        "ROCK",
+        "SOAP",
+        "COMIC",
+        "MET"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:16:58.926Z"
+}

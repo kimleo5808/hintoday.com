@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 413,
+  "nytId": 443,
+  "date": "2024-07-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A BOOK",
+      "words": [
+        "SPINE",
+        "JACKET",
+        "COVER",
+        "PAGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CAT COAT PATTERNS",
+      "words": [
+        "TUXEDO",
+        "TORTOISESHELL",
+        "CALICO",
+        "TABBY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NERVOUSNESS, IN THE SINGULAR",
+      "words": [
+        "BUTTERFLY",
+        "NERVE",
+        "WILLY",
+        "JITTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH VEGETABLES",
+      "words": [
+        "PEACOCK",
+        "BEETHOVEN",
+        "CORNUCOPIA",
+        "KALEIDOSCOPE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:53.362Z"
+}

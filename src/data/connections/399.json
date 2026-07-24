@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 399,
+  "nytId": 425,
+  "date": "2024-07-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SLENDER PROJECTIONS",
+      "words": [
+        "POINT",
+        "PRONG",
+        "TIP",
+        "TINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONDITIONS FOR COLLECTIBLES",
+      "words": [
+        "FINE",
+        "MINT",
+        "FAIR",
+        "GOOD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PROFESSION",
+      "words": [
+        "LINE",
+        "TRADE",
+        "FIELD",
+        "BUSINESS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE “NUT”",
+      "words": [
+        "BUTTER",
+        "DOUGH",
+        "BRAZIL",
+        "PINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:36:14.315Z"
+}

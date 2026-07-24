@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 758,
+  "nytId": 795,
+  "date": "2025-07-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LIAISON",
+      "words": [
+        "FLING",
+        "THING",
+        "AFFAIR",
+        "RELATIONS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN IN A LOCKER ROOM",
+      "words": [
+        "BENCH",
+        "MIRROR",
+        "SCALE",
+        "LOCKER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SOMETHING ENTERED FOR ACCESS",
+      "words": [
+        "KEY",
+        "PIN",
+        "CODE",
+        "PASSWORD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "JOHNS",
+      "words": [
+        "CARPENTER",
+        "CANDY",
+        "MAJOR",
+        "LEGEND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:10.815Z"
+}

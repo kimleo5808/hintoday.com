@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 20,
+  "nytId": 20,
+  "date": "2023-07-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GRAINS",
+      "words": [
+        "OAT",
+        "BARLEY",
+        "SPELT",
+        "RYE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROYAL AND NOBLE TITLES",
+      "words": [
+        "KING",
+        "EARL",
+        "BARON",
+        "PRINCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNIVERSITIES",
+      "words": [
+        "RICE",
+        "DUKE",
+        "BROWN",
+        "HOWARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEST DIRECTOR OSCAR WINNERS",
+      "words": [
+        "STONE",
+        "BONG",
+        "FORD",
+        "LEE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:42:12.799Z"
+}

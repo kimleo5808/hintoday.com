@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 938,
+  "nytId": 977,
+  "date": "2026-01-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PAPER PUBLICATION",
+      "words": [
+        "COPY",
+        "PRINT",
+        "ISSUE",
+        "EDITION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPOOL",
+      "words": [
+        "CRANK",
+        "REEL",
+        "WIND",
+        "COIL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS A DEFENSIVE FOOTBALL PLAYER DOES",
+      "words": [
+        "BLOCK",
+        "SACK",
+        "TACKLE",
+        "BLITZ"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SYNONYMS FOR BUTT PLUS STARTING LETTER",
+      "words": [
+        "GRUMP",
+        "SCAN",
+        "ETAIL",
+        "DREAR"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:27:44.071Z"
+}

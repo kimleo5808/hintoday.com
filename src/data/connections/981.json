@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 981,
+  "nytId": 1039,
+  "date": "2026-02-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KNEE-SLAPPER",
+      "words": [
+        "SCREAM",
+        "LAUGH",
+        "HOOT",
+        "RIOT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HOMOPHONES",
+      "words": [
+        "DO",
+        "DOE",
+        "DOUGH",
+        "DOH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SOUNDS A CHICKEN MAKES",
+      "words": [
+        "BUCK",
+        "SQUAWK",
+        "CACKLE",
+        "CLUCK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STRESS RESPONSES",
+      "words": [
+        "FAWN",
+        "FLIGHT",
+        "FIGHT",
+        "FREEZE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:36.493Z"
+}

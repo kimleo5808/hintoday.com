@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 180,
+  "nytId": 180,
+  "date": "2023-12-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DECLINE",
+      "words": [
+        "FLAG",
+        "FADE",
+        "EBB",
+        "WANE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ABSOLUTE",
+      "words": [
+        "PURE",
+        "UTTER",
+        "SHEER",
+        "TOTAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EXPRESS",
+      "words": [
+        "STATE",
+        "AIR",
+        "SPEAK",
+        "VOICE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SUPERHERO LAST NAMES",
+      "words": [
+        "PRINCE",
+        "BANNER",
+        "STARK",
+        "WAYNE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:25:05.113Z"
+}

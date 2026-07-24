@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 45,
+  "nytId": 45,
+  "date": "2023-07-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MODES OF TRANSPORTATION",
+      "words": [
+        "PLANE",
+        "BOAT",
+        "CAR",
+        "TRAIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NBA PLAYERS",
+      "words": [
+        "SUN",
+        "THUNDER",
+        "KING",
+        "MAGIC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAST FOOD CHAINS",
+      "words": [
+        "SONIC",
+        "CHECKERS",
+        "SUBWAY",
+        "OUTBACK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BAND NAMES MINUS COLORS",
+      "words": [
+        "DAY",
+        "STRIPES",
+        "FLOYD",
+        "SABBATH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:11.031Z"
+}

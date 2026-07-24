@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1076,
+  "nytId": 1153,
+  "date": "2026-05-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REACH BACK OUT",
+      "words": [
+        "CHECK IN",
+        "FOLLOW UP",
+        "TOUCH BASE",
+        "RECONNECT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THE WAY THINGS ARE DONE",
+      "words": [
+        "CONVENTION",
+        "CUSTOM",
+        "SOCIAL NORM",
+        "UNWRITTEN RULE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLACES WITH CONVEYOR BELTS",
+      "words": [
+        "BAGGAGE CLAIM",
+        "CHECKOUT LANE",
+        "ASSEMBLY LINE",
+        "REVOLVING SUSHI BAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH NAME HOMOPHONES",
+      "words": [
+        "LOOSEY-GOOSEY",
+        "CARRY-ON",
+        "EL NIÑO",
+        "TAILOR-MADE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:38:55.509Z"
+}

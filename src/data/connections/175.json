@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 175,
+  "nytId": 175,
+  "date": "2023-12-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MONTHLY BILLS",
+      "words": [
+        "WATER",
+        "GAS",
+        "ELECTRIC",
+        "CABLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RELATED TO SOUND/HEARING",
+      "words": [
+        "SONIC",
+        "ACOUSTIC",
+        "HEARD",
+        "AUDITORY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONNECT",
+      "words": [
+        "LINK",
+        "COUPLE",
+        "HITCH",
+        "TIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "EXCITE, WITH “UP”",
+      "words": [
+        "FIRE",
+        "PUMP",
+        "AMP",
+        "HYPE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:24:51.338Z"
+}

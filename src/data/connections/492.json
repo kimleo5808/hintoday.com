@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 492,
+  "nytId": 519,
+  "date": "2024-10-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOOTBALL POSITIONS",
+      "words": [
+        "SAFETY",
+        "QUARTERBACK",
+        "GUARD",
+        "CENTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CABLE CHANNELS",
+      "words": [
+        "NICKELODEON",
+        "HISTORY",
+        "DISCOVERY",
+        "OXYGEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FICTIONAL CLOWNS",
+      "words": [
+        "PENNYWISE",
+        "HOMEY",
+        "JOKER",
+        "RONALD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “D” MIGHT STAND FOR",
+      "words": [
+        "DRIVE",
+        "DIMENSIONAL",
+        "DEFENSE",
+        "DEMOCRAT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:54.651Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 304,
+  "nytId": 311,
+  "date": "2024-04-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERSON IN CHARGE",
+      "words": [
+        "HEAD",
+        "CHAIR",
+        "DIRECTOR",
+        "CHIEF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GRASSY AREA",
+      "words": [
+        "GROUNDS",
+        "GREEN",
+        "LAWN",
+        "FIELD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS BEFORE “NUT”",
+      "words": [
+        "PEA",
+        "CHEST",
+        "HAZEL",
+        "COCO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SECOND WORDS IN TARANTINO MOVIES",
+      "words": [
+        "BROWN",
+        "FICTION",
+        "DOGS",
+        "UNCHAINED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:33.019Z"
+}

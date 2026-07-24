@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 298,
+  "nytId": 303,
+  "date": "2024-04-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WAYS TO PREPARE EGGS",
+      "words": [
+        "SCRAMBLE",
+        "BOIL",
+        "FRY",
+        "POACH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXHILARATION",
+      "words": [
+        "BUZZ",
+        "RUSH",
+        "KICK",
+        "THRILL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THROWN IN TARGET GAMES",
+      "words": [
+        "DART",
+        "AXE",
+        "RING",
+        "HORSESHOE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ WRAP",
+      "words": [
+        "GIFT",
+        "SHRINK",
+        "BUBBLE",
+        "BODY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:31:16.282Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 973,
+  "nytId": 1030,
+  "date": "2026-02-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SUPPRESS",
+      "words": [
+        "GAG",
+        "SILENCE",
+        "MUZZLE",
+        "INHIBIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SAME OLD STUFF",
+      "words": [
+        "DRILL",
+        "ROUTINE",
+        "GRIND",
+        "HABIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURES OF A STRONG PASSWORD",
+      "words": [
+        "SYMBOL",
+        "LENGTH",
+        "NUMBER",
+        "UPPERCASE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER \"TWO\"",
+      "words": [
+        "TIMER",
+        "BIT",
+        "CENTS",
+        "FACED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:29:15.965Z"
+}

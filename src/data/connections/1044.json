@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1044,
+  "nytId": 1130,
+  "date": "2026-04-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MASS OF SMOKE",
+      "words": [
+        "CLOUD",
+        "PUFF",
+        "BILLOW",
+        "PLUME"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FISHING GEAR",
+      "words": [
+        "ROD",
+        "NET",
+        "HOOK",
+        "BAIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH BLACK WIDOW SPIDERS",
+      "words": [
+        "HOURGLASS",
+        "WEB",
+        "VENOM",
+        "CANNIBALISM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ MONDAY",
+      "words": [
+        "CYBER",
+        "BLUE",
+        "MANIC",
+        "MEATLESS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:37:31.523Z"
+}

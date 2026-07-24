@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 313,
+  "nytId": 320,
+  "date": "2024-04-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ATTACH WITH ADHESIVE",
+      "words": [
+        "GLUE",
+        "STICK",
+        "PASTE",
+        "ADHERE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PUBLISHED LINES",
+      "words": [
+        "WORDS",
+        "COPY",
+        "TEXT",
+        "WRITING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DIAMOND QUALITIES",
+      "words": [
+        "CUT",
+        "COLOR",
+        "CLARITY",
+        "CARAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "A-___",
+      "words": [
+        "ROD",
+        "PLUS",
+        "LIST",
+        "OK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:32:00.214Z"
+}

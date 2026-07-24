@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 856,
+  "nytId": 902,
+  "date": "2025-10-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CAPTIVATE",
+      "words": [
+        "ABSORB",
+        "HOLD",
+        "ENGAGE",
+        "OCCUPY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SUMMARY",
+      "words": [
+        "DIGEST",
+        "REVIEW",
+        "BRIEF",
+        "OUTLINE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HALT",
+      "words": [
+        "STEM",
+        "CHECK",
+        "STAUNCH",
+        "CURB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ANIMALS MINUS STARTING LETTER",
+      "words": [
+        "EASEL",
+        "ANTHER",
+        "HARK",
+        "LAMA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:08:50.086Z"
+}

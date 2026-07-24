@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 42,
+  "nytId": 42,
+  "date": "2023-07-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SCUBA GEAR",
+      "words": [
+        "MASK",
+        "SNORKEL",
+        "TANK",
+        "FINS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PUNCTUATION MARKS",
+      "words": [
+        "PERIOD",
+        "HYPHEN",
+        "COLON",
+        "COMMA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RUN QUICKLY",
+      "words": [
+        "DASH",
+        "BOLT",
+        "RACE",
+        "SPRINT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CAT",
+      "words": [
+        "JUNGLE",
+        "HOUSE",
+        "FAT",
+        "DOJA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:13:01.254Z"
+}

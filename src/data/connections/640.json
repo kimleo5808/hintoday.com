@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 640,
+  "nytId": 678,
+  "date": "2025-03-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INGREDIENTS IN CLASSIC POUND CAKE",
+      "words": [
+        "SUGAR",
+        "EGGS",
+        "BUTTER",
+        "FLOUR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT ARE RED",
+      "words": [
+        "KETCHUP",
+        "ELMO",
+        "ROSE",
+        "CARDINAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS SAID TO HAVE NO EXACT RHYMES",
+      "words": [
+        "ORANGE",
+        "MONTH",
+        "PURPLE",
+        "SILVER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CANDY",
+      "words": [
+        "COTTON",
+        "EYE",
+        "ROCK",
+        "JOHN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:48:30.222Z"
+}

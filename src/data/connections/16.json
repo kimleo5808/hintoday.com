@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 16,
+  "nytId": 16,
+  "date": "2023-06-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COFFEE DRINKS",
+      "words": [
+        "ESPRESSO",
+        "LATTE",
+        "AMERICANO",
+        "CAPPUCCINO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TREE NUTS",
+      "words": [
+        "ALMOND",
+        "PECAN",
+        "WALNUT",
+        "CASHEW"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SHADES OF GREEN",
+      "words": [
+        "FOREST",
+        "KELLY",
+        "EMERALD",
+        "OLIVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MR. ___",
+      "words": [
+        "BEAN",
+        "CLEAN",
+        "PEANUT",
+        "FOX"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:42:09.492Z"
+}

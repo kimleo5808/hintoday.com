@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 906,
+  "nytId": 953,
+  "date": "2025-12-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF JEWELRY",
+      "words": [
+        "CHARM",
+        "RING",
+        "CHAIN",
+        "BANGLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOCIAL GATHERING",
+      "words": [
+        "RECEPTION",
+        "FUNCTION",
+        "PARTY",
+        "EVENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PETITION (FOR)",
+      "words": [
+        "LOBBY",
+        "PRESS",
+        "APPEAL",
+        "CAMPAIGN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "\"___ MAN\" SONGS FROM THE '70S",
+      "words": [
+        "ROCKET",
+        "PIANO",
+        "IRON",
+        "MACHO"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:26:20.249Z"
+}

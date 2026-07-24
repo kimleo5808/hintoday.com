@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 284,
+  "nytId": 289,
+  "date": "2024-03-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHAT, INFORMALLY",
+      "words": [
+        "YAK",
+        "JAW",
+        "YAP",
+        "GAB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEMALE ANIMALS",
+      "words": [
+        "COW",
+        "EWE",
+        "DOE",
+        "HEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PALINDROMES",
+      "words": [
+        "POP",
+        "EYE",
+        "GAG",
+        "BIB"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF PLANET NAMES",
+      "words": [
+        "EAR",
+        "MAR",
+        "SAT",
+        "MER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:30:37.093Z"
+}

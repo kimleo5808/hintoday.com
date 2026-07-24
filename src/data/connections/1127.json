@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1127,
+  "nytId": 1213,
+  "date": "2026-07-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REPRODUCTIVE PART OF FRUIT",
+      "words": [
+        "STONE",
+        "PIP",
+        "PIT",
+        "SEED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIT OF FRUIT-FLAVORED CANDY",
+      "words": [
+        "NERD",
+        "DOT",
+        "SPREE",
+        "RUNT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "VERBS IN A COLLEGE LIFE SLOGAN",
+      "words": [
+        "PARTY",
+        "STUDY",
+        "SLEEP",
+        "REPEAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF U.S. CAPITALS",
+      "words": [
+        "MAD",
+        "DEN",
+        "PHO",
+        "SAC"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:07.878Z"
+}

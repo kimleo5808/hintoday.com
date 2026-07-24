@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 955,
+  "nytId": 1014,
+  "date": "2026-01-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ITEMS TO RECYCLE",
+      "words": [
+        "NEWSPAPER",
+        "BOTTLE",
+        "CAN",
+        "CARDBOARD BOX"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BEDDING",
+      "words": [
+        "THROW",
+        "BLANKET",
+        "SHAM",
+        "SHEET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLAGIARIZE",
+      "words": [
+        "CRIB",
+        "COPY",
+        "PIRATE",
+        "LIFT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BATMAN'S \"BAT\" THINGS",
+      "words": [
+        "CAVE",
+        "MOBILE",
+        "SIGNAL",
+        "SUIT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:29.165Z"
+}

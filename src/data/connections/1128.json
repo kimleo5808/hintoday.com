@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1128,
+  "nytId": 1208,
+  "date": "2026-07-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INTERROGATE",
+      "words": [
+        "QUESTION",
+        "GRILL",
+        "PUMP",
+        "EXAMINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH HANDLES",
+      "words": [
+        "UMBRELLA",
+        "BUCKET",
+        "MUG",
+        "DRAWER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FICTIONAL CATS",
+      "words": [
+        "SALEM",
+        "PUSS",
+        "FIGARO",
+        "TOM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SMOOCHES",
+      "words": [
+        "KISSER",
+        "SMACKDOWN",
+        "BUSSIN",
+        "PECKISH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:41:09.885Z"
+}

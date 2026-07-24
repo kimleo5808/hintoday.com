@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 372,
+  "nytId": 396,
+  "date": "2024-06-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DELIVER, AS A PACKAGE",
+      "words": [
+        "SHIP",
+        "SEND",
+        "MAIL",
+        "POST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF LIP MAKEUP",
+      "words": [
+        "STAIN",
+        "LINER",
+        "BALM",
+        "GLOSS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PREDICAMENT",
+      "words": [
+        "FIX",
+        "HOLE",
+        "SPOT",
+        "CORNER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEASURED IN DEGREES",
+      "words": [
+        "TEMPERATURE",
+        "ANGLE",
+        "EDUCATION",
+        "CRIME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:34:55.082Z"
+}

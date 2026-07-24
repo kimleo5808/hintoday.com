@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 385,
+  "nytId": 406,
+  "date": "2024-06-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OLD SAYING",
+      "words": [
+        "SAW",
+        "CHESTNUT",
+        "MAXIM",
+        "ADAGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GRILL FUEL SOURCES",
+      "words": [
+        "ELECTRIC",
+        "GAS",
+        "WOOD",
+        "CHARCOAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TREES",
+      "words": [
+        "ASH",
+        "GUM",
+        "EBONY",
+        "CHERRY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOT TUB COMPONENTS",
+      "words": [
+        "JET",
+        "FILTER",
+        "HEATER",
+        "PUMP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:33.500Z"
+}

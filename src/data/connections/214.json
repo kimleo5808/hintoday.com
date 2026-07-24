@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 214,
+  "nytId": 216,
+  "date": "2024-01-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STATES OF MATTER",
+      "words": [
+        "LIQUID",
+        "GAS",
+        "SOLID",
+        "PLASMA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ALL-TIMER",
+      "words": [
+        "GREAT",
+        "LEGEND",
+        "ICON",
+        "HERO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“PH” WORDS THAT ALSO WORK WITH “F”",
+      "words": [
+        "PHAT",
+        "PHILLY",
+        "PHEW",
+        "PHISH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PITCH",
+      "words": [
+        "PERFECT",
+        "ELEVATOR",
+        "FEVER",
+        "SALES"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:26:56.153Z"
+}

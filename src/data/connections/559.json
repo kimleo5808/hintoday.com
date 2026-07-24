@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 559,
+  "nytId": 586,
+  "date": "2024-12-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LOOP",
+      "words": [
+        "BAND",
+        "CIRCLE",
+        "RING",
+        "HOOP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COOKING VESSELS",
+      "words": [
+        "PAN",
+        "CROCK",
+        "POT",
+        "CASSEROLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BEDS",
+      "words": [
+        "SLEIGH",
+        "BUNK",
+        "CANOPY",
+        "MURPHY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS CALLED “OSCAR”",
+      "words": [
+        "BALONEY",
+        "GROUCH",
+        "O",
+        "STATUETTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:42:29.745Z"
+}

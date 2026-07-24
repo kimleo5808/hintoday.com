@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1109,
+  "nytId": 1196,
+  "date": "2026-06-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PROG BANDS",
+      "words": [
+        "PINK FLOYD",
+        "RUSH",
+        "GENESIS",
+        "KING CRIMSON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CLASSIC WEDDING GIFTS",
+      "words": [
+        "TOASTER",
+        "MONEY",
+        "CHINA",
+        "LUGGAGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RED CHARACTERS",
+      "words": [
+        "KOOL-AID MAN",
+        "DEADPOOL",
+        "CLIFFORD",
+        "MR. KRABS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RHYMING COMPOUND WORDS",
+      "words": [
+        "HUMPTY DUMPTY",
+        "HELTER SKELTER",
+        "CHICK FLICK",
+        "MUMBO JUMBO"
+      ]
+    }
+  ],
+  "purpleTrick": "Compound word",
+  "updatedAt": "2026-07-24T16:40:23.462Z"
+}

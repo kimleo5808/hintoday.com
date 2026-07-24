@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 666,
+  "nytId": 673,
+  "date": "2025-04-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THROB",
+      "words": [
+        "POUND",
+        "PULSE",
+        "BEAT",
+        "THUMP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LANDFORMS",
+      "words": [
+        "CRATER",
+        "CAPE",
+        "GORGE",
+        "RIDGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PICTURE HANGING NEEDS",
+      "words": [
+        "LEVEL",
+        "NAIL",
+        "HANGER",
+        "HAMMER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FOOT___",
+      "words": [
+        "LOCKER",
+        "HILLS",
+        "BALL",
+        "PRINT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:50.776Z"
+}

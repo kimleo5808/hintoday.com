@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1019,
+  "nytId": 1100,
+  "date": "2026-03-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOOD PROCUREMENT METHODS",
+      "words": [
+        "FISHING",
+        "AGRICULTURE",
+        "GATHERING",
+        "HUNTING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MEMBER OF A DETROIT SPORTS TEAM",
+      "words": [
+        "TIGER",
+        "PISTON",
+        "LION",
+        "RED WING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURES OF A CLASSIC VOTING BOOTH",
+      "words": [
+        "CURTAIN",
+        "LEVER",
+        "BOOTH",
+        "BALLOT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THEY HAVE BOLTS",
+      "words": [
+        "LOCK",
+        "LIGHTNING",
+        "FRANKENSTEIN'S MONSTER",
+        "HARDWARE STORE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:31:22.212Z"
+}

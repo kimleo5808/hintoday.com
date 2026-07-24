@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 122,
+  "nytId": 122,
+  "date": "2023-10-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FILM SET DIRECTIVES",
+      "words": [
+        "ACTION",
+        "CUT",
+        "CAMERA",
+        "LIGHTS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONDITIONAL WORDS",
+      "words": [
+        "CAN",
+        "MAY",
+        "MIGHT",
+        "COULD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FOREMOST",
+      "words": [
+        "LEAD",
+        "PRIME",
+        "TOP",
+        "HEAD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ PAPER",
+      "words": [
+        "BUTCHER",
+        "WAX",
+        "TOILET",
+        "SCRAP"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:17:06.109Z"
+}

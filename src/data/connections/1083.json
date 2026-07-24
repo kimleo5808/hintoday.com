@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1083,
+  "nytId": 1164,
+  "date": "2026-05-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OCEANS",
+      "words": [
+        "ATLANTIC",
+        "PACIFIC",
+        "SOUTHERN",
+        "ARCTIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOURCES OF DISTINCTIVE SMELLS",
+      "words": [
+        "BO",
+        "AMMONIA",
+        "WET DOG",
+        "DURIAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF ROOMS IN A MANSION",
+      "words": [
+        "POWDER",
+        "READING",
+        "BILLIARD",
+        "DRAWING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"PA\" MIGHT REFER TO",
+      "words": [
+        "FATHER",
+        "PENNSYLVANIA",
+        "PROTACTINIUM",
+        "PUBLIC ADDRESS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:13.822Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 154,
+  "nytId": 154,
+  "date": "2023-11-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PRESIDENTS",
+      "words": [
+        "FORD",
+        "GRANT",
+        "WILSON",
+        "LINCOLN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPORTS PROFESSIONALS",
+      "words": [
+        "SCOUT",
+        "COACH",
+        "GM",
+        "PLAYER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CAR COMPANIES",
+      "words": [
+        "BMW",
+        "SUBARU",
+        "JAGUAR",
+        "HONDA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COMMON PREFIXES",
+      "words": [
+        "AUTO",
+        "POST",
+        "SUB",
+        "SEMI"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:50.007Z"
+}

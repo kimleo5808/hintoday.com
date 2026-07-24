@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1047,
+  "nytId": 1121,
+  "date": "2026-04-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BORDER",
+      "words": [
+        "NEIGHBOR",
+        "TOUCH",
+        "SKIRT",
+        "FLANK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF FICTION",
+      "words": [
+        "SCIENCE",
+        "PULP",
+        "LITERARY",
+        "HISTORICAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS IN A PLANETARY MNEMONIC",
+      "words": [
+        "MOTHER",
+        "MY",
+        "EDUCATED",
+        "VERY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH FOUR-LETTER '80S BANDS",
+      "words": [
+        "TOTORO",
+        "WHAMMY",
+        "ASIAGO",
+        "DEVOTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:37:39.763Z"
+}

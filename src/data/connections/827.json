@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 827,
+  "nytId": 868,
+  "date": "2025-09-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FLOORING OPTIONS",
+      "words": [
+        "CARPET",
+        "TILE",
+        "WOOD",
+        "LAMINATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BEACHY AREA",
+      "words": [
+        "STRAND",
+        "BANK",
+        "COAST",
+        "SHORE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ROMANTIC VIBE",
+      "words": [
+        "CONNECTION",
+        "CHEMISTRY",
+        "SPARK",
+        "FIREWORKS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MEMBER OF A CLASSIC BACKING BAND",
+      "words": [
+        "BANSHEE",
+        "PIP",
+        "HEARTBREAKER",
+        "WAILER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:07:20.464Z"
+}

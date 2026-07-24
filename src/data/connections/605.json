@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 605,
+  "nytId": 632,
+  "date": "2025-02-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A COMPENSATION PACKAGE",
+      "words": [
+        "BONUS",
+        "SALARY",
+        "INSURANCE",
+        "VACATION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INDICATION",
+      "words": [
+        "FLAG",
+        "TELL",
+        "GIVEAWAY",
+        "SIGN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS TO DO WITH A DECK OF CARDS",
+      "words": [
+        "FAN",
+        "CUT",
+        "DEAL",
+        "SHUFFLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “BILL” MIGHT REFER TO",
+      "words": [
+        "WILLIAM",
+        "BANKNOTE",
+        "BEAK",
+        "INVOICE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:47.557Z"
+}

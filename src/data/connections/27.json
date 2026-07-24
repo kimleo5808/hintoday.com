@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 27,
+  "nytId": 27,
+  "date": "2023-07-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HATS",
+      "words": [
+        "BERET",
+        "FEZ",
+        "BOWLER",
+        "FEDORA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ORGANS",
+      "words": [
+        "HEART",
+        "KIDNEY",
+        "LIVER",
+        "LUNG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A BOOK",
+      "words": [
+        "SPINE",
+        "JACKET",
+        "COVER",
+        "PAGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "JACK ___",
+      "words": [
+        "POT",
+        "ASS",
+        "RABBIT",
+        "KNIFE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:12:20.118Z"
+}

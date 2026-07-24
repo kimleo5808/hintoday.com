@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 235,
+  "nytId": 238,
+  "date": "2024-02-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MAKE SHORTER",
+      "words": [
+        "CUT",
+        "PARE",
+        "TRIM",
+        "CLIP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MUSCULAR",
+      "words": [
+        "BUILT",
+        "RIPPED",
+        "JACKED",
+        "SWOLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENTHUSIAST",
+      "words": [
+        "LOVER",
+        "BUFF",
+        "NUT",
+        "FAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WRINKLY THINGS",
+      "words": [
+        "PUG",
+        "BRAIN",
+        "PRUNE",
+        "WALNUT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:59.140Z"
+}

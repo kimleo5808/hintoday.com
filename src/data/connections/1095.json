@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1095,
+  "nytId": 1176,
+  "date": "2026-06-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TECHNIQUE",
+      "words": [
+        "FASHION",
+        "METHOD",
+        "WAY",
+        "MANNER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GROSS THINGS THAT FORM ON WET SURFACES",
+      "words": [
+        "FILM",
+        "SKIN",
+        "CRUST",
+        "SCUM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A THEATER",
+      "words": [
+        "STAGE",
+        "WINGS",
+        "PIT",
+        "CATWALK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COUNTED IN DOCUMENT WORD COUNTS",
+      "words": [
+        "PAGE",
+        "CHARACTER",
+        "WORD",
+        "LINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:44.213Z"
+}

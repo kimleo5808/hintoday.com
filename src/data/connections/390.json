@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 390,
+  "nytId": 412,
+  "date": "2024-07-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "YEARN",
+      "words": [
+        "YEN",
+        "LONG",
+        "PINE",
+        "DESIRE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAGAZINES",
+      "words": [
+        "MAD",
+        "O",
+        "FORTUNE",
+        "NATURE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHARACTERS IN BOND MOVIES",
+      "words": [
+        "BOND",
+        "Q",
+        "M",
+        "MONEYPENNY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT PRECEDE “POP” IN MUSIC GENRES",
+      "words": [
+        "POWER",
+        "EURO",
+        "K",
+        "BUBBLEGUM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:45.330Z"
+}

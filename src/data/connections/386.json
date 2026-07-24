@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 386,
+  "nytId": 409,
+  "date": "2024-07-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHOW THE WAY",
+      "words": [
+        "USHER",
+        "LEAD",
+        "DIRECT",
+        "GUIDE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCHEME",
+      "words": [
+        "STING",
+        "RACKET",
+        "CON",
+        "HUSTLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN ON A U.S. DOLLAR BILL",
+      "words": [
+        "PYRAMID",
+        "SEAL",
+        "WASHINGTON",
+        "EAGLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FIRST WORDS OF CANADIAN PROVINCES/TERRITORIES",
+      "words": [
+        "PRINCE",
+        "BRITISH",
+        "NOVA",
+        "NORTHWEST"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:35.690Z"
+}

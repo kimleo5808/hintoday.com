@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1106,
+  "nytId": 1186,
+  "date": "2026-06-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PRECIPITATION",
+      "words": [
+        "RAIN",
+        "SPRINKLES",
+        "SHOWERS",
+        "DRIZZLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOWLS OVER",
+      "words": [
+        "ROCKS",
+        "SURPRISES",
+        "FLOORS",
+        "STUNS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NBC SITCOMS",
+      "words": [
+        "SCRUBS",
+        "COMMUNITY",
+        "WINGS",
+        "FRIENDS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH KINDS OF INSULTS",
+      "words": [
+        "DIGGITY",
+        "SLAPDASH",
+        "DISSECT",
+        "BARBADOS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:15.315Z"
+}

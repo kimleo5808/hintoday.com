@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 231,
+  "nytId": 234,
+  "date": "2024-01-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HIGHEST POINT",
+      "words": [
+        "VERTEX",
+        "PEAK",
+        "CREST",
+        "SUMMIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "“CAN I GET YOUR ___?” (PHONE INFO REQUEST)",
+      "words": [
+        "CELL",
+        "NUMBER",
+        "CONTACT",
+        "DIGITS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MODIFIERS MEANING “SMALL”",
+      "words": [
+        "BABY",
+        "TOY",
+        "POCKET",
+        "MINI"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "INSIDE A SCRABBLE BOX",
+      "words": [
+        "BAG",
+        "TILES",
+        "BOARD",
+        "RACKS"
+      ]
+    }
+  ],
+  "purpleTrick": "Hidden word",
+  "updatedAt": "2026-07-24T15:27:47.828Z"
+}

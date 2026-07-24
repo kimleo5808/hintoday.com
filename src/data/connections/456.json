@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 456,
+  "nytId": 487,
+  "date": "2024-09-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GET RED IN THE FACE",
+      "words": [
+        "FLUSH",
+        "GLOW",
+        "BURN",
+        "BLUSH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONTINUOUS",
+      "words": [
+        "NONSTOP",
+        "SOLID",
+        "STRAIGHT",
+        "CONSECUTIVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FLAVOR ASSORTMENT",
+      "words": [
+        "FLIGHT",
+        "PLATTER",
+        "SAMPLER",
+        "TASTING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SITCOMS",
+      "words": [
+        "COACH",
+        "FULL HOUSE",
+        "BLOSSOM",
+        "COMMUNITY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:39:11.985Z"
+}

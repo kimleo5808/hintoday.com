@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 756,
+  "nytId": 797,
+  "date": "2025-07-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FIRED OBJECTS",
+      "words": [
+        "CHINA",
+        "WARE",
+        "POTTERY",
+        "CERAMICS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTICLE",
+      "words": [
+        "CRUMB",
+        "GRAIN",
+        "MORSEL",
+        "SHRED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DRS",
+      "words": [
+        "SEUSS",
+        "PEPPER",
+        "EVIL",
+        "DRE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH HOMOPHONES OF PARTS OF THE LEG",
+      "words": [
+        "DISNEY",
+        "DECAF",
+        "PRUSSIAN",
+        "CRYPTO"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:59:04.691Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 219,
+  "nytId": 221,
+  "date": "2024-01-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DECEIVE",
+      "words": [
+        "TRICK",
+        "FOOL",
+        "CON",
+        "DUPE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INSIDE INFO",
+      "words": [
+        "WORD",
+        "SKINNY",
+        "SCOOP",
+        "DOPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TILT TO ONE SIDE",
+      "words": [
+        "LIST",
+        "CANT",
+        "LEAN",
+        "SLOPE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS SPELLED WITH AN UPSIDE-DOWN CALCULATOR",
+      "words": [
+        "HELLO",
+        "EGGSHELL",
+        "GIGGLE",
+        "BOOB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:13.325Z"
+}

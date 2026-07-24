@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 632,
+  "nytId": 658,
+  "date": "2025-03-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ADJECTIVES FOR NICE SKIN",
+      "words": [
+        "FRESH",
+        "DEWY",
+        "SMOOTH",
+        "GLOWING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MESS OF HAIR",
+      "words": [
+        "MOP",
+        "TANGLE",
+        "THATCH",
+        "MAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DICKENS CHARACTERS",
+      "words": [
+        "BUCKET",
+        "SCROOGE",
+        "TWIST",
+        "PIP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ CHAIN",
+      "words": [
+        "DAISY",
+        "FOOD",
+        "MOUNTAIN",
+        "SUPPLY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:48:08.616Z"
+}

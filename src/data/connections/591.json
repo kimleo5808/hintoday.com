@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 591,
+  "nytId": 620,
+  "date": "2025-01-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TYPES OF ACADEMIC COURSES",
+      "words": [
+        "LAB",
+        "LECTURE",
+        "DISCUSSION",
+        "SEMINAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RESULTS OF SOME DIGGING",
+      "words": [
+        "DITCH",
+        "PIT",
+        "HOLE",
+        "TRENCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ONES WEARING ROBES",
+      "words": [
+        "BOXER",
+        "JUDGE",
+        "WIZARD",
+        "MONK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ UP",
+      "words": [
+        "BATTER",
+        "CHIN",
+        "LAWYER",
+        "BOTTOMS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:46:10.611Z"
+}

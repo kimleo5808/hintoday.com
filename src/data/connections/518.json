@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 518,
+  "nytId": 548,
+  "date": "2024-11-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BARREL-SHAPED CONTAINER",
+      "words": [
+        "DRUM",
+        "CASK",
+        "CYLINDER",
+        "TANK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GUIDE",
+      "words": [
+        "PILOT",
+        "USHER",
+        "STEER",
+        "SHEPHERD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "N.F.L. TEAM MEMBER",
+      "words": [
+        "RAVEN",
+        "COWBOY",
+        "JET",
+        "RAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT SWING",
+      "words": [
+        "GOLFER",
+        "PENDULUM",
+        "SALOON DOORS",
+        "SWING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:06.649Z"
+}

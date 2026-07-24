@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 516,
+  "nytId": 543,
+  "date": "2024-11-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ESCAPADE",
+      "words": [
+        "CAPER",
+        "EXPLOIT",
+        "ANTIC",
+        "STUNT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF PICKLES",
+      "words": [
+        "SWEET",
+        "DILL",
+        "SOUR",
+        "KOSHER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RISQUÉ",
+      "words": [
+        "BLUE",
+        "SPICY",
+        "ADULT",
+        "SUGGESTIVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CUT THE ___",
+      "words": [
+        "CHEESE",
+        "MUSTARD",
+        "DECK",
+        "CORD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:42:02.219Z"
+}

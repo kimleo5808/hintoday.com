@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 478,
+  "nytId": 506,
+  "date": "2024-10-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FLUSTERED STATE",
+      "words": [
+        "LATHER",
+        "SWEAT",
+        "STEW",
+        "TIZZY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FITNESS",
+      "words": [
+        "CONDITION",
+        "HEALTH",
+        "FORM",
+        "SHAPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAST-MOVING WATER",
+      "words": [
+        "CURRENT",
+        "RAPID",
+        "WAVE",
+        "CASCADE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DISHWASHER CYCLES",
+      "words": [
+        "QUICK",
+        "RINSE",
+        "NORMAL",
+        "SANITIZE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:14.780Z"
+}

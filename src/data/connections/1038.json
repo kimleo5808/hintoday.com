@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1038,
+  "nytId": 1123,
+  "date": "2026-04-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS STORED BY A BROWSER",
+      "words": [
+        "BOOKMARK",
+        "COOKIE",
+        "CACHE",
+        "HISTORY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOXING TERMS",
+      "words": [
+        "ROUND",
+        "BELL",
+        "GLOVES",
+        "RING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TILT",
+      "words": [
+        "LIST",
+        "TIP",
+        "PITCH",
+        "LEAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FREE___",
+      "words": [
+        "MASON",
+        "LANCE",
+        "WAY",
+        "STYLE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:32:12.379Z"
+}

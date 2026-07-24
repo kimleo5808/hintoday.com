@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 104,
+  "nytId": 104,
+  "date": "2023-09-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROBUST",
+      "words": [
+        "STRONG",
+        "SOUND",
+        "FIT",
+        "HEALTHY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DECLINE",
+      "words": [
+        "FALL",
+        "DROP",
+        "SINK",
+        "DIP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WATER SOURCES",
+      "words": [
+        "SPRING",
+        "TAP",
+        "FOUNTAIN",
+        "WELL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WOMEN SINGERS",
+      "words": [
+        "SWIFT",
+        "KEYS",
+        "SUMMER",
+        "NICKS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:16:09.317Z"
+}

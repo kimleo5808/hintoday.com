@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 747,
+  "nytId": 786,
+  "date": "2025-06-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IN FASHION",
+      "words": [
+        "CHIC",
+        "CURRENT",
+        "FRESH",
+        "HAPPENING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF AN ANGEL COSTUME",
+      "words": [
+        "HARP",
+        "WINGS",
+        "ROBE",
+        "HALO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "“SESAME STREET” FIGURES",
+      "words": [
+        "COUNT",
+        "BIRD",
+        "GROUCH",
+        "MONSTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BROTHERS",
+      "words": [
+        "BLUES",
+        "MARX",
+        "CHEMICAL",
+        "BLOOD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:58:40.710Z"
+}

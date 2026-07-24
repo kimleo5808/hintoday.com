@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1039,
+  "nytId": 1119,
+  "date": "2026-04-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GRADUATION GEAR",
+      "words": [
+        "TASSEL",
+        "GOWN",
+        "CAP",
+        "DIPLOMA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TEDIOUS UNDERTAKING",
+      "words": [
+        "HASSLE",
+        "GRIND",
+        "TRIAL",
+        "CHORE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OVERSIMPLISTIC",
+      "words": [
+        "FLIP",
+        "FACILE",
+        "TRITE",
+        "SHALLOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SHAPES OF CHESS PIECES",
+      "words": [
+        "CROWN",
+        "CASTLE",
+        "HORSE",
+        "MITER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:32:14.753Z"
+}

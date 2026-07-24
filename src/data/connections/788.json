@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 788,
+  "nytId": 827,
+  "date": "2025-08-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOUSE ACTIONS",
+      "words": [
+        "SCROLL",
+        "DRAG",
+        "CLICK",
+        "HOVER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PERFORATE",
+      "words": [
+        "BORE",
+        "POKE",
+        "PUNCH",
+        "PIERCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ONES WITH POINTY EARS",
+      "words": [
+        "DEVIL",
+        "VULCAN",
+        "ELF",
+        "BATMAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WIMBLEDON WINNERS",
+      "words": [
+        "BORG",
+        "KING",
+        "SINNER",
+        "GRAF"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:05:39.709Z"
+}

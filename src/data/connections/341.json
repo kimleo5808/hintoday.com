@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 341,
+  "nytId": 358,
+  "date": "2024-05-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CORRUPT",
+      "words": [
+        "DIRTY",
+        "BASE",
+        "LOW",
+        "VILE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "REACH OUT TO",
+      "words": [
+        "PING",
+        "TEXT",
+        "CONTACT",
+        "MESSAGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLASSIC STILL LIFE COMPONENTS",
+      "words": [
+        "FRUIT",
+        "PITCHER",
+        "TABLECLOTH",
+        "SKULL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEER ___",
+      "words": [
+        "PONG",
+        "GARDEN",
+        "BATTER",
+        "CAN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:28.813Z"
+}

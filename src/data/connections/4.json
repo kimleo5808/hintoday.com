@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 4,
+  "nytId": 4,
+  "date": "2023-06-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SNEAKER BRANDS",
+      "words": [
+        "PUMA",
+        "NIKE",
+        "REEBOK",
+        "ADIDAS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MUSICALS BEGINNING WITH “C”",
+      "words": [
+        "CATS",
+        "CAROUSEL",
+        "CHICAGO",
+        "CABARET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLEANING VERBS",
+      "words": [
+        "DUST",
+        "MOP",
+        "SWEEP",
+        "VACUUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ MAN SUPERHEROES",
+      "words": [
+        "SPIDER",
+        "IRON",
+        "SUPER",
+        "BAT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:01:04.299Z"
+}

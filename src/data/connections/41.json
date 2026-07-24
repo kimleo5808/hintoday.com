@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 41,
+  "nytId": 41,
+  "date": "2023-07-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BOTTLED WATER BRANDS",
+      "words": [
+        "FIJI",
+        "VOSS",
+        "DASANI",
+        "EVIAN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SLANG FOR COFFEE",
+      "words": [
+        "MUD",
+        "JOE",
+        "BREW",
+        "JAVA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ISLAND COUNTRIES",
+      "words": [
+        "PALAU",
+        "JAPAN",
+        "CUBA",
+        "MALTA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CEREAL MASCOTS",
+      "words": [
+        "POP",
+        "SAM",
+        "TONY",
+        "LUCKY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:12:58.416Z"
+}

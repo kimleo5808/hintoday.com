@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 504,
+  "nytId": 534,
+  "date": "2024-10-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SASSY",
+      "words": [
+        "FRESH",
+        "CUTE",
+        "WISE",
+        "SMART"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AMBIENCE",
+      "words": [
+        "AIR",
+        "QUALITY",
+        "MOOD",
+        "FEELING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNITS",
+      "words": [
+        "BEL",
+        "BAR",
+        "LUX",
+        "MOLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THE LITTLE ___",
+      "words": [
+        "PRINCE",
+        "MERMAID",
+        "TRAMP",
+        "RASCALS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:41:30.350Z"
+}

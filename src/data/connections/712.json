@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 712,
+  "nytId": 752,
+  "date": "2025-05-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUITE THE PARTY",
+      "words": [
+        "BLOWOUT",
+        "BASH",
+        "BLAST",
+        "RAVE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ONE’S CONSTITUTION",
+      "words": [
+        "FIBER",
+        "MAKEUP",
+        "NATURE",
+        "CHARACTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BRITISH IMPERIAL UNITS OF WEIGHT",
+      "words": [
+        "STONE",
+        "POUND",
+        "DRAM",
+        "OUNCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “CAT’S EYE” CAN BE USED TO DESCRIBE",
+      "words": [
+        "MARBLE",
+        "EYELINER",
+        "GLASSES",
+        "NEBULA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:01.723Z"
+}

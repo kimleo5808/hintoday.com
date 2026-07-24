@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 216,
+  "nytId": 218,
+  "date": "2024-01-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CREDENTIALS FOR ENTRY",
+      "words": [
+        "BADGE",
+        "PASS",
+        "TICKET",
+        "INVITE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRESIDE OVER",
+      "words": [
+        "RUN",
+        "DIRECT",
+        "CHAIR",
+        "LEAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AMERICAN FOOTBALL POSITIONS",
+      "words": [
+        "TACKLE",
+        "END",
+        "CENTER",
+        "SAFETY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "POSTPONE",
+      "words": [
+        "PUNT",
+        "TABLE",
+        "STALL",
+        "HOLD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:27:05.629Z"
+}

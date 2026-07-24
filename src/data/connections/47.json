@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 47,
+  "nytId": 47,
+  "date": "2023-07-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BIOMES",
+      "words": [
+        "FOREST",
+        "DESERT",
+        "TUNDRA",
+        "GRASSLAND"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LIZARDS",
+      "words": [
+        "GECKO",
+        "MONITOR",
+        "IGUANA",
+        "CHAMELEON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "YOGA POSES",
+      "words": [
+        "TREE",
+        "LOTUS",
+        "COBRA",
+        "WARRIOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DANCES WHEN DOUBLED",
+      "words": [
+        "GO",
+        "CAN",
+        "CHA",
+        "NAE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:17.514Z"
+}

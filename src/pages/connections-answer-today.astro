@@ -1,0 +1,279 @@
+---
+// Connections MONEY page — spoiler-safe hint ladder, the four colour-coded groups,
+// and the differentiator competitors skip: the purple (trap) group explained.
+// Indigo motif; leads with hint intent (biggest cluster) + answer. Public number
+// is our day-count from launch, not the NYT id.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import Countdown from '../components/Countdown.astro';
+import AdSlot from '../components/AdSlot.astro';
+import ConnectionsHints from '../components/ConnectionsHints.astro';
+import ConnectionsGrid from '../components/ConnectionsGrid.astro';
+import ConnectionsCard from '../components/ConnectionsCard.astro';
+import { getToday, getYesterday, allPuzzles, formatLongDate, formatShortDate, difficulty, purpleGroup } from '../lib/connections';
+
+const puzzle = getToday();
+const yesterday = getYesterday();
+const recent = allPuzzles().slice(0, 8);
+const longDate = formatLongDate(puzzle.date);
+const updated = formatShortDate(puzzle.updatedAt);
+const diff = difficulty(puzzle);
+const n = puzzle.puzzleNumber;
+const purple = purpleGroup(puzzle);
+const trickLabel = puzzle.purpleTrick ?? 'Lateral thinking';
+
+const path = '/connections-answer-today';
+const title = `Connections Hints Today – Answers & Groups #${n} | HinToday`;
+const description = `Today's NYT Connections hints and answers for #${n} (${longDate}): spoiler-safe group hints, the four colour-coded groups, the tricky purple group explained, and how to play.`;
+
+const faq = [
+  { q: `What are today's Connections answers?`, a: `Today's Connections (#${n}, ${longDate}) has four groups — yellow (easiest) to purple (hardest). Take a hint first, or open the "Reveal the four groups" box above for the full answer.` },
+  { q: 'What is the purple group in Connections today?', a: `The purple group is the trap — today it leans on ${trickLabel.toLowerCase()}. We break it down in the purple-group section above so you can see why the words connect.` },
+  { q: 'Is the Connections answer the same for everyone?', a: 'Yes — every player worldwide gets the same puzzle each day. It resets at midnight Eastern Time, when the next puzzle goes live.' },
+  { q: 'How many mistakes can you make in Connections?', a: 'Four. You group sixteen words into four sets of four, and a fifth wrong guess ends the game, so the trickiest (purple) group is where most streaks die.' },
+  { q: 'What number is today\'s Connections?', a: `Today's puzzle is Connections #${n}. We count from the first puzzle on June 12, 2023; note this differs from the internal id in NYT's data.` },
+  { q: 'Can I see past Connections answers?', a: 'Yes. Every past Connections puzzle stays in our free archive by date and number, with all four colour-coded groups.' },
+];
+
+const site = 'https://hintoday.com';
+const articleLd = { '@context': 'https://schema.org', '@type': 'Article', headline: `Connections Hints & Answer Today – #${n}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Connections', item: `${site}/connections/` }, { '@type': 'ListItem', position: 3, name: 'Answer Today', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path} keywords="connections hint, connections hints today, connections answer today, connections answers today, nyt connections hints, todays connections answer">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span> <a href="/connections/">Connections</a> <span>›</span> <span class="here">Answer Today</span>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="hero-eyebrow">Connections · #{n} · {longDate}</p>
+      <h1 class="hero-title">Connections Hints &amp; Answer Today</h1>
+      <p class="hero-date">Updated {updated} · new puzzle daily at midnight ET</p>
+      <p class="hero-sub">Spoiler-safe <strong>hints</strong> first, then today's four <strong>groups</strong> — plus the tricky purple group explained.</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#answer"><Icon name="unlock" size={18} /> Jump to the groups</a>
+        <a class="btn-hero-ghost" href="#hints">Start with hints →</a>
+      </div>
+    </header>
+
+    <p class="authority">Connections is the daily NYT game where you sort <strong>16 words into 4 groups</strong> of four. Groups run <strong>yellow</strong> (easiest) → green → blue → <strong>purple</strong> (the trickiest). You get four mistakes.</p>
+
+    <div class="facts" aria-label="Spoiler-free facts">
+      <div class="fact"><span class="fact-k">Puzzle</span><span class="fact-v">#{n}</span></div>
+      <div class="fact"><span class="fact-k">Editor</span><span class="fact-v fact-cap">{puzzle.editor ?? '—'}</span></div>
+      <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+      <div class="fact"><span class="fact-k">Trap group</span><span class="fact-v fact-cap">Purple</span></div>
+    </div>
+
+    <section class="answer-panel" aria-label="Today's hints">
+      <div class="ap-head"><h2 id="hints">Today's Connections Hints</h2></div>
+      <p class="ap-lead">Open the hints one at a time — difficulty, then the four themes, then a starter word for each.</p>
+      <ConnectionsHints puzzle={puzzle} />
+    </section>
+
+    <!-- ⭐ The four groups (the answer) -->
+    <section class="grid-wrap" aria-label="Today's groups">
+      <h2>Today's Connections Groups</h2>
+      <p class="lead-p">The full answer, colour-coded by difficulty — hidden until you reveal it.</p>
+      <ConnectionsGrid puzzle={puzzle} />
+    </section>
+
+    <!-- ⭐ Purple group explained (the differentiator) -->
+    <section class="purple-wrap" aria-label="Purple group explained">
+      <h2>The Purple Group, Explained</h2>
+      <p class="lead-p">Purple is where most solves fall apart. Here's the trick behind it (spoiler).</p>
+      <details class="purple-card">
+        <summary><span class="pc-tag">{trickLabel}</span><span>Show the purple group breakdown</span></summary>
+        <div class="purple-body">
+          <p class="purple-title">{purple?.title}</p>
+          <p class="purple-words">{purple?.words.join(' · ')}</p>
+          <p class="purple-note">
+            {puzzle.purpleTrick
+              ? `The connection hinges on ${puzzle.purpleTrick.toLowerCase()} — the words don't share an obvious topic, so read them for the wordplay rather than the meaning.`
+              : `These four share a subtle link that isn't a plain category — when three groups fall into place, the leftover four are the purple set even if you can't name the theme.`}
+          </p>
+        </div>
+      </details>
+    </section>
+
+    <AdSlot label="top" />
+
+    {yesterday && (
+      <a class="yday-card card" href="/connections-yesterday">
+        <span class="yc-badge">#{yesterday.puzzleNumber}</span>
+        <div class="yc-body">
+          <span class="yc-kicker">Yesterday · Connections</span>
+          <span class="yc-name">Puzzle #{yesterday.puzzleNumber}</span>
+          <span class="yc-meta">{formatLongDate(yesterday.date)} · see all four groups</span>
+        </div>
+        <span class="yc-arrow" aria-hidden="true">→</span>
+      </a>
+    )}
+
+    <section class="recent" aria-label="Recent Connections answers">
+      <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Connections answers</h3></div>
+      <ul class="pgrid">
+        {recent.map((p, i) => (<li><ConnectionsCard puzzle={p} href={i === 0 ? '/connections-answer-today' : `/connections/${p.puzzleNumber}`} isToday={i === 0} /></li>))}
+      </ul>
+      <div class="recent-more"><a class="btn-viewall" href="/connections/archive">View all Connections answers →</a></div>
+    </section>
+
+    <section class="cd-wrap" aria-label="Next puzzle">
+      <h2>When Does the Next Connections Reset?</h2>
+      <p class="lead-p">Connections rolls over at <strong>midnight Eastern Time</strong>. Here's the countdown to the next puzzle.</p>
+      <Countdown game="Connections" />
+    </section>
+
+    <div class="divider" role="presentation"><span>Connections guide</span></div>
+
+    <section class="guide" aria-label="How to play">
+      <h2>How to Play Connections</h2>
+      <p>Connections gives you a 4×4 grid of sixteen words and asks you to sort them into four hidden groups of four. Each group shares a connection — a category, a theme, or a piece of wordplay — and you have just four mistakes before the game ends.</p>
+      <h3>Grouping the words</h3>
+      <p>Select four words you think belong together and submit. A correct group locks in with its colour; a wrong guess costs you one of four lives. The groups are ranked by difficulty: yellow is easiest, then green and blue, and purple is the trickiest.</p>
+      <h3>Why it's harder than it looks</h3>
+      <p>The catch is overlap. Words are chosen so several could plausibly fit more than one group, and the purple group often relies on wordplay rather than meaning. Solving the three easier groups first is the safest route to the purple four.</p>
+    </section>
+
+    <section class="guide" aria-label="Strategy">
+      <h2>Best Connections Strategy</h2>
+      <p>Because you only get four mistakes, the winning move is to lock in what you're sure of and use elimination for the rest.</p>
+      <h3>Solve from yellow, finish with purple</h3>
+      <p>Start with the group you're most confident about — usually yellow. Every correct group removes four words and narrows the overlaps, so by the time you reach purple the leftover four are often forced, even if you can't name their connection.</p>
+      <h3>Watch for the overlap traps</h3>
+      <p>Before you submit, ask whether any of your four words could belong to another group. The puzzle is built around those red herrings, so a word that "obviously" fits is exactly the one to double-check.</p>
+    </section>
+
+    <section class="guide" aria-label="Tips">
+      <h2>Tips to Solve Connections Faster</h2>
+      <ul class="tips">
+        <li><strong>Sort the sure things first.</strong> Lock the group you're confident about before touching the ambiguous words.</li>
+        <li><strong>Count the candidates.</strong> If five words fit one theme, one of them belongs elsewhere — that's the puzzle's trap.</li>
+        <li><strong>Save purple for last.</strong> Three correct groups usually force the fourth, wordplay and all.</li>
+        <li><strong>Read purple for wordplay.</strong> Homophones, hidden words, and added letters beat topic-matching.</li>
+        <li><strong>Take a hint before guessing blind.</strong> One theme clue is cheaper than a lost life.</li>
+      </ul>
+    </section>
+
+    <section class="guide" aria-label="Common mistakes">
+      <h2>Common Connections Mistakes to Avoid</h2>
+      <ul class="tips">
+        <li><strong>Guessing the obvious group first.</strong> The most "obvious" four often contain a decoy meant for another set.</li>
+        <li><strong>Ignoring the purple wordplay.</strong> If a group won't resolve by meaning, it's probably a homophone, hidden word, or letter trick.</li>
+        <li><strong>Burning guesses early.</strong> With only four mistakes, a wild stab on a shaky group can end the run before purple.</li>
+        <li><strong>Confusing it with other word games.</strong> Connections is the grouping game; the five-letter guess is Wordle.</li>
+      </ul>
+    </section>
+
+    <section class="guide faq" aria-label="FAQ">
+      <h2>Connections Answer FAQ</h2>
+      <div class="faq-list">
+        {faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}
+      </div>
+    </section>
+
+    <footer class="byline">
+      <p><strong>HinToday Puzzle Desk</strong> — we publish daily Connections hints and answers with the four colour-coded groups and the purple trap explained. Updated {updated}.</p>
+    </footer>
+
+    <nav class="more" aria-label="More Connections">
+      <ul>
+        {yesterday && <li><a href="/connections-yesterday">Yesterday's Connections answers</a></li>}
+        <li><a href="/connections/archive">Browse the full Connections archive</a></li>
+        <li><a href="/connections/">What is Connections &amp; how to play</a></li>
+        <li><a href="/wordle-answer-today">Today's Wordle answer</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .hero-eyebrow, .hero-title, .hero-date, .hero-sub, .hero-cta { animation: ht-fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .hero-eyebrow { animation-delay: 0.05s; } .hero-title { animation-delay: 0.12s; } .hero-date { animation-delay: 0.2s; } .hero-sub { animation-delay: 0.27s; } .hero-cta { animation-delay: 0.34s; }
+
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+
+    /* Connections indigo motif */
+    .hero { margin: 0.8rem 0 1rem; padding: clamp(1.6rem, 4vw, 2.6rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #4f46e5, #4338ca); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.74rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.7rem; padding-bottom: 0.5rem; display: inline-block; border-bottom: 2px solid transparent; border-image: linear-gradient(90deg, #c7d2fe, #a5b4fc, #818cf8) 1; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-date { font-family: var(--font-mono); font-size: 0.86rem; opacity: 0.9; margin: 0 0 1rem; }
+    .hero-sub { font-size: 1.05rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 56ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #4338ca; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+
+    .authority { font-size: 0.82rem; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.6rem 0.9rem; margin: 0 0 1.4rem; }
+
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; } .fact-cap { font-size: 1rem; line-height: 1.2; }
+
+    .answer-panel { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: var(--shadow-sm); margin: 0 0 1.4rem; }
+    .ap-head h2 { margin: 0; } .ap-lead { color: var(--muted); font-size: 0.96rem; margin: 0.4rem 0 0; }
+
+    .grid-wrap, .purple-wrap { margin: 1.4rem 0; scroll-margin-top: 80px; }
+    .grid-wrap h2, .purple-wrap h2 { margin: 0 0 0.3rem; }
+    .lead-p { color: var(--muted); font-size: 0.96rem; margin: 0 0 0.9rem; }
+
+    .purple-card { border: 1px solid color-mix(in srgb, #b072c0 45%, var(--line)); border-left: 5px solid #b072c0; border-radius: var(--radius-sm); background: var(--card); box-shadow: var(--shadow-sm); }
+    .purple-card > summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; gap: 0.7rem; }
+    .purple-card > summary::-webkit-details-marker { display: none; }
+    .purple-card > summary::after { content: '＋'; margin-left: auto; color: var(--muted); font-weight: 700; }
+    .purple-card[open] > summary::after { content: '－'; }
+    .pc-tag { font-size: 0.62rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #fff; background: #b072c0; padding: 0.22rem 0.55rem; border-radius: 6px; }
+    .purple-body { padding: 0 1.2rem 1.2rem; }
+    .purple-title { margin: 0.2rem 0 0.2rem; font-weight: 800; font-size: 1.05rem; }
+    .purple-words { margin: 0 0 0.6rem; font-weight: 800; color: #8e44ad; }
+    .purple-note { margin: 0; font-size: 0.95rem; color: var(--muted); max-width: var(--read); }
+
+    .yday-card { display: flex; align-items: center; gap: 1rem; padding: 1.1rem 1.3rem; margin: 1.4rem 0; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .yday-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #4f46e5 35%, var(--line)); }
+    .yc-badge { font-family: var(--font-mono); font-weight: 800; font-size: 1rem; color: #4338ca; background: #e0e7ff; padding: 0.5rem 0.7rem; border-radius: 10px; flex: 0 0 auto; }
+    .yc-body { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; }
+    .yc-kicker { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .yc-name { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
+    .yc-meta { font-size: 0.9rem; color: var(--muted); }
+    .yc-arrow { margin-left: auto; font-size: 1.3rem; color: #4f46e5; flex: 0 0 auto; }
+
+    .recent { margin: 1.4rem 0; } .recent-head { margin-bottom: 0.8rem; }
+    .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .recent-head h3 :global(svg) { color: #4f46e5; }
+    .pgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); } .pgrid li { display: flex; }
+    .recent-more { text-align: center; margin-top: 1.5rem; }
+    .btn-viewall { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.95rem; color: #4f46e5; padding: 0.7rem 1.5rem; border: 1px solid color-mix(in srgb, #4f46e5 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); }
+    .btn-viewall:hover { text-decoration: none; background: color-mix(in srgb, #4f46e5 8%, var(--card)); transform: translateY(-2px); }
+
+    .cd-wrap { margin: 2rem 0; } .cd-wrap h2 { margin-bottom: 0.3rem; }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #c7d2fe, #a5b4fc, #6366f1, #4338ca); opacity: 0.6; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); } .guide h3 { margin: 1.2rem 0 0.3rem; } .guide p { font-size: 1rem; line-height: 1.65; max-width: var(--read); }
+    .tips { padding-left: 1.2rem; } .tips li { margin: 0.45rem 0; font-size: 1rem; line-height: 1.55; max-width: var(--read); }
+
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+
+    .byline { margin-top: 2rem; padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg-soft); }
+    .byline p { margin: 0; font-size: 0.9rem; color: var(--muted); max-width: var(--read); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
+
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</BaseLayout>

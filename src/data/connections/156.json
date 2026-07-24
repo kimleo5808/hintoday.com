@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 156,
+  "nytId": 156,
+  "date": "2023-11-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BASIC EMOTIONS",
+      "words": [
+        "HAPPINESS",
+        "FEAR",
+        "ANGER",
+        "SURPRISE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIT OF VOCAL FANFARE",
+      "words": [
+        "PRESTO",
+        "VOILA",
+        "BEHOLD",
+        "TADA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OBTAIN",
+      "words": [
+        "WIN",
+        "LAND",
+        "GET",
+        "SECURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ ANT",
+      "words": [
+        "FIRE",
+        "ADAM",
+        "RED",
+        "CARPENTER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:23:55.268Z"
+}

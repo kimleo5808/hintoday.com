@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1073,
+  "nytId": 1151,
+  "date": "2026-05-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS BABIES DO",
+      "words": [
+        "NURSE",
+        "CRY",
+        "BABBLE",
+        "TEETHE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MODIFY DECEPTIVELY",
+      "words": [
+        "COOK",
+        "DOCTOR",
+        "FUDGE",
+        "ALTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "JUDY BLUME BOOKS",
+      "words": [
+        "FOREVER",
+        "SUPERFUDGE",
+        "BLUBBER",
+        "DEENIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FISH MINUS A LETTER",
+      "words": [
+        "SALON",
+        "SURGEON",
+        "TROT",
+        "FOUNDER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:47.657Z"
+}

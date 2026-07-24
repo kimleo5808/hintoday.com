@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1057,
+  "nytId": 1134,
+  "date": "2026-05-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOME STRUCTURES",
+      "words": [
+        "HOUSE",
+        "GARAGE",
+        "SHED",
+        "PORCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSOCIATED WITH 1960S COUNTERCULTURE",
+      "words": [
+        "ACID",
+        "COMMUNE",
+        "HIPPIE",
+        "FREE LOVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMOUS REVOLUTIONS IN HISTORY",
+      "words": [
+        "GREEN",
+        "FRENCH",
+        "INDUSTRIAL",
+        "SEXUAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GESTURES MADE WITH THE INDEX AND MIDDLE FINGERS",
+      "words": [
+        "PEACE",
+        "FINGERS CROSSED",
+        "BUNNY EARS",
+        "AIR QUOTES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:05.427Z"
+}

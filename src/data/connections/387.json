@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 387,
+  "nytId": 410,
+  "date": "2024-07-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PACK (AWAY) FOR FUTURE USE",
+      "words": [
+        "STORE",
+        "SQUIRREL",
+        "STASH",
+        "STOW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ADJECTIVES FOR ASSETS",
+      "words": [
+        "LIQUID",
+        "FIXED",
+        "TOXIC",
+        "FROZEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LATIN WORDS",
+      "words": [
+        "CAVEAT",
+        "QUID",
+        "VOX",
+        "ERGO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ GAME",
+      "words": [
+        "SQUID",
+        "ARCADE",
+        "NUMBERS",
+        "BLAME"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:35:37.901Z"
+}

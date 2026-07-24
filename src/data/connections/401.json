@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 401,
+  "nytId": 422,
+  "date": "2024-07-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "IN A BAD MOOD",
+      "words": [
+        "SHORT",
+        "CROSS",
+        "TESTY",
+        "SURLY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXPERIMENTAL",
+      "words": [
+        "PILOT",
+        "TRIAL",
+        "EXPLORATORY",
+        "PRELIMINARY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STARTS OF BROADWAY MUSICALS",
+      "words": [
+        "KINKY",
+        "FIDDLER",
+        "MERRILY",
+        "JERSEY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PETER ___",
+      "words": [
+        "PAN",
+        "RABBIT",
+        "PARKER",
+        "PIPER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:36:19.505Z"
+}

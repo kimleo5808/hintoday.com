@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 769,
+  "nytId": 808,
+  "date": "2025-07-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SOURCES OF DRINKING WATER",
+      "words": [
+        "TAP",
+        "WELL",
+        "SPRING",
+        "RAIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS YOU CAN DO WITH A FOOTBALL",
+      "words": [
+        "SNAP",
+        "SPIKE",
+        "PASS",
+        "PUNT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SHARP FASTENERS",
+      "words": [
+        "TACK",
+        "BRAD",
+        "NAIL",
+        "PIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF TEENAGE MUTANT NINJA TURTLES",
+      "words": [
+        "RAP",
+        "LEO",
+        "DON",
+        "MIC"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:59:43.176Z"
+}

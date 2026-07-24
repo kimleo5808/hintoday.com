@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 590,
+  "nytId": 619,
+  "date": "2025-01-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PUTDOWN",
+      "words": [
+        "CRACK",
+        "SLIGHT",
+        "DIG",
+        "BARB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SMALL LIKENESS",
+      "words": [
+        "MINIATURE",
+        "DOLL",
+        "FIGURE",
+        "MODEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "USED TO CLEAR SNOW",
+      "words": [
+        "SALT",
+        "SAND",
+        "SHOVEL",
+        "PLOW"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DOCTORS IN POP CULTURE",
+      "words": [
+        "OCTOPUS",
+        "PEPPER",
+        "WHO",
+        "NO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:08.063Z"
+}

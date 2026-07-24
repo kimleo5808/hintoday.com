@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1078,
+  "nytId": 1161,
+  "date": "2026-05-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FARM FIXTURES",
+      "words": [
+        "PEN",
+        "SHED",
+        "STABLE",
+        "COOP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LABOR PROTEST ACTIONS",
+      "words": [
+        "STRIKE",
+        "MARCH",
+        "RALLY",
+        "PICKET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OBJECTS USED IN RITUAL PERFORMANCES",
+      "words": [
+        "RATTLE",
+        "STAFF",
+        "MASK",
+        "DRUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "POSSESSIVE ADJECTIVES PLUS A LETTER",
+      "words": [
+        "HISS",
+        "HERB",
+        "ITSY",
+        "MYA"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:39:00.114Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 383,
+  "nytId": 403,
+  "date": "2024-06-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TYPES OF BAGS",
+      "words": [
+        "MESSENGER",
+        "CLUTCH",
+        "TOTE",
+        "SATCHEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WIGGLE ROOM",
+      "words": [
+        "LICENSE",
+        "SLACK",
+        "FREEDOM",
+        "LATITUDE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INDICATION TO PROCEED",
+      "words": [
+        "WORD",
+        "PROMPT",
+        "SIGNAL",
+        "CUE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "UNDERWEAR IN THE SINGULAR",
+      "words": [
+        "BRIEF",
+        "SHORT",
+        "DRAWER",
+        "BOXER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:35:28.982Z"
+}

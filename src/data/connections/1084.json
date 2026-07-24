@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1084,
+  "nytId": 1165,
+  "date": "2026-05-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"IN YOUR DREAMS\"",
+      "words": [
+        "IMPOSSIBLE",
+        "SORRY",
+        "NEVER",
+        "NO WAY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SENSIBLE",
+      "words": [
+        "LUCID",
+        "SOUND",
+        "RIGHT",
+        "CLEAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TYPOGRAPHICAL SYMBOLS",
+      "words": [
+        "PIPE",
+        "BRACE",
+        "TILDE",
+        "CARET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SONG OF THE YEAR NOMINEES AT THE FIRST GRAMMY AWARDS",
+      "words": [
+        "WITCHCRAFT",
+        "FEVER",
+        "GIGI",
+        "VOLARE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:39:16.085Z"
+}

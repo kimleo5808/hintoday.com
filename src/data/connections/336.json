@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 336,
+  "nytId": 355,
+  "date": "2024-05-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLAYFULLY POKE FUN AT",
+      "words": [
+        "KID",
+        "NEEDLE",
+        "RIB",
+        "TEASE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CUTS OF BEEF",
+      "words": [
+        "ROUND",
+        "CHUCK",
+        "FLANK",
+        "LOIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ACRONYMS/INITIALISMS",
+      "words": [
+        "MIA",
+        "OMG",
+        "PIN",
+        "RAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COCKTAILS MINUS PLACE NAMES",
+      "words": [
+        "MAMA",
+        "MULE",
+        "SLING",
+        "LIBRE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:33:15.346Z"
+}

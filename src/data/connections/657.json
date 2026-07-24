@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 657,
+  "nytId": 689,
+  "date": "2025-03-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MATERIALS ASSOCIATED WITH FANCY DINING",
+      "words": [
+        "SILVER",
+        "CRYSTAL",
+        "CHINA",
+        "LINEN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF SHORTS",
+      "words": [
+        "BIKE",
+        "BOXER",
+        "BERMUDA",
+        "CARGO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NOUNS IN A FAMOUS PALINDROME",
+      "words": [
+        "PANAMA",
+        "MAN",
+        "PLAN",
+        "CANAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MOVIES FROM 1985",
+      "words": [
+        "CLUE",
+        "COMMANDO",
+        "BRAZIL",
+        "WITNESS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:54:25.978Z"
+}

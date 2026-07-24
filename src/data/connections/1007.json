@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1007,
+  "nytId": 1079,
+  "date": "2026-03-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HYPNOTIC STATE",
+      "words": [
+        "HAZE",
+        "SPELL",
+        "TRANCE",
+        "DREAM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STARTING WITH PREFIXES MEANING \"TWO\"",
+      "words": [
+        "BINARY",
+        "DUOLINGO",
+        "DIOXIDE",
+        "TWILIGHT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FICTIONAL INSPECTORS",
+      "words": [
+        "GADGET",
+        "MORSE",
+        "CLOUSEAU",
+        "JAVERT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN FEMALE ANIMALS",
+      "words": [
+        "NIGHTMARE",
+        "HOOTENANNY",
+        "LICHEN",
+        "MOSCOW"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:30:47.068Z"
+}

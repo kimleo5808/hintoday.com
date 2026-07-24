@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 672,
+  "nytId": 706,
+  "date": "2025-04-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STEAL",
+      "words": [
+        "SWIPE",
+        "POCKET",
+        "PINCH",
+        "NICK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ATTENDANCE STATUS",
+      "words": [
+        "PRESENT",
+        "ABSENT",
+        "LATE",
+        "EXCUSED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FONT-MODIFYING WORDS",
+      "words": [
+        "ROMAN",
+        "TYPEWRITER",
+        "SANS",
+        "GOTHIC"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BERRY",
+      "words": [
+        "CAPER",
+        "ELDER",
+        "LOGAN",
+        "GOOSE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:55:07.647Z"
+}

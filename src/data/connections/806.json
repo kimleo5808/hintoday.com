@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 806,
+  "nytId": 846,
+  "date": "2025-08-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PREDICAMENT",
+      "words": [
+        "JAM",
+        "FIX",
+        "MESS",
+        "PICKLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SMALL SPHERICAL THINGS",
+      "words": [
+        "PEARL",
+        "POM-POM",
+        "PEA",
+        "MOTHBALL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PIPE-SMOKING ACCESSORIES",
+      "words": [
+        "FILTER",
+        "PIPE CLEANER",
+        "TAMPER",
+        "LIGHTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"DOWN\" MIGHT MEAN",
+      "words": [
+        "FEATHERS",
+        "WILLING",
+        "GUZZLE",
+        "SAD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:25.517Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 659,
+  "nytId": 691,
+  "date": "2025-03-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONSUMED",
+      "words": [
+        "PUT AWAY",
+        "ATE",
+        "HAD",
+        "TOOK IN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ALSO",
+      "words": [
+        "TOO",
+        "BESIDES",
+        "TO BOOT",
+        "AS WELL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ATM OPTIONS",
+      "words": [
+        "DEPOSIT",
+        "BALANCE",
+        "TRANSFER",
+        "WITHDRAWAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___PLAY",
+      "words": [
+        "FORE",
+        "WORD",
+        "SCREEN",
+        "HORSE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:54:31.473Z"
+}

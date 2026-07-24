@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 169,
+  "nytId": 169,
+  "date": "2023-11-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CARRY A TUNE",
+      "words": [
+        "HUM",
+        "SING",
+        "WHISTLE",
+        "SCAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WHOLE AMOUNT",
+      "words": [
+        "GROSS",
+        "COUNT",
+        "SUM",
+        "TOTAL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOJITO INGREDIENTS",
+      "words": [
+        "SODA",
+        "MINT",
+        "LIME",
+        "RUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT ARE “STICKY”",
+      "words": [
+        "STICK",
+        "GUM",
+        "TAPE",
+        "GLUE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:24:30.271Z"
+}

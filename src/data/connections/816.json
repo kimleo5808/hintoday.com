@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 816,
+  "nytId": 864,
+  "date": "2025-09-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WHAT YOU MIGHT SEE ON A CHRISTMAS TREE",
+      "words": [
+        "CANDY CANE",
+        "ANGEL",
+        "TINSEL",
+        "STRING LIGHTS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CLEAN UP, AS A PHOTOGRAPH",
+      "words": [
+        "AIRBRUSH",
+        "FIX",
+        "TOUCH UP",
+        "PHOTOSHOP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FRENCH FOOD WORDS",
+      "words": [
+        "PAIN",
+        "PAMPLEMOUSSE",
+        "VINAIGRETTE",
+        "CORNICHON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH CELLS",
+      "words": [
+        "HONEYCOMB",
+        "ORGANISM",
+        "SOLAR PANEL",
+        "SPREADSHEET"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:06:51.948Z"
+}

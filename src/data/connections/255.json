@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 255,
+  "nytId": 259,
+  "date": "2024-02-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PESTERS",
+      "words": [
+        "BUGS",
+        "HOUNDS",
+        "BADGERS",
+        "NAGS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TONY WINNERS FOR BEST MUSICAL",
+      "words": [
+        "COMPANY",
+        "CATS",
+        "CABARET",
+        "ANNIE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THEY HAVE KEYS",
+      "words": [
+        "SUPER",
+        "COMPUTER",
+        "PIANO",
+        "TESTS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SCHOOL OF ___",
+      "words": [
+        "FISH",
+        "HARD KNOCKS",
+        "ROCK",
+        "THOUGHT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:29:01.387Z"
+}

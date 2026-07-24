@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 268,
+  "nytId": 273,
+  "date": "2024-03-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "POP MEGASTARS",
+      "words": [
+        "SWIFT",
+        "MARS",
+        "GRANDE",
+        "STYLES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "METHOD",
+      "words": [
+        "VEHICLE",
+        "MEANS",
+        "MEDIUM",
+        "CHANNEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNLIKELY, AS CHANCES",
+      "words": [
+        "SMALL",
+        "OUTSIDE",
+        "SLIM",
+        "REMOTE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LIVING ___",
+      "words": [
+        "LARGE",
+        "LEGEND",
+        "ROOM",
+        "PROOF"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:29:43.774Z"
+}

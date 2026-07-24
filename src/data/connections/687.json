@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 687,
+  "nytId": 715,
+  "date": "2025-04-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HAIR PRODUCTS",
+      "words": [
+        "MOUSSE",
+        "SPRAY",
+        "WAX",
+        "GEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "AUSTERE",
+      "words": [
+        "BARE",
+        "PLAIN",
+        "SPARE",
+        "SIMPLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CLUES AT A CRIME SCENE",
+      "words": [
+        "HAIR",
+        "TIRE MARK",
+        "FIBER",
+        "FINGERPRINT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WEARY",
+      "words": [
+        "DRAIN",
+        "TIRE",
+        "BORE",
+        "EXHAUST"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:55:47.612Z"
+}

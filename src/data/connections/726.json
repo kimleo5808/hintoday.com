@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 726,
+  "nytId": 763,
+  "date": "2025-06-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NEWSPAPER JOBS",
+      "words": [
+        "REPORTER",
+        "PHOTOGRAPHER",
+        "EDITOR",
+        "COLUMNIST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EVERYDAY",
+      "words": [
+        "STANDARD",
+        "ROUTINE",
+        "REGULAR",
+        "COMMON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT “CON” MIGHT MEAN",
+      "words": [
+        "CONVENTION",
+        "CRIMINAL",
+        "DRAWBACK",
+        "SWINDLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH KINDS OF DOGS",
+      "words": [
+        "SHADOWBOXER",
+        "NEWSHOUND",
+        "TRENDSETTER",
+        "SNICKERDOODLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:44.211Z"
+}

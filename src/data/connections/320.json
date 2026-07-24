@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 320,
+  "nytId": 328,
+  "date": "2024-04-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "REFINED SENSIBILITY",
+      "words": [
+        "TASTE",
+        "GRACE",
+        "STYLE",
+        "ELEGANCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CATCH SOME RAYS",
+      "words": [
+        "SUN",
+        "TAN",
+        "BAKE",
+        "BASK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EMOTIONALLY SWAY",
+      "words": [
+        "MOVE",
+        "TOUCH",
+        "AFFECT",
+        "IMPACT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "NUMBERS WITH FIRST LETTERS REPLACED BY “S”",
+      "words": [
+        "SINE",
+        "SEN",
+        "SOUR",
+        "SIGHT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:32:25.592Z"
+}

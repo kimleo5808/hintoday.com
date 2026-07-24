@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 713,
+  "nytId": 751,
+  "date": "2025-05-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BABY GEAR",
+      "words": [
+        "STROLLER",
+        "MONITOR",
+        "BOTTLE",
+        "BIB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF PANTS MINUS \"S\"",
+      "words": [
+        "JOGGER",
+        "SLACK",
+        "CAPRI",
+        "JEAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NEW YORK SPORTS TEAM MEMBERS",
+      "words": [
+        "JET",
+        "NET",
+        "RANGER",
+        "MET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BLACK WOMEN AUTHORS",
+      "words": [
+        "WALKER",
+        "HOOKS",
+        "BUTLER",
+        "GAY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:57:06.683Z"
+}

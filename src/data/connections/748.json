@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 748,
+  "nytId": 790,
+  "date": "2025-06-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS A DOG CAN FETCH",
+      "words": [
+        "BALL",
+        "STICK",
+        "BONE",
+        "FRISBEE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GREAT MANY",
+      "words": [
+        "SCORE",
+        "HOST",
+        "DROVE",
+        "LOAD"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "POSSIBLE RESULTS OF A TRAFFIC VIOLATION",
+      "words": [
+        "BOOT",
+        "POINTS",
+        "TOW",
+        "TICKET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "INDUSTRIAL REVOLUTION INVENTORS",
+      "words": [
+        "SINGER",
+        "DIESEL",
+        "BELL",
+        "WATT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:58:42.959Z"
+}

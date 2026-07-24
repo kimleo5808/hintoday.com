@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 52,
+  "nytId": 52,
+  "date": "2023-08-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPUTER EQUIPMENT",
+      "words": [
+        "SPEAKER",
+        "MOUSE",
+        "MONITOR",
+        "KEYBOARD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RODENTS",
+      "words": [
+        "RAT",
+        "VOLE",
+        "HAMSTER",
+        "GERBIL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSICAL INSTRUMENTS",
+      "words": [
+        "HORN",
+        "TRIANGLE",
+        "HARP",
+        "ORGAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SYNONYMS FOR COMPLAIN",
+      "words": [
+        "CARP",
+        "GROUSE",
+        "MOAN",
+        "GRIPE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:13:31.066Z"
+}

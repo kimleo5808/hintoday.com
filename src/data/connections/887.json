@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 887,
+  "nytId": 930,
+  "date": "2025-11-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EVALUATE",
+      "words": [
+        "RATE",
+        "JUDGE",
+        "GRADE",
+        "REVIEW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RADIO TUNING OPTIONS",
+      "words": [
+        "FREQUENCY",
+        "BAND",
+        "STATION",
+        "CHANNEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ACTION FILM SUBGENRES",
+      "words": [
+        "BUDDY",
+        "DISASTER",
+        "SUPERHERO",
+        "MARTIAL ARTS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CLASSIC '90S ACTION FILMS",
+      "words": [
+        "HEAT",
+        "SPEED",
+        "ARMAGEDDON",
+        "HARD BOILED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:28.723Z"
+}

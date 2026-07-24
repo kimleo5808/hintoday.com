@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 384,
+  "nytId": 405,
+  "date": "2024-06-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOMOPHONES",
+      "words": [
+        "TO",
+        "TWO",
+        "TUE",
+        "TOO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONNECT",
+      "words": [
+        "WED",
+        "COUPLE",
+        "TIE",
+        "UNITE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SITUATED",
+      "words": [
+        "SAT",
+        "PUT",
+        "LAID",
+        "PLACED"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___FLOWER",
+      "words": [
+        "MAY",
+        "SUN",
+        "WALL",
+        "WILD"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:35:31.254Z"
+}

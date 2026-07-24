@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 531,
+  "nytId": 562,
+  "date": "2024-11-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TELLING OF EVENTS",
+      "words": [
+        "ACCOUNT",
+        "STORY",
+        "CHRONICLE",
+        "DESCRIPTION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SECRETED BY TREES",
+      "words": [
+        "LATEX",
+        "GUM",
+        "SAP",
+        "RESIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS ON STICKS",
+      "words": [
+        "BALL-IN-CUP",
+        "LOLLIPOP",
+        "COTTON SWAB",
+        "CORN DOG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BLACK OR RED",
+      "words": [
+        "BALANCE SHEET",
+        "CHECKERS",
+        "LICORICE",
+        "ROULETTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:44.155Z"
+}

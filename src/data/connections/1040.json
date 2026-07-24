@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1040,
+  "nytId": 1120,
+  "date": "2026-04-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TEASE",
+      "words": [
+        "RIDE",
+        "NEEDLE",
+        "ROAST",
+        "RIB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THERMOSTAT SETTINGS",
+      "words": [
+        "COOL",
+        "FAN",
+        "AUTO",
+        "HEAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURES OF A CATWOMAN COSTUME",
+      "words": [
+        "WHIP",
+        "MASK",
+        "BODYSUIT",
+        "CLAWS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TRAINING ___",
+      "words": [
+        "CAMP",
+        "WHEELS",
+        "DAY",
+        "BRA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:32:17.008Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 628,
+  "nytId": 662,
+  "date": "2025-02-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BE INDECISIVE",
+      "words": [
+        "YO-YO",
+        "WAFFLE",
+        "HESITATE",
+        "WAVER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LOVELY PERSON",
+      "words": [
+        "PEACH",
+        "DOLL",
+        "ANGEL",
+        "DEAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LUCIDITY",
+      "words": [
+        "MARBLES",
+        "MIND",
+        "SENSE",
+        "WITS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COMPONENTS OF METAPHORS FOR THINGS THAT CAN’T BE UNDONE",
+      "words": [
+        "EGG",
+        "TOOTHPASTE",
+        "GENIE",
+        "BELL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:47:57.628Z"
+}

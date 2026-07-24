@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 477,
+  "nytId": 507,
+  "date": "2024-09-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COOK WITH HEAT AND WATER",
+      "words": [
+        "STEAM",
+        "BLANCH",
+        "BOIL",
+        "POACH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMMON PERFUME INGREDIENTS",
+      "words": [
+        "ROSE",
+        "VANILLA",
+        "MUSK",
+        "AMBERGRIS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHARACTERS WITH PET DOGS",
+      "words": [
+        "DOROTHY",
+        "SHAGGY",
+        "CHARLIE",
+        "WALLACE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CAPITAL CITY HOMOPHONES",
+      "words": [
+        "ROAM",
+        "SOPHIA",
+        "KETO",
+        "SOUL"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:40:12.549Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 486,
+  "nytId": 515,
+  "date": "2024-10-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EFFERVESCENCE",
+      "words": [
+        "BUBBLES",
+        "FIZZ",
+        "FOAM",
+        "FROTH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BURGEON",
+      "words": [
+        "PROGRESS",
+        "BLOSSOM",
+        "MATURE",
+        "DEVELOP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSIC PUBLICATIONS",
+      "words": [
+        "SPIN",
+        "PITCHFORK",
+        "MOJO",
+        "BILLBOARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH TABLEWARE",
+      "words": [
+        "JACKKNIFE",
+        "BUTTERCUP",
+        "BOILERPLATE",
+        "WITHERSPOON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:36.057Z"
+}

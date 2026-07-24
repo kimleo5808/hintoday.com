@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 881,
+  "nytId": 919,
+  "date": "2025-11-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BLOCK, AS AN OPENING",
+      "words": [
+        "STOP",
+        "SEAL",
+        "PLUG",
+        "CLOSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PUT FORWARD, AS AN ANNOUNCEMENT",
+      "words": [
+        "DELIVER",
+        "PRESENT",
+        "GIVE",
+        "PRONOUNCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF LANGUAGE",
+      "words": [
+        "SIGN",
+        "BODY",
+        "PROGRAMMING",
+        "SPOKEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER \"I\"",
+      "words": [
+        "SPY",
+        "ROBOT",
+        "BEAM",
+        "CHING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:20:08.585Z"
+}

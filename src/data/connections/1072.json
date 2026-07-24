@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1072,
+  "nytId": 1152,
+  "date": "2026-05-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOMOPHONES",
+      "words": [
+        "PÈRE",
+        "PEAR",
+        "PAIR",
+        "PARE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RUPTURE",
+      "words": [
+        "POP",
+        "SPLIT",
+        "BLOW",
+        "CRACK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MLB PLAYER",
+      "words": [
+        "PADRE",
+        "ROYAL",
+        "RED",
+        "TWIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FRUIT ANAGRAMS",
+      "words": [
+        "WIKI",
+        "LUMP",
+        "CHEAP",
+        "EARP"
+      ]
+    }
+  ],
+  "purpleTrick": "Anagram",
+  "updatedAt": "2026-07-24T16:38:44.715Z"
+}

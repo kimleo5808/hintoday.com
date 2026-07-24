@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 521,
+  "nytId": 551,
+  "date": "2024-11-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS THAT ARE YELLOW",
+      "words": [
+        "MUSTARD",
+        "LEMON",
+        "MINION",
+        "CANARY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BUILDING ADD-ONS",
+      "words": [
+        "WING",
+        "ADDITION",
+        "EXTENSION",
+        "ANNEX"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONCERNS FOR A DENTIST",
+      "words": [
+        "TARTAR",
+        "CALCULUS",
+        "PLAQUE",
+        "CAVITY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS THAT SEEM LONGER WRITTEN THAN SPOKEN",
+      "words": [
+        "WEDNESDAY",
+        "WORCESTERSHIRE",
+        "COLONEL",
+        "PHARAOH"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:16.673Z"
+}

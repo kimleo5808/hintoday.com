@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 914,
+  "nytId": 971,
+  "date": "2025-12-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS SEEN IN A YARD",
+      "words": [
+        "GNOME",
+        "GRILL",
+        "SHED",
+        "SPRINKLER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANAGRAMS",
+      "words": [
+        "SERA",
+        "EARS",
+        "SEAR",
+        "ARES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LETTER HOMOPHONES",
+      "words": [
+        "QUE",
+        "QUEUE",
+        "ELLE",
+        "ARE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DUST ___",
+      "words": [
+        "BUNNY",
+        "DEVIL",
+        "BOWL",
+        "JACKET"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:26:39.451Z"
+}

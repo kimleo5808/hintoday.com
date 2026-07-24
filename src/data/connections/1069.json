@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1069,
+  "nytId": 1143,
+  "date": "2026-05-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NAVIGATE THROUGH, AS A RIVER",
+      "words": [
+        "CROSS",
+        "FORD",
+        "WADE",
+        "TRAVERSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MULTI-TIME NBA MVPS",
+      "words": [
+        "JORDAN",
+        "BIRD",
+        "CURRY",
+        "JAMES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NON-PALINDROMIC WORDS IN A FAMOUS PALINDROME",
+      "words": [
+        "SAW",
+        "ELBA",
+        "WAS",
+        "ABLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF KINDS OF DOGS, FAMILIARLY",
+      "words": [
+        "PITT",
+        "PALM",
+        "CIAO",
+        "PEEK"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:38:36.891Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 123,
+  "nytId": 123,
+  "date": "2023-10-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONCEAL",
+      "words": [
+        "MASK",
+        "BLOCK",
+        "HIDE",
+        "COVER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A WATCH",
+      "words": [
+        "CROWN",
+        "DIAL",
+        "HAND",
+        "STRAP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WONDER WOMAN’S COSTUME",
+      "words": [
+        "SWORD",
+        "TIARA",
+        "LASSO",
+        "SHIELD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT CAN RUN",
+      "words": [
+        "NOSE",
+        "FAUCET",
+        "MASCARA",
+        "CANDIDATE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:17:09.495Z"
+}

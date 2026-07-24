@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 147,
+  "nytId": 147,
+  "date": "2023-11-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNCHANGING",
+      "words": [
+        "STABLE",
+        "EVEN",
+        "LEVEL",
+        "STEADY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LONG, SHARP OBJECTS",
+      "words": [
+        "PIN",
+        "LANCE",
+        "SKEWER",
+        "SPIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSIC PUBLICATIONS",
+      "words": [
+        "SPIN",
+        "PITCHFORK",
+        "ROLLING STONE",
+        "BILLBOARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS WITH NUMERICAL PREFIXES",
+      "words": [
+        "BICYCLE",
+        "TRILOGY",
+        "UNIFORM",
+        "QUADRANT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:23:31.308Z"
+}

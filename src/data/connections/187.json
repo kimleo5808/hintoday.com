@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 187,
+  "nytId": 183,
+  "date": "2023-12-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CURMUDGEON",
+      "words": [
+        "CRAB",
+        "CRANK",
+        "GRUMP",
+        "GROUCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GET LOW",
+      "words": [
+        "DUCK",
+        "STOOP",
+        "CROUCH",
+        "SQUAT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NATIONAL SYMBOLS",
+      "words": [
+        "MOTTO",
+        "SEAL",
+        "FLAG",
+        "ANTHEM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SWINDLER",
+      "words": [
+        "SHARK",
+        "QUACK",
+        "CROOK",
+        "CHEAT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:25:27.610Z"
+}

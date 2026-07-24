@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 315,
+  "nytId": 317,
+  "date": "2024-04-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EMBODIMENT",
+      "words": [
+        "IDEAL",
+        "MODEL",
+        "EXAMPLE",
+        "SYMBOL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RELATED TO TRAINS",
+      "words": [
+        "TRACK",
+        "CONDUCTOR",
+        "CAR",
+        "STATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STARTING WITH THE SAME SOUND",
+      "words": [
+        "SYMPHONY",
+        "CYMBAL",
+        "SIMMER",
+        "SCIMITAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "EAR___",
+      "words": [
+        "DRUM",
+        "WIG",
+        "WAX",
+        "MARK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:32:06.730Z"
+}

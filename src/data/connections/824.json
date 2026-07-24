@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 824,
+  "nytId": 861,
+  "date": "2025-09-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENTREATY",
+      "words": [
+        "CALL",
+        "BID",
+        "APPEAL",
+        "PETITION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONTACT INFO",
+      "words": [
+        "NUMBER",
+        "EMAIL",
+        "ADDRESS",
+        "NAME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CAMERA LENSES",
+      "words": [
+        "ZOOM",
+        "TELEPHOTO",
+        "MACRO",
+        "FISHEYE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BODIES OF WATER PLUS STARTING LETTER",
+      "words": [
+        "EBAY",
+        "DRIVER",
+        "FLAKE",
+        "FINLET"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:07:11.981Z"
+}

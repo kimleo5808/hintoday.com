@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 781,
+  "nytId": 814,
+  "date": "2025-07-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FIRST ___",
+      "words": [
+        "NATIONS",
+        "RESPONDER",
+        "LADY",
+        "AID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SECOND ___",
+      "words": [
+        "NATURE",
+        "FIDDLE",
+        "GUESS",
+        "COMING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THIRD ___",
+      "words": [
+        "ROCK",
+        "EYE",
+        "PARTY",
+        "RAIL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LAST ___",
+      "words": [
+        "STRAW",
+        "LAUGH",
+        "RESORT",
+        "SUPPER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:00:16.231Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 421,
+  "nytId": 446,
+  "date": "2024-08-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SURVIVE",
+      "words": [
+        "HACK IT",
+        "MAKE DO",
+        "MANAGE",
+        "GET BY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF GREETING CARDS",
+      "words": [
+        "BIRTHDAY",
+        "THANK YOU",
+        "GET WELL",
+        "CONGRATULATIONS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ARE WE CLEAR?",
+      "words": [
+        "GET IT",
+        "SEE",
+        "UNDERSTAND",
+        "CAPISCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS AFTER “EYE”",
+      "words": [
+        "CANDY",
+        "CONTACT",
+        "WITNESS",
+        "SHADOW"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:37:19.616Z"
+}

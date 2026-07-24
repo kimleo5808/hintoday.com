@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 993,
+  "nytId": 1036,
+  "date": "2026-02-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CRAVING",
+      "words": [
+        "ITCH",
+        "DESIRE",
+        "THIRST",
+        "URGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "JOBS THAT INVOLVE TRAVELING",
+      "words": [
+        "SALESMAN",
+        "PILOT",
+        "ROADIE",
+        "CRUISE DIRECTOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NAME HOMOPHONES",
+      "words": [
+        "KNEEL",
+        "TAILOR",
+        "EARNEST",
+        "RUSTLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ASTRONOMICAL TERMS PLUS A LETTER",
+      "words": [
+        "START",
+        "COMETH",
+        "SUNG",
+        "NOVAK"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-07-24T16:30:10.469Z"
+}

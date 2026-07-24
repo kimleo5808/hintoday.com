@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 614,
+  "nytId": 645,
+  "date": "2025-02-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOLLYCODDLE",
+      "words": [
+        "HUMOR",
+        "BABY",
+        "PAMPER",
+        "INDULGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS A RATTLESNAKE DOES",
+      "words": [
+        "RATTLE",
+        "HISS",
+        "SHED",
+        "SLITHER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS SAID TO AN UNSUSPECTING PERSON",
+      "words": [
+        "SURPRISE",
+        "BOO",
+        "GOTCHA",
+        "GUESS WHO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF BODIES OF WATER",
+      "words": [
+        "SEE",
+        "STRAIGHT",
+        "CREAK",
+        "BAE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:47:13.613Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 488,
+  "nytId": 520,
+  "date": "2024-10-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHERISH",
+      "words": [
+        "RELISH",
+        "TREASURE",
+        "VALUE",
+        "SAVOR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "QUICK JUMP IN THE POOL",
+      "words": [
+        "SPLASH",
+        "DIP",
+        "DIVE",
+        "SWIM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ADDITIONAL BENEFIT",
+      "words": [
+        "EXTRA",
+        "GRAVY",
+        "BONUS",
+        "FROSTING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BRASHNESS",
+      "words": [
+        "NERVE",
+        "SAUCE",
+        "BRASS",
+        "CHEEK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:40:41.436Z"
+}

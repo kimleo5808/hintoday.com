@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1103,
+  "nytId": 1189,
+  "date": "2026-06-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FITNESS CLASS TYPES",
+      "words": [
+        "BARRE",
+        "BOOTCAMP",
+        "PILATES",
+        "AEROBICS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DEMEANOR",
+      "words": [
+        "CARRIAGE",
+        "BEARING",
+        "ATTITUDE",
+        "PRESENCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PEACE ACTIVISTS",
+      "words": [
+        "KING",
+        "TUTU",
+        "MANDELA",
+        "GANDHI"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TOOLS MINUS LAST TWO LETTERS",
+      "words": [
+        "WREN",
+        "PLIE",
+        "HAMM",
+        "JIGS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:05.227Z"
+}

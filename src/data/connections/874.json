@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 874,
+  "nytId": 905,
+  "date": "2025-11-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TAKE TO COURT",
+      "words": [
+        "FILE",
+        "SUE",
+        "CHARGE",
+        "INDICT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BLACK",
+      "words": [
+        "RAVEN",
+        "JET",
+        "INKY",
+        "PITCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SECOND IN A FAMOUS REAL-LIFE DUO",
+      "words": [
+        "CLYDE",
+        "HARDY",
+        "TELLER",
+        "CHER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "RODENTS WHO ARE FIRST IN A CARTOON DUO",
+      "words": [
+        "PINKY",
+        "CHIP",
+        "ROCKY",
+        "ITCHY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:19:47.062Z"
+}

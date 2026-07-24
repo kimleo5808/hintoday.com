@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 889,
+  "nytId": 933,
+  "date": "2025-11-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TECHNIQUE",
+      "words": [
+        "SCHOOL",
+        "APPROACH",
+        "PHILOSOPHY",
+        "METHOD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RUN-OF-THE-MILL",
+      "words": [
+        "PEDESTRIAN",
+        "EVERYDAY",
+        "BANAL",
+        "HUMDRUM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STRIPY THINGS",
+      "words": [
+        "BARCODE",
+        "ZEBRA",
+        "RUGBY SHIRT",
+        "IBM LOGO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS ON MONOPOLY SQUARES",
+      "words": [
+        "TAX",
+        "RAILROAD",
+        "AVENUE",
+        "PARKING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:25:34.857Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 830,
+  "nytId": 870,
+  "date": "2025-09-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INTO IT",
+      "words": [
+        "WILLING",
+        "GAME",
+        "DOWN",
+        "EAGER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FURNISH",
+      "words": [
+        "READY",
+        "OUTFIT",
+        "PREPARE",
+        "EQUIP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ORGS WITH STARS IN THEIR LOGOS",
+      "words": [
+        "NASA",
+        "N.F.L.",
+        "PARAMOUNT",
+        "SUBARU"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF GENESIS FIGURES",
+      "words": [
+        "ABLE",
+        "NOAA",
+        "CANE",
+        "EAVE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:07:31.427Z"
+}

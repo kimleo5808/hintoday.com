@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 114,
+  "nytId": 114,
+  "date": "2023-10-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LONG-HAIRED ANIMALS",
+      "words": [
+        "AFGHAN",
+        "YAK",
+        "ANGORA",
+        "ALPACA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRATTLE ON",
+      "words": [
+        "JABBER",
+        "BLATHER",
+        "CHAT",
+        "GAB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SNEAKER BRANDS",
+      "words": [
+        "PUMA",
+        "JORDAN",
+        "CONVERSE",
+        "VANS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BALLOON",
+      "words": [
+        "SPEECH",
+        "WATER",
+        "LEAD",
+        "TRIAL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:16:39.337Z"
+}

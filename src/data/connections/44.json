@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 44,
+  "nytId": 44,
+  "date": "2023-07-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STATES OF MATTER",
+      "words": [
+        "SOLID",
+        "PLASMA",
+        "GAS",
+        "LIQUID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EDIT MENU COMMANDS",
+      "words": [
+        "PASTE",
+        "CUT",
+        "UNDO",
+        "COPY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DEFEAT BADLY",
+      "words": [
+        "TRASH",
+        "CRUSH",
+        "SHELLAC",
+        "ROUT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ANAGRAMS",
+      "words": [
+        "SLATE",
+        "TESLA",
+        "STALE",
+        "LEAST"
+      ]
+    }
+  ],
+  "purpleTrick": "Anagram",
+  "updatedAt": "2026-07-24T15:13:06.860Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 913,
+  "nytId": 965,
+  "date": "2025-12-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"MY GOODNESS!\"",
+      "words": [
+        "DEAR",
+        "GRACIOUS",
+        "MERCY",
+        "HEAVENS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IMITATION",
+      "words": [
+        "COPY",
+        "DUMMY",
+        "FAKE",
+        "DUPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONFECTION",
+      "words": [
+        "SWEET",
+        "SUCKER",
+        "CANDY",
+        "LOLLY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"Y\" MIGHT MEAN",
+      "words": [
+        "WHY",
+        "YES",
+        "YEAR",
+        "YELLOW"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:37.257Z"
+}

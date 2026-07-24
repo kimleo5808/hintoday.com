@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 882,
+  "nytId": 915,
+  "date": "2025-11-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERSONAL GROOMING ITEMS",
+      "words": [
+        "MIRROR",
+        "TWEEZERS",
+        "BRUSH",
+        "NAIL FILE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PACKED",
+      "words": [
+        "COMPACT",
+        "DENSE",
+        "TIGHT",
+        "THICK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PONDER",
+      "words": [
+        "NOODLE",
+        "MUSE",
+        "REFLECT",
+        "DELIBERATE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH BIRD HOMOPHONES",
+      "words": [
+        "CRONUT",
+        "CRANIUM",
+        "PUFNSTUF",
+        "LUNAR"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:20:10.815Z"
+}

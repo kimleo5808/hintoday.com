@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 529,
+  "nytId": 556,
+  "date": "2024-11-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF SHIRTS",
+      "words": [
+        "POLO",
+        "OXFORD",
+        "TEE",
+        "FLANNEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPHERES IN MILK TEA",
+      "words": [
+        "BOBA",
+        "BUBBLE",
+        "PEARL",
+        "TAPIOCA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MARINE INVERTEBRATES, FAMILIARLY",
+      "words": [
+        "STAR",
+        "SPONGE",
+        "CORAL",
+        "JELLY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF PASTA NAMES",
+      "words": [
+        "FETT",
+        "PENN",
+        "TORTE",
+        "ZIT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:42:38.861Z"
+}

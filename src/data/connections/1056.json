@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1056,
+  "nytId": 1124,
+  "date": "2026-05-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CLAIRVOYANT",
+      "words": [
+        "MENTAL",
+        "PSYCHIC",
+        "EXTRASENSORY",
+        "TELEPATHIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STAGED PERFORMANCES",
+      "words": [
+        "PLAY",
+        "MUSICAL",
+        "OPERA",
+        "BALLET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "U.S. CABINET DEPARTMENTS",
+      "words": [
+        "TREASURY",
+        "INTERIOR",
+        "STATE",
+        "EDUCATION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH NEWSPAPER NAMES",
+      "words": [
+        "POST-IT",
+        "HERALDRY",
+        "TIMES TABLES",
+        "GLOBETROTTER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:38:00.599Z"
+}

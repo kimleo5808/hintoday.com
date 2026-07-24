@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1048,
+  "nytId": 1138,
+  "date": "2026-04-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PIZZA INGREDIENTS",
+      "words": [
+        "TOMATO SAUCE",
+        "DOUGH",
+        "CHEESE",
+        "PEPPERONI"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSOCIATED WITH OCTOPUSES",
+      "words": [
+        "INTELLIGENCE",
+        "INK",
+        "SUCTION CUPS",
+        "ARMS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THEY HAVE BLADES",
+      "words": [
+        "HELICOPTER",
+        "ICE SKATES",
+        "GRASS",
+        "LAWN MOWER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"CAB\" MIGHT REFER TO",
+      "words": [
+        "TAXI",
+        "RED WINE",
+        "CABIN",
+        "CALLOWAY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:37:41.843Z"
+}

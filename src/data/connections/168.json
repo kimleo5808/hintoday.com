@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 168,
+  "nytId": 168,
+  "date": "2023-11-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MUNICIPALITIES",
+      "words": [
+        "CITY",
+        "TOWN",
+        "VILLAGE",
+        "COUNTY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BLENDER BUTTONS",
+      "words": [
+        "PULSE",
+        "GRIND",
+        "CHOP",
+        "PUREE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FINANCIAL TERMS",
+      "words": [
+        "CAPITAL",
+        "EQUITY",
+        "INTEREST",
+        "STOCK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ LEAGUE",
+      "words": [
+        "JUSTICE",
+        "IVY",
+        "LITTLE",
+        "PREMIER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:24:27.986Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 821,
+  "nytId": 856,
+  "date": "2025-09-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FINISHED",
+      "words": [
+        "COMPLETE",
+        "OVER",
+        "THROUGH",
+        "DONE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH SHELLS",
+      "words": [
+        "EGG",
+        "SNAIL",
+        "HARD TACO",
+        "M&M"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SWIG",
+      "words": [
+        "SLUG",
+        "BELT",
+        "GULP",
+        "SHOT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___DOG",
+      "words": [
+        "BULL",
+        "LAP",
+        "WATCH",
+        "UNDER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:07:05.163Z"
+}

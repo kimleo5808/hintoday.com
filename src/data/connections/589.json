@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 589,
+  "nytId": 612,
+  "date": "2025-01-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TAKE ON, AS A RESPONSIBILITY",
+      "words": [
+        "BEAR",
+        "SHOULDER",
+        "HANDLE",
+        "ASSUME"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CORNERS",
+      "words": [
+        "CROOK",
+        "ELBOW",
+        "BEND",
+        "ANGLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH POPEYE",
+      "words": [
+        "SPINACH",
+        "ANCHOR",
+        "PIPE",
+        "FOREARM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ SHEET",
+      "words": [
+        "COOKIE",
+        "CHEAT",
+        "FITTED",
+        "BALANCE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:46:05.808Z"
+}

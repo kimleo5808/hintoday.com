@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 332,
+  "nytId": 347,
+  "date": "2024-05-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHADES OF RED",
+      "words": [
+        "ROSE",
+        "CHERRY",
+        "RUBY",
+        "BRICK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LITTLE BIT OF A BEVERAGE",
+      "words": [
+        "SPRINKLE",
+        "DROP",
+        "SPOT",
+        "SPLASH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHOICEST",
+      "words": [
+        "PICK",
+        "CREAM",
+        "TOP",
+        "BEST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BATH",
+      "words": [
+        "SPONGE",
+        "BIRD",
+        "MUD",
+        "BUBBLE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:33:03.834Z"
+}

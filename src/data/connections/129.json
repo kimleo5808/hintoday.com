@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 129,
+  "nytId": 129,
+  "date": "2023-10-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SOMETHING TIRESOME",
+      "words": [
+        "YAWN",
+        "DRAG",
+        "SNOOZE",
+        "BORE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIT OF WIND",
+      "words": [
+        "PUFF",
+        "DRAFT",
+        "BREEZE",
+        "GUST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PIQUANCY",
+      "words": [
+        "KICK",
+        "BITE",
+        "ZIP",
+        "TANG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SINGULAR OF THINGS SEEN IN PAIRS",
+      "words": [
+        "BOXER",
+        "PANT",
+        "GOGGLE",
+        "TONG"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:17:29.863Z"
+}

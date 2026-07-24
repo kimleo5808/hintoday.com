@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 256,
+  "nytId": 266,
+  "date": "2024-02-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DOG SOUNDS",
+      "words": [
+        "WHINE",
+        "BARK",
+        "GROWL",
+        "HOWL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DEPARTMENT",
+      "words": [
+        "WING",
+        "BRANCH",
+        "ARM",
+        "CHAPTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ORIGIN",
+      "words": [
+        "ROOT",
+        "CRADLE",
+        "FONT",
+        "SOURCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "COLORS WITH THEIR FIRST LETTERS CHANGED",
+      "words": [
+        "CLUE",
+        "FROWN",
+        "PREEN",
+        "MELLOW"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:29:03.763Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 88,
+  "nytId": 88,
+  "date": "2023-09-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROCKY HORROR PICTURE SHOW",
+      "words": [
+        "HORROR",
+        "PICTURE",
+        "SHOW",
+        "ROCKY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WHO FRAMED ROGER RABBIT",
+      "words": [
+        "ROGER",
+        "WHO",
+        "FRAMED",
+        "RABBIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHEN HARRY MET SALLY",
+      "words": [
+        "HARRY",
+        "MET",
+        "WHEN",
+        "SALLY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MAD MAX FURY ROAD",
+      "words": [
+        "FURY",
+        "MAX",
+        "MAD",
+        "ROAD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:15:16.905Z"
+}

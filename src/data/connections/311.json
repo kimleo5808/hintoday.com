@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 311,
+  "nytId": 318,
+  "date": "2024-04-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UPRIGHT SUPPORT",
+      "words": [
+        "POST",
+        "COLUMN",
+        "POLE",
+        "PILLAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HEED, AS RULES",
+      "words": [
+        "MIND",
+        "REGARD",
+        "FOLLOW",
+        "OBSERVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ALLOTMENT",
+      "words": [
+        "SHARE",
+        "STAKE",
+        "INTEREST",
+        "PERCENTAGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "GATHERED BY SPIES",
+      "words": [
+        "DIRT",
+        "INTELLIGENCE",
+        "SECRETS",
+        "INFORMATION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:31:53.924Z"
+}

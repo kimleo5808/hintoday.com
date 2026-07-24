@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 59,
+  "nytId": 59,
+  "date": "2023-08-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNSPECIFIED QUANTITIES",
+      "words": [
+        "SOME",
+        "FEW",
+        "HANDFUL",
+        "SEVERAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CELESTIAL OBJECTS",
+      "words": [
+        "MOON",
+        "COMET",
+        "PLANET",
+        "ASTEROID"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NEWSPAPERS",
+      "words": [
+        "GLOBE",
+        "POST",
+        "SUN",
+        "JOURNAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FRUIT HOMOPHONES",
+      "words": [
+        "LYME",
+        "PAIR",
+        "PLUMB",
+        "MELLON"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T15:13:51.690Z"
+}

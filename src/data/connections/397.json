@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 397,
+  "nytId": 415,
+  "date": "2024-07-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SCHOOL FACILITIES",
+      "words": [
+        "LIBRARY",
+        "LAB",
+        "GYM",
+        "AUDITORIUM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROULETTE BETS",
+      "words": [
+        "ODD",
+        "RED",
+        "BLACK",
+        "EVEN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH “DOVE”",
+      "words": [
+        "CHOCOLATE",
+        "SOAP",
+        "PIGEON",
+        "PEACE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ GOOSE",
+      "words": [
+        "MOTHER",
+        "GREY",
+        "GOLDEN",
+        "SILLY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:36:08.477Z"
+}

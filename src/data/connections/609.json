@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 609,
+  "nytId": 643,
+  "date": "2025-02-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MASSIVE",
+      "words": [
+        "SUPER",
+        "JUMBO",
+        "MONSTER",
+        "GIANT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "USED WHEN SERVING SOUP",
+      "words": [
+        "BOWL",
+        "SPOON",
+        "POT",
+        "LADLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SOMEBODY",
+      "words": [
+        "PARTY",
+        "PERSON",
+        "CHARACTER",
+        "INDIVIDUAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SCI-FI FRANCHISES",
+      "words": [
+        "TRON",
+        "ALIEN",
+        "DUNE",
+        "AVATAR"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:46:58.358Z"
+}

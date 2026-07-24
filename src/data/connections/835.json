@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 835,
+  "nytId": 879,
+  "date": "2025-09-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHEERFUL",
+      "words": [
+        "BRIGHT",
+        "BOUNCY",
+        "MERRY",
+        "SUNNY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "\"RUBBER BABY BUGGY BUMPER\"",
+      "words": [
+        "BUMPER",
+        "RUBBER",
+        "BUGGY",
+        "BABY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF LUGGAGE",
+      "words": [
+        "ROLLER",
+        "HARD-SHELL",
+        "DUFFEL",
+        "CARRY-ON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TITLE CHARACTERS IN '80S MOVIES",
+      "words": [
+        "FERRIS",
+        "PEE-WEE",
+        "HEATHER",
+        "INDIANA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:07:44.604Z"
+}

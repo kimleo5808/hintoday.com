@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1037,
+  "nytId": 1113,
+  "date": "2026-04-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SEEN OUTSIDE A THEATER",
+      "words": [
+        "VELVET ROPE",
+        "MARQUEE",
+        "BOX OFFICE",
+        "TICKET LINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ACCESSORIES FOR A MAGICIAN",
+      "words": [
+        "MAGIC WAND",
+        "CAPE",
+        "HANDKERCHIEF",
+        "RABBIT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TV SHOW TITLE SURNAMES",
+      "words": [
+        "LASSO",
+        "HOUSE",
+        "MONTANA",
+        "SOPRANO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THEY HAVE CAPS",
+      "words": [
+        "MUSHROOM",
+        "PEN",
+        "CAMERA LENS",
+        "BASEBALL PLAYER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:32:10.160Z"
+}

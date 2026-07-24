@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 918,
+  "nytId": 974,
+  "date": "2025-12-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TOURNAMENT ROUNDS",
+      "words": [
+        "QUARTER",
+        "SEMI",
+        "FINAL",
+        "QUALIFIER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ENORMOUS",
+      "words": [
+        "MONSTER",
+        "BUMPER",
+        "GIANT",
+        "TITANIC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DISREPUTABLE ESTABLISHMENT",
+      "words": [
+        "DUMP",
+        "JOINT",
+        "HOLE",
+        "DIVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"C\" MIGHT MEAN",
+      "words": [
+        "SEE",
+        "ONE HUNDRED",
+        "CELSIUS",
+        "COLD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:26:50.361Z"
+}

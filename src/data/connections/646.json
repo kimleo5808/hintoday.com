@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 646,
+  "nytId": 683,
+  "date": "2025-03-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXCEPTIONAL",
+      "words": [
+        "SINGULAR",
+        "SPECIAL",
+        "UNIQUE",
+        "REMARKABLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GERMAN WORDS",
+      "words": [
+        "KINDER",
+        "DIE",
+        "ANGST",
+        "WURST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLURAL ANIMALS IDENTICAL TO THEIR SINGULAR FORMS",
+      "words": [
+        "DEER",
+        "SHEEP",
+        "SQUID",
+        "SHRIMP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PLURAL WORDS THAT ARE VERY DIFFERENT FROM THEIR SINGULAR FORMS",
+      "words": [
+        "DICE",
+        "OXEN",
+        "LICE",
+        "MICE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:53:54.019Z"
+}

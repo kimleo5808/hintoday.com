@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1091,
+  "nytId": 1169,
+  "date": "2026-06-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PILLAR",
+      "words": [
+        "POST",
+        "SHAFT",
+        "STAKE",
+        "POLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INDICATE, AS EMOTIONS",
+      "words": [
+        "EXPRESS",
+        "REGISTER",
+        "DISPLAY",
+        "BETRAY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF LIZARDS",
+      "words": [
+        "DRAGON",
+        "MONITOR",
+        "SKINK",
+        "BASILISK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TABLE",
+      "words": [
+        "DINNER",
+        "ROUND",
+        "TIMES",
+        "DRAFTING"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:39:33.967Z"
+}

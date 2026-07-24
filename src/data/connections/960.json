@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 960,
+  "nytId": 995,
+  "date": "2026-01-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXPLOIT",
+      "words": [
+        "MILK",
+        "SQUEEZE",
+        "FLEECE",
+        "DRAIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DAUNT",
+      "words": [
+        "COW",
+        "RATTLE",
+        "RUFFLE",
+        "BUFFALO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ICONIC ACTRESSES",
+      "words": [
+        "FOSTER",
+        "FIELD",
+        "CLOSE",
+        "WEAVER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MAMMALS MINUS LAST LETTER",
+      "words": [
+        "BADGE",
+        "RABBI",
+        "MOOS",
+        "GOA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:41.810Z"
+}

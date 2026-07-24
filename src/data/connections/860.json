@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 860,
+  "nytId": 901,
+  "date": "2025-10-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GLIDE",
+      "words": [
+        "SKATE",
+        "COAST",
+        "BREEZE",
+        "FLOAT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS BEFORE \"BALL\" IN SPORTS",
+      "words": [
+        "HAND",
+        "PICKLE",
+        "DODGE",
+        "RACQUET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PROLIFIC ACTORS",
+      "words": [
+        "BACON",
+        "CAGE",
+        "FORD",
+        "CRUISE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF SYNONYMS FOR \"VEND\"",
+      "words": [
+        "HOCK",
+        "PEDAL",
+        "CELL",
+        "TRAYED"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:14:06.581Z"
+}

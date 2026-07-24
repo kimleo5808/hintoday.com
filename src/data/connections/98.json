@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 98,
+  "nytId": 98,
+  "date": "2023-09-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FRUITS",
+      "words": [
+        "FIG",
+        "LIME",
+        "APRICOT",
+        "GRAPE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LUXURIOUS",
+      "words": [
+        "GRAND",
+        "DELUXE",
+        "LAVISH",
+        "OPULENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BEST ACTRESS OSCAR WINNERS",
+      "words": [
+        "SWANK",
+        "STONE",
+        "FOSTER",
+        "BERRY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT “GREEN” MIGHT MEAN",
+      "words": [
+        "FRESH",
+        "ENVIOUS",
+        "NAIVE",
+        "UNWELL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:15:48.348Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 946,
+  "nytId": 1000,
+  "date": "2026-01-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LIVING ROOM FURNITURE",
+      "words": [
+        "ARMCHAIR",
+        "CONSOLE",
+        "FOOTSTOOL",
+        "BOOKCASE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EXPERIENCE LEVELS",
+      "words": [
+        "EXPERT",
+        "NOVICE",
+        "PROFICIENT",
+        "INTERMEDIATE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PROMISE",
+      "words": [
+        "HANDSHAKE",
+        "COMPACT",
+        "UNDERSTANDING",
+        "AGREEMENT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN U.S. COINS",
+      "words": [
+        "HEADQUARTER",
+        "PUMPERNICKEL",
+        "CEFTAZIDIME",
+        "MONEYPENNY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:28:03.569Z"
+}

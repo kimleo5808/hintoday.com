@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 910,
+  "nytId": 968,
+  "date": "2025-12-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVE AT BREAKNECK SPEED",
+      "words": [
+        "HURTLE",
+        "BARREL",
+        "TEAR",
+        "BOLT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ORGAN MEATS",
+      "words": [
+        "GIZZARD",
+        "HEART",
+        "TONGUE",
+        "TRIPE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WOODWORKING JOINT TERMS",
+      "words": [
+        "MORTISE",
+        "DADO",
+        "DOVETAIL",
+        "MITRE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "EL ___",
+      "words": [
+        "GRECO",
+        "DORADO",
+        "PASO",
+        "CAPITAN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:26:30.495Z"
+}

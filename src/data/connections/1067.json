@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1067,
+  "nytId": 1150,
+  "date": "2026-05-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LONG SANDWICH",
+      "words": [
+        "GRINDER",
+        "SUB",
+        "HERO",
+        "HOAGIE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRETEXT",
+      "words": [
+        "GROUNDS",
+        "CAUSE",
+        "BASIS",
+        "ARGUMENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SMARTPHONE PHOTO EDITING OPTIONS",
+      "words": [
+        "CROP",
+        "ADJUST",
+        "FILTERS",
+        "MARKUP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "JELLY ___",
+      "words": [
+        "BEAN",
+        "DONUT",
+        "ROLL",
+        "BELLY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T16:38:31.917Z"
+}

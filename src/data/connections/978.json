@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 978,
+  "nytId": 1038,
+  "date": "2026-02-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DOWNRIGHT",
+      "words": [
+        "SHEER",
+        "STARK",
+        "UTTER",
+        "PURE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PENNANT",
+      "words": [
+        "STANDARD",
+        "COLORS",
+        "BANNER",
+        "FLAG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CIGARETTE BRANDS",
+      "words": [
+        "PARLIAMENT",
+        "KENT",
+        "CAMEL",
+        "SALEM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF WAYS TO GET SMALLER",
+      "words": [
+        "WAYNE",
+        "LESSON",
+        "SYNC",
+        "RESEED"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-07-24T16:29:29.213Z"
+}

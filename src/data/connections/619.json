@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 619,
+  "nytId": 654,
+  "date": "2025-02-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STRUCTURES BY THE SHORE",
+      "words": [
+        "DOCK",
+        "WHARF",
+        "LIGHTHOUSE",
+        "BOARDWALK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SMALL IMPERFECTION",
+      "words": [
+        "DING",
+        "NICK",
+        "SCRATCH",
+        "DENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SOUNDS A CUCKOO CLOCK MAKES",
+      "words": [
+        "TICK",
+        "TOCK",
+        "CHIME",
+        "CUCKOO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___TAIL",
+      "words": [
+        "COCK",
+        "PONY",
+        "MOCK",
+        "PIG"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-24T15:47:27.344Z"
+}

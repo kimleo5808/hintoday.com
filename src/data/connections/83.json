@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 83,
+  "nytId": 83,
+  "date": "2023-09-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "AU NATUREL",
+      "words": [
+        "BARE",
+        "NUDE",
+        "NAKED",
+        "UNCLAD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BAKED GOODS",
+      "words": [
+        "BUN",
+        "MUFFIN",
+        "DANISH",
+        "TURNOVER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AMERICAN FOOTBALL ACTIONS",
+      "words": [
+        "SNAP",
+        "SACK",
+        "FUMBLE",
+        "PUNT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "MANICURE STEPS",
+      "words": [
+        "CLIP",
+        "BUFF",
+        "POLISH",
+        "FILE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T15:15:04.754Z"
+}

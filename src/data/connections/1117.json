@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1117,
+  "nytId": 1190,
+  "date": "2026-07-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THEY IMPERSONATE OTHER THINGS",
+      "words": [
+        "MOCKINGBIRD",
+        "MIME",
+        "COPYCAT",
+        "T-1000"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OLD-TIMEY NAMES FOR THINGS WE STILL USE",
+      "words": [
+        "LOOKING GLASS",
+        "SPECTACLES",
+        "TALKIE",
+        "WATER CLOSET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STARTING WITH NICKNAMES",
+      "words": [
+        "TOM-TOM",
+        "BILLY GOAT",
+        "DAN DAN NOODLES",
+        "RICH TEXT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SPORTS VENUES",
+      "words": [
+        "FIELD MOUSE",
+        "COURT JESTER",
+        "TRACK RECORD",
+        "DIAMOND RING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-24T16:40:42.255Z"
+}
