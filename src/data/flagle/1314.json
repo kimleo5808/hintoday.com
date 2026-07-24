@@ -1,0 +1,121 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1314,
+  "date": "2025-08-06",
+  "answer": "South Sudan",
+  "answerIso2": "ss",
+  "flag": "🇸🇸",
+  "flagSvg": "/flags/ss.svg",
+  "colours": [
+    {
+      "hex": "#078930",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#da121a",
+      "name": "Red"
+    },
+    {
+      "hex": "#0f47af",
+      "name": "Blue"
+    }
+  ],
+  "colourText": "Green, White, Black, Red and Blue",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "S",
+    "capital": "Juba"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Juba",
+    "population": 10975920,
+    "area": 619745,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "South Sudanese pound"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    },
+    {
+      "name": "Uganda",
+      "iso2": "ug",
+      "flag": "🇺🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "gq",
+      "flag": "🇬🇶"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "st",
+      "flag": "🇸🇹"
+    }
+  ],
+  "outline": {
+    "path": "M134,87.1L132.4,80.1L130.3,78.5L127.5,78.7L126.6,77.1L123.2,72.7L123.2,71.1L121.6,67.2L120.2,63.4L118,61.9L115.5,60.1L114.4,58.8L112.6,56.9L110,53.3L107,51.8L104.9,51.5L102.3,50.7L101.1,50.2L101.2,48.4L102.9,46.7L103.1,45.6L102.8,44.5L102.8,43.7L105.2,43.2L106.9,43.1L109.4,44.1L113,42.2L111,31.6L111.9,27L108.6,21.2L102.9,15.9L102.3,6.1L97.8,0.4L90.4,2.5L94.4,13L80.8,27.8L75.3,28.4L60.9,28.1L53.6,33.1L39.9,30L28.2,31.2L21.4,24L20.1,21.4L18.4,20.9L15.6,21.4L14,21.7L13.1,21.8L12.2,21.8L10.2,23.5L10.2,24.7L8.1,27.3L7.5,31.2L5,36.9L0.6,40.2L1.4,41.5L0.7,44.9L2.4,45.5L5.6,45.8L9.4,48.2L11.5,49.5L13,50.9L11.9,53.1L13.5,54.9L15.7,56.7L18.3,57.9L20,58.9L21.1,59.8L22.2,61L23.4,62.5L25,65.1L24.6,66.8L26.5,68.6L26.2,69.9L28.2,71.1L31.4,72.5L33.1,73.7L34.6,74.4L35.1,75.6L35.6,76L35.7,79.7L37.7,82.6L39,83.8L41.1,85.1L41.8,87.4L43.1,87.8L44.2,87.9L44.9,89.1L47.5,90.1L49.7,89.9L51.1,89.3L52.9,88.1L55.9,88.9L58,89.9L60.1,88.1L61,86.5L62.9,87L64.4,87.9L64.3,89.9L65.9,91.3L67.9,92.8L68.9,94.7L72.6,95.6L73.1,98.7L75.2,97.9L76.3,99.8L78.2,97.6L81.5,96.7L86,97.4L88.6,98.6L91.2,99.8L94.2,97.1L103,96.9L111.9,91.6L121.8,84.6L128,83.5L131.6,86.6Z",
+    "viewBox": "0 0 134 100"
+  },
+  "updatedAt": "2026-07-24T14:13:12.474Z"
+}

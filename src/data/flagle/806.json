@@ -1,0 +1,86 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 806,
+  "date": "2024-03-16",
+  "answer": "Saint Lucia",
+  "answerIso2": "lc",
+  "flag": "🇱🇨",
+  "flagSvg": "/flags/lc.svg",
+  "colours": [
+    {
+      "hex": "#65cfff",
+      "name": "Light blue"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#ffce00",
+      "name": "Gold"
+    }
+  ],
+  "colourText": "Light blue, White, Black and Gold",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "S",
+    "capital": "Castries"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Castries",
+    "population": 181889,
+    "area": 616,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Eastern Caribbean dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M30.3,100L30,98.6L27.1,95.3L22.6,91.2L20.5,89.9L19,89.7L15.8,89.9L13,89.2L9.8,87L7.1,84.7L3,80.2L1.7,78.1L1.3,76.9L1.1,75.3L0,59L0.1,57.4L1.1,53.1L10.8,34.9L16.5,24.9L32.5,1.2L34.8,0.1L36.2,0L38.8,1L39.7,1.7L40.1,2.4L46.5,24.1L48.8,33.4L48.9,38.2L47.1,63.8L46.9,65.3L46,71.5L43.5,82.8L34.3,97.9L31.1,99.9L30.3,100Z",
+    "viewBox": "0 0 48.9 100"
+  },
+  "updatedAt": "2026-07-24T14:01:37.548Z"
+}

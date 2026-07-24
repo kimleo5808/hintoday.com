@@ -1,0 +1,103 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1568,
+  "date": "2026-04-17",
+  "answer": "Mauritania",
+  "answerIso2": "mr",
+  "flag": "🇲🇷",
+  "flagSvg": "/flags/mr.svg",
+  "colours": [
+    {
+      "hex": "#ffc400",
+      "name": "Gold"
+    },
+    {
+      "hex": "#cd2a3e",
+      "name": "Red"
+    },
+    {
+      "hex": "#006233",
+      "name": "Green"
+    }
+  ],
+  "colourText": "Gold, Red and Green",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "M",
+    "capital": "Nouakchott"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Nouakchott",
+    "population": 4403319,
+    "area": 1030700,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Mauritanian ouguiya"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Algeria",
+      "iso2": "dz",
+      "flag": "🇩🇿"
+    },
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱"
+    },
+    {
+      "name": "Senegal",
+      "iso2": "sn",
+      "flag": "🇸🇳"
+    },
+    {
+      "name": "Western Sahara",
+      "iso2": "eh",
+      "flag": "🇪🇭"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "iso2": "sh",
+      "flag": "🇸🇭"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    }
+  ],
+  "outline": {
+    "path": "M77.4,9.2L85,14.1L91.2,18.2L80.1,18.2L78.4,21.7L79.8,34.2L80.8,43L81.7,52.1L82.9,63L83.8,71.2L85.3,85.8L86.2,93.3L80,93.8L72.2,93.8L67,93.8L59.8,93.8L57.6,93.3L56.9,94L54.5,94.6L54,94.8L51.7,94.8L50.2,94.3L48.1,94.4L47.3,94.8L46.9,95.3L45.4,96.3L43.7,94.7L42.7,93.6L42,92.8L41.2,93.1L39.9,93.5L39.7,94L39,96.3L39,97.5L39.2,97.4L39.1,98.4L37.3,100L35.9,99.7L34.4,98.5L34.2,97.8L33,97L32.5,97L31.1,95.7L31.4,95.7L31.5,95.4L31,95L30.7,94.7L30.6,93.8L29.8,94L29.5,93.6L27.4,89.4L25.5,88.9L25,88.9L25.1,88.5L24.9,88.4L23,87.5L21.2,85.5L19.5,84.8L18.2,84.9L16.5,84.8L15.8,84.6L15.6,84.3L15.4,84.5L13.7,85.4L11.1,85.8L10.1,86L8.7,85.8L7.5,86L7.2,85.6L6.9,85.5L5.6,86.2L5.3,87.6L5,88.2L4,87.5L4.4,86.1L4.5,85.1L5.5,82.4L6.1,81.4L7.3,78L7.7,76L7.7,72.4L7.5,71L7.5,70.2L6.9,68.4L6.4,66L5.4,64.4L4.2,63.2L5.2,62.8L5.9,61.7L5.3,61.8L4.8,62.4L4.5,62.7L4.8,61.7L5.5,60.9L6.5,56.2L5.7,55L4.3,52.3L4,52.4L3.9,53.5L1.3,49L1.1,48.8L0.6,50.3L0,50.8L0.9,47.7L7.9,47.4L17.8,47.4L27.5,47.4L29.9,41.4L29.7,38L29.9,34.4L33.5,31.8L37.7,27.8L37.7,19.8L37.7,13.2L43.2,10.3L52.8,10.3L57.1,10.3L62.5,3.6L66.5,2.4L75,7.7ZM4.8,61.2L4.8,61.2L4.7,61.2L4.6,61.1L4.6,61L4.6,60.5L4.6,60.4L4.9,59.6L4.9,59.5L5.4,59.1L5.4,59.1L5.4,59.1L5.5,59.1L5.5,59.1L5.5,59.2L5.4,59.6L5.4,59.7L5.3,60.1L5.3,60.2L5.2,60.6L5.1,60.8L5,60.9L5,61L4.9,61.1L4.8,61.2Z",
+    "viewBox": "0 0 91.2 100"
+  },
+  "updatedAt": "2026-07-24T14:18:45.608Z"
+}

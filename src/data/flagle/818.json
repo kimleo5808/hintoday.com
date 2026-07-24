@@ -1,0 +1,93 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 818,
+  "date": "2024-03-28",
+  "answer": "Jersey",
+  "answerIso2": "je",
+  "flag": "🇯🇪",
+  "flagSvg": "/flags/je.svg",
+  "colours": [
+    {
+      "hex": "#ffd700",
+      "name": "Gold"
+    },
+    {
+      "hex": "#377bc8",
+      "name": "Light blue"
+    },
+    {
+      "hex": "#806600",
+      "name": "Brown"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#2b2200",
+      "name": "Black"
+    }
+  ],
+  "colourText": "Gold, Light blue, Brown, White and Black",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "J",
+    "capital": "Saint Helier"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Saint Helier",
+    "population": null,
+    "area": 116,
+    "languages": [
+      "English",
+      "French",
+      "Jèrriais"
+    ],
+    "currencies": [
+      "British pound",
+      "Jersey pound"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Åland Islands",
+      "iso2": "ax",
+      "flag": "🇦🇽"
+    },
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "Faroe Islands",
+      "iso2": "fo",
+      "flag": "🇫🇴"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    }
+  ],
+  "outline": {
+    "path": "M162.7,50.3L158.4,89.9L144.2,94.9L126.4,100L110.8,85.7L87.3,69.9L80.1,67L71,66.1L66.7,67L61.2,71.4L59.7,74.7L45.9,82.4L29.5,86L14.8,76.5L0,12.5L0.2,8.6L4.9,3.3L8.4,2.1L12.8,1.8L65.3,0L144.2,18.4L148.3,19.6L159.6,28L161.9,30.7L162.1,35.1L162.7,50.3Z",
+    "viewBox": "0 0 162.7 100"
+  },
+  "updatedAt": "2026-07-24T14:01:57.503Z"
+}

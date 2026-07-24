@@ -1,0 +1,81 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1531,
+  "date": "2026-03-11",
+  "answer": "Singapore",
+  "answerIso2": "sg",
+  "flag": "🇸🇬",
+  "flagSvg": "/flags/sg.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#df0000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White and Red",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "S",
+    "capital": "Singapore"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Singapore",
+    "population": 5638676,
+    "area": 710,
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "currencies": [
+      "Singapore dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Brunei",
+      "iso2": "bn",
+      "flag": "🇧🇳"
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭"
+    },
+    {
+      "name": "Laos",
+      "iso2": "la",
+      "flag": "🇱🇦"
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾"
+    }
+  ],
+  "outline": {
+    "path": "M187.5,33.3L191,36.8L192,39.5L191.5,42.8L189.5,48.3L184.6,54.2L171.1,66.8L109.5,99.9L106.2,100L84.5,99.7L6.4,77.8L3.9,76.6L2.1,74.8L0.7,72.6L0,69.6L0.1,66.6L1.3,61.1L15.6,29.2L16.8,26.7L19.8,22.4L23.4,18.3L29,13L33.5,10.3L39,8.5L87.6,0.1L94.6,0L101.1,0.9L111.3,5.7L127.9,15.1L134.5,19.7L137,20.9L175.3,31.1L187.5,33.3Z",
+    "viewBox": "0 0 192 100"
+  },
+  "updatedAt": "2026-07-24T14:18:09.039Z"
+}

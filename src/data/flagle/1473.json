@@ -1,0 +1,76 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1473,
+  "date": "2026-01-12",
+  "answer": "Christmas Island",
+  "answerIso2": "cx",
+  "flag": "🇨🇽",
+  "flagSvg": "/flags/cx.svg",
+  "colours": [
+    {
+      "hex": "#1c8a42",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffc639",
+      "name": "Gold"
+    },
+    {
+      "hex": "#0021ad",
+      "name": "Blue"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Green, Gold, Blue and White",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "firstLetter": "C",
+    "capital": "Flying Fish Cove"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "Flying Fish Cove",
+    "population": 1402,
+    "area": 135,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Australian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺"
+    },
+    {
+      "name": "Cocos (Keeling) Islands",
+      "iso2": "cc",
+      "flag": "🇨🇨"
+    },
+    {
+      "name": "Norfolk Island",
+      "iso2": "nf",
+      "flag": "🇳🇫"
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "nz",
+      "flag": "🇳🇿"
+    }
+  ],
+  "outline": {
+    "path": "M56.1,100L41.9,71L12,64.7L0,41.9L19.9,24.3L66.8,0.3L83.4,0L94.5,7.9L95.3,78.5L83.2,94.9L56.1,100Z",
+    "viewBox": "0 0 95.3 100"
+  },
+  "updatedAt": "2026-07-24T14:17:02.826Z"
+}

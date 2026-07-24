@@ -1,0 +1,91 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1401,
+  "date": "2025-11-01",
+  "answer": "Aruba",
+  "answerIso2": "aw",
+  "flag": "🇦🇼",
+  "flagSvg": "/flags/aw.svg",
+  "colours": [
+    {
+      "hex": "#ffcccc",
+      "name": "White"
+    },
+    {
+      "hex": "#99cccc",
+      "name": "Light blue"
+    },
+    {
+      "hex": "#cc3333",
+      "name": "Red"
+    },
+    {
+      "hex": "#cc6666",
+      "name": "Grey"
+    },
+    {
+      "hex": "#ffff00",
+      "name": "Gold"
+    }
+  ],
+  "colourText": "White, Light blue, Red, Grey and Gold",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "A",
+    "capital": "Oranjestad"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Oranjestad",
+    "population": 105845,
+    "area": 180,
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "currencies": [
+      "Aruban florin"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    }
+  ],
+  "outline": {
+    "path": "M80.4,100L51.6,88.4L3.2,43.9L1.7,42.3L1.4,39.5L0,4.3L0.1,1.1L2,0L4.4,0.6L12.5,5.2L14.3,6.4L58.2,46.8L73.8,68.3L76.3,72.2L78.9,78.8L84,95.1L84.3,97.9L83.1,99.7L80.4,100Z",
+    "viewBox": "0 0 84.3 100"
+  },
+  "updatedAt": "2026-07-24T14:15:38.893Z"
+}

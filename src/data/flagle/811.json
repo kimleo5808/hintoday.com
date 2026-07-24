@@ -1,0 +1,84 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 811,
+  "date": "2024-03-21",
+  "answer": "Isle of Man",
+  "answerIso2": "im",
+  "flag": "🇮🇲",
+  "flagSvg": "/flags/im.svg",
+  "colours": [
+    {
+      "hex": "#ffef00",
+      "name": "Gold"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#ba0000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Gold, White and Red",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "I",
+    "capital": "Douglas"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Douglas",
+    "population": null,
+    "area": 572,
+    "languages": [
+      "English",
+      "Manx"
+    ],
+    "currencies": [
+      "British pound",
+      "Manx pound"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Åland Islands",
+      "iso2": "ax",
+      "flag": "🇦🇽"
+    },
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "Faroe Islands",
+      "iso2": "fo",
+      "flag": "🇫🇴"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    }
+  ],
+  "outline": {
+    "path": "M1.8,100L0.8,99.6L0.2,98.9L0,97.9L0,96.8L12.1,56L12.7,55.2L14.5,54.7L23.1,49.5L23.8,48.9L26.5,46.5L27.6,45L30.2,41.2L31.2,39.5L32.5,36.8L34.1,33.2L37.9,23.7L38.1,22.5L38.2,20.2L40,16.8L42.3,13.7L49.2,8.2L56,5.2L68.1,0L69.4,0.2L70.3,1.6L70.6,2.1L77.8,32.2L77.9,33.2L77.6,34.2L75.6,38.8L65.2,61.2L63.8,63.8L51.5,77.3L48.2,80.3L38.5,88.3L26.7,96.4L16.9,94.1L15.9,93.7L13.6,93.3L11,94.3L1.8,100Z",
+    "viewBox": "0 0 77.9 100"
+  },
+  "updatedAt": "2026-07-24T14:01:44.003Z"
+}

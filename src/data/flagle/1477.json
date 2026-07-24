@@ -1,0 +1,133 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1477,
+  "date": "2026-01-16",
+  "answer": "Zimbabwe",
+  "answerIso2": "zw",
+  "flag": "🇿🇼",
+  "flagSvg": "/flags/zw.svg",
+  "colours": [
+    {
+      "hex": "#d40000",
+      "name": "Red"
+    },
+    {
+      "hex": "#006400",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffd200",
+      "name": "Gold"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Red, Green, Gold, Black and White",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "Z",
+    "capital": "Harare"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Harare",
+    "population": 14439018,
+    "area": 390757,
+    "languages": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Chewa",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "currencies": [
+      "Botswana pula",
+      "Chinese yuan",
+      "Euro",
+      "British pound",
+      "Indian rupee",
+      "Japanese yen",
+      "United States dollar",
+      "South African rand",
+      "Zimbabwean bonds"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Botswana",
+      "iso2": "bw",
+      "flag": "🇧🇼"
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "British Indian Ocean Territory",
+      "iso2": "io",
+      "flag": "🇮🇴"
+    }
+  ],
+  "outline": {
+    "path": "M107.8,24.3L108.5,25.3L107.4,28L108.4,28.9L107.9,32.3L107.3,33.4L107.8,36.8L107.6,38.4L108.7,39.9L108,42.1L106.4,42.9L106.9,46.4L105.8,46.5L103.8,47.4L104.1,50.1L105.6,50.1L106,53.8L105,55.1L105.1,56.7L105.7,56.7L107.8,59.9L106.4,67.8L101.7,72.6L101.3,77.9L100.7,83.9L99.6,83.9L84.4,99.9L83.7,99.3L81.5,98.8L78.9,98.2L75.1,98.8L72.7,98.7L66.7,97.4L63.9,96.5L58.4,96.3L55.5,95.1L53.9,94.8L53,93.8L52.9,92.2L53.5,91.3L51.8,90.5L47.5,88.8L45.6,88.9L44.1,88.5L41.8,88L38.6,87.4L36.3,82.6L34.8,81.3L34.1,78.2L34.6,76.1L34.4,71.8L33,71.4L29.3,71.4L28.6,70.1L27.8,66.1L24.3,64.7L20.6,63.3L19.1,62.3L18.5,61.3L14.1,58.2L12.9,57.5L10.6,52.1L10.4,49.7L9.7,48.2L5.1,42.1L3.8,40.2L2.1,36.8L0.6,35.2L0.1,32.8L2.4,32.9L5.6,32.4L7.6,33.1L8.6,34L8.7,34.7L11.9,34.6L18.5,35L19.1,35.8L20.9,35.6L24.8,34.5L26.5,32.4L33.1,25.3L40.4,17.8L49,13.8L50.3,11.4L50.1,10.6L50.5,6.2L52.2,4.9L60.2,0.7L61.1,0.8L64.1,0L71.1,0.6L72.1,0.4L82.2,5.6L84.9,7L87.9,8.5L90.2,8.8L92.7,11.5L94.9,12.3L97.6,12.1L103.8,14.5L106.9,16L107.5,17L106.5,18.8L107.7,23Z",
+    "viewBox": "0 0 109 100"
+  },
+  "updatedAt": "2026-07-24T14:17:11.571Z"
+}

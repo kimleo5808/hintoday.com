@@ -1,0 +1,82 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 919,
+  "date": "2024-07-07",
+  "answer": "Réunion",
+  "answerIso2": "re",
+  "flag": "🇷🇪",
+  "flagSvg": "/flags/re.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000091",
+      "name": "Navy"
+    },
+    {
+      "hex": "#e1000f",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White, Navy and Red",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "R",
+    "capital": "Saint-Denis"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Saint-Denis",
+    "population": null,
+    "area": 2511,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "British Indian Ocean Territory",
+      "iso2": "io",
+      "flag": "🇮🇴"
+    }
+  ],
+  "outline": {
+    "path": "M88.4,27.4L94.7,38.9L101.7,47.7L102.3,48.4L104.7,50L108.4,51.6L111.7,52.3L112.7,52.7L113.5,53.2L113.9,54.1L114.2,60.3L109.2,89.5L108.9,90.5L108.4,91.3L105.9,93.8L103.4,95.3L102.4,95.6L90.6,98.2L81.9,100L79.3,99.9L56.5,96.3L37.5,88.1L23.8,80.8L22.3,79.7L13.3,67.6L1.8,42.5L1.1,39.6L0,33.1L0.3,32L13.5,12.6L33.5,2.4L35.2,1.8L41.3,0L42.6,0.1L63.3,4.3L70.8,6.2L78.9,8.7L79.8,9.1L81.1,10.5L84.4,13.8L86.2,17.3L87.1,19.1L87.6,21.1L88.4,27.4Z",
+    "viewBox": "0 0 114.2 100"
+  },
+  "updatedAt": "2026-07-24T14:04:40.963Z"
+}

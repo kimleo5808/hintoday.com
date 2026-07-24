@@ -1,0 +1,79 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 820,
+  "date": "2024-03-30",
+  "answer": "Malta",
+  "answerIso2": "mt",
+  "flag": "🇲🇹",
+  "flagSvg": "/flags/mt.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#cf142b",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White and Red",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "M",
+    "capital": "Valletta"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Valletta",
+    "population": 484630,
+    "area": 316,
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Andorra",
+      "iso2": "ad",
+      "flag": "🇦🇩"
+    },
+    {
+      "name": "Cyprus",
+      "iso2": "cy",
+      "flag": "🇨🇾"
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸"
+    },
+    {
+      "name": "Gibraltar",
+      "iso2": "gi",
+      "flag": "🇬🇮"
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷"
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹"
+    }
+  ],
+  "outline": {
+    "path": "M112.3,92.6L99.8,100L71.6,93.2L58.6,83.8L57.2,82.7L54.8,80.1L49,73.6L46.7,71L45.8,69.5L44.8,65.5L42.5,37.2L42.9,35L44.7,34.1L53.3,30.4L55.2,30L57.2,30.6L77.3,41.7L97,54.4L108.2,66.5L112.8,71.7L114.6,74.7L114,89.3L113.4,91.2L112.3,92.6ZM25.5,23.1L20.8,23.1L16.6,22.6L4.7,19.3L3,18.4L1.5,15.2L0,7.2L0.1,5.2L2.9,3.1L8.3,1.2L14.2,0L19.1,0.3L21.3,0.7L39.5,7.9L41.1,8.7L47.2,15L47.1,16.5L45.6,17.4L27.7,23L25.5,23.1Z",
+    "viewBox": "0 0 114.6 100"
+  },
+  "updatedAt": "2026-07-24T14:02:00.245Z"
+}

@@ -1,0 +1,323 @@
+---
+// Flagle MONEY page — spoiler-safe hints, today's country, and the differentiators
+// no competitor gets right: the REAL flag (self-hosted SVG), a colour breakdown,
+// look-alike flags, plus the country file, neighbours, and the bonus shape round.
+// Crimson motif; date-driven (no puzzle number).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import Countdown from '../components/Countdown.astro';
+import AdSlot from '../components/AdSlot.astro';
+import FlagleHints from '../components/FlagleHints.astro';
+import FlagImage from '../components/FlagImage.astro';
+import FlagPalette from '../components/FlagPalette.astro';
+import CountryShape from '../components/CountryShape.astro';
+import CountryFile from '../components/CountryFile.astro';
+import PuzzleCard from '../components/PuzzleCard.astro';
+import { getToday, getYesterday, allPuzzles, formatLongDate, formatShortDate, difficulty, regionLabel, lookalikesFor } from '../lib/flagle';
+
+const puzzle = getToday();
+const yesterday = getYesterday();
+const recent = allPuzzles().slice(0, 8);
+const longDate = formatLongDate(puzzle.date);
+const updated = formatShortDate(puzzle.updatedAt);
+const { firstLetter, capital } = puzzle.hints;
+const diff = difficulty(puzzle);
+const country = puzzle.answer;
+const colourText = puzzle.colourText;
+const lookalikes = lookalikesFor(puzzle.answerIso2);
+const isIsland = puzzle.neighbours.length === 0;
+const flagCaption = `${country}'s national flag${colourText ? ` — ${colourText.toLowerCase()}` : ''}.`;
+const shapeCaption = `${country}'s real outline, in ${regionLabel(puzzle)}${isIsland ? ' — an island with no land borders' : ''}.`;
+
+const path = '/flagle-answer-today';
+const title = `Flagle Answer Today – Hints & Flag (${longDate}) | HinToday`;
+const description = `Today's Flagle answer and flag for ${longDate}: spoiler-safe hints, the real country flag, its colours, look-alike flags, a full country file, and how to play.`;
+
+const faq = [
+  { q: `What is today's Flagle answer?`, a: `Today's Flagle country for ${longDate} is in ${regionLabel(puzzle)}, its flag uses ${colourText || 'more than one colour'}, and it starts with ${firstLetter}. Take a hint first, or open the "Reveal the country" box above.` },
+  { q: 'Is Flagle related to Wordle or Worldle?', a: 'No. Flagle asks you to name a country from its flag, revealed tile by tile. Worldle uses a country outline, and Wordle is the five-letter word game. There are also many flag-guessing clones — this page tracks the original Flagle (flagle.io, by teuteuf).' },
+  { q: 'Is the Flagle answer the same for everyone?', a: 'Yes — every player worldwide gets the same flag each day. It resets at midnight in your own local time zone, so your "today" depends on where you are.' },
+  { q: 'How is the distance in Flagle calculated?', a: 'After each wrong guess, Flagle shows how many kilometres your guessed country is from the answer, plus an arrow pointing toward it. Chase the arrow and the shrinking distance to close in.' },
+  { q: 'Does Flagle have a puzzle number?', a: 'Flagle is identified by date rather than a prominent puzzle number, which is why this page is dated.' },
+  { q: 'Can I see past Flagle answers?', a: 'Yes. Every past Flagle flag stays in our free archive with its colours and country file, so you can revisit any day you missed.' },
+];
+
+const site = 'https://hintoday.com';
+const articleLd = { '@context': 'https://schema.org', '@type': 'Article', headline: `Flagle Answer Today – ${longDate}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Flagle', item: `${site}/flagle/` }, { '@type': 'ListItem', position: 3, name: 'Answer Today', item: `${site}${path}` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path} keywords="flagle answer today, flagle answer, todays flagle answer, flagle country today, flagle hint, how to play flagle">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span> <a href="/flagle/">Flagle</a> <span>›</span> <span class="here">Answer Today</span>
+  </nav>
+
+  <article>
+    <header class="hero">
+      <p class="hero-eyebrow">Flagle · {longDate}</p>
+      <h1 class="hero-title">Flagle Answer Today</h1>
+      <p class="hero-date">Updated {updated} · new flag every day at local midnight</p>
+      <p class="hero-sub">Spoiler-safe <strong>hints</strong> first, then today's <strong>country</strong> — plus its real flag, the colours on it, look-alike flags, and a full country file.</p>
+      <div class="hero-cta">
+        <a class="btn-primary" href="#flag"><Icon name="unlock" size={18} /> Jump to the flag</a>
+        <a class="btn-hero-ghost" href="#hints">Start with hints →</a>
+      </div>
+    </header>
+
+    <p class="authority">Flagle is the game where you name a country from its <strong>flag</strong>, revealed six tiles at a time — not <a href="/worldle-answer-today">Worldle</a> (country outlines) or <a href="/wordle-answer-today">Wordle</a> (five-letter words). This page tracks the original Flagle at flagle.io.</p>
+
+    <div class="facts" aria-label="Spoiler-free facts">
+      <div class="fact"><span class="fact-k">Continent</span><span class="fact-v">{puzzle.hints.continent ?? '—'}</span></div>
+      <div class="fact"><span class="fact-k">Flag colours</span><span class="fact-v fact-cap">{colourText || '—'}</span></div>
+      <div class="fact"><span class="fact-k">Starts with</span><span class="fact-v">{firstLetter}</span></div>
+      <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+    </div>
+
+    <section class="answer-panel" aria-label="Today's hints and country">
+      <div class="ap-head"><h2 id="hints">Today's Flagle Hints &amp; Country</h2></div>
+      <p class="ap-lead">Open the hints one at a time, or jump straight to the country.</p>
+      <FlagleHints puzzle={puzzle} />
+    </section>
+
+    <!-- ⭐ The flag (the differentiator) -->
+    <section class="flag-wrap" aria-label="Today's flag" id="flag">
+      <h2>Today's Flag</h2>
+      <p class="lead-p">The real flag Flagle reveals tile by tile — the one you're trying to name.</p>
+      <FlagImage country={country} src={puzzle.flagSvg} emoji={puzzle.flag} caption={flagCaption} />
+    </section>
+
+    <section class="pal-wrap" aria-label="Flag colours and features">
+      <h2>Flag Colours &amp; Features</h2>
+      <p class="lead-p">A quick breakdown of what's on it — useful once the first tiles show a colour.</p>
+      <FlagPalette colours={puzzle.colours} text={colourText} />
+    </section>
+
+    {lookalikes.length > 0 && (
+      <section class="look-wrap" aria-label="Look-alike flags">
+        <h2>Flags It's Easily Confused With</h2>
+        <p class="lead-p">{country}'s flag is a classic Flagle trap — don't mix it up with these.</p>
+        <ul class="look-grid">
+          {lookalikes.map((l) => (
+            <li class="look-card card">
+              <img class="look-flag" src={`/flags/${l.iso2}.svg`} width="80" height="60" alt={`Flag of ${l.name}`} loading="lazy" decoding="async" />
+              <span class="look-name">{l.name}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <div class="two-col">
+      <div>
+        <h2>Today's Country File</h2>
+        <p class="lead-p">Everything the country is — the facts behind the flag.</p>
+        <CountryFile country={country} flag={puzzle.flag} file={puzzle.countryFile} />
+      </div>
+      <div>
+        <h2>Neighbouring Countries</h2>
+        <p class="lead-p">Flagle's distance clue points here — the answer's land neighbours.</p>
+        <div class="nb card">
+          {puzzle.neighbours.length > 0 ? (
+            <ul class="nb-chips">{puzzle.neighbours.map((n) => (<li class="nb-chip"><span class="nb-flag">{n.flag}</span>{n.name}</li>))}</ul>
+          ) : (
+            <>
+              <p class="nb-note">{country} is an island with no land borders. The nearest countries are:</p>
+              <ul class="nb-chips">{puzzle.nearby.map((n) => (<li class="nb-chip"><span class="nb-flag">{n.flag}</span>{n.name}</li>))}</ul>
+            </>
+          )}
+        </div>
+      </div>
+    </div>
+
+    <AdSlot label="top" />
+
+    <!-- bonus round: country shape -->
+    <section class="shape-wrap" aria-label="Country shape">
+      <h2>Today's Country Shape <span class="bonus">bonus round</span></h2>
+      <p class="lead-p">Flagle's bonus rounds ask for the outline too — here's {country}'s real silhouette.</p>
+      <CountryShape country={country} outline={puzzle.outline} caption={shapeCaption} accent="#dc2626" />
+    </section>
+
+    {yesterday && (
+      <a class="yday-card card" href="/flagle-yesterday">
+        <span class="yc-flag">{yesterday.flag}</span>
+        <div class="yc-body">
+          <span class="yc-kicker">Yesterday · Flagle</span>
+          <span class="yc-name">{yesterday.answer}</span>
+          <span class="yc-meta">{formatLongDate(yesterday.date)} · see its flag &amp; country file</span>
+        </div>
+        <span class="yc-arrow" aria-hidden="true">→</span>
+      </a>
+    )}
+
+    <section class="recent" aria-label="Recent Flagle answers">
+      <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Flagle answers</h3></div>
+      <ul class="pgrid">
+        {recent.map((p, i) => (
+          <li><PuzzleCard flag={p.flag} eyebrow="Flagle" title={p.answer} sub={[p.hints.region, p.colourText].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/flagle-answer-today' : `/flagle/${p.puzzleNumber}`} isToday={i === 0} accent="#dc2626" /></li>
+        ))}
+      </ul>
+      <div class="recent-more"><a class="btn-viewall" href="/flagle/archive">View all Flagle answers →</a></div>
+    </section>
+
+    <section class="cd-wrap" aria-label="Next puzzle">
+      <h2>When Does the Next Flagle Reset?</h2>
+      <p class="lead-p">Flagle rolls over at <strong>your local midnight</strong>, so the timing depends on your time zone. Here's the countdown to the next flag.</p>
+      <Countdown game="Flagle" />
+    </section>
+
+    <div class="divider" role="presentation"><span>Flagle guide</span></div>
+
+    <section class="guide" aria-label="How to play">
+      <h2>How to Play Flagle</h2>
+      <p>Flagle is a daily geography game where you guess a mystery country from its flag. The flag starts split into six tiles; you get six guesses, and after each wrong one you're shown how far your guessed country is from the answer and an arrow pointing toward it.</p>
+      <h3>Reading the tiles and the distance</h3>
+      <p>Each guess reveals more of the flag and returns a distance in kilometres plus a direction arrow. A distinctive emblem or colour band in one corner is often enough to name the country before the whole flag is uncovered.</p>
+      <h3>Using the clues to close in</h3>
+      <p>Treat the arrow like a compass. Guess a country, read the direction, then play another on that side. Two or three guesses usually bracket the answer, and the shrinking distance tells you when you're nearly there.</p>
+    </section>
+
+    <section class="guide" aria-label="Strategy">
+      <h2>Best Flagle Strategy</h2>
+      <p>Because the flag reveals gradually and every wrong guess scores distance, the best players read the flag first and use geography second.</p>
+      <h3>Read the flag's colours and layout</h3>
+      <p>Start with the palette and structure: horizontal or vertical bands, a canton, a central emblem, a crescent or star. Those features alone usually narrow a flag to a region — Pan-African red-gold-green, Pan-Arab red-white-black-green, or the Nordic off-centre cross.</p>
+      <h3>Learn the signature flags</h3>
+      <p>Once you know a few dozen flags on sight — Japan's red disc, Canada's maple leaf, Brazil's globe — many days are solved from the first tile. Pair that recognition with the distance arrow and most puzzles fall in three or four guesses.</p>
+    </section>
+
+    <section class="guide" aria-label="Tips">
+      <h2>Tips to Solve Flagle Faster</h2>
+      <ul class="tips">
+        <li><strong>Name the colours first.</strong> The palette often narrows the flag to a region before any shape is clear.</li>
+        <li><strong>Watch the corners.</strong> A canton, emblem, or star in one tile is the fastest giveaway.</li>
+        <li><strong>Follow the arrow, not your gut.</strong> Direction turns one wrong guess into a whole eliminated hemisphere.</li>
+        <li><strong>Beware look-alikes.</strong> Chad and Romania, Indonesia and Monaco, Ireland and Côte d'Ivoire — check the exact shade and ratio.</li>
+        <li><strong>Take a hint before your last guess.</strong> One region or colour clue beats a wild stab.</li>
+      </ul>
+    </section>
+
+    <section class="guide" aria-label="Common mistakes">
+      <h2>Common Flagle Mistakes to Avoid</h2>
+      <ul class="tips">
+        <li><strong>Confusing near-identical flags.</strong> Several countries share colours and layout; the tell is usually an emblem, a ratio, or a slightly different shade.</li>
+        <li><strong>Ignoring the direction arrow.</strong> The flag names the country, but the arrow is what stops you wasting guesses across the wrong continent.</li>
+        <li><strong>Forgetting territories.</strong> Answers include overseas territories and small states, not only big sovereign nations.</li>
+        <li><strong>Mixing up the flag games.</strong> Flagle is the flag game; if you're after country outlines that's Worldle, and the word game is Wordle.</li>
+      </ul>
+    </section>
+
+    <section class="guide faq" aria-label="FAQ">
+      <h2>Flagle Answer FAQ</h2>
+      <div class="faq-list">
+        {faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}
+      </div>
+    </section>
+
+    <footer class="byline">
+      <p><strong>HinToday Puzzle Desk</strong> — we publish daily Flagle hints and answers with the real flag, its colours, and a full country file behind each one. Updated {updated}.</p>
+    </footer>
+
+    <nav class="more" aria-label="More Flagle">
+      <ul>
+        {yesterday && <li><a href="/flagle-yesterday">Yesterday's Flagle answer</a></li>}
+        <li><a href="/flagle/archive">Browse the full Flagle answer archive</a></li>
+        <li><a href="/flagle/">What is Flagle &amp; how to play</a></li>
+        <li><a href="/worldle-answer-today">Today's Worldle answer</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .hero-eyebrow, .hero-title, .hero-date, .hero-sub, .hero-cta { animation: ht-fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .hero-eyebrow { animation-delay: 0.05s; } .hero-title { animation-delay: 0.12s; } .hero-date { animation-delay: 0.2s; } .hero-sub { animation-delay: 0.27s; } .hero-cta { animation-delay: 0.34s; }
+
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+
+    /* Flagle crimson motif */
+    .hero { margin: 0.8rem 0 1rem; padding: clamp(1.6rem, 4vw, 2.6rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #dc2626, #b91c1c); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.74rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.7rem; padding-bottom: 0.5rem; display: inline-block; border-bottom: 2px solid transparent; border-image: linear-gradient(90deg, #fecaca, #fca5a5, #f87171) 1; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-date { font-family: var(--font-mono); font-size: 0.86rem; opacity: 0.9; margin: 0 0 1rem; }
+    .hero-sub { font-size: 1.05rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 56ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #b91c1c; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+
+    .authority { font-size: 0.82rem; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.6rem 0.9rem; margin: 0 0 1.4rem; }
+
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 0 0 1rem; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.8rem 1rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.25rem; align-items: center; }
+    .fact-k { font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact-v { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; } .fact-cap { font-size: 1rem; line-height: 1.2; }
+
+    .answer-panel { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: var(--shadow-sm); margin: 0 0 1.4rem; }
+    .ap-head h2 { margin: 0; } .ap-lead { color: var(--muted); font-size: 0.96rem; margin: 0.4rem 0 0; }
+
+    .flag-wrap, .pal-wrap, .look-wrap, .shape-wrap { margin: 1.4rem 0; scroll-margin-top: 80px; }
+    .flag-wrap h2, .pal-wrap h2, .look-wrap h2, .shape-wrap h2 { margin: 0 0 0.3rem; }
+    .lead-p { color: var(--muted); font-size: 0.96rem; margin: 0 0 0.9rem; }
+    .bonus { font-size: 0.62rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #b91c1c; background: #fee2e2; padding: 0.2rem 0.5rem; border-radius: 6px; vertical-align: middle; }
+
+    .look-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+    .look-card { display: flex; flex-direction: column; align-items: center; gap: 0.55rem; padding: 1rem; }
+    .look-flag { width: 100%; max-width: 96px; height: auto; border-radius: 6px; border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+    .look-name { font-weight: 700; font-size: 0.9rem; text-align: center; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 1.4rem 0; }
+    .two-col h2 { font-size: clamp(1.2rem, 3vw, 1.5rem); margin: 0 0 0.3rem; }
+    .nb { padding: 1.2rem 1.3rem; }
+    .nb-note { margin: 0 0 0.7rem; font-size: 0.92rem; color: var(--muted); }
+    .nb-chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .nb-chip { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.86rem; font-weight: 600; padding: 0.3rem 0.7rem; border-radius: var(--radius-pill); border: 1px solid color-mix(in srgb, #dc2626 30%, var(--line)); background: color-mix(in srgb, #dc2626 8%, var(--card)); color: #b91c1c; }
+    .nb-flag { font-size: 1rem; }
+
+    .yday-card { display: flex; align-items: center; gap: 1rem; padding: 1.1rem 1.3rem; margin: 1.4rem 0; color: var(--fg); transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease; }
+    .yday-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, #dc2626 35%, var(--line)); }
+    .yc-flag { font-size: 2.1rem; line-height: 1; flex: 0 0 auto; }
+    .yc-body { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; }
+    .yc-kicker { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .yc-name { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
+    .yc-meta { font-size: 0.9rem; color: var(--muted); }
+    .yc-arrow { margin-left: auto; font-size: 1.3rem; color: #dc2626; flex: 0 0 auto; }
+
+    .recent { margin: 1.4rem 0; } .recent-head { margin-bottom: 0.8rem; }
+    .recent-head h3 { margin: 0; display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1.05rem; } .recent-head h3 :global(svg) { color: #dc2626; }
+    .pgrid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); } .pgrid li { display: flex; }
+    .recent-more { text-align: center; margin-top: 1.5rem; }
+    .btn-viewall { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 0.95rem; color: #dc2626; padding: 0.7rem 1.5rem; border: 1px solid color-mix(in srgb, #dc2626 40%, var(--line)); border-radius: var(--radius-pill); background: var(--card); }
+    .btn-viewall:hover { text-decoration: none; background: color-mix(in srgb, #dc2626 8%, var(--card)); transform: translateY(-2px); }
+
+    .cd-wrap { margin: 2rem 0; } .cd-wrap h2 { margin-bottom: 0.3rem; }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #fecaca, #f87171, #dc2626, #b91c1c); opacity: 0.6; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+
+    .guide { margin: 2rem 0; } .guide h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); } .guide h3 { margin: 1.2rem 0 0.3rem; } .guide p { font-size: 1rem; line-height: 1.65; max-width: var(--read); }
+    .tips { padding-left: 1.2rem; } .tips li { margin: 0.45rem 0; font-size: 1rem; line-height: 1.55; max-width: var(--read); }
+
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+
+    .byline { margin-top: 2rem; padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg-soft); }
+    .byline p { margin: 0; font-size: 0.9rem; color: var(--muted); max-width: var(--read); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
+
+    @media (max-width: 680px) { .facts { grid-template-columns: repeat(2, 1fr); } .two-col { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>

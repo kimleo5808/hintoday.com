@@ -1,0 +1,101 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1046,
+  "date": "2024-11-11",
+  "answer": "Andorra",
+  "answerIso2": "ad",
+  "flag": "🇦🇩",
+  "flagSvg": "/flags/ad.svg",
+  "colours": [
+    {
+      "hex": "#fedf00",
+      "name": "Gold"
+    },
+    {
+      "hex": "#d52b1e",
+      "name": "Red"
+    },
+    {
+      "hex": "#c7b37f",
+      "name": "Grey"
+    },
+    {
+      "hex": "#703d29",
+      "name": "Brown"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Gold, Red, Grey, Brown and White",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "A",
+    "capital": "Andorra la Vella"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Andorra la Vella",
+    "population": 77006,
+    "area": 468,
+    "languages": [
+      "Catalan"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷"
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Cyprus",
+      "iso2": "cy",
+      "flag": "🇨🇾"
+    },
+    {
+      "name": "Gibraltar",
+      "iso2": "gi",
+      "flag": "🇬🇮"
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷"
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹"
+    },
+    {
+      "name": "Malta",
+      "iso2": "mt",
+      "flag": "🇲🇹"
+    },
+    {
+      "name": "Portugal",
+      "iso2": "pt",
+      "flag": "🇵🇹"
+    }
+  ],
+  "outline": {
+    "path": "M120.5,39.2L118.2,38.7L115.9,38.7L111.2,39.2L107.6,42.1L105,46.3L101.6,57.4L101.3,59.6L101,64.1L101.1,66.7L99.5,69.6L80.2,84L77.9,85.6L40.2,99.5L37.4,100L30.4,99.9L11.1,97.5L9,93.3L0.9,74L0,50.2L4.4,36.3L8.2,24.7L20,4.2L23.6,1.3L45.1,0L47.4,0.4L92.6,13.7L106.1,18.2L120.5,39.2Z",
+    "viewBox": "0 0 120.5 100"
+  },
+  "updatedAt": "2026-07-24T14:06:51.577Z"
+}

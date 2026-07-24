@@ -1,0 +1,69 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1054,
+  "date": "2024-11-19",
+  "answer": "Norfolk Island",
+  "answerIso2": "nf",
+  "flag": "🇳🇫",
+  "flagSvg": "/flags/nf.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#198200",
+      "name": "Green"
+    }
+  ],
+  "colourText": "White and Green",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "firstLetter": "N",
+    "capital": "Kingston"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "Kingston",
+    "population": 2169,
+    "area": 36,
+    "languages": [
+      "English",
+      "Norfuk"
+    ],
+    "currencies": [
+      "Australian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺"
+    },
+    {
+      "name": "Cocos (Keeling) Islands",
+      "iso2": "cc",
+      "flag": "🇨🇨"
+    },
+    {
+      "name": "Christmas Island",
+      "iso2": "cx",
+      "flag": "🇨🇽"
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "nz",
+      "flag": "🇳🇿"
+    }
+  ],
+  "outline": {
+    "path": "M60.3,100L15.4,69.7L7.2,52.8L0,11L3.3,5.9L22.9,0L38.3,1.7L44,4.5L95.8,30.3L98.3,36.6L80.2,81.4L60.3,100Z",
+    "viewBox": "0 0 98.3 100"
+  },
+  "updatedAt": "2026-07-24T14:06:59.140Z"
+}

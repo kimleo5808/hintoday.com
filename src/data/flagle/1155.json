@@ -1,0 +1,102 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1155,
+  "date": "2025-02-28",
+  "answer": "Togo",
+  "answerIso2": "tg",
+  "flag": "🇹🇬",
+  "flagSvg": "/flags/tg.svg",
+  "colours": [
+    {
+      "hex": "#118600",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffe300",
+      "name": "Gold"
+    },
+    {
+      "hex": "#d80000",
+      "name": "Red"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Green, Gold, Red and White",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "T",
+    "capital": "Lomé"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Lomé",
+    "population": 7889094,
+    "area": 56785,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "West African CFA franc"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "iso2": "sh",
+      "flag": "🇸🇭"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    }
+  ],
+  "outline": {
+    "path": "M30.4,33.9L30.6,35.6L31.1,36.5L32.6,38.3L33.3,38.7L33.8,39.2L34.5,40.6L34.8,41.9L34.9,50.6L34.9,55.1L35.2,67L35.2,69.8L35.5,71.6L35.3,73.4L35.2,82.2L33.4,82.2L33.7,83.3L34.4,84.1L34.5,86.2L33.9,88.5L35.3,90.6L35.6,90.5L36.2,91.1L37.8,93.8L38.3,96.4L36,96.8L35,97.3L33.6,97.9L30.6,98.7L28.3,99.3L26.6,99.7L24.6,98.8L22.6,95.5L18.4,93.7L17.2,92L17.2,91.4L17.6,90.6L17.3,90.3L16.7,90.4L15.9,89.9L15.6,89.2L15.7,88.1L15.6,87.5L14.1,85.8L14.5,82.3L14.9,81.7L15.8,74.8L15.6,74.2L14.5,74.5L14,74.5L13.5,74L13,71.6L13.2,70.4L14.7,68.1L14.7,60.2L16,57.3L17.2,56.6L17.3,56.1L16.7,54.6L15.4,52.5L12.3,50.6L11.1,48.7L10.6,47.6L12.5,46.5L13,45.6L13.2,44.6L11.7,42.1L11.9,41.3L13.3,38.4L13.8,34.6L12.9,33.1L12,32.8L11.1,32.6L9.8,32.9L9.6,33.6L8.6,34.1L7.7,34L7.2,33.4L7.4,31.3L8.1,29.1L9.9,22L10.8,21.5L10.6,21.1L10,20.8L10,18.7L8.9,14.9L8.5,14.3L3.8,11L2.9,10.5L1.6,10L1.4,9.6L1.8,7.1L3.6,2.8L3.6,1.3L2.9,0.8L2.3,0.7L1.9,0.8L1,0.9L0.1,0.3L0.1,0L6.7,1.3L12.8,2.6L13,3.3L16,2.8L21,2.8L20.2,6.7L18.7,8.5L18.7,9.8L18.8,11.1L18.6,11.8L18.2,15.1L26,20.4L29.6,22.7L29.8,30.6L29.8,32.9L30.3,32.9Z",
+    "viewBox": "0 0 38.3 100"
+  },
+  "updatedAt": "2026-07-24T14:08:59.061Z"
+}

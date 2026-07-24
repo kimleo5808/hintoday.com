@@ -1,0 +1,123 @@
+---
+// /flagle/ — game hub & how-to-play guide. Owns "how to play flagle", "what is
+// flagle", "flagle game". Guide intent.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Countdown from '../../components/Countdown.astro';
+import Icon from '../../components/Icon.astro';
+import PuzzleCard from '../../components/PuzzleCard.astro';
+import { getToday, allPuzzles } from '../../lib/flagle';
+
+const today = getToday();
+const recent = allPuzzles().slice(0, 6);
+
+const path = '/flagle/';
+const title = 'How to Play Flagle — Guide, Strategy & Daily Answers | HinToday';
+const description = 'What Flagle is, how to play, and a full strategy guide: reading the flag tiles, colours and layout, distance and direction, look-alike flags — plus today\'s answer and archive.';
+
+const faq = [
+  { q: 'What is Flagle?', a: 'Flagle is a daily geography game where you guess a mystery country from its flag, revealed six tiles at a time. After each wrong guess you get the distance and a direction arrow. It is not Wordle, the word game, and not Worldle, the outline game.' },
+  { q: 'Is Flagle the same as Worldle or Wordle?', a: 'No. Flagle uses flags, Worldle uses country outlines, and Wordle is the five-letter word game. There are also many flag-guessing clones — the original Flagle is flagle.io by teuteuf.' },
+  { q: 'How many guesses do you get in Flagle?', a: 'Six. The flag reveals more of itself each round, and the distance and direction clues help you close in before you run out.' },
+  { q: 'Is Flagle the same for everyone?', a: 'Yes. Every player worldwide gets the same flag each day; it resets at your local midnight.' },
+  { q: 'Where can I find past Flagle answers?', a: 'Every past flag stays in our free archive with its colours and country file.' },
+];
+const site = 'https://hintoday.com';
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Flagle', item: `${site}/flagle/` } ] };
+---
+
+<BaseLayout title={title} description={description} canonicalPath={path} keywords="how to play flagle, what is flagle, flagle game, flagle guide, flagle strategy, flagle flag game">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">Flagle</span></nav>
+
+  <header class="hero">
+    <p class="hero-eyebrow">Flagle · Guide</p>
+    <h1 class="hero-title">How to Play Flagle <span class="np">— Full Guide</span></h1>
+    <p class="hero-sub">Everything about Flagle in one place: what it is, how to read the flag tiles and the distance/direction clues, the colours and features that give a flag away — plus where to grab today's answer.</p>
+    <div class="hero-cta">
+      <a class="btn-primary" href="/flagle-answer-today"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
+      <a class="btn-hero-ghost" href="/flagle/archive">Archive</a>
+    </div>
+  </header>
+
+  <section class="cd-wrap" aria-label="Next puzzle"><h2>Next Flagle Countdown</h2><Countdown game="Flagle" /></section>
+
+  <section class="recent" aria-label="Recent answers">
+    <div class="recent-head"><h2>Recent Flagle Answers</h2><a class="recent-link" href="/flagle/archive">Full archive →</a></div>
+    <ul class="pgrid">
+      {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.flag} eyebrow="Flagle" title={p.answer} sub={[p.hints.region, p.colourText].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/flagle-answer-today' : `/flagle/${p.puzzleNumber}`} isToday={isToday} accent="#dc2626" /></li>); })}
+    </ul>
+  </section>
+
+  <div class="divider" role="presentation"><span>The guide</span></div>
+
+  <section aria-label="What is Flagle">
+    <h2>What Is Flagle?</h2>
+    <p>Flagle is a daily browser game where you guess a mystery country from its <strong>flag</strong>. The flag is split into six tiles and revealed gradually; there are no letters and no map — just the flag and, after each guess, a distance in kilometres and an arrow pointing toward the answer. It was made by teuteuf (the studio behind Worldle) and rides the daily-guessing habit of Wordle, but rewards a feel for flags and geography instead of spelling. Despite the similar names, Flagle (flags) is not Worldle (country outlines) or Wordle (five-letter words).</p>
+  </section>
+
+  <section aria-label="How to play">
+    <h2>How to Play, Step by Step</h2>
+    <h3>Read the flag</h3>
+    <p>Look at the colours and layout first. Horizontal or vertical bands, a canton, a central emblem, a crescent or star? Many flags are recognisable from a single tile — Japan's red disc, Canada's maple leaf, Brazil's globe.</p>
+    <h3>Guess and read the clues</h3>
+    <p>You get six guesses. Each wrong one reveals more of the flag and returns the distance to the answer plus a direction arrow. Play toward the arrow and watch the distance shrink.</p>
+    <h3>Close it out</h3>
+    <p>Two or three guesses usually bracket the answer. Once you're within a few hundred kilometres, the neighbouring countries are your shortlist.</p>
+  </section>
+
+  <section aria-label="Strategy">
+    <h2>Flagle Strategy &amp; Reading Flags</h2>
+    <p>Because Flagle scores distance and reveals the flag gradually, the strongest play is to read the flag's features and use geography second. Colour families are a fast filter: Pan-African red-gold-green, Pan-Arab red-white-black-green, the Nordic off-centre cross, Latin American blue-white bands. Watch the corners for a canton or emblem, and mind the look-alikes — Chad and Romania, Indonesia and Monaco, Ireland and Côte d'Ivoire differ only in shade or ratio. Learn a few dozen flags on sight and pair them with the direction arrow, and most puzzles fall in three or four guesses.</p>
+  </section>
+
+  <section aria-label="Why it is different">
+    <h2>What Makes Flagle Different</h2>
+    <p>Most daily games test spelling or trivia. Flagle tests whether you can recognise a country from its flag and reason about where it sits. That's why our daily page shows the real flag, breaks down its colours, flags the look-alikes, and adds a full country file behind every answer — turning each puzzle into a quick vexillology and geography lesson.</p>
+  </section>
+
+  <section class="faq" aria-label="FAQ">
+    <h2>Flagle FAQ</h2>
+    <div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div>
+  </section>
+
+  <nav class="more" aria-label="More Flagle"><ul>
+    <li><a href="/flagle-answer-today">Today's Flagle answer &amp; hints</a></li>
+    <li><a href="/flagle/archive">Browse the full archive</a></li>
+    <li><a href="/flagle-yesterday">Yesterday's Flagle answer</a></li>
+  </ul></nav>
+
+  <style>
+    section { margin: 2.2rem 0; }
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--brand); } .crumbs .here { color: var(--fg); }
+    .hero { margin: 0.8rem 0 1.8rem; padding: clamp(1.7rem, 4vw, 2.4rem); border-radius: 26px; color: #fff; background: linear-gradient(135deg, #dc2626, #b91c1c); box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.72rem; font-weight: 700; opacity: 0.95; margin: 0 0 0.6rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; } .hero-title .np { color: #fecaca; }
+    .hero-sub { font-size: 1.03rem; opacity: 0.97; margin: 0 0 1.4rem; max-width: 58ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hero .btn-primary { background: #fff; color: #b91c1c; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
+    .hero .btn-primary:hover { filter: none; transform: translateY(-2px); }
+    .btn-hero-ghost { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1rem; color: #fff; padding: 0.82rem 1.3rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(255,255,255,0.55); }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .cd-wrap h2 { margin-bottom: 0.4rem; }
+    .recent-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .recent-link { font-weight: 700; font-size: 0.9rem; }
+    .pgrid { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); } .pgrid li { display: flex; }
+    p { font-size: 1.03rem; line-height: 1.7; } h3 { margin: 1.3rem 0 0.3rem; }
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1.6rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 3px; flex: 1; border-radius: 2px; background: linear-gradient(90deg, #fecaca, #f87171, #dc2626, #b91c1c); opacity: 0.6; }
+    .divider span { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+    .faq-list { margin-top: 1rem; display: grid; gap: 0.7rem; max-width: var(--read); }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 1rem 1.2rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); font-weight: 700; } .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.2rem 1.1rem; color: var(--muted); }
+    .more { margin-top: 2rem; } .more ul { padding-left: 1.1rem; } .more li { margin: 0.4rem 0; }
+  </style>
+</BaseLayout>

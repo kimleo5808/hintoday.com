@@ -1,0 +1,88 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1435,
+  "date": "2025-12-05",
+  "answer": "Saint Martin",
+  "answerIso2": "mf",
+  "flag": "🇲🇫",
+  "flagSvg": "/flags/mf.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000091",
+      "name": "Navy"
+    },
+    {
+      "hex": "#e1000f",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White, Navy and Red",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "S",
+    "capital": "Marigot"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Marigot",
+    "population": null,
+    "area": 53,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Sint Maarten",
+      "iso2": "sx",
+      "flag": "🇸🇽"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M210.1,65.3L202.9,86.3L174.7,81.4L55.2,88.1L10.3,100L4.2,94.7L0.8,87.7L0,78.9L6.7,75.4L152.6,0.9L161.3,0L191.3,6.6L195.9,12.7L210.5,55.3L210.1,65.3Z",
+    "viewBox": "0 0 210.5 100"
+  },
+  "updatedAt": "2026-07-24T14:16:24.593Z"
+}

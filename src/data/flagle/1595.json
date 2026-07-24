@@ -1,0 +1,86 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1595,
+  "date": "2026-05-14",
+  "answer": "Anguilla",
+  "answerIso2": "ai",
+  "flag": "🇦🇮",
+  "flagSvg": "/flags/ai.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#012169",
+      "name": "Navy"
+    },
+    {
+      "hex": "#99ccff",
+      "name": "Light blue"
+    },
+    {
+      "hex": "#fdc301",
+      "name": "Gold"
+    }
+  ],
+  "colourText": "White, Navy, Light blue and Gold",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "A",
+    "capital": "The Valley"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "The Valley",
+    "population": 15094,
+    "area": 91,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Eastern Caribbean dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    }
+  ],
+  "outline": {
+    "path": "M0,100L7.8,89.9L10.6,86.6L22.3,73.5L93.4,18.1L96.9,15.6L100.9,13.6L123,6.9L159.9,0L165.3,0L167.4,4L167.9,9.2L153.3,36.6L147.9,44.1L124.2,55.4L115.9,59.2L79.2,74.8L23.5,96.5L14.3,99L9.4,99.5L0,100Z",
+    "viewBox": "0 0 167.9 100"
+  },
+  "updatedAt": "2026-07-24T14:19:10.725Z"
+}

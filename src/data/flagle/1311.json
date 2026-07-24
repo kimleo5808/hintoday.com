@@ -1,0 +1,92 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1311,
+  "date": "2025-08-03",
+  "answer": "Gambia",
+  "answerIso2": "gm",
+  "flag": "🇬🇲",
+  "flagSvg": "/flags/gm.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000099",
+      "name": "Navy"
+    },
+    {
+      "hex": "#009900",
+      "name": "Green"
+    },
+    {
+      "hex": "#ff0000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White, Navy, Green and Red",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "G",
+    "capital": "Banjul"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Banjul",
+    "population": 2280102,
+    "area": 10689,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "dalasi"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Senegal",
+      "iso2": "sn",
+      "flag": "🇸🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "iso2": "sh",
+      "flag": "🇸🇭"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    }
+  ],
+  "outline": {
+    "path": "M11.4,49.1L15.1,45.6L25.5,45.8L29.3,47.3L30.5,49.7L28.7,51.5L25.3,51.6L27.3,55.3L32.9,68.3L34.9,70.2L71.2,66.3L74.2,66.5L76.1,69.2L75.7,74.5L80.3,74.7L84.6,71.7L80.5,73.3L78.4,73.6L75.7,64.9L77,59.2L84.6,52.3L89.3,53.7L97.6,54.9L150.4,48.7L162.1,41.6L179.5,49.2L186.8,50.7L192.1,49.6L193.9,45.2L193.1,45.4L190.4,48.2L185.2,49L162.5,39L147.6,42L92.7,51.6L89.1,49.8L86,48.6L75.5,54.4L74.4,56.9L62.1,63.7L51.3,64.1L40,58L40.6,53.5L32.5,30.8L113.2,30.5L169.1,30.9L170.6,21.5L173.7,14.9L184.9,5.9L191.2,4.1L194.4,5.3L197.2,7.9L210.3,4.1L243.5,3.4L249.4,6.2L254.5,11.1L257.3,19.3L267.4,27.6L273.2,22.6L277.9,20.8L285.7,21.1L290.6,23.3L296.5,29.7L298.1,38.1L304.2,42.6L312,47.4L327.5,45.4L330.4,42.1L335.7,39.2L359.6,31.8L369,33.9L372.9,37.2L377.1,42.6L382.6,49.4L383.6,54.8L380.8,60.9L376,65.1L359,68.4L342,73.4L334.9,77.2L313.5,76.8L291.9,66.9L272.6,62.5L267.4,60.8L262.2,55.1L252.3,51L234.6,44.9L224.9,38.5L217,30.1L211.4,31.7L205.5,40.1L205.2,47.6L203.5,53L197.6,57.8L188.8,60.1L129.2,62.4L128.4,87L104.4,86.6L15.4,86.8L4.7,89.5L0,65.6L2.5,58.2L6.1,56.4L11.4,49.1Z",
+    "viewBox": "0 0 383.6 100"
+  },
+  "updatedAt": "2026-07-24T14:13:07.436Z"
+}

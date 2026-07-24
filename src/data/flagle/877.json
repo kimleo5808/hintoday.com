@@ -1,0 +1,85 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 877,
+  "date": "2024-05-26",
+  "answer": "Hong Kong",
+  "answerIso2": "hk",
+  "flag": "🇭🇰",
+  "flagSvg": "/flags/hk.svg",
+  "colours": [
+    {
+      "hex": "#ec1b2e",
+      "name": "Red"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Red and White",
+  "hints": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "firstLetter": "H",
+    "capital": "City of Victoria"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "City of Victoria",
+    "population": 7451000,
+    "area": 1104,
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "currencies": [
+      "Hong Kong dollar"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵"
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷"
+    },
+    {
+      "name": "Macau",
+      "iso2": "mo",
+      "flag": "🇲🇴"
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "mn",
+      "flag": "🇲🇳"
+    },
+    {
+      "name": "North Korea",
+      "iso2": "kp",
+      "flag": "🇰🇵"
+    },
+    {
+      "name": "Taiwan",
+      "iso2": "tw",
+      "flag": "🇹🇼"
+    }
+  ],
+  "outline": {
+    "path": "M102.7,21.3L107.9,33.5L125.8,21.4L127.2,21L128.5,21.3L146.1,32.8L146.9,33.9L147,35.6L145.5,49.2L144.9,50.7L144,51.8L131.3,48.6L121.7,47.3L113.8,53.5L117,63.4L125.3,74.3L122.6,81.2L97.2,65.1L52.5,55.6L28.3,54.9L22.6,52.7L20.6,50.6L20,49.3L18.8,41.6L19.1,40.2L20.1,39.4L32.8,29.2L54.6,11.7L54.5,11.6L103.6,0L103.5,0.1L102.7,21.3ZM19.1,99.4L5.3,100L2.8,98.8L2.1,97.4L0,92.6L0.6,89.2L3.2,85.8L5.1,83.8L15.6,75.4L16.8,74.7L19.4,73.5L57.2,58.9L58.3,59L58.9,60.2L58.8,62.1L52.8,68.2L44.6,79.6L44,80.9L43.9,88L36.8,93.2L22.4,99.1L19.1,99.4ZM109.7,97.3L108.4,98L99.7,93.2L81.4,82.6L78.5,79.8L77.8,78.7L77.6,77.1L78.3,75.8L79.3,74.9L80.7,74.5L83.8,74L96.3,72.5L98,72.8L99.5,74.5L105.7,78.8L106.8,79.7L109.1,83L109.8,84.2L110.2,85.6L110.4,96L109.7,97.3ZM127.3,58.2L126.2,59.1L124.7,58.9L123.3,58.4L122.4,57.4L122.1,55.8L122.2,52.8L122.6,51.1L126.4,52.9L127.2,53.4L127.6,54.8L127.6,56.5L127.3,58.2Z",
+    "viewBox": "0 0 147 100"
+  },
+  "updatedAt": "2026-07-24T14:03:17.021Z"
+}

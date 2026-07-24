@@ -1,0 +1,105 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1285,
+  "date": "2025-07-08",
+  "answer": "Rwanda",
+  "answerIso2": "rw",
+  "flag": "🇷🇼",
+  "flagSvg": "/flags/rw.svg",
+  "colours": [
+    {
+      "hex": "#e5be01",
+      "name": "Gold"
+    },
+    {
+      "hex": "#20603d",
+      "name": "Green"
+    },
+    {
+      "hex": "#00a1de",
+      "name": "Light blue"
+    }
+  ],
+  "colourText": "Gold, Green and Light blue",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "R",
+    "capital": "Kigali"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Kigali",
+    "population": 12301939,
+    "area": 26338,
+    "languages": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "currencies": [
+      "Rwandan franc"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "tz",
+      "flag": "🇹🇿"
+    },
+    {
+      "name": "Uganda",
+      "iso2": "ug",
+      "flag": "🇺🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "British Indian Ocean Territory",
+      "iso2": "io",
+      "flag": "🇮🇴"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    }
+  ],
+  "outline": {
+    "path": "M62,70.8L59.9,85.3L59.6,92.2L57.7,95L54.6,97L48.1,98.8L43.8,97.4L42.3,98.6L40.4,98.5L38.4,100L34.3,98.8L29.7,100L28.7,99.8L27.3,96.4L28.3,94.7L26.6,91.9L24,89.2L13.3,86.8L11.6,87.5L10.9,91.3L11.3,92.9L10.5,94.8L9.3,94.2L7.7,92.7L5.8,92.5L4.2,91.9L0.1,83.4L0.7,76.2L1.6,74.4L2.9,73.8L13.9,68.5L15.1,66.6L17.1,62.4L17.9,59L17.6,56.9L15.5,50.5L15.3,48L15.9,44L22.4,33.9L28.6,25.7L33.2,25.4L36.1,22.4L40.4,19.3L42.5,18.8L46.1,18.6L47.9,17.2L49,16.4L56.5,15.4L58.2,18.7L58.5,21.4L59.6,23.3L61.1,23.8L70.8,17.7L80.4,9.1L81.5,7.4L85,0.3L90.6,0.1L91.8,0.4L90.9,1.1L90.4,3L96.3,15.4L103.4,18.8L106.9,25.9L110.4,36.5L111.7,42.1L113.8,55.5L115.1,58.1L114.5,59L112.5,64.2L112.4,67.8L112.7,70.5L111.7,73.1L108.8,74.8L104.9,73L97.6,75.3L96.6,76L93.1,74.9L90,72.2L88.9,71.2L86.5,70.2L84.8,72.3L73.3,77.7L70.1,76.6L62,70.8Z",
+    "viewBox": "0 0 115.1 100"
+  },
+  "updatedAt": "2026-07-24T14:12:38.364Z"
+}

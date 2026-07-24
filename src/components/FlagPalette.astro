@@ -1,0 +1,37 @@
+---
+// Flag colour palette — swatch chips extracted from the flag SVG at build time.
+// Doubles as a spoiler-soft hint ("this flag uses red and white") and a genuine
+// aid for identifying the answer. No competitor breaks the flag down like this.
+import type { FlagColour } from '../lib/flagle';
+interface Props {
+  colours: FlagColour[];
+  /** e.g. "White and Red" */
+  text?: string;
+}
+const { colours, text } = Astro.props;
+const n = colours.length;
+const kind = n === 0 ? '' : n === 1 ? 'a single-colour flag' : n === 2 ? 'a two-colour flag' : n === 3 ? 'a three-colour flag' : `a ${n}-colour flag`;
+---
+
+{n > 0 && (
+  <div class="palette card">
+    <ul class="sw-list">
+      {colours.map((c) => (
+        <li class="sw">
+          <span class="sw-dot" style={`--sw:${c.hex}`}></span>
+          <span class="sw-name">{c.name}</span>
+        </li>
+      ))}
+    </ul>
+    <p class="sw-caption">It's <strong>{kind}</strong>{text ? <> — {text}</> : null}.</p>
+  </div>
+)}
+
+<style>
+  .palette { padding: 1.1rem 1.3rem; }
+  .sw-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.55rem; }
+  .sw { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.7rem 0.35rem 0.45rem; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--bg-soft); font-size: 0.86rem; font-weight: 700; }
+  .sw-dot { width: 18px; height: 18px; border-radius: 50%; background: var(--sw); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.15); flex: 0 0 auto; }
+  .sw-name { color: var(--fg); }
+  .sw-caption { margin: 0.85rem 0 0; font-size: 0.92rem; color: var(--muted); }
+</style>

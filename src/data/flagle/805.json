@@ -1,0 +1,83 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 805,
+  "date": "2024-03-15",
+  "answer": "Jamaica",
+  "answerIso2": "jm",
+  "flag": "🇯🇲",
+  "flagSvg": "/flags/jm.svg",
+  "colours": [
+    {
+      "hex": "#ffcc00",
+      "name": "Gold"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#009900",
+      "name": "Green"
+    }
+  ],
+  "colourText": "Gold, Black and Green",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "J",
+    "capital": "Kingston"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Kingston",
+    "population": 2934855,
+    "area": 10991,
+    "languages": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "currencies": [
+      "Jamaican dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M143,77.9L140.8,80.2L141.2,92.2L142.2,92.6L143.7,96.3L143.2,97.9L140.6,99.4L138.7,100L133.1,97.9L130.7,96.2L112.6,81.2L106.3,80.6L102.6,82.7L101.4,83L98.4,82.6L88,80.9L73.7,81.6L67.3,77.1L66.4,76.4L62,64.7L60.7,62L57.9,60.5L54.1,60.7L49,59.8L47.5,56.6L46.6,54.9L38.2,41.1L36.5,39.5L31.3,38.7L20.7,39.1L16.9,40.3L15.6,40.2L4.3,36.9L1.3,34.8L0,32.9L0.1,31.4L1,30L3.3,22.7L3.9,19.4L18.4,8.7L40.3,8.5L43,9.8L52.2,1.6L58.6,0L73.4,2.1L78.9,4.4L87.3,4.8L88.9,4.1L93.2,4L102.4,5.3L104.4,6.5L111.2,8L119,8.3L121.7,7.7L130.1,8.6L139,11.4L142.4,14L151.7,13.5L153.9,13.5L170.1,17.9L180.5,26.6L182.6,30.3L189.9,31.4L192.3,31L199.6,36.3L211.9,39.9L228.8,43L231.2,43.9L239.6,53.8L241.7,58.3L246.3,70.4L242.7,77.8L232.9,80.8L205.2,80.1L203.3,79.4L197.5,71.8L189.8,69.5L188.6,68.2L181.1,67.3L179,65.3L177,64.9L170.3,76.8L167.3,82.2L166.3,82.8L163.4,84L154.2,77L152.5,76.1L148.9,75.4L145.3,76.4Z",
+    "viewBox": "0 0 247.8 100"
+  },
+  "updatedAt": "2026-07-24T14:01:36.315Z"
+}

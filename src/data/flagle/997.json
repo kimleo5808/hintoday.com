@@ -1,0 +1,119 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 997,
+  "date": "2024-09-23",
+  "answer": "Bolivia",
+  "answerIso2": "bo",
+  "flag": "🇧🇴",
+  "flagSvg": "/flags/bo.svg",
+  "colours": [
+    {
+      "hex": "#e8a30e",
+      "name": "Orange"
+    },
+    {
+      "hex": "#007934",
+      "name": "Green"
+    },
+    {
+      "hex": "#452c25",
+      "name": "Brown"
+    },
+    {
+      "hex": "#e7e7e7",
+      "name": "White"
+    },
+    {
+      "hex": "#d52b1e",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Orange, Green, Brown, White and Red",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "B",
+    "capital": "Sucre"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Sucre",
+    "population": 11353142,
+    "area": 1098581,
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencies": [
+      "Bolivian boliviano"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "py",
+      "flag": "🇵🇾"
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Falkland Islands",
+      "iso2": "fk",
+      "flag": "🇫🇰"
+    },
+    {
+      "name": "French Guiana",
+      "iso2": "gf",
+      "flag": "🇬🇫"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    }
+  ],
+  "outline": {
+    "path": "M32.4,93.9L27.1,92.7L24.4,93.5L20.9,96L18.4,98.6L13.1,97.3L12.4,94L11.3,91.3L10.4,87.4L8.1,85L8.2,83.3L8.6,82.8L7,81.8L6.6,80.8L6.3,79L7.6,78.4L7.1,76.2L7.9,74.8L8.4,73.2L7.2,72.5L4.8,68.6L4.5,66.3L4.1,64.7L3.7,64.1L4.2,63.6L2.6,62.7L2.4,61.3L0.5,57.6L1.5,56.2L4,53.2L4.6,52.5L6,50.5L5.1,49.4L4.2,49.6L3.2,49L3.4,42.2L3.8,41.9L2.1,38.7L3,37.3L4.9,35.5L4.9,34.4L5.8,34L5,32.5L4.7,29.9L5,25.3L6.1,23.1L5.6,18.2L3.2,14L1.5,9.6L6.5,11.1L8.3,10.4L10.4,9.3L11.8,7.4L14.2,7.7L16.9,5.2L17.6,4.8L19.6,3.6L21.7,2.1L22,1.7L23.8,1.4L29.4,1.2L30.1,0.5L31.3,0.6L31.4,2L31.7,4L31.1,5.1L30.7,6L31.5,9.1L31,12.1L32.1,13.8L32.3,15.4L32.9,15.2L33.9,17.6L35.5,18.3L37.5,20.3L40.7,21.4L42,21.3L45.5,22.6L47.3,22.4L48,23.2L50.7,24.9L53.2,26.2L54.8,26.3L56.5,28.8L58.6,29.1L64.3,30.2L67.3,32.6L66.6,34L68.2,41L69.3,49.8L81.6,50.2L82,51.8L81.3,54.6L81.7,56.2L82.1,57.5L84.5,59.1L86.5,59.9L86.6,61.2L86.3,69.8L84.9,73.7L83.8,79.2L82.9,76.4L70.2,72.7L58,75.3L53.7,83.7L51.2,94.1L49.8,93.8L49.2,93.2L39.8,96.7L39,98L38.6,99.8L37.8,98.1L37.1,95.4L36.1,94.5Z",
+    "viewBox": "0 0 88.1 100"
+  },
+  "updatedAt": "2026-07-24T14:06:01.056Z"
+}

@@ -1,0 +1,83 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 824,
+  "date": "2024-04-03",
+  "answer": "Cyprus",
+  "answerIso2": "cy",
+  "flag": "🇨🇾",
+  "flagSvg": "/flags/cy.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#435125",
+      "name": "Brown"
+    },
+    {
+      "hex": "#d47600",
+      "name": "Orange"
+    }
+  ],
+  "colourText": "White, Brown and Orange",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "C",
+    "capital": "Nicosia"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Nicosia",
+    "population": 1189265,
+    "area": 9251,
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Andorra",
+      "iso2": "ad",
+      "flag": "🇦🇩"
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸"
+    },
+    {
+      "name": "Gibraltar",
+      "iso2": "gi",
+      "flag": "🇬🇮"
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷"
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹"
+    },
+    {
+      "name": "Malta",
+      "iso2": "mt",
+      "flag": "🇲🇹"
+    }
+  ],
+  "outline": {
+    "path": "M100.4,29.8L107.4,26L109.2,25.5L114.9,25.5L123.4,22.5L148.3,10.2L150.4,8.1L151.7,6.9L165.4,0.8L167.8,0.1L168.4,0.3L153.6,13.7L144.4,19.8L134.3,25.7L121.8,34L119.9,37L118.7,39.7L118.3,43.6L118.5,46.9L127.8,57.1L129.5,59.4L131.2,62.1L131.9,64.4L130.4,64.7L128.1,63.7L127.1,63L122.4,63.2L119.3,63.9L118.2,64.8L117.2,66L116,66.7L115.3,66.8L113.6,65.3L112.1,64.2L108.4,63.6L104.2,63.5L102.2,64.3L101,65.2L99.9,66.9L99.3,68.9L98.9,72.4L99.3,73.6L97,77.1L90.5,80.4L79.5,85.6L76,86.5L68.8,87.9L62.7,87.7L60.6,88.2L57.3,89.7L53.5,93.8L55.3,100L48.8,100L47.1,94.1L42.8,90.8L36.3,91.6L35,92.3L34.2,92.7L31.1,92.9L27,91.6L14.6,86.7L9.8,83.3L5.1,73L0.5,57.9L0.1,55.7L0.1,53.8L0.9,52.6L2.1,53L3.1,54.4L5.2,56.4L7.3,57.7L7.9,57.9L10.9,57.4L12.3,56.8L16.1,52.9L16.9,51.5L18.4,48.4L20.6,45.8L25.6,44.9L28.4,44.3L36.3,46.7L40,48.5L41.4,48.5L44.5,46.8L45.9,45.8L46.7,44.5L48.1,37.8L47.4,29.4L48.6,26.3L72.7,31.1L79.8,32.1L84,32.1L87.6,32L100.4,29.8Z",
+    "viewBox": "0 0 168.4 100"
+  },
+  "updatedAt": "2026-07-24T14:02:05.379Z"
+}

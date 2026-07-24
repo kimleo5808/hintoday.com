@@ -1,0 +1,78 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1152,
+  "date": "2025-02-25",
+  "answer": "Bahrain",
+  "answerIso2": "bh",
+  "flag": "🇧🇭",
+  "flagSvg": "/flags/bh.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#ce1126",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White and Red",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "B",
+    "capital": "Manama"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Manama",
+    "population": 1569439,
+    "area": 765,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Bahraini dinar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    }
+  ],
+  "outline": {
+    "path": "M9.9,7.6L11.8,8.6L15.6,7.1L16.4,6.9L17.1,7.1L17.4,7.6L19.5,11.1L19.7,11.8L19,13.1L18.6,13.6L17.8,13.7L12.8,13.2L12.7,13.6L14.5,16.5L17.5,19.3L19.1,20.6L20.1,22.5L20.4,23.9L20.5,25.7L20.3,27.7L20.7,32.4L20.9,43L20.7,44.9L19.4,59.4L18.7,61.8L18.1,63.1L17.3,64.2L15.1,66.8L12.8,66.5L2,48L1.4,46.7L1.1,45.1L1.2,43.3L1.6,41.8L3,39.2L4.1,36.4L4.6,34.9L4.8,33.1L4.1,30.1L3.6,28.7L2.1,24.7L0.2,12.7L0,11.3L0.1,10.3L0.7,9L1.6,7.9L2.1,7.4L2.8,7.2L5.9,6.8L6.8,6.7L7.7,6.9L9.9,7.6ZM38.7,96.7L40,100L37.5,98.6L36.6,97.6L36.3,96L36.2,86.3L36.2,84.5L36.7,83.1L37.1,82.5L39,80.5L40.2,79.9L42.6,78.5L43.1,78.2L43,80.2L42.3,83.9L40.3,84.7L39.6,84.7L38.9,88.4L38.6,96L38.7,96.7ZM25.1,5.8L24.8,6.2L20.4,6L19.7,5.7L18.9,4.6L18.8,3.8L19,2.9L19.6,1.6L20,1.1L21.8,0L23.5,1L24.7,1.8L25.2,2.3L25.4,3L25.3,4.9L25.1,5.8ZM45,90.2L42.5,90.2L41.4,88.6L41.3,87.8L41.8,87.4L45.5,88.5L46.2,88.8L46.3,89.6L45.8,90.1L45,90.2ZM45.2,85.1L44.5,85.4L44,84.9L44,84.1L44.5,83.6L45.3,84.5L45.2,85.1ZM39.7,75.6L38.9,75.7L38.5,75.1L39.1,74.5L39.7,74.8L39.7,75.6Z",
+    "viewBox": "0 0 46.3 100"
+  },
+  "updatedAt": "2026-07-24T14:08:56.626Z"
+}

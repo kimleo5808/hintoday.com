@@ -1,0 +1,49 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1036,
+  "date": "2024-11-01",
+  "answer": "Bouvet Island",
+  "answerIso2": "bv",
+  "flag": "🇧🇻",
+  "flagSvg": "/flags/bv.svg",
+  "colours": [
+    {
+      "hex": "#003897",
+      "name": "Blue"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#d72828",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Blue, White and Red",
+  "hints": {
+    "continent": "Antarctic",
+    "region": "",
+    "firstLetter": "B",
+    "capital": null
+  },
+  "countryFile": {
+    "continent": "Antarctic",
+    "region": "",
+    "capital": null,
+    "population": 0,
+    "area": 49,
+    "languages": [
+      "Norwegian"
+    ],
+    "currencies": [],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [],
+  "outline": {
+    "path": "M14.5,100L9.2,94.7L3.3,85.3L0,71.2L0,62.5L1,54.7L4.5,41.1L7.1,34.7L9.8,28.8L18.6,20.4L34.3,10.2L40.4,7.4L52.7,2.5L67.3,0L75.1,0.7L100.8,18.2L104.3,23.5L105.1,31.2L104.3,39.3L100.6,53L96.1,66L91,78.2L86.5,82.5L75.3,86.7L42.2,86.3L34.5,87L27.6,88.8L14.5,100Z",
+    "viewBox": "0 0 105.1 100"
+  },
+  "updatedAt": "2026-07-24T14:06:40.751Z"
+}

@@ -1,0 +1,83 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 964,
+  "date": "2024-08-21",
+  "answer": "Nauru",
+  "answerIso2": "nr",
+  "flag": "🇳🇷",
+  "flagSvg": "/flags/nr.svg",
+  "colours": [
+    {
+      "hex": "#002170",
+      "name": "Navy"
+    },
+    {
+      "hex": "#ffb20d",
+      "name": "Gold"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Navy, Gold and White",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "firstLetter": "N",
+    "capital": "Yaren"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Yaren",
+    "population": 12704,
+    "area": 21,
+    "languages": [
+      "English",
+      "Nauru"
+    ],
+    "currencies": [
+      "Australian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Micronesia",
+      "iso2": "fm",
+      "flag": "🇫🇲"
+    },
+    {
+      "name": "Guam",
+      "iso2": "gu",
+      "flag": "🇬🇺"
+    },
+    {
+      "name": "Kiribati",
+      "iso2": "ki",
+      "flag": "🇰🇮"
+    },
+    {
+      "name": "Marshall Islands",
+      "iso2": "mh",
+      "flag": "🇲🇭"
+    },
+    {
+      "name": "Northern Mariana Islands",
+      "iso2": "mp",
+      "flag": "🇲🇵"
+    },
+    {
+      "name": "Palau",
+      "iso2": "pw",
+      "flag": "🇵🇼"
+    }
+  ],
+  "outline": {
+    "path": "M42,100L30.2,100L21.3,97.6L8,87.3L0,72.2L0,60.4L5.6,31.6L19.8,10.4L26.9,5.7L44.4,0L74.5,5.7L82.6,10.4L92,22.2L91,34L87.3,42.9L64.2,87.3L58.5,94.3L52.3,99.1L42,100Z",
+    "viewBox": "0 0 92 100"
+  },
+  "updatedAt": "2026-07-24T14:05:27.955Z"
+}

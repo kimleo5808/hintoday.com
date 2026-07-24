@@ -1,0 +1,98 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1342,
+  "date": "2025-09-03",
+  "answer": "Liberia",
+  "answerIso2": "lr",
+  "flag": "🇱🇷",
+  "flagSvg": "/flags/lr.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#cc0000",
+      "name": "Red"
+    },
+    {
+      "hex": "#000066",
+      "name": "Navy"
+    }
+  ],
+  "colourText": "White, Red and Navy",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "L",
+    "capital": "Monrovia"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Monrovia",
+    "population": 4818977,
+    "area": 111369,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Liberian dollar"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Sierra Leone",
+      "iso2": "sl",
+      "flag": "🇸🇱"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "iso2": "sh",
+      "flag": "🇸🇭"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    }
+  ],
+  "outline": {
+    "path": "M16.4,50.6L14.9,48.8L9.9,46.2L2.6,42.7L3,41.5L2.7,40.4L0.6,38.1L2.7,35.8L4.4,31.2L6.8,30.2L8.3,28.6L9.3,27.1L13.6,24L14.6,23.8L15.4,23.2L18.7,18.9L21.1,17.8L22.9,9.6L24.2,8.8L25.3,9L27.8,8.3L29.3,1.5L30.5,0.8L38,0.2L40.5,0.1L44.2,1L49.7,11.8L49.4,13L49,13.6L51,18.5L50.4,20L50.6,21.6L49.4,24.9L48.4,25.7L47.8,27.6L49.3,26.1L53.6,27.1L57,31L58.5,30.8L63,29.9L64.3,26.6L66.3,23L66,22.7L66.5,20.6L70.1,19.7L69.9,21.4L71.6,22.6L73.3,24.4L73.4,26.2L75.5,31.4L75.9,39.6L74.7,42.3L72.8,44.6L72.4,44.6L72.2,45.1L71.7,45.3L71.5,45.7L71.1,45.6L71,46.1L70.6,45.7L70.5,46.4L70.2,46.9L69.6,47L69.7,47.3L69.2,47.6L68.8,48.1L71.9,49.8L80.3,53.6L86.2,54.4L88.5,59.8L88.9,61.5L90.3,62.4L90.9,62.4L95.2,64L96.6,63.6L96.8,64.8L97.4,68.7L97.1,72.6L96.9,74.8L97.7,75.4L98,75.3L98.3,76.5L95,82L93,88.5L93.7,89.6L93.8,95.3L93.6,98.9L94.5,99.8L90.2,99.7L87.6,98.1L84.4,96.2L78.7,94.7L75.2,92.8L67.1,88.7L62.4,86L56,82.9L49.4,77.8L47.8,76L41.9,70.5L34.5,63.7L30,59.1L28.1,58.3L26.8,57.4L25,55.4L24.5,55.6L19.9,54.9L16.3,52.9L16.4,50.6Z",
+    "viewBox": "0 0 98.3 100"
+  },
+  "updatedAt": "2026-07-24T14:14:08.168Z"
+}

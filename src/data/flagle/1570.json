@@ -1,0 +1,83 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1570,
+  "date": "2026-04-19",
+  "answer": "Costa Rica",
+  "answerIso2": "cr",
+  "flag": "🇨🇷",
+  "flagSvg": "/flags/cr.svg",
+  "colours": [
+    {
+      "hex": "#0000b4",
+      "name": "Blue"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#d90000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Blue, White and Red",
+  "hints": {
+    "continent": "Americas",
+    "region": "Central America",
+    "firstLetter": "C",
+    "capital": "San José"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "San José",
+    "population": 4999441,
+    "area": 51100,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      "Costa Rican colón"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Nicaragua",
+      "iso2": "ni",
+      "flag": "🇳🇮"
+    },
+    {
+      "name": "Panama",
+      "iso2": "pa",
+      "flag": "🇵🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Belize",
+      "iso2": "bz",
+      "flag": "🇧🇿"
+    },
+    {
+      "name": "Guatemala",
+      "iso2": "gt",
+      "flag": "🇬🇹"
+    },
+    {
+      "name": "Honduras",
+      "iso2": "hn",
+      "flag": "🇭🇳"
+    },
+    {
+      "name": "El Salvador",
+      "iso2": "sv",
+      "flag": "🇸🇻"
+    }
+  ],
+  "outline": {
+    "path": "M25.5,6.4L50.7,9.9L52.1,12.6L53.2,13.5L56.6,14L60.4,15L63.1,15.4L66.5,13.9L69.4,13.2L69.8,12.2L70.2,9.1L70.8,9.7L72.2,13.4L74.3,20L77.5,25.9L87.6,38.3L92.5,43.4L97.6,49.1L103.5,51.8L101.3,54.1L98.7,52.3L95.8,50.4L94.8,50.4L92.2,67.5L98.1,70.2L98.7,72.2L95.8,73.8L93.7,75L92.7,77.8L95,80.6L95.3,85.9L93.5,87.6L91.5,88.3L90.9,92.2L92,92.6L93.5,98.3L93.2,100L92,95.2L90.2,93L86.3,90.3L85.5,89.3L86,88.4L86.6,87.9L87.1,86.7L80.1,79.8L80,78.8L79.3,77.9L75.2,78.5L75.1,79.1L79,82.9L81,84.2L81.5,88.9L80.4,89.1L76.2,87.2L71.6,86.1L67.5,80.9L68.2,79.5L71.9,73.4L70.5,68.1L61.1,60L56.8,58.2L54,56.9L44,52.9L42.6,53.2L38.7,49.6L38.3,47.6L39.5,46.2L39.5,45.1L36,39.1L30.7,37.2L20.7,31.7L20.8,34.9L21.4,35.5L23,37.4L28,40L23.8,50.9L17.5,43.3L12.1,42L11.1,42.1L7.6,40.9L4.5,36.2L1.8,30.2L7.9,19.6L7,12.9L2.9,11.5L2.8,8.5L5.7,8.9L6.1,9.2L7.6,5.3L7,4.4L9.2,0L15.2,2.7L21.3,4.7L23.2,5.5ZM24.6,35.8L24,35.8L23.4,35.8L22.7,35.6L22.6,35.5L22.1,34.7L22.1,34.6L22.1,34.5L22.6,34.3L22.9,34.3L23.2,34.2L24,34.5L24.8,34.7L24.9,34.8L25.2,35.4L25.2,35.5L25,35.6L24.6,35.8Z",
+    "viewBox": "0 0 103.6 100"
+  },
+  "updatedAt": "2026-07-24T14:18:47.147Z"
+}

@@ -1,0 +1,93 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1147,
+  "date": "2025-02-20",
+  "answer": "Timor-Leste",
+  "answerIso2": "tl",
+  "flag": "🇹🇱",
+  "flagSvg": "/flags/tl.svg",
+  "colours": [
+    {
+      "hex": "#cb000f",
+      "name": "Red"
+    },
+    {
+      "hex": "#f8c00c",
+      "name": "Gold"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Red, Gold, Black and White",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "T",
+    "capital": "Dili"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Dili",
+    "population": null,
+    "area": 14874,
+    "languages": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "currencies": [
+      "United States dollar"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Brunei",
+      "iso2": "bn",
+      "flag": "🇧🇳"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭"
+    },
+    {
+      "name": "Laos",
+      "iso2": "la",
+      "flag": "🇱🇦"
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾"
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭"
+    }
+  ],
+  "outline": {
+    "path": "M278.2,13.4L267.2,22.1L261.7,27.3L257.6,31.5L238,37.9L235.8,38L226.6,39.5L220.3,42.5L216.4,46.3L215.3,48.8L212.5,53.2L210.5,55.1L197.6,57.2L190.3,57.6L183.7,58.2L181.9,58.8L179.4,60.4L164.6,70.5L162.4,71L159.1,70.8L156.3,70.8L150.7,72.2L117.8,82.9L113.5,85.1L111.4,86.6L103.1,94.3L101.1,96.5L99.3,97.1L93.8,97.6L97,65.1L78.6,54.9L90.8,38.2L91.5,34.1L92.2,31.3L93.5,29L94.6,27.7L101.7,25.3L119.5,21.7L144.2,18.1L151,16L152.6,15.2L154.5,14.2L157,13.7L161.5,14L166.5,14.9L171.4,17.2L173.3,17.6L188.6,15.5L194.3,13.4L199.4,10.2L200.6,9L206.1,9L213.1,11.3L216,13.8L217.2,14.3L236.4,8.8L245.4,4.6L247.4,3.1L273.2,0.7L282.2,6L282.8,6.6L283,8.8L279.4,12.9L278.2,13.4ZM34.7,75.5L25.8,100L0,89.2L1.8,88.6L7.8,86.3L9.1,85.8L9.8,85.3L10.8,83.9L11.7,82.4L12,82.2L21.2,78.8L31.8,75.8L32.3,75.6L32.9,75.6L34.7,75.5Z",
+    "viewBox": "0 0 283 100"
+  },
+  "updatedAt": "2026-07-24T14:08:50.796Z"
+}

@@ -1,0 +1,98 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1188,
+  "date": "2025-04-02",
+  "answer": "Sint Maarten",
+  "answerIso2": "sx",
+  "flag": "🇸🇽",
+  "flagSvg": "/flags/sx.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#ffff00",
+      "name": "Gold"
+    },
+    {
+      "hex": "#7e7e7e",
+      "name": "Grey"
+    },
+    {
+      "hex": "#ed2939",
+      "name": "Red"
+    },
+    {
+      "hex": "#002395",
+      "name": "Blue"
+    }
+  ],
+  "colourText": "White, Gold, Grey, Red and Blue",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "S",
+    "capital": "Philipsburg"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Philipsburg",
+    "population": null,
+    "area": 34,
+    "languages": [
+      "English",
+      "French",
+      "Dutch"
+    ],
+    "currencies": [
+      "Netherlands Antillean guilder"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Saint Martin",
+      "iso2": "mf",
+      "flag": "🇲🇫"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M193.4,100L184.7,100L116.3,82.8L105.2,79.7L41.2,50.3L0,21.5L52,7.8L190,0L222.7,5.6L224.7,41.2L221.3,63.5L213.6,82.8L208.8,90.9L193.4,100Z",
+    "viewBox": "0 0 224.7 100"
+  },
+  "updatedAt": "2026-07-24T14:09:44.766Z"
+}

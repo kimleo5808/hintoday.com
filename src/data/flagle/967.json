@@ -1,0 +1,94 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 967,
+  "date": "2024-08-24",
+  "answer": "North Macedonia",
+  "answerIso2": "mk",
+  "flag": "🇲🇰",
+  "flagSvg": "/flags/mk.svg",
+  "colours": [
+    {
+      "hex": "#ffe600",
+      "name": "Gold"
+    },
+    {
+      "hex": "#d20000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Gold and Red",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "N",
+    "capital": "Skopje"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Skopje",
+    "population": 2084367,
+    "area": 25713,
+    "languages": [
+      "Macedonian"
+    ],
+    "currencies": [
+      "denar"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Albania",
+      "iso2": "al",
+      "flag": "🇦🇱"
+    },
+    {
+      "name": "Bulgaria",
+      "iso2": "bg",
+      "flag": "🇧🇬"
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷"
+    },
+    {
+      "name": "Kosovo",
+      "iso2": "xk",
+      "flag": "🇽🇰"
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "ba",
+      "flag": "🇧🇦"
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷"
+    },
+    {
+      "name": "Montenegro",
+      "iso2": "me",
+      "flag": "🇲🇪"
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴"
+    }
+  ],
+  "outline": {
+    "path": "M18,96.5L17.1,97.1L14.7,96.7L13.8,96.3L10.5,84.6L7.1,84.2L3,74.1L1.9,69.1L1.9,67.6L2.2,67.3L4.6,65.6L5.2,63.3L2.5,59.9L0.6,57.2L0.1,56L0,55.5L3.8,48.3L2.9,41L3.8,38.8L6.5,31.8L7.8,33.1L8.6,33.6L12.7,33.5L13.7,33L15.7,29.4L15.9,28.7L15.9,27.5L15,25.2L15.5,21.2L16.3,19L16.8,18.3L22.7,16L32.7,10.6L33.6,10.6L37.6,14L42.1,14.2L44,11.2L49.8,6.6L50.9,6.2L60.8,8.1L62.2,8.6L63.6,8.2L66.1,6.5L66.4,5.5L67,3.9L69.2,2L77.8,3L80.2,4L85.8,3.2L86.5,3L87.1,2.3L87.2,1.8L87.5,1.4L91.9,0.1L93.1,0.2L94.7,2.5L102.3,14L106.9,17.1L117.2,22.2L120.1,27.9L121.1,31.6L123.4,36.8L124.7,39L126.3,39.3L126.9,39.6L127.8,41.6L127.8,42.6L127.2,43.9L125.6,46.2L123.9,48.3L123.9,50.7L124.6,65.6L124.3,66.6L123.4,67.5L122.6,67.6L116.5,67.4L115,68.9L114.3,69.9L114.4,70.4L114.6,70.7L114.3,75.3L113.5,79.9L112.8,80.8L105.9,82.5L105.5,82.5L99,82.4L93.7,81.5L89.6,79.1L86.8,79.3L75.3,81.8L72.1,85.5L72.3,86.6L72.2,87.1L65.7,95.2L55.7,98.9L55.2,98.7L53.6,96.8L53.2,96.5L47.8,95.8L47.1,96.3L45.8,97.9L44.6,98.8L42.6,99.2L33,99.9L26.1,97.6L26.1,97.4L25.4,96.5L24.2,95.8L19,94.9L18,96.5Z",
+    "viewBox": "0 0 127.9 100"
+  },
+  "updatedAt": "2026-07-24T14:05:31.386Z"
+}

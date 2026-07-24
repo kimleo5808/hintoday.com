@@ -1,0 +1,84 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1141,
+  "date": "2025-02-14",
+  "answer": "Curaçao",
+  "answerIso2": "cw",
+  "flag": "🇨🇼",
+  "flagSvg": "/flags/cw.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#002b7f",
+      "name": "Navy"
+    },
+    {
+      "hex": "#f9e814",
+      "name": "Gold"
+    }
+  ],
+  "colourText": "White, Navy and Gold",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "C",
+    "capital": "Willemstad"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Willemstad",
+    "population": null,
+    "area": 444,
+    "languages": [
+      "English",
+      "Dutch",
+      "Papiamento"
+    ],
+    "currencies": [
+      "Netherlands Antillean guilder"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M109.1,83.9L102.7,78.4L100.5,74.9L99.6,69.1L98,65.4L93.9,63L58.7,54.3L46.8,48.5L36.6,38.7L34,33L31.1,19.7L28,14.3L22.9,9.9L17.9,6.8L5.9,1.7L4.3,0.3L2.9,0L1.6,1L0,3.6L2.2,8.5L2.7,13.9L2.1,24.1L3.4,28L6.6,30.6L10.4,32.6L13.7,35L22.3,49L26,53.5L30.4,55.1L35.8,55.6L40.3,57.5L42.3,63.3L45.9,69.5L54.1,76.2L63.4,81.6L77.7,86L92.3,96L99.6,99.5L105.2,100L112.2,99.5L118.1,98.4L120.6,96.7L119.1,94L109.1,83.9Z",
+    "viewBox": "0 0 120.6 100"
+  },
+  "updatedAt": "2026-07-24T14:08:44.156Z"
+}

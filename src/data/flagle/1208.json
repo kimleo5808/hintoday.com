@@ -1,0 +1,96 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1208,
+  "date": "2025-04-22",
+  "answer": "Western Sahara",
+  "answerIso2": "eh",
+  "flag": "🇪🇭",
+  "flagSvg": "/flags/eh.svg",
+  "colours": [
+    {
+      "hex": "#c4111b",
+      "name": "Red"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#007a3d",
+      "name": "Green"
+    }
+  ],
+  "colourText": "Red, White, Black and Green",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "W",
+    "capital": "El Aaiún"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "El Aaiún",
+    "population": 652271,
+    "area": 266000,
+    "languages": [
+      "Berber",
+      "Hassaniya",
+      "Spanish"
+    ],
+    "currencies": [
+      "Algerian dinar",
+      "Moroccan dirham",
+      "Mauritanian ouguiya"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Algeria",
+      "iso2": "dz",
+      "flag": "🇩🇿"
+    },
+    {
+      "name": "Mauritania",
+      "iso2": "mr",
+      "flag": "🇲🇷"
+    },
+    {
+      "name": "Morocco",
+      "iso2": "ma",
+      "flag": "🇲🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬"
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "tn",
+      "flag": "🇹🇳"
+    }
+  ],
+  "outline": {
+    "path": "M18,91.7L12.7,91.7L2,91.7L0.9,96.5L0.4,98L0.7,100L0,98.9L0.1,97.4L0.6,95.2L1.3,90.2L1.8,87.5L1.9,84.7L2.5,82.9L5.1,78.3L5.9,77.8L6.1,78L6.3,78.1L7.5,77.7L8,77.4L8.5,76.5L9,74.6L9.6,74.2L9.9,73.9L10.1,72.1L10.2,71.1L11.1,69.1L11.7,68.8L12.2,68.3L12.5,67.6L12.6,66.9L12.5,66.6L13.6,62.9L13.9,62.6L14.5,61.8L14.9,61L15.6,59.2L16.3,58.2L17,57.5L17.8,55.3L17.5,54.4L16.2,55.8L15.9,56.2L15.6,57.3L14.8,58.3L14.6,58.3L14.5,58.1L15.5,56.2L16.7,54.6L18.5,53.3L21.8,50.2L23.9,48.3L24.6,47.1L25.4,46.1L26.1,45.7L27,45.5L29.1,43.2L30,39.8L30,37.6L29.8,36.9L30.1,34.4L30.6,32.3L32.5,28L33,26.9L33.6,26.2L34.2,25.1L34.6,23.9L34.7,22.7L34.6,22.3L34.6,21.9L35.5,20.5L36.1,20.2L37,19.9L38,18.9L39.6,17.9L40.6,17.7L42.3,16.7L46.1,14.2L46.7,13.5L47.4,12.3L47.9,11L48.7,8L48.9,7.1L49.3,6.2L49.8,5.6L51,3.1L51.9,0L56.3,0L93,0L94.8,0L102.7,0L111.5,1L111.5,10.1L111.5,22.2L101.8,24.2L97.8,24.1L93.9,24.2L84.2,24.2L67.4,24.1L67.4,29.5L67.4,35.7L67.4,42L67.5,53.1L66.1,61.4L59.9,63.4L57.6,65L52.9,69.2L53,73.8L53.2,74.9L53.6,80.9L54.2,90.4L42.2,91.6L34.9,91.6L24.8,91.7Z",
+    "viewBox": "0 0 111.5 100"
+  },
+  "updatedAt": "2026-07-24T14:10:13.811Z"
+}

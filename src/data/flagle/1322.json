@@ -1,0 +1,99 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1322,
+  "date": "2025-08-14",
+  "answer": "Georgia",
+  "answerIso2": "ge",
+  "flag": "🇬🇪",
+  "flagSvg": "/flags/ge.svg",
+  "colours": [
+    {
+      "hex": "#ff0000",
+      "name": "Red"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Red and White",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "G",
+    "capital": "Tbilisi"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Tbilisi",
+    "population": 3726549,
+    "area": 69700,
+    "languages": [
+      "Georgian"
+    ],
+    "currencies": [
+      "lari"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    },
+    {
+      "name": "Türkiye",
+      "iso2": "tr",
+      "flag": "🇹🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    },
+    {
+      "name": "Jordan",
+      "iso2": "jo",
+      "flag": "🇯🇴"
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "kw",
+      "flag": "🇰🇼"
+    }
+  ],
+  "outline": {
+    "path": "M45,46.4L44.4,41L43.1,35.8L41.8,33.6L35.3,30.9L34.4,31.2L32,29.2L30,24.1L28.8,23.5L26.9,23.8L24.1,20.2L19.2,19.4L6.4,10.7L0.2,6.8L3,0.7L6.3,0L10.3,1.1L16.5,3L18.4,1.7L20.2,1.6L23.5,3.9L27.9,6.3L30.8,8.3L34.7,7.9L46.7,14.4L63.4,13.8L69.5,13.6L72.1,14.3L76,17.2L77.6,17L80.6,15.7L87.6,20.4L92.7,25.2L100.3,27.4L105.3,29.5L106.8,31.3L111.4,32.8L111.7,33.8L108.9,36.6L109.8,38.5L122,37.8L123.4,36.8L132.4,32.5L135,32.9L137,33.8L141.3,33.1L143.5,32.4L144.9,33.5L147.3,35.1L149.5,34.5L151.9,35.9L155.3,40.5L156,41.6L160.9,40.7L166.8,42.6L167.5,44.4L164.2,53.4L164.9,54.7L182.1,62.5L187.7,66.2L186.6,69.3L183.4,72L181.2,71.8L180.4,74.8L184.4,82.8L192.8,87.4L195.4,91.8L189.9,99.8L185.2,97.2L182.1,93.9L178.6,93.8L176.1,95.1L171.7,94L167.4,91.6L166.2,89.9L163.4,86.8L154.1,83.7L149.7,87L141.6,93.4L132.8,94.5L121.7,93.8L120,94.6L112.1,95.6L110.5,97.1L105.9,97L100.7,97.4L100.6,95.3L98.6,93.9L88.5,87.1L81.9,78.7L75.4,79L71.4,84.7L63.5,81.8L57.1,81.4L55.3,83L53,84.7L46.8,77.1L48.2,76.5L51.6,69.4L48.2,57.3L47.9,53.7Z",
+    "viewBox": "0 0 195.4 100"
+  },
+  "updatedAt": "2026-07-24T14:13:24.043Z"
+}

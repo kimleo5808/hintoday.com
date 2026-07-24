@@ -1,0 +1,82 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 782,
+  "date": "2024-02-21",
+  "answer": "Grenada",
+  "answerIso2": "gd",
+  "flag": "🇬🇩",
+  "flagSvg": "/flags/gd.svg",
+  "colours": [
+    {
+      "hex": "#ce1126",
+      "name": "Red"
+    },
+    {
+      "hex": "#fcd116",
+      "name": "Gold"
+    },
+    {
+      "hex": "#007a5e",
+      "name": "Green"
+    }
+  ],
+  "colourText": "Red, Gold and Green",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "G",
+    "capital": "St. George's"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "St. George's",
+    "population": 111454,
+    "area": 344,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Eastern Caribbean dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M7.9,99.8L6.8,100L1.8,99.3L1.1,99.1L0.5,98.4L0,97.6L11.9,67L15.1,62.4L18.9,58.4L20.9,56.6L24.1,54.9L25.1,54.7L26.1,54.7L31.6,55.6L32.6,55.9L33,56.6L33.6,57.2L33.9,57.9L34.9,64.3L35.5,75.8L32.8,84.4L29.6,90.3L29,91L27,92.9L25.4,93.8L19.5,96.3L13.3,98.6L7.9,99.8ZM66.3,14.2L54.7,17.7L54,17.1L53.7,16.1L54,11.2L54.3,10.2L54.8,9.4L65.2,0L66.5,0.1L66.8,0.4L67.7,3.1L67.9,4.1L68.1,6.4L66.9,13.5L66.3,14.2ZM38.5,43.8L37.5,44.1L36.8,43.4L36.9,42.3L37.5,40.3L37.9,39.4L38.7,38.7L39.6,39.1L39.9,40L39.9,41.3L39.6,42.3L38.5,43.8Z",
+    "viewBox": "0 0 68.1 100"
+  },
+  "updatedAt": "2026-07-24T14:01:08.846Z"
+}

@@ -1,0 +1,83 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 802,
+  "date": "2024-03-12",
+  "answer": "Samoa",
+  "answerIso2": "ws",
+  "flag": "🇼🇸",
+  "flagSvg": "/flags/ws.svg",
+  "colours": [
+    {
+      "hex": "#ce1126",
+      "name": "Red"
+    },
+    {
+      "hex": "#002b7f",
+      "name": "Navy"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Red, Navy and White",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "S",
+    "capital": "Apia"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Apia",
+    "population": 196130,
+    "area": 2842,
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "currencies": [
+      "Samoan tālā"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "American Samoa",
+      "iso2": "as",
+      "flag": "🇦🇸"
+    },
+    {
+      "name": "Cook Islands",
+      "iso2": "ck",
+      "flag": "🇨🇰"
+    },
+    {
+      "name": "Niue",
+      "iso2": "nu",
+      "flag": "🇳🇺"
+    },
+    {
+      "name": "Pitcairn Islands",
+      "iso2": "pn",
+      "flag": "🇵🇳"
+    },
+    {
+      "name": "French Polynesia",
+      "iso2": "pf",
+      "flag": "🇵🇫"
+    },
+    {
+      "name": "Tokelau",
+      "iso2": "tk",
+      "flag": "🇹🇰"
+    }
+  ],
+  "outline": {
+    "path": "M80.5,4.3L90.8,17.2L94,22L95.6,25.6L99.5,36.3L99.7,37.5L99.7,38.7L92.8,57.7L92.2,58.2L90.4,58.4L86,58.1L85.1,57.8L84.3,57.2L63,55.5L48.5,58L47.4,58L44.2,58L42.5,57.7L41.2,57.5L40.4,57L33.6,51.1L31,46.8L14.6,27.7L5,19.3L4.4,18.7L1.3,15L0.1,13.3L0,12.2L0,11.6L0.2,11.2L0.9,9.9L1.7,9.2L3.7,8.5L4.5,8.2L6.3,7.9L7.2,8.2L8.5,8.8L20.4,9.8L30,8.1L37.2,6.1L49.7,3.2L63.4,0.6L68.3,0L70.3,0.1L76.4,1.4L77.5,1.8L78.4,2.3L79.9,3.6L80.5,4.3ZM219.8,93.7L217.8,100L214,99.2L211.6,98.8L205.7,98.4L204.4,98.4L200.9,98.8L193.9,99.2L184.2,98.8L164.8,96.4L141.5,92.5L119.2,76L118.4,75.4L117.8,74.6L117.3,73.7L116.5,70.6L116.5,69.3L117,68.4L117.6,67.7L122,63.8L122.5,63.5L142.2,58L145.9,57.8L155.9,58.1L168,62.2L189,70L217.2,87.4L217.8,88.1L219.5,90.3L219.9,91.3L220,92.5L219.8,93.7Z",
+    "viewBox": "0 0 220 100"
+  },
+  "updatedAt": "2026-07-24T14:01:33.147Z"
+}

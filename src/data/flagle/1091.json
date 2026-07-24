@@ -1,0 +1,117 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1091,
+  "date": "2024-12-26",
+  "answer": "Uganda",
+  "answerIso2": "ug",
+  "flag": "🇺🇬",
+  "flagSvg": "/flags/ug.svg",
+  "colours": [
+    {
+      "hex": "#de3108",
+      "name": "Red"
+    },
+    {
+      "hex": "#9ca69c",
+      "name": "Grey"
+    },
+    {
+      "hex": "#ffe700",
+      "name": "Gold"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    }
+  ],
+  "colourText": "Red, Grey, Gold, White and Black",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "U",
+    "capital": "Kampala"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Kampala",
+    "population": 42723139,
+    "area": 241550,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      "Ugandan shilling"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    },
+    {
+      "name": "Rwanda",
+      "iso2": "rw",
+      "flag": "🇷🇼"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "tz",
+      "flag": "🇹🇿"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "British Indian Ocean Territory",
+      "iso2": "io",
+      "flag": "🇮🇴"
+    }
+  ],
+  "outline": {
+    "path": "M77.6,0L78.6,0.7L79.9,4.9L84.4,8.6L85.9,10.1L85.6,12.4L85.2,12.8L84.7,13.1L86.6,18.9L87.5,19.5L87.9,21.3L89.2,23.8L89.6,23.9L90.8,24L91.4,25.3L91.6,27.1L93.2,31.8L93.1,32.4L95.1,37.5L94.6,46.1L93.9,46.7L93.3,47.2L92.9,48.4L92.6,49.1L91.8,50.6L92.2,51.3L92.2,52.1L91.8,52.7L89.8,52.9L88.1,54L86.6,55.1L86.2,56.1L86.2,56.7L85.4,58.8L82.3,62.8L81.3,63L79.6,67.3L76.2,72.7L77.1,75.9L76.3,82L67.8,91.7L62.1,91.7L54.6,91.6L34.7,91.6L23.1,91.6L19.7,91.9L16,92.7L15.3,92.6L13.1,94.2L12.4,95.4L7.3,99.7L6.1,99.9L5.6,99.2L5.5,98.2L4.5,97.2L2.3,97.9L1.2,98.4L0.6,97.4L0.4,95.3L0,94.7L0.2,89.8L0.8,89.8L1.1,87.9L0.8,87L1.4,81.8L2.8,74.3L2.8,73.6L2.6,72.8L3.6,71L4.1,71.3L5,67.7L6.9,64.6L6.5,63.3L6.7,59.9L7.3,59.2L9,58.4L10,58.4L11.3,56.7L11.3,55.5L11.7,54.2L14,53.1L15.4,52.9L17.2,50.9L19.8,47.7L30.4,36.9L25.1,32L24.3,31.8L23.9,32.2L23.6,33L23,33.1L20.4,30.6L21.9,26L22.5,25.1L23,23.6L22.4,22.1L21.1,21L20.9,20.6L22.1,17.2L23.9,14.4L23.8,12.6L23.5,12.2L22.6,12.6L24.3,9.7L28.6,7.5L33.1,9.2L38.2,8.1L40,7.6L41.5,9.5L43.1,11.1L44.1,12L45,12.3L46.1,11L51,8.4L56.6,7.8L59.8,6.3L64.4,8L69.4,8Z",
+    "viewBox": "0 0 95.4 100"
+  },
+  "updatedAt": "2026-07-24T14:07:46.559Z"
+}

@@ -1,0 +1,112 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1045,
+  "date": "2024-11-10",
+  "answer": "Central African Republic",
+  "answerIso2": "cf",
+  "flag": "🇨🇫",
+  "flagSvg": "/flags/cf.svg",
+  "colours": [
+    {
+      "hex": "#ffff00",
+      "name": "Gold"
+    },
+    {
+      "hex": "#0000ff",
+      "name": "Blue"
+    },
+    {
+      "hex": "#009a00",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#ff0000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Gold, Blue, Green, White and Red",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "C",
+    "capital": "Bangui"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Bangui",
+    "population": 4666377,
+    "area": 622984,
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "currencies": [
+      "Central African CFA franc"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "gq",
+      "flag": "🇬🇶"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "st",
+      "flag": "🇸🇹"
+    }
+  ],
+  "outline": {
+    "path": "M52.5,27.6L50.3,24.5L53.1,22.6L65.2,21.4L68.7,19.7L73.3,16.9L78.2,11.9L79.6,10.1L81.3,9L82.8,6.3L82.5,4.2L85.8,2.6L91,0L100.5,6.2L104.1,16.6L103.5,20.6L102.1,22.6L103.4,22.8L103.1,24.8L103.4,26.2L108.9,26.3L111.2,27.7L110.4,30.6L116.5,31.8L119,33.7L121.8,35.3L122.9,38.4L122,39.9L123.6,41.2L130.8,45.4L134.5,49L134.4,52.4L136.9,55L135.9,56.1L140.2,57.2L143.5,59.3L145.2,62.5L146.4,66.4L147.2,67.6L143,66.1L140.8,68L136.9,67.9L132.4,65.5L127.8,65.1L123.2,66.3L123.3,67.8L119.5,68.5L115.2,68.1L112.4,67.7L112.5,68.3L102.1,72.2L101.3,73L97.3,71.2L94.7,71.5L93.2,74.2L92.2,76L90,78.3L87.5,77.7L82.7,76.4L80.7,76.9L75.3,75.3L69.9,75.1L67,71.1L62.1,68.4L60.9,67.2L56.6,66.8L53.8,69L51.3,71.6L49,75.3L47.1,75.5L46.7,76.5L47.8,79.9L47.4,85.7L46.1,83.9L43.4,84.8L42.4,85.6L41.2,84.7L38.6,84.1L34.7,83L28.9,84.9L24.4,85.9L23.4,89.3L23.5,92.5L19.4,98.5L18.9,93.4L16.9,89.8L9.6,83.5L7.8,78.2L6.7,75L3.4,72.4L3,67.9L2.4,65.7L1.5,64.4L2.3,58.1L1.6,58L0.3,55.9L6.5,48.5L9.1,43L11.6,41.1L14.4,39.6L15.4,40.4L18.3,39L22.5,36.8L24.2,36.2L27.7,38.7L31.9,36.4L36.3,34.6L43.2,33.9L47.7,32.5L49.7,31.2Z",
+    "viewBox": "0 0 147.5 100"
+  },
+  "updatedAt": "2026-07-24T14:06:50.600Z"
+}

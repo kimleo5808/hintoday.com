@@ -1,0 +1,85 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 789,
+  "date": "2024-02-28",
+  "answer": "Guernsey",
+  "answerIso2": "gg",
+  "flag": "🇬🇬",
+  "flagSvg": "/flags/gg.svg",
+  "colours": [
+    {
+      "hex": "#e8112d",
+      "name": "Red"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#f9dd16",
+      "name": "Gold"
+    }
+  ],
+  "colourText": "Red, White and Gold",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "G",
+    "capital": "St. Peter Port"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "St. Peter Port",
+    "population": null,
+    "area": 78,
+    "languages": [
+      "English",
+      "French",
+      "Guernésiais"
+    ],
+    "currencies": [
+      "British pound",
+      "Guernsey pound"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Åland Islands",
+      "iso2": "ax",
+      "flag": "🇦🇽"
+    },
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "Faroe Islands",
+      "iso2": "fo",
+      "flag": "🇫🇴"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    }
+  ],
+  "outline": {
+    "path": "M59.8,100L55,100L11.9,96.1L3.3,93.6L0.8,90.7L0,86.5L0.8,81.7L10.7,60.4L13.6,57.9L68.5,20.9L98.6,1.6L102.6,0L126.9,1.3L127.9,10.3L108,94.2L105.3,96.8L86.3,99L59.8,100Z",
+    "viewBox": "0 0 127.9 100"
+  },
+  "updatedAt": "2026-07-24T14:01:18.002Z"
+}

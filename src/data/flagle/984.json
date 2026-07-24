@@ -1,0 +1,100 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 984,
+  "date": "2024-09-10",
+  "answer": "Congo",
+  "answerIso2": "cg",
+  "flag": "🇨🇬",
+  "flagSvg": "/flags/cg.svg",
+  "colours": [
+    {
+      "hex": "#ffff00",
+      "name": "Gold"
+    },
+    {
+      "hex": "#00ca00",
+      "name": "Green"
+    },
+    {
+      "hex": "#ff0000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Gold, Green and Red",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "C",
+    "capital": "Brazzaville"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Brazzaville",
+    "population": 5244363,
+    "area": 342000,
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "currencies": [
+      "Central African CFA franc"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "gq",
+      "flag": "🇬🇶"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "st",
+      "flag": "🇸🇹"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    }
+  ],
+  "outline": {
+    "path": "M18.8,92.8L17.3,94.7L14.3,95.6L13.5,97.4L11.7,98.6L7.6,97.3L7.5,95.1L5.7,93L2.4,89.5L0.9,84.9L4.8,82.8L8.4,85L8.8,83.9L8,83.2L9.5,80.6L7.1,79.1L6.8,77.3L5.9,74.9L4.9,75.4L5.1,73.9L5.3,70.6L7.6,69.7L10.4,70.2L14.9,64.2L15.7,64.5L16.6,63.4L19.2,64.4L20.6,67.7L21.5,68.5L25.7,70.3L27.2,69.9L30.1,66.4L31.7,71L35,69.5L35.6,65.6L37.1,64.6L37.4,60.8L37.6,53.2L38.3,48.8L34.8,47.5L32.4,45.2L31,44.8L32.1,42.1L33.8,36.3L35.8,36.3L37.6,31.5L35.8,27.2L33.9,26.7L30.4,26.1L24.4,28.5L23.5,27.7L24.1,26.5L22.9,23L23.3,21L24.8,17.7L40.9,18.2L45.6,19.5L49.9,19.9L54.3,21.7L57.5,22.7L56.8,17.3L57.9,17.2L61.3,9.5L61.2,6.4L62.2,3.1L65.7,1.7L71.2,1.1L74.1,1L76.7,1.5L80.2,1.9L80.7,2.6L81.5,1.7L84.2,0.9L85.4,2.7L85.6,6.5L82.5,12.6L81.2,13.7L80.5,15.8L79.4,19.2L78.3,28.3L77.1,30.7L77.4,32.7L77.2,34.7L78.1,38.2L76.3,40.8L75.2,44.5L75.6,46.8L74.2,50.4L70.6,54.1L68.5,54.8L64.1,58.9L62.5,62.3L59.8,65.7L57.8,67.9L58.1,73.5L57.8,78L58.2,80.4L56.4,83.8L53.1,88.2L50.1,89.4L49.7,91L48.7,91.7L46.6,92.2L44.3,94.8L42.1,97.8L39.5,98.5L37.5,98.5L36.9,94.7L37.4,91.6L32.3,94L29.7,93.4L29.8,94.8L27.6,97L27.2,97.3L23.3,95.6L22.3,95.4L21.4,95L19.9,92.9Z",
+    "viewBox": "0 0 85.9 100"
+  },
+  "updatedAt": "2026-07-24T14:05:47.189Z"
+}

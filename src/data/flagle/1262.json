@@ -1,0 +1,83 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1262,
+  "date": "2025-06-15",
+  "answer": "Saint Helena, Ascension and Tristan da Cunha",
+  "answerIso2": "sh",
+  "flag": "🇸🇭",
+  "flagSvg": "/flags/sh.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#c8102e",
+      "name": "Red"
+    },
+    {
+      "hex": "#012169",
+      "name": "Navy"
+    }
+  ],
+  "colourText": "White, Red and Navy",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "S",
+    "capital": "Jamestown"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Jamestown",
+    "population": null,
+    "area": 394,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Pound sterling",
+      "Saint Helena pound"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    }
+  ],
+  "outline": {
+    "path": "M24.6,24.9L24.5,25L24.4,25L24.4,24.9L24.4,24.9L24.4,25L24.4,25L24.3,25L24.3,25L24.2,25L24.2,25L24.2,24.9L24.2,24.9L24.2,24.8L24.3,24.8L24.3,24.7L24.4,24.7L24.4,24.7L24.4,24.7L24.5,24.7L24.5,24.7L24.5,24.7L24.6,24.8L24.6,24.8L24.6,24.8L24.6,24.9L24.6,24.9ZM0.1,0.3L0.1,0.3L0,0.3L0,0.3L0,0.2L0,0.2L0,0.1L0,0.1L0.1,0L0.1,0L0.1,0L0.2,0L0.2,0L0.3,0.1L0.3,0.2L0.3,0.2L0.3,0.2L0.3,0.2L0.2,0.3L0.2,0.3L0.1,0.3ZM6.2,89.9L6,90L6,90L5.9,90L5.9,89.9L5.8,89.9L5.8,89.8L5.9,89.7L5.9,89.7L6,89.7L6,89.7L6.1,89.7L6.1,89.7L6.2,89.8L6.2,89.8L6.2,89.8L6.2,89.9L6.2,89.9ZM12.7,100L12.6,100L12.6,100L12.5,100L12.5,100L12.3,99.8L12.3,99.8L12.3,99.7L12.3,99.7L12.3,99.7L12.4,99.7L12.5,99.7L12.5,99.7L12.7,99.9L12.7,100Z",
+    "viewBox": "0 0 24.6 100"
+  },
+  "updatedAt": "2026-07-24T14:12:16.329Z"
+}

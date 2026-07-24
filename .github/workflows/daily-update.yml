@@ -1,4 +1,4 @@
-name: Daily Contexto update
+name: Daily puzzle data update
 
 on:
   schedule:
@@ -34,19 +34,20 @@ jobs:
           node scripts/fetch-tradle.mjs --days 3
           node scripts/fetch-globle.mjs --days 3
           node scripts/fetch-worldle.mjs --days 3
+          node scripts/fetch-flagle.mjs --days 3
           node scripts/fetch-wordle.mjs --days 3
 
       - name: Commit & push if changed
         run: |
           git config user.name "hintoday-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/contexto src/data/tradle src/data/globle src/data/worldle src/data/wordle
+          git add src/data/contexto src/data/tradle src/data/globle src/data/worldle src/data/flagle src/data/wordle public/flags
           if git diff --cached --quiet; then
             echo "No data changes — nothing to commit."
           else
             # NOTE: do NOT add "[skip ci]" — Cloudflare Pages parses the commit
             # message and would skip the deploy, leaving the live site stale.
-            git commit -m "chore(data): daily Contexto update"
+            git commit -m "chore(data): daily puzzle data update"
             git push
             echo "Pushed — Cloudflare Pages will redeploy automatically."
           fi

@@ -1,0 +1,82 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1207,
+  "date": "2025-04-21",
+  "answer": "Wallis and Futuna",
+  "answerIso2": "wf",
+  "flag": "🇼🇫",
+  "flagSvg": "/flags/wf.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000091",
+      "name": "Navy"
+    },
+    {
+      "hex": "#e1000f",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White, Navy and Red",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "W",
+    "capital": "Mata-Utu"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Mata-Utu",
+    "population": 15289,
+    "area": 142,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "CFP franc"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "American Samoa",
+      "iso2": "as",
+      "flag": "🇦🇸"
+    },
+    {
+      "name": "Cook Islands",
+      "iso2": "ck",
+      "flag": "🇨🇰"
+    },
+    {
+      "name": "Niue",
+      "iso2": "nu",
+      "flag": "🇳🇺"
+    },
+    {
+      "name": "Pitcairn Islands",
+      "iso2": "pn",
+      "flag": "🇵🇳"
+    },
+    {
+      "name": "French Polynesia",
+      "iso2": "pf",
+      "flag": "🇵🇫"
+    },
+    {
+      "name": "Tokelau",
+      "iso2": "tk",
+      "flag": "🇹🇰"
+    }
+  ],
+  "outline": {
+    "path": "M177.6,12.5L177.3,12.6L177,12.5L176.8,12.4L176.2,11.5L175.2,9L175,6.6L175.4,4L175.7,2.7L176.1,1.7L177.6,0.2L178,0L178.5,0L178.9,0.4L180.9,3.4L181,3.9L181.1,4.5L179.6,11.2L179.4,11.7L179.1,12L177.6,12.5ZM13,99.6L11.4,100L5,99.4L4.4,99.3L3.3,98.6L1.7,96.7L1.2,95.9L0.9,95.4L0.2,93.9L0,92.7L0.1,92.1L0.5,91.7L1.2,91.8L5.3,93.1L5.8,93.4L12.8,99.1L13,99.3L13,99.6Z",
+    "viewBox": "0 0 181.1 100"
+  },
+  "updatedAt": "2026-07-24T14:10:13.008Z"
+}

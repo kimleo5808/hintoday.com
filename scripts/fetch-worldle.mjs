@@ -13,6 +13,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildOutline } from './lib/outline.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.resolve(__dirname, '../src/data/worldle');
@@ -38,28 +39,6 @@ async function getJson(url, { optional = false } = {}) {
 function utcToday() { return new Date().toISOString().slice(0, 10); }
 function numberForDate(d) { return Math.round((Date.parse(`${d}T00:00:00Z`) - ANCHOR_MS) / DAY_MS) + 1; }
 function dateForNumber(n) { return new Date(ANCHOR_MS + (n - 1) * DAY_MS).toISOString().slice(0, 10); }
-
-// ── GeoJSON -> normalised inline SVG outline path ──
-function buildOutline(geometry) {
-  if (!geometry) return null;
-  let polys = geometry.type === 'MultiPolygon' ? geometry.coordinates.map((p) => p[0]) : [geometry.coordinates[0]];
-  polys = polys.filter(Boolean).sort((a, b) => b.length - a.length).slice(0, 6); // largest bodies only
-  if (!polys.length) return null;
-  // antimeridian: if raw lng span > 180, wrap negatives into 0..360
-  let mn = Infinity, mx = -Infinity;
-  for (const r of polys) for (const [lng] of r) { if (lng < mn) mn = lng; if (lng > mx) mx = lng; }
-  const crosses = mx - mn > 180;
-  const wrap = (lng) => (crosses && lng < 0 ? lng + 360 : lng);
-  let minLng = Infinity, maxLng = -Infinity, minLat = Infinity, maxLat = -Infinity;
-  for (const r of polys) for (const [lng, lat] of r) { const L = wrap(lng); if (L < minLng) minLng = L; if (L > maxLng) maxLng = L; if (lat < minLat) minLat = lat; if (lat > maxLat) maxLat = lat; }
-  const midLat = (minLat + maxLat) / 2, kx = Math.cos((midLat * Math.PI) / 180), H = 100;
-  const lngRange = (maxLng - minLng) * kx || 1e-6, latRange = maxLat - minLat || 1e-6;
-  const W = +((H * lngRange) / latRange).toFixed(1);
-  const project = ([lng, lat]) => [+(((wrap(lng) - minLng) * kx) / lngRange * W).toFixed(1), +(((maxLat - lat) / latRange) * H).toFixed(1)];
-  const MAX = 120, simplify = (r) => (r.length <= MAX ? r : r.filter((_, i) => i % Math.ceil(r.length / MAX) === 0));
-  const d = polys.map((r) => 'M' + simplify(r).map(project).map((p) => p.join(',')).join('L') + 'Z').join('');
-  return { path: d, viewBox: `0 0 ${W} ${H}` };
-}
 
 function shorten(list) { return (list ?? []).map((c) => ({ name: c.name, iso2: c.iso2, flag: c.flag })); }
 

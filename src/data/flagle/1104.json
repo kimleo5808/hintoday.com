@@ -1,0 +1,90 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1104,
+  "date": "2025-01-08",
+  "answer": "Montserrat",
+  "answerIso2": "ms",
+  "flag": "🇲🇸",
+  "flagSvg": "/flags/ms.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#012169",
+      "name": "Navy"
+    },
+    {
+      "hex": "#ff9a08",
+      "name": "Orange"
+    },
+    {
+      "hex": "#c8102e",
+      "name": "Red"
+    },
+    {
+      "hex": "#00a2bd",
+      "name": "Teal"
+    }
+  ],
+  "colourText": "White, Navy, Orange, Red and Teal",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "M",
+    "capital": "Plymouth"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Plymouth",
+    "population": 5900,
+    "area": 102,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Eastern Caribbean dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M44.3,100L31.8,99.2L19.3,91.4L16.6,89.1L5,76.6L0.4,71.5L0,67.6L0.9,58.4L20.2,1.8L23.7,0L40.9,3.5L60,43.6L61.1,47.1L67.1,85L65.2,88.1L57.8,95.3L55,97.3L48.2,99.8L44.3,100Z",
+    "viewBox": "0 0 67.1 100"
+  },
+  "updatedAt": "2026-07-24T14:08:04.663Z"
+}

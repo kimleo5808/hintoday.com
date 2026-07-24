@@ -1,0 +1,106 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1291,
+  "date": "2025-07-14",
+  "answer": "Peru",
+  "answerIso2": "pe",
+  "flag": "🇵🇪",
+  "flagSvg": "/flags/pe.svg",
+  "colours": [
+    {
+      "hex": "#d91023",
+      "name": "Red"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Red and White",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "P",
+    "capital": "Lima"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Lima",
+    "population": 31989256,
+    "area": 1285216,
+    "languages": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencies": [
+      "Peruvian sol"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Falkland Islands",
+      "iso2": "fk",
+      "flag": "🇫🇰"
+    },
+    {
+      "name": "French Guiana",
+      "iso2": "gf",
+      "flag": "🇬🇫"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "py",
+      "flag": "🇵🇾"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    }
+  ],
+  "outline": {
+    "path": "M14.3,24.9L14.5,23.3L15.6,20.8L16.1,19L16.7,19L17,18.4L17.9,17L30,9.6L32.4,5.2L32.9,2.9L31.8,1.4L31,0.4L32.9,0.5L34.5,0.9L35.8,1.5L38.3,4.5L41.2,6.8L42.3,9.4L44.6,11.8L45.3,12.9L50.5,12.8L52.1,12L57.6,12.7L59.6,13.5L58.7,18.1L58.9,20.6L60.4,21.9L61.1,23.5L59.5,22.4L56.7,22.7L52.2,24.4L48.3,26.2L45.2,29.8L43.8,33.2L43.3,35.7L41.2,39.7L39.8,40.9L40.3,41.7L41.3,42.5L40.8,42.9L42.1,45.4L44,47.3L45.2,48.9L43.9,51.1L49,52.7L49.5,53.5L54.2,54.4L55.8,53.3L58,51.9L57.8,56.3L58.8,60L61.5,59.4L65.2,62.5L68.3,68L66.7,71.4L66.7,76.1L67.3,77.4L66.6,78.3L64.6,80.6L65.7,83.2L65.6,88.3L66.7,88.3L66.3,90.2L65.5,91.4L63,94.2L62,96.7L62.3,98.3L59.2,99.9L56.3,98L53.8,95.6L51.8,93.8L49.7,92.5L46.8,90.8L45.5,90.1L40.5,88L37.7,86.4L35,84.7L32.1,82.2L29.2,79.6L27.4,76.4L26.8,75.2L27.4,75.4L26.6,71.5L24.6,67.7L22.7,65.1L20.5,61.8L20,61.1L18.6,57.7L16.3,52.7L14.6,49.3L14,47L11.8,43.7L9.8,41L8.8,38.7L6.6,36.1L1,33.1L2,31.9L2.6,30.6L0.8,28.3L1.5,27.2L0.4,23.8L1.8,21.7L3.8,19.7L5.3,18.8L6.3,20.9L5.1,21.5L5,22.9L5,23.4L5.5,24.1L7.2,23.6L9.3,24.1L11.1,26.9L13.1,26L14.3,24.9Z",
+    "viewBox": "0 0 68.3 100"
+  },
+  "updatedAt": "2026-07-24T14:12:44.001Z"
+}

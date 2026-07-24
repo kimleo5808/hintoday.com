@@ -1,0 +1,90 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1498,
+  "date": "2026-02-06",
+  "answer": "Bermuda",
+  "answerIso2": "bm",
+  "flag": "🇧🇲",
+  "flagSvg": "/flags/bm.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#64b4d1",
+      "name": "Light blue"
+    },
+    {
+      "hex": "#784421",
+      "name": "Brown"
+    },
+    {
+      "hex": "#f5ce00",
+      "name": "Gold"
+    },
+    {
+      "hex": "#d40000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White, Light blue, Brown, Gold and Red",
+  "hints": {
+    "continent": "Americas",
+    "region": "North America",
+    "firstLetter": "B",
+    "capital": "Hamilton"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "North America",
+    "capital": "Hamilton",
+    "population": 63973,
+    "area": 54,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Bermudian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦"
+    },
+    {
+      "name": "Greenland",
+      "iso2": "gl",
+      "flag": "🇬🇱"
+    },
+    {
+      "name": "Mexico",
+      "iso2": "mx",
+      "flag": "🇲🇽"
+    },
+    {
+      "name": "Saint Pierre and Miquelon",
+      "iso2": "pm",
+      "flag": "🇵🇲"
+    },
+    {
+      "name": "United States Minor Outlying Islands",
+      "iso2": "um",
+      "flag": "🇺🇲"
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸"
+    }
+  ],
+  "outline": {
+    "path": "M64.5,91.8L50.6,98.4L36.9,100L20.4,98.4L12.4,94.9L12.7,91.6L21.1,90.4L29.7,93.5L44.6,90.8L63.5,85.2L66.8,82.6L68.6,78.5L61,70.3L89.2,57.5L109.6,34.5L124.9,8.9L127.6,5.9L133.7,1.1L137.8,0L142,1.8L140.3,5.9L131.3,12L125,18.4L122.5,27.3L123.3,31.7L127.6,38.4L126,42.8L118,45L107.5,50.9L88.4,71.5L79.9,79.9L73.7,84.7L64.5,91.8ZM14.1,85.2L10.4,87L2.1,86.5L0.4,82.9L0,78.3L1.2,73.3L15.6,60.3L22,55.5L26.4,55.9L25.9,60.5L19,65.3L12,70.6L10.2,77.5L16.2,82.6L14.1,85.2ZM161.7,22.8L156.7,22.8L152.9,21.7L134.5,21L132.2,20.5L145.7,12.3L153.4,9.4L159,10.3L162.1,12.8L164.4,16L165,20.5L161.7,22.8Z",
+    "viewBox": "0 0 165 100"
+  },
+  "updatedAt": "2026-07-24T14:17:31.908Z"
+}

@@ -1,0 +1,72 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1114,
+  "date": "2025-01-18",
+  "answer": "Cocos (Keeling) Islands",
+  "answerIso2": "cc",
+  "flag": "🇨🇨",
+  "flagSvg": "/flags/cc.svg",
+  "colours": [
+    {
+      "hex": "#ffe000",
+      "name": "Gold"
+    },
+    {
+      "hex": "#008000",
+      "name": "Green"
+    },
+    {
+      "hex": "#802000",
+      "name": "Maroon"
+    }
+  ],
+  "colourText": "Gold, Green and Maroon",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "firstLetter": "C",
+    "capital": "West Island"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "West Island",
+    "population": 596,
+    "area": 14,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Australian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺"
+    },
+    {
+      "name": "Christmas Island",
+      "iso2": "cx",
+      "flag": "🇨🇽"
+    },
+    {
+      "name": "Norfolk Island",
+      "iso2": "nf",
+      "flag": "🇳🇫"
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "nz",
+      "flag": "🇳🇿"
+    }
+  ],
+  "outline": {
+    "path": "M61.8,94.6L47.7,99.2L33.7,94.6L22.4,87.2L2.7,69.4L0,53.5L4.6,5.8L12.1,0L67.5,83.3L61.8,94.6ZM131.9,97.3L116,100L132.6,33L142.1,55.4L145.9,76L141.4,88L131.9,97.3Z",
+    "viewBox": "0 0 145.9 100"
+  },
+  "updatedAt": "2026-07-24T14:08:14.919Z"
+}

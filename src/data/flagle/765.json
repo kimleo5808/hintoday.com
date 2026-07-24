@@ -1,0 +1,99 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 765,
+  "date": "2024-02-04",
+  "answer": "Latvia",
+  "answerIso2": "lv",
+  "flag": "🇱🇻",
+  "flagSvg": "/flags/lv.svg",
+  "colours": [
+    {
+      "hex": "#981e32",
+      "name": "Maroon"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Maroon and White",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "L",
+    "capital": "Riga"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Riga",
+    "population": 1927174,
+    "area": 64559,
+    "languages": [
+      "Latvian"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Belarus",
+      "iso2": "by",
+      "flag": "🇧🇾"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Åland Islands",
+      "iso2": "ax",
+      "flag": "🇦🇽"
+    },
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "Faroe Islands",
+      "iso2": "fo",
+      "flag": "🇫🇴"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    },
+    {
+      "name": "Guernsey",
+      "iso2": "gg",
+      "flag": "🇬🇬"
+    }
+  ],
+  "outline": {
+    "path": "M2.3,68.4L2,57.8L1.9,52.9L2.2,51.5L8.8,45.6L10.1,42.1L10.1,34.9L10.7,32.3L15.2,24.7L17.1,21.2L21.1,20.4L23.7,20.1L34.1,14.4L37.3,13.7L36.6,16L37,19L43.9,26.1L47.2,29L49.9,32L51.9,40.9L59.3,46L63.9,46.2L72.2,41L77.8,34.8L78,30L75.6,14.6L75.4,9.7L78.3,8.7L78.8,7.5L85.1,5L93.5,0.5L95.5,0.6L96.2,3L97.9,3.4L98.1,1.9L97.4,0.3L98.4,0.1L101.6,3.3L109.6,9.1L118.7,16.2L125.7,23.2L128,23L129.9,21.1L136.1,19.1L137.9,20.6L145.2,22.8L149,24.5L148.9,27.1L155.4,31.6L156.4,33.1L154.3,42.6L155,50L158,52.3L157.7,53.7L162.8,66.9L164.8,75.6L163.2,80.3L162.2,79.5L157.5,82.5L151.6,89.4L151.1,92.8L150.4,95.1L141.5,93.7L134.7,95.7L133.9,97.7L130.7,99.4L128.4,99.2L127.1,99.9L122.2,98.2L120,95.8L118.8,92.7L114,88.2L107.4,82.6L101.1,79.6L94.7,78.8L93,77.4L90.4,70.6L89.1,67.8L81.9,73.5L78.9,75.3L77,74L74.7,74.5L70.4,74.8L65.9,72.3L59.3,71.7L58,72.6L53.6,70.8L49.9,71.6L50.1,72.2L48.2,73.8L46.5,72L45.8,70L44.4,68.9L42.4,70.6L38.2,71.3L37.3,70.3L34.3,69.6L24.5,69.2L10.9,76.2L9.4,76.5L6.6,79.1L5.9,82.1L5.2,83L2,83.2L1.1,79.6L0.1,76.3L1.2,65.4Z",
+    "viewBox": "0 0 164.8 100"
+  },
+  "updatedAt": "2026-07-24T14:00:45.999Z"
+}

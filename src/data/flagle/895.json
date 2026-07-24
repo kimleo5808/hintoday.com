@@ -1,0 +1,79 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 895,
+  "date": "2024-06-13",
+  "answer": "Martinique",
+  "answerIso2": "mq",
+  "flag": "🇲🇶",
+  "flagSvg": "/flags/mq.svg",
+  "colours": [
+    {
+      "hex": "#231f1e",
+      "name": "Black"
+    },
+    {
+      "hex": "#00a650",
+      "name": "Green"
+    },
+    {
+      "hex": "#ef1923",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Black, Green and Red",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "M",
+    "capital": "Fort-de-France"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Fort-de-France",
+    "population": 376480,
+    "area": 1128,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": null,
+  "updatedAt": "2026-07-24T14:04:16.140Z"
+}

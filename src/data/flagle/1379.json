@@ -1,0 +1,88 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1379,
+  "date": "2025-10-10",
+  "answer": "Eswatini",
+  "answerIso2": "sz",
+  "flag": "🇸🇿",
+  "flagSvg": "/flags/sz.svg",
+  "colours": [
+    {
+      "hex": "#333333",
+      "name": "Black"
+    },
+    {
+      "hex": "#b3b3b3",
+      "name": "Grey"
+    },
+    {
+      "hex": "#ffd900",
+      "name": "Gold"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#3e5eb9",
+      "name": "Blue"
+    }
+  ],
+  "colourText": "Black, Grey, Gold, White and Blue",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "E",
+    "capital": "Lobamba"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Lobamba",
+    "population": 1136191,
+    "area": 17364,
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "currencies": [
+      "Swazi lilangeni",
+      "South African rand"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Botswana",
+      "iso2": "bw",
+      "flag": "🇧🇼"
+    },
+    {
+      "name": "Lesotho",
+      "iso2": "ls",
+      "flag": "🇱🇸"
+    },
+    {
+      "name": "Namibia",
+      "iso2": "na",
+      "flag": "🇳🇦"
+    }
+  ],
+  "outline": {
+    "path": "M5.8,36.3L9.6,32.1L11.7,28.7L14.2,24.2L15,22.9L15.7,21.1L16.7,18.4L17.4,16.6L17.6,16L18.4,12.6L18.6,11.7L29.4,1.7L30,1.5L35.1,0L44.6,6.2L52.7,11.5L54.7,12.9L57.2,14.5L60.8,16.8L65.9,14.4L67.6,16.5L71.9,19.4L73.4,26.5L73.5,27.3L71.1,33.6L71.8,41.9L72.7,43.9L74.6,48.1L75,49L75.1,67.3L75.2,70L73.1,68.3L72.5,68L72.2,68L68.9,67.9L68.2,68L65.9,83.4L65.4,87.2L65.5,89.1L65.7,93.2L65.9,96.7L66.8,98.3L67,100L66.8,100L63.5,100L54.3,99.9L49.7,99.9L40.5,99.8L34.7,97.8L27,95.1L23.7,94L20.5,92.8L14.6,84.9L9.6,77.6L6.3,67.8L5.7,65.7L5.1,66.6L4.9,66.9L4.4,67.2L4.1,67.4L1.5,68.5L1.3,68.4L1.2,68.1L1,67.4L0.6,63.9L0.3,61.3L0.2,60L0.1,55.6L0,51.3L0.2,46.6L0.6,45.3L1.8,41.7L5.8,36.3Z",
+    "viewBox": "0 0 75.2 100"
+  },
+  "updatedAt": "2026-07-24T14:15:14.345Z"
+}

@@ -1,0 +1,38 @@
+---
+// Flagle's signature: the answer country's REAL flag, self-hosted as an SVG
+// (from lipis/flag-icons, downloaded at build time). Every Flagle competitor
+// shows a tiny/emoji/wrong flag — this is a crisp, full-size, scalable one.
+interface Props {
+  country: string;
+  /** Self-hosted flag path, e.g. "/flags/jp.svg". */
+  src: string | null;
+  /** Emoji fallback if the SVG is missing. */
+  emoji?: string | null;
+  /** Optional one-line "how to recognise it" caption. */
+  caption?: string;
+}
+const { country, src, emoji, caption } = Astro.props;
+---
+
+<figure class="flagfig">
+  {src ? (
+    <img class="flagimg" src={src} width="640" height="480" alt={`Flag of ${country}`} loading="eager" decoding="async" />
+  ) : (
+    <div class="flag-fallback" role="img" aria-label={`Flag of ${country}`}>{emoji ?? '🏳️'}</div>
+  )}
+  {caption && <figcaption class="flag-cap">{caption}</figcaption>}
+</figure>
+
+<style>
+  .flagfig { margin: 0; padding: 1.4rem; background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius); display: flex; flex-direction: column; align-items: center; gap: 0.9rem; }
+  .flagimg {
+    width: 100%; max-width: 440px; height: auto; display: block;
+    border-radius: 10px; border: 1px solid var(--line);
+    box-shadow: var(--shadow-md);
+    animation: flag-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .flag-fallback { font-size: clamp(4rem, 18vw, 7rem); line-height: 1; }
+  .flag-cap { margin: 0; font-size: 0.9rem; color: var(--muted); text-align: center; max-width: 46ch; }
+  @keyframes flag-in { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .flagimg { animation: none; } }
+</style>

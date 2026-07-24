@@ -60,6 +60,16 @@ export const games: Game[] = [
     accent: '#0284c7',
   },
   {
+    slug: 'flagle',
+    name: 'Flagle',
+    category: 'Geography games',
+    descriptor: 'Guess the country from its flag',
+    status: 'live',
+    href: '/flagle-answer-today',
+    icon: 'flag',
+    accent: '#dc2626',
+  },
+  {
     slug: 'timeguessr',
     name: 'TimeGuessr',
     category: 'Geography games',

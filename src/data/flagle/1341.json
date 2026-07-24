@@ -1,0 +1,93 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1341,
+  "date": "2025-09-02",
+  "answer": "Vatican City",
+  "answerIso2": "va",
+  "flag": "🇻🇦",
+  "flagSvg": "/flags/va.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#ce9d09",
+      "name": "Orange"
+    },
+    {
+      "hex": "#fa0204",
+      "name": "Red"
+    },
+    {
+      "hex": "#ffe000",
+      "name": "Gold"
+    }
+  ],
+  "colourText": "White, Orange, Red and Gold",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "V",
+    "capital": "Vatican City"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Vatican City",
+    "population": null,
+    "area": 0.44,
+    "languages": [
+      "Italian",
+      "Latin"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Andorra",
+      "iso2": "ad",
+      "flag": "🇦🇩"
+    },
+    {
+      "name": "Cyprus",
+      "iso2": "cy",
+      "flag": "🇨🇾"
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸"
+    },
+    {
+      "name": "Gibraltar",
+      "iso2": "gi",
+      "flag": "🇬🇮"
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷"
+    },
+    {
+      "name": "Malta",
+      "iso2": "mt",
+      "flag": "🇲🇹"
+    }
+  ],
+  "outline": {
+    "path": "M0,74.2L74.4,0L131.2,100L0,74.2Z",
+    "viewBox": "0 0 131.2 100"
+  },
+  "updatedAt": "2026-07-24T14:14:07.299Z"
+}

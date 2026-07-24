@@ -1,0 +1,90 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 827,
+  "date": "2024-04-06",
+  "answer": "Dominica",
+  "answerIso2": "dm",
+  "flag": "🇩🇲",
+  "flagSvg": "/flags/dm.svg",
+  "colours": [
+    {
+      "hex": "#108c00",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffe700",
+      "name": "Gold"
+    },
+    {
+      "hex": "#804bff",
+      "name": "Light blue"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Green, Gold, Light blue, Black and White",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "D",
+    "capital": "Roseau"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Roseau",
+    "population": 71625,
+    "area": 751,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Eastern Caribbean dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M28.4,100L26.8,99.7L26,99L25.7,97.8L25.3,91.2L25.2,88.5L26,83.8L26,82.4L22.2,65L21.9,63.9L21.4,62.8L15.2,49.4L9.1,40.7L6.4,37.1L3.7,33.5L3.3,32.4L0,21.1L2,10.2L3.7,3.1L5.2,0.9L8.7,0L12.8,0.1L14.3,0.4L38.6,11.5L41.6,13.4L49.8,26.6L52.9,39.3L53.5,69.8L53.4,71.2L52.6,78.4L52.5,80L52.1,81.4L50.3,86.2L49.2,88.4L46.9,90.9L28.4,100Z",
+    "viewBox": "0 0 53.5 100"
+  },
+  "updatedAt": "2026-07-24T14:02:08.461Z"
+}

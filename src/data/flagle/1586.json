@@ -1,0 +1,84 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1586,
+  "date": "2026-05-05",
+  "answer": "Cook Islands",
+  "answerIso2": "ck",
+  "flag": "🇨🇰",
+  "flagSvg": "/flags/ck.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000066",
+      "name": "Navy"
+    },
+    {
+      "hex": "#c8102e",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White, Navy and Red",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "C",
+    "capital": "Avarua"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Avarua",
+    "population": 17379,
+    "area": 236,
+    "languages": [
+      "English",
+      "Cook Islands Māori"
+    ],
+    "currencies": [
+      "Cook Islands dollar",
+      "New Zealand dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "American Samoa",
+      "iso2": "as",
+      "flag": "🇦🇸"
+    },
+    {
+      "name": "Niue",
+      "iso2": "nu",
+      "flag": "🇳🇺"
+    },
+    {
+      "name": "Pitcairn Islands",
+      "iso2": "pn",
+      "flag": "🇵🇳"
+    },
+    {
+      "name": "French Polynesia",
+      "iso2": "pf",
+      "flag": "🇵🇫"
+    },
+    {
+      "name": "Tokelau",
+      "iso2": "tk",
+      "flag": "🇹🇰"
+    },
+    {
+      "name": "Tonga",
+      "iso2": "to",
+      "flag": "🇹🇴"
+    }
+  ],
+  "outline": {
+    "path": "M25.9,100L25.5,100L25.4,100L25.4,100L25.3,99.9L25.2,99.8L25.2,99.8L25.3,99.7L25.3,99.6L25.4,99.5L25.5,99.5L25.6,99.5L25.6,99.5L25.9,99.8L25.9,99.9L25.9,99.9L25.9,99.9L25.9,100L25.9,100ZM10.5,94.1L10.5,94.1L10.1,94.1L9.8,94L9.8,94L9.7,94L9.7,93.9L9.7,93.6L9.8,93.6L9.8,93.5L9.8,93.5L10.1,93.5L10.4,93.5L10.4,93.5L10.6,93.8L10.6,93.9L10.6,94L10.5,94.1ZM30.6,84.9L30.6,84.9L30.5,84.9L30.5,84.8L30.5,84.8L30.4,84.8L30.4,84.5L30.4,84.5L30.4,84.4L30.5,84.4L30.6,84.4L30.6,84.4L30.7,84.5L30.7,84.7L30.7,84.7L30.6,84.7L30.6,84.8L30.6,84.9ZM24.1,83.4L24,83.4L23.9,83.3L23.9,83.2L23.9,83.2L23.9,83.1L23.9,83L24,83L24,83L24.1,83L24.2,83L24.2,83.1L24.3,83.1L24.3,83.2L24.2,83.3L24.2,83.4L24.1,83.4ZM27.4,82L27.3,82L27.3,82L27.1,81.7L27.1,81.6L27.1,81.6L27.3,81.3L27.3,81.3L27.4,81.3L27.4,81.3L27.4,81.8L27.4,81.9L27.4,82ZM0.3,0.4L0.3,0.4L0.3,0.4L0.2,0.3L0,0L0,0L0.1,0L0.2,0.1L0.3,0.2L0.3,0.2L0.3,0.3L0.3,0.4L0.3,0.4Z",
+    "viewBox": "0 0 30.7 100"
+  },
+  "updatedAt": "2026-07-24T14:19:01.891Z"
+}

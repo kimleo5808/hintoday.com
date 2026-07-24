@@ -9,12 +9,14 @@ export interface Props {
   outline: CountryOutline | null;
   /** Optional one-line "how to recognise it" caption. */
   caption?: string;
+  /** Theme accent (stroke/fill). Defaults to Worldle violet. */
+  accent?: string;
 }
-const { country, outline, caption } = Astro.props;
+const { country, outline, caption, accent = '#7c3aed' } = Astro.props;
 ---
 
 {outline ? (
-  <figure class="shape">
+  <figure class="shape" style={`--shape-accent:${accent}`}>
     <svg viewBox={outline.viewBox} class="shape-svg" role="img" aria-label={`Outline of ${country}`} preserveAspectRatio="xMidYMid meet">
       <path d={outline.path} />
     </svg>
@@ -27,9 +29,10 @@ const { country, outline, caption } = Astro.props;
 <style>
   .shape { margin: 0; padding: 1.6rem; background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius); display: flex; flex-direction: column; align-items: center; gap: 0.9rem; }
   .shape-svg { width: 100%; max-width: 440px; max-height: 320px; height: auto; display: block; }
+  .shape { --shape-accent: #7c3aed; }
   .shape-svg path {
-    fill: color-mix(in srgb, #7c3aed 16%, var(--card));
-    stroke: #7c3aed; stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round;
+    fill: color-mix(in srgb, var(--shape-accent) 16%, var(--card));
+    stroke: var(--shape-accent); stroke-width: 1.3; stroke-linejoin: round; stroke-linecap: round;
     vector-effect: non-scaling-stroke;
     animation: shape-in 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   }

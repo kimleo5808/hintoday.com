@@ -1,0 +1,97 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 849,
+  "date": "2024-04-28",
+  "answer": "Liechtenstein",
+  "answerIso2": "li",
+  "flag": "🇱🇮",
+  "flagSvg": "/flags/li.svg",
+  "colours": [
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#002b7f",
+      "name": "Navy"
+    },
+    {
+      "hex": "#ce1126",
+      "name": "Red"
+    },
+    {
+      "hex": "#ffd83d",
+      "name": "Yellow"
+    }
+  ],
+  "colourText": "Black, Navy, Red and Yellow",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "L",
+    "capital": "Vaduz"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Vaduz",
+    "population": 37910,
+    "area": 160,
+    "languages": [
+      "German"
+    ],
+    "currencies": [
+      "Swiss franc"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Austria",
+      "iso2": "at",
+      "flag": "🇦🇹"
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪"
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷"
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "lu",
+      "flag": "🇱🇺"
+    },
+    {
+      "name": "Monaco",
+      "iso2": "mc",
+      "flag": "🇲🇨"
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱"
+    }
+  ],
+  "outline": {
+    "path": "M18.5,0L28.8,14.1L46.4,57.1L49.9,66.3L50.6,78.7L50.3,82.7L47.8,86.7L42.5,94.1L40.4,96.1L38.9,97.1L22,94.2L19.9,94.2L9.9,96.7L3.3,98.3L0,100L11.2,83.9L11.9,80.3L12,76.1L11.5,70.4L9.7,62L7.5,55.7L4.7,50.2L3.1,43.7L3,37.9L3.5,34.2L5.2,27.3L8.6,19.9L18.5,0Z",
+    "viewBox": "0 0 50.6 100"
+  },
+  "updatedAt": "2026-07-24T14:02:37.550Z"
+}

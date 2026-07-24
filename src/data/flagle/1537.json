@@ -1,0 +1,103 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1537,
+  "date": "2026-03-17",
+  "answer": "Armenia",
+  "answerIso2": "am",
+  "flag": "🇦🇲",
+  "flagSvg": "/flags/am.svg",
+  "colours": [
+    {
+      "hex": "#d90012",
+      "name": "Red"
+    },
+    {
+      "hex": "#0033a0",
+      "name": "Blue"
+    },
+    {
+      "hex": "#f2a800",
+      "name": "Orange"
+    }
+  ],
+  "colourText": "Red, Blue and Orange",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "A",
+    "capital": "Yerevan"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Yerevan",
+    "population": 2951776,
+    "area": 29743,
+    "languages": [
+      "Armenian"
+    ],
+    "currencies": [
+      "Armenian dram"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    },
+    {
+      "name": "Türkiye",
+      "iso2": "tr",
+      "flag": "🇹🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    },
+    {
+      "name": "Jordan",
+      "iso2": "jo",
+      "flag": "🇯🇴"
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "kw",
+      "flag": "🇰🇼"
+    }
+  ],
+  "outline": {
+    "path": "M53,4L55.1,6.3L54.6,7.2L53.5,7.4L50.9,7.3L50.4,8L51.3,9.8L59.6,12L67.6,17.9L67,20.2L64.5,21.7L61.3,23.4L60.2,25.7L61,28.1L68.8,37.5L76.8,42L79.1,43.1L79.4,44.1L76.7,51.5L75.8,52.2L71.9,51.8L67.3,52.2L66.6,53.5L67.4,54.1L72.3,55.1L73.1,56.9L74,59L75.8,60.7L78.8,61.9L79.9,62.5L81.1,65L85.9,69.3L87.3,69.2L89.4,68.1L95.5,69.8L96.3,71.1L95.4,74.2L93.3,74.9L91.3,75.5L91.4,77.3L97.4,83.2L98.5,84.7L93.8,84.8L92.7,84.7L92.3,85.3L92.5,86.9L94.5,88.2L95.4,90.2L95.3,92.8L94.7,95.2L95.4,98.5L90.1,97.2L87.1,98.8L83.2,97.2L78.3,85.8L79.4,83.9L79.1,82.5L74,75.5L73.7,71.1L71.7,70.1L67.7,70.7L64.6,72.5L62.4,73.4L56.5,68.6L49.8,61.8L48.2,62.9L46.1,64.2L43.7,64L40.3,63.8L35.4,59.6L34.2,56.9L28.1,52L18.6,52.3L15,52.3L6.3,48.4L6.1,47.5L7.1,46.6L8.3,46.3L4.8,37.8L8.2,27.6L9.2,22.3L4.8,12.6L4,12.2L1.2,11.4L0,8.4L2.9,6.6L5.7,7.1L10.2,7.4L11.9,6.1L13.4,5.4L21.5,4.6L22.6,3.8L32.1,4.5L42.7,3.4L47.5,1.1L52.5,3.8ZM66,27.1L64.6,28.1L64.1,28.1L63.7,27.7L63.5,26.9L63.8,26L64.3,25.7L65.5,25.7L66,25.8L66.5,26.2L66.5,26.4L66,27.1Z",
+    "viewBox": "0 0 98.7 100"
+  },
+  "updatedAt": "2026-07-24T14:18:17.688Z"
+}

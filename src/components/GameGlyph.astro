@@ -50,6 +50,20 @@ const { slug, size = 40 } = Astro.props;
     <circle cx="12" cy="9.5" r="1.15" fill="#fff" />
   </svg>
 )}
+{slug === 'flagle' && (
+  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="3" y="2.2" width="1.8" height="19.6" rx="0.9" fill="#b91c1c" />
+    <g>
+      <rect x="5.4" y="3.2" width="5.2" height="5.6" fill="#dc2626" />
+      <rect x="10.6" y="3.2" width="5.2" height="5.6" fill="#f87171" />
+      <rect x="15.8" y="3.2" width="5.2" height="5.6" fill="#dc2626" />
+      <rect x="5.4" y="8.8" width="5.2" height="5.6" fill="#f87171" />
+      <rect x="10.6" y="8.8" width="5.2" height="5.6" fill="#e5e7eb" />
+      <rect x="15.8" y="8.8" width="5.2" height="5.6" fill="#dc2626" />
+    </g>
+    <rect x="5.4" y="3.2" width="15.6" height="11.2" rx="0.6" fill="none" stroke="#b91c1c" stroke-width="0.8" opacity="0.5" />
+  </svg>
+)}
 {slug === 'timeguessr' && (
   <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
     <rect x="2" y="4" width="20" height="14" rx="2.4" fill="#fdecc8" stroke="#d97706" stroke-width="1.6" />

@@ -1,0 +1,91 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1245,
+  "date": "2025-05-29",
+  "answer": "American Samoa",
+  "answerIso2": "as",
+  "flag": "🇦🇸",
+  "flagSvg": "/flags/as.svg",
+  "colours": [
+    {
+      "hex": "#5a3719",
+      "name": "Brown"
+    },
+    {
+      "hex": "#ffc221",
+      "name": "Gold"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#999999",
+      "name": "Grey"
+    },
+    {
+      "hex": "#000066",
+      "name": "Navy"
+    }
+  ],
+  "colourText": "Brown, Gold, White, Grey and Navy",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "A",
+    "capital": "Pago Pago"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Pago Pago",
+    "population": 55465,
+    "area": 199,
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "currencies": [
+      "United States dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Cook Islands",
+      "iso2": "ck",
+      "flag": "🇨🇰"
+    },
+    {
+      "name": "Niue",
+      "iso2": "nu",
+      "flag": "🇳🇺"
+    },
+    {
+      "name": "Pitcairn Islands",
+      "iso2": "pn",
+      "flag": "🇵🇳"
+    },
+    {
+      "name": "French Polynesia",
+      "iso2": "pf",
+      "flag": "🇵🇫"
+    },
+    {
+      "name": "Tokelau",
+      "iso2": "tk",
+      "flag": "🇹🇰"
+    },
+    {
+      "name": "Tonga",
+      "iso2": "to",
+      "flag": "🇹🇴"
+    }
+  ],
+  "outline": {
+    "path": "M87.5,58.8L38.1,100L35.5,99.2L27.6,94.3L1.8,78L0,75.8L1.8,73.6L7.8,67.7L12,64.1L14.4,63L66.9,43.8L73.2,42.6L77,42.5L118.5,41.3L120.7,42.8L123.3,47.5L122.9,49.1L121.8,50.7L114.7,53.9L87.5,58.8ZM640.1,45.6L610,52.7L608.4,52.3L606.2,50.9L604.4,48.7L598,36.5L597.2,34.1L597.7,31.2L598.7,30.3L604.1,29L607.3,28.8L637.7,28.7L639.6,28.8L642.5,31.2L643,43.2L642.2,45L640.1,45.6ZM528.4,12.2L527.8,12.2L525,10.8L524.5,9L524.5,3.5L526,0.5L527.7,0L529.6,0.1L537.7,3.1L539.3,4.1L540.4,6.1L540.4,6.8L539.6,8.1L530.5,12.1L528.4,12.2ZM556.2,11.2L553.5,11.7L548.8,9.4L547.6,7L547.4,4.6L549.3,2.5L556,0.3L557.9,1.1L557.9,4.8L557.4,8.4L556.2,11.2ZM131.4,62.7L129.7,63.2L127.8,63.1L125.2,61.5L122.9,58L128.7,55.5L132.5,56.2L134.1,58.6L131.4,62.7Z",
+    "viewBox": "0 0 643 100"
+  },
+  "updatedAt": "2026-07-24T14:12:01.980Z"
+}

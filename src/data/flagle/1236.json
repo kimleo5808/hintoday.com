@@ -1,0 +1,95 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1236,
+  "date": "2025-05-20",
+  "answer": "Liberia",
+  "answerIso2": "lr",
+  "flag": "🇱🇷",
+  "flagSvg": "/flags/lr.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#cc0000",
+      "name": "Red"
+    },
+    {
+      "hex": "#000066",
+      "name": "Navy"
+    }
+  ],
+  "colourText": "White, Red and Navy",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "L",
+    "capital": "Monrovia"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Monrovia",
+    "population": 4818977,
+    "area": 111369,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Liberian dollar"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Sierra Leone",
+      "iso2": "sl",
+      "flag": "🇸🇱"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "iso2": "sh",
+      "flag": "🇸🇭"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    }
+  ],
+  "outline": null,
+  "updatedAt": "2026-07-24T14:11:49.350Z"
+}
