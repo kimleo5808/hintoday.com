@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1140,
+  "nytId": 1221,
+  "date": "2026-07-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPANISH RELATIVES",
+      "words": [
+        "PRIMO",
+        "MADRE",
+        "HIJO",
+        "ABUELA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "START TO CRY, WITH \"UP\"",
+      "words": [
+        "MIST",
+        "CHOKE",
+        "TEAR",
+        "WELL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AFRICAN CURRENCIES",
+      "words": [
+        "LEONE",
+        "RAND",
+        "NAIRA",
+        "KWANZA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STRIP ___",
+      "words": [
+        "STEAK",
+        "MALL",
+        "POKER",
+        "CLUB"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-25T06:11:01.670Z"
+}

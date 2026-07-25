@@ -1,0 +1,18 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1408,
+  "date": "2026-07-27",
+  "answer": "couch",
+  "lemma": "couch",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "___ grass, a species of persistent grass, Elymus repens, usually considered a weed.",
+    "letters": 5,
+    "firstLetter": "C"
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-07-25T06:10:59.244Z"
+}

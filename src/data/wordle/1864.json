@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1864,
+  "date": "2026-07-27",
+  "answer": "poser",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A particularly difficult question or puzzle.",
+    "nudge": "Someone who asks a question or sets a problem.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A particularly difficult question or puzzle.",
+    "example": "Even as a child, she was a habitual poser of difficult questions.",
+    "phonetic": "/ˈpəʊzə(ɹ)/"
+  },
+  "updatedAt": "2026-07-25T06:11:01.522Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1506,
+  "date": "2026-07-27",
+  "answer": "Portugal",
+  "answerIso2": "pt",
+  "flag": "🇵🇹",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "P",
+    "capital": "Lisbon",
+    "topExport": "Cars"
+  },
+  "exports": [
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 5.7
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 4.4
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 3.7
+    },
+    {
+      "name": "Unpackaged Medicaments",
+      "section": 6,
+      "share": 2.7
+    },
+    {
+      "name": "Leather Footwear",
+      "section": 12,
+      "share": 2.2
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 2.2
+    },
+    {
+      "name": "Rubber Tires",
+      "section": 7,
+      "share": 1.9
+    },
+    {
+      "name": "Pure Olive Oil",
+      "section": 3,
+      "share": 1.9
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 1.5
+    },
+    {
+      "name": "Delivery Trucks",
+      "section": 17,
+      "share": 1.5
+    }
+  ],
+  "othersShare": 72.3,
+  "tradePartners": [
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 20.9
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 10.8
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 10.1
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 7.5
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 5.2
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 4.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-25T06:11:00.093Z"
+}

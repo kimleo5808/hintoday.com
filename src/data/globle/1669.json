@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1669,
+  "date": "2026-07-27",
+  "answer": "Latvia",
+  "answerIso2": "lv",
+  "flag": "🇱🇻",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "L",
+    "capital": "Riga"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Riga",
+    "population": 1927174,
+    "area": 64559,
+    "languages": [
+      "Latvian"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Belarus",
+      "iso2": "by",
+      "flag": "🇧🇾"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    },
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪"
+    },
+    {
+      "name": "Iceland",
+      "iso2": "is",
+      "flag": "🇮🇸"
+    },
+    {
+      "name": "Norway",
+      "iso2": "no",
+      "flag": "🇳🇴"
+    }
+  ],
+  "updatedAt": "2026-07-25T06:11:00.436Z"
+}
