@@ -7,6 +7,13 @@
 // Per-game modules (lib/contexto.ts, lib/tradle.ts, ...) supply the glob + pointer
 // and their own Puzzle type; the store logic and date helpers live here once.
 
+// How many of the most-recent puzzles per game stay indexable. Older per-puzzle
+// archive pages ([n]) render noindex and are dropped from the sitemap, so a
+// brand-new low-authority domain concentrates crawl budget on the money pages
+// and fresh archive instead of thousands of thin back-catalogue pages. Lift this
+// (or remove the gating) as the site earns authority. Must match astro.config.mjs.
+export const INDEX_WINDOW = 90;
+
 /** Minimum shape every game's puzzle JSON must have for the store to work. */
 export interface BasePuzzle {
   puzzleNumber: number;

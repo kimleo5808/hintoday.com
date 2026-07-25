@@ -12,6 +12,8 @@ export interface Props {
   keywords?: string;
   /** Optional per-page OG/Twitter image path (defaults to /og.png). */
   ogImage?: string;
+  /** Keep this page out of the index (deep archive back-catalogue). Still crawled/followed. */
+  noindex?: boolean;
 }
 
 const {
@@ -20,7 +22,11 @@ const {
   canonicalPath,
   keywords = 'daily puzzle answers, puzzle hints, contexto answer today, contexto hints, daily word game answers',
   ogImage = '/og.png',
+  noindex = false,
 } = Astro.props;
+const robots = noindex
+  ? 'noindex, follow'
+  : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 const site = Astro.site ?? new URL('https://hintoday.com');
 const canonical = new URL(canonicalPath, site).href;
 const ogImageUrl = new URL(ogImage, site).href;
@@ -44,7 +50,7 @@ const gaId = 'G-KHSYWLH397';
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="keywords" content={keywords} />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="robots" content={robots} />
     <link rel="canonical" href={canonical} />
 
     <!-- Open Graph -->
