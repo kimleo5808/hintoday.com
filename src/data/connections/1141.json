@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1141,
+  "nytId": 1219,
+  "date": "2026-07-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BABY MILESTONES",
+      "words": [
+        "SOLID FOOD",
+        "ROLLING OVER",
+        "FIRST WORDS",
+        "CRAWLING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OUTMODED CONSUMER TECH",
+      "words": [
+        "PLASMA TV",
+        "BLACKBERRY",
+        "DISCMAN",
+        "DVD PLAYER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EXPRESSIONS FOR RAIN",
+      "words": [
+        "LIQUID SUNSHINE",
+        "SCOTCH MIST",
+        "APRIL SHOWERS",
+        "WET WEATHER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"SHELL\" MIGHT REFER TO",
+      "words": [
+        "PASTRY CRUST",
+        "GAS STATION",
+        "ROWING BOAT",
+        "CARAPACE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-26T06:30:45.941Z"
+}

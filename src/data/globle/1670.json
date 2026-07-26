@@ -1,0 +1,79 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1670,
+  "date": "2026-07-28",
+  "answer": "Pakistan",
+  "answerIso2": "pk",
+  "flag": "🇵🇰",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "P",
+    "capital": "Islamabad"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Islamabad",
+    "population": 212215030,
+    "area": 881912,
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "currencies": [
+      "Pakistani rupee"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Afghanistan",
+      "iso2": "af",
+      "flag": "🇦🇫"
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳"
+    },
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Bangladesh",
+      "iso2": "bd",
+      "flag": "🇧🇩"
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "bt",
+      "flag": "🇧🇹"
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "lk",
+      "flag": "🇱🇰"
+    },
+    {
+      "name": "Maldives",
+      "iso2": "mv",
+      "flag": "🇲🇻"
+    },
+    {
+      "name": "Nepal",
+      "iso2": "np",
+      "flag": "🇳🇵"
+    }
+  ],
+  "updatedAt": "2026-07-26T06:30:44.544Z"
+}

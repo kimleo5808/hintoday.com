@@ -1,0 +1,66 @@
+{
+  "game": "worldle",
+  "puzzleNumber": 1670,
+  "date": "2026-07-28",
+  "answer": "Martinique",
+  "answerIso2": "mq",
+  "flag": "🇲🇶",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "M",
+    "capital": "Fort-de-France"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Fort-de-France",
+    "population": 376480,
+    "area": 1128,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M75.1,100L69.9,86.9L52,85.6L44.7,85.9L40.1,86.8L12,39.2L0,14.8L0.1,13.6L1,10.1L3.8,7L6.7,4.5L11.5,0.7L13.5,0L14.8,0.1L17.6,0.5L26.7,4L27.8,4.4L38.9,10.1L40,10.7L58.9,29.2L58.6,31.9L65.9,47.7L77.4,59.8L81.5,65L84,84.6L84.1,85.8L83.3,88.9L82,92.3L81.6,93.4L79.5,97.4L76.3,99.9L75.1,100Z",
+    "viewBox": "0 0 84.1 100"
+  },
+  "updatedAt": "2026-07-26T06:30:44.967Z"
+}

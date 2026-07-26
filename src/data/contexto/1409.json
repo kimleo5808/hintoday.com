@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1409,
+  "date": "2026-07-28",
+  "answer": "stork",
+  "lemma": "stork",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A large wading bird with long legs and a long beak of the family Ciconiidae.",
+    "letters": 5,
+    "firstLetter": "S",
+    "nudge": "(children's folklore) The mythical bringer of babies to families, or good news."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-07-26T06:30:43.748Z"
+}
