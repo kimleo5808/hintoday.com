@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1410,
+  "date": "2026-07-29",
+  "answer": "knot",
+  "lemma": "knot",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A looping of a piece of string or of any other long, flexible material that cannot be untangled without passing one or both ends of the material through its loops.",
+    "letters": 4,
+    "firstLetter": "K",
+    "nudge": "(of hair, etc) A tangled clump."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "baffle",
+    "flummox",
+    "bind",
+    "tie"
+  ],
+  "updatedAt": "2026-07-27T06:57:06.202Z"
+}

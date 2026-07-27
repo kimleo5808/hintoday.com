@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1142,
+  "nytId": 1220,
+  "date": "2026-07-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GYMNASTICS APPARATUS",
+      "words": [
+        "HORSE",
+        "BEAM",
+        "RINGS",
+        "VAULT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LONG TAPERED THINGS",
+      "words": [
+        "CARROT",
+        "KNITTING NEEDLE",
+        "ICICLE",
+        "STALACTITE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF SHIFTS",
+      "words": [
+        "STICK",
+        "GRAVEYARD",
+        "PARADIGM",
+        "DOPPLER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ICONS ON A SHOPPING SITE",
+      "words": [
+        "CART",
+        "MAGNIFYING GLASS",
+        "BELL",
+        "HEART"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-27T06:57:09.966Z"
+}

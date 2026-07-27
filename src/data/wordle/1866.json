@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1866,
+  "date": "2026-07-29",
+  "answer": "valve",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A device that controls the flow of a gas or fluid through a pipe.",
+    "nudge": "A device that admits fuel and air into the cylinder of an internal combustion engine, or one that allows combustion gases to exit.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A device that controls the flow of a gas or fluid through a pipe.",
+    "example": "the ileocolic, mitral, and semilunar valves",
+    "phonetic": "/ˈvælv/"
+  },
+  "updatedAt": "2026-07-27T06:57:09.742Z"
+}

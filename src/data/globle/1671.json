@@ -1,0 +1,68 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1671,
+  "date": "2026-07-29",
+  "answer": "United Kingdom",
+  "answerIso2": "gb",
+  "flag": "🇬🇧",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "U",
+    "capital": "London"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "London",
+    "population": 66460344,
+    "area": 242900,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "British pound"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "Iceland",
+      "iso2": "is",
+      "flag": "🇮🇸"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    },
+    {
+      "name": "Latvia",
+      "iso2": "lv",
+      "flag": "🇱🇻"
+    }
+  ],
+  "updatedAt": "2026-07-27T06:57:08.226Z"
+}
