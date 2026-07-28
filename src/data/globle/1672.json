@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1672,
+  "date": "2026-07-30",
+  "answer": "France",
+  "answerIso2": "fr",
+  "flag": "🇫🇷",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "F",
+    "capital": "Paris"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Paris",
+    "population": 66977107,
+    "area": 551695,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 8
+  },
+  "neighbours": [
+    {
+      "name": "Andorra",
+      "iso2": "ad",
+      "flag": "🇦🇩"
+    },
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪"
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹"
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "lu",
+      "flag": "🇱🇺"
+    },
+    {
+      "name": "Monaco",
+      "iso2": "mc",
+      "flag": "🇲🇨"
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸"
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Liechtenstein",
+      "iso2": "li",
+      "flag": "🇱🇮"
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱"
+    }
+  ],
+  "updatedAt": "2026-07-28T06:20:43.105Z"
+}

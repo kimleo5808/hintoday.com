@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1143,
+  "nytId": 1227,
+  "date": "2026-07-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMMAND",
+      "words": [
+        "CAPTAIN",
+        "DIRECT",
+        "HEAD",
+        "LEAD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HOW DO YOU LIKE THEM APPLES",
+      "words": [
+        "EMPIRE",
+        "FUJI",
+        "GALA",
+        "HONEYCRISP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SHOE BRANDS STARTING WITH \"C\"",
+      "words": [
+        "CLARKS",
+        "CAMPER",
+        "CONVERSE",
+        "CROCS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH PALINDROMIC NAMES",
+      "words": [
+        "OTTOMAN",
+        "ANNAPOLIS",
+        "BOBSLED",
+        "EVEREST"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-07-28T06:20:44.952Z"
+}

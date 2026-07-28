@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1411,
+  "date": "2026-07-30",
+  "answer": "fudge",
+  "lemma": "fudge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A type of very sweet candy or confection, usually made from sugar, butter, and milk or cream. Often used in the US synonymously with chocolate ___.",
+    "letters": 5,
+    "firstLetter": "F",
+    "nudge": "Light or frothy nonsense."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "humbug",
+    "nonsense",
+    "cheat",
+    "equivocate"
+  ],
+  "updatedAt": "2026-07-28T06:20:41.365Z"
+}

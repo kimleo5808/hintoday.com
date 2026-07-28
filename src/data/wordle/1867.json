@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1867,
+  "date": "2026-07-30",
+  "answer": "flume",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A ravine or gorge, usually one with water running through.",
+    "nudge": "An open channel or trough used to direct or divert liquids.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A ravine or gorge, usually one with water running through.",
+    "phonetic": "/fluːm/"
+  },
+  "updatedAt": "2026-07-28T06:20:44.787Z"
+}
