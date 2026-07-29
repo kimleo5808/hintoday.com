@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1510,
+  "date": "2026-07-31",
+  "answer": "Switzerland",
+  "answerIso2": "ch",
+  "flag": "🇨🇭",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "S",
+    "capital": "Bern",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 26.6
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 11
+    },
+    {
+      "name": "Vaccines, blood, antisera, toxins and cultures",
+      "section": 6,
+      "share": 10.9
+    },
+    {
+      "name": "Base Metal Watches",
+      "section": 18,
+      "share": 4.9
+    },
+    {
+      "name": "Nitrogen Heterocyclic Compounds",
+      "section": 6,
+      "share": 4.1
+    },
+    {
+      "name": "Precious Metal Watches",
+      "section": 18,
+      "share": 3.2
+    },
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 2.4
+    },
+    {
+      "name": "Orthopedic Appliances",
+      "section": 18,
+      "share": 1.9
+    },
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 1.2
+    },
+    {
+      "name": "Coffee",
+      "section": 2,
+      "share": 1
+    }
+  ],
+  "othersShare": 32.8,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 13.2
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 12.8
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 11.7
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 5.5
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 4.8
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "si",
+      "flag": "🇸🇮",
+      "share": 4.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-29T06:25:45.187Z"
+}

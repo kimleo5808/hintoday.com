@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1412,
+  "date": "2026-07-31",
+  "answer": "boulevard",
+  "lemma": "boulevard",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A broad, well-paved and landscaped thoroughfare.",
+    "letters": 9,
+    "firstLetter": "B",
+    "nudge": "The landscaping on the sides of a ___ or other thoroughfare."
+  },
+  "stats": {
+    "letters": 9,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-07-29T06:25:43.808Z"
+}

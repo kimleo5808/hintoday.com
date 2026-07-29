@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1868,
+  "date": "2026-07-31",
+  "answer": "purse",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small bag for carrying money.",
+    "nudge": "A handbag (small bag usually used by women for carrying various small personal items)",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small bag for carrying money.",
+    "phonetic": "/pɜːs/"
+  },
+  "relatedWords": [
+    "bursary",
+    "grant",
+    "pocketbook",
+    "handbag"
+  ],
+  "updatedAt": "2026-07-29T06:25:47.032Z"
+}

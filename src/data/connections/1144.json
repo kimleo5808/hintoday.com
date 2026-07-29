@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1144,
+  "nytId": 1232,
+  "date": "2026-07-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FASTENERS",
+      "words": [
+        "STAPLE",
+        "NAIL",
+        "RIVET",
+        "SCREW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NONDESCRIPT",
+      "words": [
+        "BASIC",
+        "MID",
+        "VANILLA",
+        "PLAIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNITS OF WISDOM",
+      "words": [
+        "PEARL",
+        "WORD",
+        "GEM",
+        "NUGGET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BOARDS IN A CLASSROOM",
+      "words": [
+        "CORK",
+        "CHALK",
+        "WHITE",
+        "BLACK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-29T06:25:47.240Z"
+}

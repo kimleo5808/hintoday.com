@@ -1,0 +1,73 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1673,
+  "date": "2026-07-31",
+  "answer": "Sweden",
+  "answerIso2": "se",
+  "flag": "🇸🇪",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "S",
+    "capital": "Stockholm"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Stockholm",
+    "population": 10175214,
+    "area": 450295,
+    "languages": [
+      "Swedish"
+    ],
+    "currencies": [
+      "Swedish krona"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "Norway",
+      "iso2": "no",
+      "flag": "🇳🇴"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    },
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪"
+    },
+    {
+      "name": "Iceland",
+      "iso2": "is",
+      "flag": "🇮🇸"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    }
+  ],
+  "updatedAt": "2026-07-29T06:25:45.597Z"
+}
