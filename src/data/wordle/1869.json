@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1869,
+  "date": "2026-08-01",
+  "answer": "slush",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Half-melted snow or ice.",
+    "nudge": "Liquid mud or mire.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Half-melted snow or ice.",
+    "phonetic": "/slʌʃ/"
+  },
+  "relatedWords": [
+    "slurpee",
+    "slushie",
+    "slushy"
+  ],
+  "updatedAt": "2026-07-30T06:21:41.160Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1145,
+  "nytId": 1228,
+  "date": "2026-07-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VIRTUOUS",
+      "words": [
+        "FAIR",
+        "RIGHT",
+        "GOOD",
+        "JUST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ACTIVITIES WITH MULTIPLE BALLS",
+      "words": [
+        "JUGGLING",
+        "BINGO",
+        "POOL",
+        "BEER PONG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CRUISE LINES",
+      "words": [
+        "CARNIVAL",
+        "CELEBRITY",
+        "VIKING",
+        "PRINCESS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ON THE ___, TO MEAN \"PRECISE\"",
+      "words": [
+        "DOT",
+        "NOSE",
+        "MONEY",
+        "MARK"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-07-30T06:21:41.470Z"
+}

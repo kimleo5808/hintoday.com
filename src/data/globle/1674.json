@@ -1,0 +1,68 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1674,
+  "date": "2026-08-01",
+  "answer": "Egypt",
+  "answerIso2": "eg",
+  "flag": "🇪🇬",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "E",
+    "capital": "Cairo"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Cairo",
+    "population": 98423595,
+    "area": 1002450,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Egyptian pound"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾"
+    },
+    {
+      "name": "Palestine",
+      "iso2": "ps",
+      "flag": "🇵🇸"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Algeria",
+      "iso2": "dz",
+      "flag": "🇩🇿"
+    },
+    {
+      "name": "Morocco",
+      "iso2": "ma",
+      "flag": "🇲🇦"
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "tn",
+      "flag": "🇹🇳"
+    }
+  ],
+  "updatedAt": "2026-07-30T06:21:39.584Z"
+}

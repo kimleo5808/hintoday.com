@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1413,
+  "date": "2026-08-01",
+  "answer": "pendulum",
+  "lemma": "pendulum",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A body suspended from a fixed support so that it swings freely back and forth under the influence of gravity, commonly used to regulate various devices such as clocks.",
+    "letters": 8,
+    "firstLetter": "P",
+    "nudge": "A lamp, etc. suspended from a ceiling."
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-07-30T06:21:38.187Z"
+}

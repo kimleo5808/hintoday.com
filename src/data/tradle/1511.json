@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1511,
+  "date": "2026-08-01",
+  "answer": "Italy",
+  "answerIso2": "it",
+  "flag": "🇮🇹",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "I",
+    "capital": "Rome",
+    "topExport": "Packaged Medicaments"
+  },
+  "exports": [
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 6.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.8
+    },
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 2.7
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 2.6
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 2.4
+    },
+    {
+      "name": "Vaccines, blood, antisera, toxins and cultures",
+      "section": 6,
+      "share": 1.9
+    },
+    {
+      "name": "Trunks and Cases",
+      "section": 8,
+      "share": 1.9
+    },
+    {
+      "name": "Valves",
+      "section": 16,
+      "share": 1.5
+    },
+    {
+      "name": "Wine",
+      "section": 4,
+      "share": 1.4
+    },
+    {
+      "name": "Leather Footwear",
+      "section": 12,
+      "share": 1.4
+    }
+  ],
+  "othersShare": 74.8,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 11.1
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 10.5
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 9
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 5
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 4.9
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 4.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-07-30T06:21:39.053Z"
+}
