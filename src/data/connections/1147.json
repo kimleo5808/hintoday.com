@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1147,
+  "nytId": 1231,
+  "date": "2026-08-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BEDDING",
+      "words": [
+        "SHAM",
+        "SHEET",
+        "THROW",
+        "COMFORTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OSCAR-WINNING ACTORS SINCE 2010",
+      "words": [
+        "WALTZ",
+        "BALE",
+        "JORDAN",
+        "PHOENIX"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PERFORM SOME HOLE MACHINING OPERATIONS",
+      "words": [
+        "BORE",
+        "REAM",
+        "DRILL",
+        "COUNTERSINK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH BREAD SHAPES",
+      "words": [
+        "LOAFER",
+        "BOULEVARD",
+        "BUNDLE",
+        "ROLLS-ROYCE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-01T06:22:46.406Z"
+}

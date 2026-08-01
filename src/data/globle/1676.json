@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1676,
+  "date": "2026-08-03",
+  "answer": "Suriname",
+  "answerIso2": "sr",
+  "flag": "🇸🇷",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "S",
+    "capital": "Paramaribo"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Paramaribo",
+    "population": 575991,
+    "area": 163820,
+    "languages": [
+      "Dutch"
+    ],
+    "currencies": [
+      "Surinamese dollar"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "French Guiana",
+      "iso2": "gf",
+      "flag": "🇬🇫"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪"
+    }
+  ],
+  "updatedAt": "2026-08-01T06:22:43.587Z"
+}

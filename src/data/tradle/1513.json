@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1513,
+  "date": "2026-08-03",
+  "answer": "Cook Islands",
+  "answerIso2": "ck",
+  "flag": "🇨🇰",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "C",
+    "capital": "Avarua",
+    "topExport": "Recreational Boats"
+  },
+  "exports": [
+    {
+      "name": "Recreational Boats",
+      "section": 17,
+      "share": 37.4
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 32.4
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 20.9
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 1.5
+    },
+    {
+      "name": "Knit Women's Suits",
+      "section": 11,
+      "share": 1.3
+    },
+    {
+      "name": "Antiques",
+      "section": 21,
+      "share": 0.6
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 0.4
+    },
+    {
+      "name": "Coin",
+      "section": 14,
+      "share": 0.3
+    },
+    {
+      "name": "Collector's Items",
+      "section": 21,
+      "share": 0.2
+    },
+    {
+      "name": "Stranded Iron Wire",
+      "section": 15,
+      "share": 0.2
+    }
+  ],
+  "othersShare": 4.8,
+  "tradePartners": [
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 37.1
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 16.7
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷",
+      "share": 15.7
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 11.4
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 8.1
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷",
+      "share": 3.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-01T06:22:43.060Z"
+}

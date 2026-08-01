@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1675,
+  "date": "2026-08-02",
+  "answer": "Togo",
+  "answerIso2": "tg",
+  "flag": "🇹🇬",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "T",
+    "capital": "Lomé"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Lomé",
+    "population": 7889094,
+    "area": 56785,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "West African CFA franc"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    },
+    {
+      "name": "Liberia",
+      "iso2": "lr",
+      "flag": "🇱🇷"
+    }
+  ],
+  "updatedAt": "2026-08-01T06:22:43.549Z"
+}

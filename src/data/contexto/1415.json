@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1415,
+  "date": "2026-08-03",
+  "answer": "officer",
+  "lemma": "officer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "One who has a position of authority in a hierarchical organization, especially in military, police or government organizations.",
+    "letters": 7,
+    "firstLetter": "O",
+    "nudge": "A respectful term of address for an ___, especially a police ___."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "conduct",
+    "direct",
+    "manage"
+  ],
+  "updatedAt": "2026-08-01T06:22:41.656Z"
+}

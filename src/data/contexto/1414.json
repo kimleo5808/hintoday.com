@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1414,
+  "date": "2026-08-02",
+  "answer": "sty",
+  "lemma": "sty",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A pen or enclosure for swine.",
+    "letters": 3,
+    "firstLetter": "S",
+    "nudge": "A messy, dirty or debauched place."
+  },
+  "stats": {
+    "letters": 3,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "pigpen",
+    "pigsty",
+    "hovel"
+  ],
+  "updatedAt": "2026-08-01T06:22:41.591Z"
+}
