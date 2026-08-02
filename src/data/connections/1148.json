@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1148,
+  "nytId": 1229,
+  "date": "2026-08-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FILLER WORDS",
+      "words": [
+        "LIKE",
+        "SO",
+        "WELL",
+        "ACTUALLY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BY MEANS OF",
+      "words": [
+        "VIA",
+        "BY",
+        "PER",
+        "THROUGH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___ MODE",
+      "words": [
+        "AIRPLANE",
+        "À LA",
+        "DARK",
+        "BEAST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "U.S. AIRPORT CODES PLUS STARTING LETTER",
+      "words": [
+        "FLAX",
+        "LORD",
+        "ASEA",
+        "OLGA"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-08-02T06:27:51.881Z"
+}

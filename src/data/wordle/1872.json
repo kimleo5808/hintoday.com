@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1872,
+  "date": "2026-08-04",
+  "answer": "motif",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A recurring or dominant element; a theme.",
+    "nudge": "A short melodic passage that is repeated in several parts of a work.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A recurring or dominant element; a theme.",
+    "example": "See how the artist repeats the scroll motif throughout the work?",
+    "phonetic": "/moʊˈtiːf/"
+  },
+  "updatedAt": "2026-08-02T06:27:51.749Z"
+}

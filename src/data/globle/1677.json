@@ -1,0 +1,88 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1677,
+  "date": "2026-08-04",
+  "answer": "Colombia",
+  "answerIso2": "co",
+  "flag": "🇨🇴",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "C",
+    "capital": "Bogotá"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Bogotá",
+    "population": 49648685,
+    "area": 1141748,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      "Colombian peso"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Panama",
+      "iso2": "pa",
+      "flag": "🇵🇦"
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪"
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "ve",
+      "flag": "🇻🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "py",
+      "flag": "🇵🇾"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    }
+  ],
+  "updatedAt": "2026-08-02T06:27:50.799Z"
+}

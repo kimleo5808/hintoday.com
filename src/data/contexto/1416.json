@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1416,
+  "date": "2026-08-04",
+  "answer": "row",
+  "lemma": "row",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A line of objects, often regularly spaced, such as seats in a theatre, vegetable plants in a garden etc.",
+    "letters": 3,
+    "firstLetter": "R",
+    "nudge": "A line of entries in a table, etc., going from left to right, as opposed to a column going from top to bottom."
+  },
+  "stats": {
+    "letters": 3,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "line",
+    "sequence",
+    "series",
+    "succession"
+  ],
+  "updatedAt": "2026-08-02T06:27:49.166Z"
+}
