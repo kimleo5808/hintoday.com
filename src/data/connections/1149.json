@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1149,
+  "nytId": 1230,
+  "date": "2026-08-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROAD LESS TRAVELED",
+      "words": [
+        "BACKSTREET",
+        "BYWAY",
+        "LANE",
+        "ALLEY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHADES OF GREEN",
+      "words": [
+        "SAGE",
+        "MINT",
+        "FOREST",
+        "HUNTER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "\"Y\" IS THE ONLY VOWEL",
+      "words": [
+        "MYRRH",
+        "NSYNC",
+        "FLY BY",
+        "RHYTHM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SYNONYMS FOR \"PESTER\"",
+      "words": [
+        "NEEDLESS",
+        "TEA SET",
+        "NAG CHAMPA",
+        "BUG FIX"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-03T06:54:10.529Z"
+}

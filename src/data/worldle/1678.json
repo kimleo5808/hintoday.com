@@ -1,0 +1,68 @@
+{
+  "game": "worldle",
+  "puzzleNumber": 1678,
+  "date": "2026-08-05",
+  "answer": "Guam",
+  "answerIso2": "gu",
+  "flag": "🇬🇺",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "firstLetter": "G",
+    "capital": "Hagåtña"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Hagåtña",
+    "population": 165768,
+    "area": 549,
+    "languages": [
+      "Chamorro",
+      "English",
+      "Spanish"
+    ],
+    "currencies": [
+      "United States dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Micronesia",
+      "iso2": "fm",
+      "flag": "🇫🇲"
+    },
+    {
+      "name": "Kiribati",
+      "iso2": "ki",
+      "flag": "🇰🇮"
+    },
+    {
+      "name": "Marshall Islands",
+      "iso2": "mh",
+      "flag": "🇲🇭"
+    },
+    {
+      "name": "Northern Mariana Islands",
+      "iso2": "mp",
+      "flag": "🇲🇵"
+    },
+    {
+      "name": "Nauru",
+      "iso2": "nr",
+      "flag": "🇳🇷"
+    },
+    {
+      "name": "Palau",
+      "iso2": "pw",
+      "flag": "🇵🇼"
+    }
+  ],
+  "outline": {
+    "path": "M17.5,100L15.9,100L13.7,99.1L10.8,97.1L8.4,94.8L3.8,88.2L2.5,86.3L0,72L2.5,60.8L4.9,53.9L15.9,44.3L19.8,41.7L22.9,40.1L25.3,39.3L29.8,37.4L33.6,34.9L37.6,30.9L40.7,26.1L42.5,21.5L45.2,9.9L46.6,6.6L47.9,4.6L50.3,2.3L52.2,1L54.6,0.2L56.1,0L57.1,0.5L72.9,13.1L73.7,13.9L74.2,15L74.2,16.6L72.6,19.8L68.3,26.6L64.3,32.2L62.9,33.9L55,41.9L50.2,45.1L46.9,46.6L40.1,51L36.8,53.9L35.3,55.7L34.1,57.7L32.6,61L31.2,65.9L30.1,74.4L29.9,77.4L29.9,82.1L29.4,86.5L28.4,90.1L27.4,92.4L25.4,95.2L23.9,96.8L22.1,98.3L20.1,99.4L17.5,100Z",
+    "viewBox": "0 0 74.2 100"
+  },
+  "updatedAt": "2026-08-03T06:54:09.300Z"
+}

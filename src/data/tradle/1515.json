@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1515,
+  "date": "2026-08-05",
+  "answer": "Tunisia",
+  "answerIso2": "tn",
+  "flag": "🇹🇳",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "T",
+    "capital": "Tunis",
+    "topExport": "Insulated Wire"
+  },
+  "exports": [
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 14.1
+    },
+    {
+      "name": "Pure Olive Oil",
+      "section": 3,
+      "share": 7.1
+    },
+    {
+      "name": "Non-Knit Men's Suits",
+      "section": 11,
+      "share": 4.5
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 3.2
+    },
+    {
+      "name": "Non-Knit Women's Suits",
+      "section": 11,
+      "share": 3
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 2.9
+    },
+    {
+      "name": "Low-voltage Protection Equipment",
+      "section": 16,
+      "share": 2.6
+    },
+    {
+      "name": "Other Plastic Products",
+      "section": 7,
+      "share": 2
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 2
+    },
+    {
+      "name": "Tropical Fruits",
+      "section": 2,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 57,
+  "tradePartners": [
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 22.8
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 16.3
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 13.2
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 4.9
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 4.8
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾",
+      "share": 3.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-03T06:54:08.462Z"
+}

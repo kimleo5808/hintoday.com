@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1678,
+  "date": "2026-08-05",
+  "answer": "Nigeria",
+  "answerIso2": "ng",
+  "flag": "🇳🇬",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "N",
+    "capital": "Abuja"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Abuja",
+    "population": 195874740,
+    "area": 923768,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Nigerian naira"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    },
+    {
+      "name": "Niger",
+      "iso2": "ne",
+      "flag": "🇳🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    }
+  ],
+  "updatedAt": "2026-08-03T06:54:08.802Z"
+}

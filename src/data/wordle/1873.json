@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1873,
+  "date": "2026-08-05",
+  "answer": "posit",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something that is ___; a postulate.",
+    "nudge": "Assume the existence of; to postulate.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something that is posited; a postulate.",
+    "example": "Chief of Staff is the second-highest position in the army.",
+    "phonetic": "/ˈpɒzɪt/"
+  },
+  "relatedWords": [
+    "stead"
+  ],
+  "updatedAt": "2026-08-03T06:54:10.356Z"
+}

@@ -1,0 +1,86 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1678,
+  "date": "2026-08-05",
+  "answer": "São Tomé and Príncipe",
+  "answerIso2": "st",
+  "flag": "🇸🇹",
+  "flagSvg": "/flags/st.svg",
+  "colours": [
+    {
+      "hex": "#12ad2b",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffce00",
+      "name": "Gold"
+    },
+    {
+      "hex": "#d21034",
+      "name": "Red"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    }
+  ],
+  "colourText": "Green, Gold, Red and Black",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "S",
+    "capital": "São Tomé"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "São Tomé",
+    "population": null,
+    "area": 964,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      "São Tomé and Príncipe dobra"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    }
+  ],
+  "outline": {
+    "path": "M3.5,100L3.2,100L3,99.8L2.6,98.6L0.1,89.6L0,89.3L0.2,85.7L1.6,83L1.7,82.7L4.1,80.7L9.1,77.1L11.3,76.8L11.7,76.8L12,76.8L13.3,77.2L15,78.7L17,81.5L18,83.8L17.9,84.2L17.3,86.9L17.1,87.5L17,87.7L16.3,88.7L11.7,94.9L11.5,95.1L5.8,99.5L3.5,100ZM57,8.7L55.5,10.2L52.5,8.1L51.9,7.4L51.3,5.6L51.3,5.3L54,0.9L55.7,0.1L56,0L58.6,0.5L59.2,1.1L59.4,1.4L59.4,1.8L59.3,4L57,8.7Z",
+    "viewBox": "0 0 59.4 100"
+  },
+  "updatedAt": "2026-08-03T06:54:09.997Z"
+}
