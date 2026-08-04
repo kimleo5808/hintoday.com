@@ -1,0 +1,69 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1679,
+  "date": "2026-08-06",
+  "answer": "Sri Lanka",
+  "answerIso2": "lk",
+  "flag": "🇱🇰",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "S",
+    "capital": "Colombo"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Colombo",
+    "population": 21670000,
+    "area": 65610,
+    "languages": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "currencies": [
+      "Sri Lankan rupee"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Afghanistan",
+      "iso2": "af",
+      "flag": "🇦🇫"
+    },
+    {
+      "name": "Bangladesh",
+      "iso2": "bd",
+      "flag": "🇧🇩"
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "bt",
+      "flag": "🇧🇹"
+    },
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    },
+    {
+      "name": "Maldives",
+      "iso2": "mv",
+      "flag": "🇲🇻"
+    },
+    {
+      "name": "Nepal",
+      "iso2": "np",
+      "flag": "🇳🇵"
+    }
+  ],
+  "updatedAt": "2026-08-04T06:21:46.608Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1150,
+  "nytId": 1237,
+  "date": "2026-08-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LONG CYLINDRICAL THINGS",
+      "words": [
+        "CIGARETTE",
+        "POOL NOODLE",
+        "PRETZEL ROD",
+        "FOAM ROLLER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ICONIC NYC SIGHTS",
+      "words": [
+        "TAXI CAB",
+        "PIGEON",
+        "BODEGA",
+        "SUBWAY STATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH PEDALS",
+      "words": [
+        "PIANO",
+        "UNICYCLE",
+        "SEWING MACHINE",
+        "SWAN BOAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "V-SHAPED THINGS",
+      "words": [
+        "PEACE SIGN",
+        "CHEVRON",
+        "ANGLE BRACKET",
+        "GOOSE FORMATION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-04T06:21:47.832Z"
+}

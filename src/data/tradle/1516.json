@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1516,
+  "date": "2026-08-06",
+  "answer": "Mauritius",
+  "answerIso2": "mu",
+  "flag": "🇲🇺",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "M",
+    "capital": "Port Louis",
+    "topExport": "Processed Fish"
+  },
+  "exports": [
+    {
+      "name": "Processed Fish",
+      "section": 4,
+      "share": 11.4
+    },
+    {
+      "name": "Raw Sugar",
+      "section": 4,
+      "share": 9.9
+    },
+    {
+      "name": "Other Animals",
+      "section": 1,
+      "share": 4.9
+    },
+    {
+      "name": "Non-Knit Men's Suits",
+      "section": 11,
+      "share": 4.3
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 3.7
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 3.5
+    },
+    {
+      "name": "Light Rubberized Knitted Fabric",
+      "section": 11,
+      "share": 3.3
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 2.7
+    },
+    {
+      "name": "Mixed Mineral or Chemical Fertilizers",
+      "section": 6,
+      "share": 2.6
+    },
+    {
+      "name": "Knit T-shirts",
+      "section": 11,
+      "share": 2.2
+    }
+  ],
+  "othersShare": 51.5,
+  "tradePartners": [
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 10.9
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 10
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 8.4
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "zw",
+      "flag": "🇿🇼",
+      "share": 8.3
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "mg",
+      "flag": "🇲🇬",
+      "share": 7.3
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲",
+      "share": 6.4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-04T06:21:46.140Z"
+}
