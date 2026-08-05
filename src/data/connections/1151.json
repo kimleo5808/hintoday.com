@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1151,
+  "nytId": 1235,
+  "date": "2026-08-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NAVIGATE",
+      "words": [
+        "STEER",
+        "PILOT",
+        "DRIVE",
+        "MANEUVER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "JEANS BRANDS",
+      "words": [
+        "LUCKY",
+        "WRANGLER",
+        "GAP",
+        "DIESEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HOUSE STYLES",
+      "words": [
+        "MISSION",
+        "RANCH",
+        "CAPE COD",
+        "TUDOR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"STOCK\" MIGHT REFER TO",
+      "words": [
+        "CATTLE",
+        "INVESTMENT",
+        "BROTH",
+        "MERCHANDISE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-05T06:21:48.336Z"
+}

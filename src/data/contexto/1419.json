@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1419,
+  "date": "2026-08-07",
+  "answer": "collar",
+  "lemma": "collar",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Anything that encircles the neck.",
+    "letters": 6,
+    "firstLetter": "C",
+    "nudge": "A piece of meat from the neck of an animal."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-05T06:21:45.264Z"
+}
