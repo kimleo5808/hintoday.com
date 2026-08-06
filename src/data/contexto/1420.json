@@ -1,0 +1,18 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1420,
+  "date": "2026-08-08",
+  "answer": "vaccine",
+  "lemma": "vaccine",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A substance given to stimulate the body's production of antibodies and provide immunity against a disease without causing the disease itself in the treatment, prepared from the agent that causes the disease (or a related, also effective, but safer disease), or a synthetic substitute.",
+    "letters": 7,
+    "firstLetter": "V"
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-06T06:24:23.793Z"
+}

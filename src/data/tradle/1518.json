@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1518,
+  "date": "2026-08-08",
+  "answer": "Oman",
+  "answerIso2": "om",
+  "flag": "🇴🇲",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "O",
+    "capital": "Muscat",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 41.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 18.5
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 13.7
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 3.9
+    },
+    {
+      "name": "Semi-Finished Iron",
+      "section": 15,
+      "share": 2.8
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 2.6
+    },
+    {
+      "name": "Acyclic alcohol derivatives (halogenated, sulphonated, nitrated)",
+      "section": 6,
+      "share": 2.5
+    },
+    {
+      "name": "Iron Reductions",
+      "section": 15,
+      "share": 1.1
+    },
+    {
+      "name": "Raw Aluminium",
+      "section": 15,
+      "share": 1
+    },
+    {
+      "name": "Cyclic Hydrocarbons",
+      "section": 6,
+      "share": 1
+    }
+  ],
+  "othersShare": 11.3,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 44.4
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 8.1
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 6.5
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦",
+      "share": 5.2
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 4.3
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 3.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-06T06:24:24.738Z"
+}

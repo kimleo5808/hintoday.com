@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1152,
+  "nytId": 1234,
+  "date": "2026-08-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CLASSIC WOODEN TOYS",
+      "words": [
+        "JACOB'S LADDER",
+        "LINCOLN LOGS",
+        "ALPHABET BLOCKS",
+        "CUP-AND-BALL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACES WITH LANES",
+      "words": [
+        "SWIMMING POOL",
+        "FREEWAY",
+        "SUPERMARKET",
+        "BOWLING ALLEY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ICONIC ROMAN LANDMARKS",
+      "words": [
+        "COLOSSEUM",
+        "PANTHEON",
+        "SPANISH STEPS",
+        "TREVI FOUNTAIN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PLACES WITH NETS",
+      "words": [
+        "TENNIS COURT",
+        "HOCKEY RINK",
+        "BARCLAYS CENTER",
+        "FISHING BOAT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-06T06:24:26.909Z"
+}
