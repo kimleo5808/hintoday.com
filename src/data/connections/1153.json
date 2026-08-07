@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1153,
+  "nytId": 1238,
+  "date": "2026-08-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPONENTS OF A CANDLE",
+      "words": [
+        "JAR",
+        "WICK",
+        "WAX",
+        "FRAGRANCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COLD THINGS",
+      "words": [
+        "SNOW",
+        "SUNDAE",
+        "LIQUID NITROGEN",
+        "REFRIGERATOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF AN ELEVATOR",
+      "words": [
+        "MOTOR",
+        "BUTTONS",
+        "SHAFT",
+        "CABLES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH MALE ANIMALS",
+      "words": [
+        "JACKPOT",
+        "RAMBO",
+        "TOMATILLO",
+        "BUCKYBALL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-07T05:29:18.796Z"
+}
