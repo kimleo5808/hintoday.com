@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1154,
+  "nytId": 1239,
+  "date": "2026-08-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUAINT EXPRESSIONS OF EXCITEMENT",
+      "words": [
+        "WHOOPEE",
+        "HOT DOG",
+        "YAHOO",
+        "HURRAH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONVEY",
+      "words": [
+        "PHRASE",
+        "COUCH",
+        "EXPRESS",
+        "FRAME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS ABBREVIATED WITH LETTERS AS HOMOPHONES",
+      "words": [
+        "EASY",
+        "CUTIE",
+        "EFFECTS",
+        "I OWE YOU"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SAFETY ___",
+      "words": [
+        "BELT",
+        "GOGGLES",
+        "PIN",
+        "RAZOR"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-08-08T04:49:26.959Z"
+}

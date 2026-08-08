@@ -1,0 +1,93 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1683,
+  "date": "2026-08-10",
+  "answer": "Mozambique",
+  "answerIso2": "mz",
+  "flag": "🇲🇿",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "M",
+    "capital": "Maputo"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Maputo",
+    "population": 29495962,
+    "area": 801590,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      "Mozambican metical"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Malawi",
+      "iso2": "mw",
+      "flag": "🇲🇼"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    },
+    {
+      "name": "Eswatini",
+      "iso2": "sz",
+      "flag": "🇸🇿"
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "tz",
+      "flag": "🇹🇿"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲"
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "zw",
+      "flag": "🇿🇼"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    }
+  ],
+  "updatedAt": "2026-08-08T04:49:24.700Z"
+}

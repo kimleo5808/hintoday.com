@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1520,
+  "date": "2026-08-10",
+  "answer": "Marshall Islands",
+  "answerIso2": "mh",
+  "flag": "🇲🇭",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "firstLetter": "M",
+    "capital": "Majuro",
+    "topExport": "Passenger and Cargo Ships"
+  },
+  "exports": [
+    {
+      "name": "Passenger and Cargo Ships",
+      "section": 17,
+      "share": 62.4
+    },
+    {
+      "name": "Recreational Boats",
+      "section": 17,
+      "share": 12.4
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 9.9
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 7.1
+    },
+    {
+      "name": "Special Purpose Ships",
+      "section": 17,
+      "share": 3.3
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 1
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 0.8
+    },
+    {
+      "name": "Stone Processing Machines",
+      "section": 16,
+      "share": 0.6
+    },
+    {
+      "name": "Tug Boats",
+      "section": 17,
+      "share": 0.5
+    },
+    {
+      "name": "Wood Carpentry",
+      "section": 9,
+      "share": 0.2
+    }
+  ],
+  "othersShare": 1.8,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 21
+    },
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰",
+      "share": 15.9
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 9.5
+    },
+    {
+      "name": "Cyprus",
+      "iso2": "cy",
+      "flag": "🇨🇾",
+      "share": 7
+    },
+    {
+      "name": "Norway",
+      "iso2": "no",
+      "flag": "🇳🇴",
+      "share": 6
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 5.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-08T04:49:24.202Z"
+}

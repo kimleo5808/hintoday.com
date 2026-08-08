@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1878,
+  "date": "2026-08-10",
+  "answer": "snipe",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any of various limicoline game birds of the genera Gallinago, Lymnocryptes and Coenocorypha in the family Scolopacidae, having a long, slender, nearly straight beak.",
+    "nudge": "A fool; a blockhead.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Any of various limicoline game birds of the genera Gallinago, Lymnocryptes and Coenocorypha in the family Scolopacidae, having a long, slender, nearly straight beak.",
+    "phonetic": "/snaɪp/"
+  },
+  "updatedAt": "2026-08-08T04:49:26.790Z"
+}

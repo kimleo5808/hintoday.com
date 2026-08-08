@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1519,
+  "date": "2026-08-09",
+  "answer": "Guyana",
+  "answerIso2": "gy",
+  "flag": "🇬🇾",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "G",
+    "capital": "Georgetown",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 86.7
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 4.7
+    },
+    {
+      "name": "Special Purpose Ships",
+      "section": 17,
+      "share": 3.2
+    },
+    {
+      "name": "Rice",
+      "section": 2,
+      "share": 1.2
+    },
+    {
+      "name": "Railway Cargo Containers",
+      "section": 17,
+      "share": 0.7
+    },
+    {
+      "name": "Precious Metal Scraps",
+      "section": 14,
+      "share": 0.6
+    },
+    {
+      "name": "Aluminium Ore",
+      "section": 5,
+      "share": 0.5
+    },
+    {
+      "name": "Planes, Helicopters, and/or Spacecraft",
+      "section": 17,
+      "share": 0.2
+    },
+    {
+      "name": "Excavation Machinery",
+      "section": 16,
+      "share": 0.2
+    },
+    {
+      "name": "Hard Liquor",
+      "section": 4,
+      "share": 0.1
+    }
+  ],
+  "othersShare": 1.9,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 22.7
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 12
+    },
+    {
+      "name": "Panama",
+      "iso2": "pa",
+      "flag": "🇵🇦",
+      "share": 11
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 9.4
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 6.6
+    },
+    {
+      "name": "Sweden",
+      "iso2": "se",
+      "flag": "🇸🇪",
+      "share": 4.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-08T04:49:23.727Z"
+}
