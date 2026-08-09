@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1155,
+  "nytId": 1240,
+  "date": "2026-08-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TAKE A DIFFERENT APPROACH",
+      "words": [
+        "SHIFT GEARS",
+        "COURSE-CORRECT",
+        "CHANGE TACK",
+        "RECALIBRATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CLASSIC CHILDREN'S BOOKS",
+      "words": [
+        "CAPS FOR SALE",
+        "CORDUROY",
+        "MADELINE",
+        "GOODNIGHT MOON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MOVIE SUBGENRES",
+      "words": [
+        "SPACE OPERA",
+        "NEO-NOIR",
+        "BUDDY COP",
+        "SPAGHETTI WESTERN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS PEOPLE TRY TO GET OUT OF",
+      "words": [
+        "JURY DUTY",
+        "LABYRINTH",
+        "ESCAPE ROOM",
+        "BAD DREAM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-09T04:57:56.032Z"
+}

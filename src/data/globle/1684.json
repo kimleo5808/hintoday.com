@@ -1,0 +1,79 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1684,
+  "date": "2026-08-11",
+  "answer": "Somalia",
+  "answerIso2": "so",
+  "flag": "🇸🇴",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "S",
+    "capital": "Mogadishu"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Mogadishu",
+    "population": 15008154,
+    "area": 637657,
+    "languages": [
+      "Arabic",
+      "Somali"
+    ],
+    "currencies": [
+      "Somali shilling"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "mg",
+      "flag": "🇲🇬"
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    },
+    {
+      "name": "Mauritius",
+      "iso2": "mu",
+      "flag": "🇲🇺"
+    }
+  ],
+  "updatedAt": "2026-08-09T04:57:54.330Z"
+}

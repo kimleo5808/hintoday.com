@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1879,
+  "date": "2026-08-11",
+  "answer": "fence",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thin artificial barrier that separates two pieces of land or a house perimeter.",
+    "nudge": "Someone who hides or buys and sells stolen goods, a criminal middleman for transactions of stolen goods.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thin artificial barrier that separates two pieces of land or a house perimeter.",
+    "phonetic": "/fɛns/"
+  },
+  "relatedWords": [
+    "pawn"
+  ],
+  "updatedAt": "2026-08-09T04:57:55.900Z"
+}

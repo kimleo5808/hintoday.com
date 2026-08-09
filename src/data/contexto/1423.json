@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1423,
+  "date": "2026-08-11",
+  "answer": "shortcut",
+  "lemma": "shortcut",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A path between two points that is faster than the commonly used paths.",
+    "letters": 8,
+    "firstLetter": "S",
+    "nudge": "A method to accomplish something that omits one or more steps."
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-09T04:57:52.999Z"
+}
