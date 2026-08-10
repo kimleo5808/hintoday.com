@@ -1,0 +1,59 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1685,
+  "date": "2026-08-12",
+  "answer": "Kyrgyzstan",
+  "answerIso2": "kg",
+  "flag": "🇰🇬",
+  "hints": {
+    "continent": "Asia",
+    "region": "Central Asia",
+    "firstLetter": "K",
+    "capital": "Bishkek"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Central Asia",
+    "capital": "Bishkek",
+    "population": 6322800,
+    "area": 199951,
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "currencies": [
+      "Kyrgyzstani som"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "kz",
+      "flag": "🇰🇿"
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "tj",
+      "flag": "🇹🇯"
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "uz",
+      "flag": "🇺🇿"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Turkmenistan",
+      "iso2": "tm",
+      "flag": "🇹🇲"
+    }
+  ],
+  "updatedAt": "2026-08-10T05:19:05.021Z"
+}

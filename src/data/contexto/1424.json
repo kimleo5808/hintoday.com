@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1424,
+  "date": "2026-08-12",
+  "answer": "alarm",
+  "lemma": "alarm",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A summons to arms, as on the approach of an enemy.",
+    "letters": 5,
+    "firstLetter": "A",
+    "nudge": "Any sound or information intended to give notice of approaching danger; a warning sound to arouse attention; a warning of danger."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-10T05:19:03.377Z"
+}

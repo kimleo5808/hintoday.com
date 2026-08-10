@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1156,
+  "nytId": 1236,
+  "date": "2026-08-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HAPHAZARDLY",
+      "words": [
+        "WILLY-NILLY",
+        "HELTER-SKELTER",
+        "ANY OLD HOW",
+        "AT RANDOM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO RECEIVE EVENT TICKETS",
+      "words": [
+        "MAIL DELIVERY",
+        "WILL CALL",
+        "MOBILE TICKET",
+        "PRINT-AT-HOME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SECTIONS ON AN INVOICE",
+      "words": [
+        "BALANCE DUE",
+        "BILL TO",
+        "ORDER NUMBER",
+        "UNIT PRICE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FAMOUS GOATEES",
+      "words": [
+        "BILLY GOAT",
+        "THE DEVIL",
+        "DOCTOR STRANGE",
+        "COLONEL SANDERS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-10T05:19:06.720Z"
+}
