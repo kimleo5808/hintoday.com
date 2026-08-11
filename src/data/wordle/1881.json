@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1881,
+  "date": "2026-08-13",
+  "answer": "crash",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sudden, intense, loud sound, as made for example by cymbals.",
+    "nudge": "An automobile, airplane, or other vehicle accident.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A sudden, intense, loud sound, as made for example by cymbals.",
+    "example": "After the lightning came the crash of thunder.",
+    "phonetic": "/kɹæʃ/"
+  },
+  "relatedWords": [
+    "abend"
+  ],
+  "updatedAt": "2026-08-11T05:00:13.031Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1523,
+  "date": "2026-08-13",
+  "answer": "Iraq",
+  "answerIso2": "iq",
+  "flag": "🇮🇶",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "I",
+    "capital": "Baghdad",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 89.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 8.1
+    },
+    {
+      "name": "Petroleum Coke",
+      "section": 5,
+      "share": 1
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 0.4
+    },
+    {
+      "name": "Coal Tar Oil",
+      "section": 5,
+      "share": 0.2
+    },
+    {
+      "name": "Tropical Fruits",
+      "section": 2,
+      "share": 0.1
+    },
+    {
+      "name": "Passenger and Cargo Ships",
+      "section": 17,
+      "share": 0.1
+    },
+    {
+      "name": "Recovered Paper",
+      "section": 10,
+      "share": 0.1
+    },
+    {
+      "name": "Soybean Oil",
+      "section": 3,
+      "share": 0.1
+    },
+    {
+      "name": "Scrap Aluminium",
+      "section": 15,
+      "share": 0
+    }
+  ],
+  "othersShare": 0.3,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 35.1
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 27.3
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 8.3
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 7
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷",
+      "share": 5
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 3.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-11T05:00:11.270Z"
+}

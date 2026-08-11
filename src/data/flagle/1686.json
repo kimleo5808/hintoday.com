@@ -1,0 +1,106 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1686,
+  "date": "2026-08-13",
+  "answer": "Guyana",
+  "answerIso2": "gy",
+  "flag": "🇬🇾",
+  "flagSvg": "/flags/gy.svg",
+  "colours": [
+    {
+      "hex": "#399408",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#ffde08",
+      "name": "Gold"
+    },
+    {
+      "hex": "#000001",
+      "name": "Black"
+    },
+    {
+      "hex": "#de2110",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Green, White, Gold, Black and Red",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "G",
+    "capital": "Georgetown"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Georgetown",
+    "population": 779004,
+    "area": 214969,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Guyanese dollar"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "ve",
+      "flag": "🇻🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Falkland Islands",
+      "iso2": "fk",
+      "flag": "🇫🇰"
+    }
+  ],
+  "outline": {
+    "path": "M21.7,2.6L21.8,1.9L23.3,2.4L31,7.1L35.5,11.6L39.4,16L39.5,20.7L38.5,21.7L37.7,25.6L38.2,27.7L38.5,25.3L40.5,22.6L42.5,22.6L45.5,23.4L47.3,25L51.5,28.6L52.8,29.9L56,31.6L57.7,35L57,40L55.7,43L56.3,44.6L56.4,46.2L55.6,45.8L53.1,48.2L48.1,49.1L47.4,51.2L47.3,54.9L45.5,58.8L45.3,61.6L46.9,63.2L48,65.8L49.4,66.9L50.8,69.3L53.7,70.6L55.6,71.6L56.7,74.8L56.8,77.7L58.2,78.7L63.8,88.6L65.6,88.7L65,89.8L62.9,90.3L59.6,90L58.6,88.7L56.8,89.3L55.7,89.2L53.8,90.1L53.4,91.4L51,93.1L49.4,92.7L46.2,94.6L42.3,94.8L39.6,97.5L39,98.9L36.5,98.6L35.7,99.7L34.1,99.7L33.9,99L32.8,98.2L25.9,93.8L23.5,92.4L22.7,90.9L22.1,90.1L22.4,85L20.4,84.1L20.4,83.3L19,79.5L20.8,71.3L21.3,68.5L22.7,59.3L23.3,56.5L19.4,54.8L16.8,54.6L17.8,53.3L17.7,45.9L16,44.4L14.6,45.4L11,45.4L8.9,45.3L0.1,35.1L1.4,33.7L3.4,28.9L2.9,25.5L4.9,24.7L7.8,23.8L10,23.2L12.6,22.2L15.1,19.2L12.7,18.2L11.8,19L10.2,17.4L10.9,16.6L9.7,14.7L9.1,13.6L9.9,13.2L11,11L15.6,8L18.4,6.8L19.1,5.4L19.9,4.4L21.4,3.2L19.8,0.6L20.6,1.9ZM39.9,22.3L39.7,22.5L39.7,22.4L39.6,22.3L39.7,22.2L39.7,22.1L40,21.6L40.2,21.4L40.3,21.3L40.4,21.3L40.5,21.3L40.6,21.3L40.8,21.3L41.4,21.3L41.4,21.4L41.5,21.5L41.5,21.5L41,21.8L40.9,21.9L40.4,22L40.1,22.1L39.9,22.2L39.9,22.3Z",
+    "viewBox": "0 0 66.7 100"
+  },
+  "updatedAt": "2026-08-11T05:00:12.608Z"
+}

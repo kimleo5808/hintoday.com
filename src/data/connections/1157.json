@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1157,
+  "nytId": 1242,
+  "date": "2026-08-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DOOMED",
+      "words": [
+        "TOAST",
+        "DONE",
+        "THROUGH",
+        "SUNK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BASIC CABLE CHANNELS",
+      "words": [
+        "BRAVO",
+        "BET",
+        "HISTORY",
+        "USA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS IN AN AUCTIONEER'S CHANT",
+      "words": [
+        "SOLD",
+        "GOING",
+        "TWICE",
+        "ONCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF FACIAL FEATURES",
+      "words": [
+        "AYE",
+        "KNOWS",
+        "HARE",
+        "TUNG"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-08-11T05:00:13.226Z"
+}
