@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1426,
+  "date": "2026-08-14",
+  "answer": "clone",
+  "lemma": "clone",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A living organism (originally a plant) produced asexually from a single ancestor, to which it is genetically identical.",
+    "letters": 5,
+    "firstLetter": "C",
+    "nudge": "A group of identical cells derived from a single cell.http//www.medterms.com/script/main/art.asp?articlekey=2754"
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-12T05:26:02.510Z"
+}

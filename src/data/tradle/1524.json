@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1524,
+  "date": "2026-08-14",
+  "answer": "Venezuela",
+  "answerIso2": "ve",
+  "flag": "🇻🇪",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "V",
+    "capital": "Caracas",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 70.4
+    },
+    {
+      "name": "Petroleum Coke",
+      "section": 5,
+      "share": 3.5
+    },
+    {
+      "name": "Acyclic alcohol derivatives (halogenated, sulphonated, nitrated)",
+      "section": 6,
+      "share": 3.2
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 2.3
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 2.2
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 2
+    },
+    {
+      "name": "Raw Aluminium",
+      "section": 15,
+      "share": 1.9
+    },
+    {
+      "name": "Crustaceans",
+      "section": 1,
+      "share": 1.8
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 1.5
+    }
+  ],
+  "othersShare": 9.2,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 45.2
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 14.6
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 11.5
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 10.4
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "share": 3.4
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 2.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-12T05:26:03.664Z"
+}

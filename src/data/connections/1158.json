@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1158,
+  "nytId": 1243,
+  "date": "2026-08-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOLD ONTO, AS A FEELING",
+      "words": [
+        "HARBOR",
+        "NURSE",
+        "FOSTER",
+        "MAINTAIN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF FROGS",
+      "words": [
+        "TREE",
+        "GREEN",
+        "BULL",
+        "POISON DART"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NBC SITCOM SURNAMES",
+      "words": [
+        "LEMON",
+        "BING",
+        "SCOTT",
+        "BENES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH AFFIRMATIVE RESPONSES",
+      "words": [
+        "FINE PRINT",
+        "GREAT WHITE",
+        "GOODBYE",
+        "OKAYAMA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-12T05:26:05.912Z"
+}

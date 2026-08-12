@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1687,
+  "date": "2026-08-14",
+  "answer": "Chile",
+  "answerIso2": "cl",
+  "flag": "🇨🇱",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "C",
+    "capital": "Santiago"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Santiago",
+    "population": 18729160,
+    "area": 756102,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      "Chilean peso"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "py",
+      "flag": "🇵🇾"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    }
+  ],
+  "updatedAt": "2026-08-12T05:26:04.013Z"
+}
