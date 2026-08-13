@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1427,
+  "date": "2026-08-15",
+  "answer": "journal",
+  "lemma": "journal",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A diary or daily record of a person, organization, vessel etc.; daybook.",
+    "letters": 7,
+    "firstLetter": "J",
+    "nudge": "A newspaper or magazine dealing with a particular subject."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "daybook",
+    "diary"
+  ],
+  "updatedAt": "2026-08-13T05:29:12.293Z"
+}

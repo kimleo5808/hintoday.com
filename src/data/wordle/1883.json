@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1883,
+  "date": "2026-08-15",
+  "answer": "loose",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The release of an arrow.",
+    "nudge": "A state of laxity or indulgence; unrestrained freedom, abandonment.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The release of an arrow.",
+    "example": "This wheelbarrow has a loose wheel.",
+    "phonetic": "/luːs/"
+  },
+  "relatedWords": [
+    "fire",
+    "shoot",
+    "free",
+    "release"
+  ],
+  "updatedAt": "2026-08-13T05:29:15.141Z"
+}

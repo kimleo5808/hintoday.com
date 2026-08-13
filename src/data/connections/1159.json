@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1159,
+  "nytId": 1245,
+  "date": "2026-08-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERSEVERE",
+      "words": [
+        "CARRY ON",
+        "MAKE IT",
+        "PERSIST",
+        "CONTINUE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOVE SLOWLY (UP TO)",
+      "words": [
+        "EASE",
+        "INCH",
+        "CREEP",
+        "EDGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AIRLINE STATUS PERKS",
+      "words": [
+        "MILES",
+        "CHECKED BAGS",
+        "UPGRADE",
+        "LOUNGE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "\"COLD\" THINGS, IN IDIOMS",
+      "words": [
+        "COMFORT",
+        "SHOULDER",
+        "FEET",
+        "TURKEY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-13T05:29:15.364Z"
+}

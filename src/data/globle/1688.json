@@ -1,0 +1,63 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1688,
+  "date": "2026-08-15",
+  "answer": "Malta",
+  "answerIso2": "mt",
+  "flag": "🇲🇹",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "M",
+    "capital": "Valletta"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Valletta",
+    "population": 484630,
+    "area": 316,
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Andorra",
+      "iso2": "ad",
+      "flag": "🇦🇩"
+    },
+    {
+      "name": "Cyprus",
+      "iso2": "cy",
+      "flag": "🇨🇾"
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸"
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷"
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹"
+    },
+    {
+      "name": "Portugal",
+      "iso2": "pt",
+      "flag": "🇵🇹"
+    }
+  ],
+  "updatedAt": "2026-08-13T05:29:13.736Z"
+}
