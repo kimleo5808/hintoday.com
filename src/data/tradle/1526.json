@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1526,
+  "date": "2026-08-16",
+  "answer": "Equatorial Guinea",
+  "answerIso2": "gq",
+  "flag": "🇬🇶",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "E",
+    "capital": "Malabo",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 50.6
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 42.2
+    },
+    {
+      "name": "Acyclic alcohol derivatives (halogenated, sulphonated, nitrated)",
+      "section": 6,
+      "share": 5
+    },
+    {
+      "name": "Rough Wood",
+      "section": 9,
+      "share": 0.8
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 0.3
+    },
+    {
+      "name": "Sawn Wood",
+      "section": 9,
+      "share": 0.3
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 0.2
+    },
+    {
+      "name": "Veneer Sheets",
+      "section": 9,
+      "share": 0.2
+    },
+    {
+      "name": "Scrap Aluminium",
+      "section": 15,
+      "share": 0.1
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 0
+    }
+  ],
+  "othersShare": 0.3,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 22.1
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 15.5
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 13.1
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 6.7
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 4.5
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 4.4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-14T05:26:31.912Z"
+}

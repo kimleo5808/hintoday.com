@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1160,
+  "nytId": 1248,
+  "date": "2026-08-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BLACK-AND-YELLOW",
+      "words": [
+        "BUMBLEBEE",
+        "CHARLIE BROWN",
+        "CAUTION TAPE",
+        "WOLVERINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACES WHERE EVERYONE THINKS THE SAME WAYS",
+      "words": [
+        "BUBBLE",
+        "ECHO CHAMBER",
+        "SILO",
+        "HIVEMIND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMIC BOOK ARTIST'S TOOLS",
+      "words": [
+        "STRAIGHTEDGE",
+        "INDIA INK",
+        "DIP PEN",
+        "BRISTOL BOARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TRIANGLE LOGOS",
+      "words": [
+        "BASS ALE",
+        "DELTA AIRLINES",
+        "CITGO",
+        "GOOGLE DRIVE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-14T05:26:33.976Z"
+}
