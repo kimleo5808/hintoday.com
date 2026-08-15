@@ -1,0 +1,68 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1690,
+  "date": "2026-08-17",
+  "answer": "Gambia",
+  "answerIso2": "gm",
+  "flag": "🇬🇲",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "G",
+    "capital": "Banjul"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Banjul",
+    "population": 2280102,
+    "area": 10689,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "dalasi"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Senegal",
+      "iso2": "sn",
+      "flag": "🇸🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    }
+  ],
+  "updatedAt": "2026-08-15T04:22:30.840Z"
+}

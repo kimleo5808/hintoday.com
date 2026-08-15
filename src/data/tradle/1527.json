@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1527,
+  "date": "2026-08-17",
+  "answer": "Eritrea",
+  "answerIso2": "er",
+  "flag": "🇪🇷",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "E",
+    "capital": "Asmara",
+    "topExport": "Zinc Ore"
+  },
+  "exports": [
+    {
+      "name": "Zinc Ore",
+      "section": 5,
+      "share": 48.4
+    },
+    {
+      "name": "Copper Ore",
+      "section": 5,
+      "share": 45
+    },
+    {
+      "name": "Precious Metal Ore",
+      "section": 5,
+      "share": 2.4
+    },
+    {
+      "name": "Vaccines, blood, antisera, toxins and cultures",
+      "section": 6,
+      "share": 1.1
+    },
+    {
+      "name": "Non-Knit Women's Suits",
+      "section": 11,
+      "share": 0.9
+    },
+    {
+      "name": "Insect Resins",
+      "section": 2,
+      "share": 0.6
+    },
+    {
+      "name": "Non-Knit Men's Shirts",
+      "section": 11,
+      "share": 0.6
+    },
+    {
+      "name": "Non-Knit Women's Shirts",
+      "section": 11,
+      "share": 0.2
+    },
+    {
+      "name": "Engine Parts",
+      "section": 16,
+      "share": 0.2
+    },
+    {
+      "name": "Non-Knit Men's Undergarments",
+      "section": 11,
+      "share": 0.1
+    }
+  ],
+  "othersShare": 0.5,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 78.7
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 17
+    },
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪",
+      "share": 1.1
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 0.7
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 0.7
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷",
+      "share": 0.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-15T04:22:30.313Z"
+}

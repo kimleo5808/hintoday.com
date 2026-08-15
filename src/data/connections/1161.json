@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1161,
+  "nytId": 1244,
+  "date": "2026-08-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXHAUSTED",
+      "words": [
+        "BEAT",
+        "FRIED",
+        "SPENT",
+        "WORN OUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEGMENT",
+      "words": [
+        "STAGE",
+        "LEG",
+        "STRETCH",
+        "PHASE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENDING IN UNITS OF LENGTH",
+      "words": [
+        "GRINCH",
+        "LANYARD",
+        "HOTFOOT",
+        "CHAMOMILE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR FOLLOW SECRETLY",
+      "words": [
+        "BEANSTALK",
+        "HIGHTAIL",
+        "SOUNDTRACK",
+        "EYESHADOW"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-15T04:22:33.032Z"
+}
