@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1528,
+  "date": "2026-08-18",
+  "answer": "Bosnia and Herzegovina",
+  "answerIso2": "ba",
+  "flag": "🇧🇦",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "B",
+    "capital": "Sarajevo",
+    "topExport": "Electricity"
+  },
+  "exports": [
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 4
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 4
+    },
+    {
+      "name": "Seats",
+      "section": 20,
+      "share": 2.8
+    },
+    {
+      "name": "Iron Structures",
+      "section": 15,
+      "share": 2.8
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 2.7
+    },
+    {
+      "name": "Other Furniture",
+      "section": 20,
+      "share": 2.6
+    },
+    {
+      "name": "Explosive Ammunition",
+      "section": 19,
+      "share": 2.1
+    },
+    {
+      "name": "Sawn Wood",
+      "section": 9,
+      "share": 2
+    },
+    {
+      "name": "Aluminium Oxide",
+      "section": 6,
+      "share": 1.9
+    },
+    {
+      "name": "Carbonates",
+      "section": 6,
+      "share": 1.7
+    }
+  ],
+  "othersShare": 73.4,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 14.3
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷",
+      "share": 14.1
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸",
+      "share": 11.5
+    },
+    {
+      "name": "Austria",
+      "iso2": "at",
+      "flag": "🇦🇹",
+      "share": 9.8
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "si",
+      "flag": "🇸🇮",
+      "share": 8.7
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 7.4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-16T04:28:36.261Z"
+}

@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1886,
+  "date": "2026-08-18",
+  "answer": "strip",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A long, thin piece of land; any long, thin area.",
+    "nudge": "(usually countable, sometimes uncountable) A long, thin piece of any material; any such material collectively.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A long, thin piece of land; any long, thin area.",
+    "example": "The countries were in dispute over the ownership of a strip of desert about 100 metres wide.",
+    "phonetic": "/stɹɪp/"
+  },
+  "relatedWords": [
+    "deprive",
+    "peel",
+    "uncover"
+  ],
+  "updatedAt": "2026-08-16T04:28:38.564Z"
+}

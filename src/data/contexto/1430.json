@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1430,
+  "date": "2026-08-18",
+  "answer": "cardboard",
+  "lemma": "cardboard",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A wood-based material resembling heavy paper, used in the manufacture of boxes, cartons and signs.",
+    "letters": 9,
+    "firstLetter": "C",
+    "nudge": "Made of or resembling ___; flat or flavorless."
+  },
+  "stats": {
+    "letters": 9,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-16T04:28:35.214Z"
+}

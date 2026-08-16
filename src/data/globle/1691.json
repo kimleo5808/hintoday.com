@@ -1,0 +1,88 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1691,
+  "date": "2026-08-18",
+  "answer": "Spain",
+  "answerIso2": "es",
+  "flag": "🇪🇸",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "firstLetter": "S",
+    "capital": "Madrid"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "capital": "Madrid",
+    "population": 46796540,
+    "area": 505992,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Andorra",
+      "iso2": "ad",
+      "flag": "🇦🇩"
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷"
+    },
+    {
+      "name": "Gibraltar",
+      "iso2": "gi",
+      "flag": "🇬🇮"
+    },
+    {
+      "name": "Portugal",
+      "iso2": "pt",
+      "flag": "🇵🇹"
+    },
+    {
+      "name": "Morocco",
+      "iso2": "ma",
+      "flag": "🇲🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Cyprus",
+      "iso2": "cy",
+      "flag": "🇨🇾"
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷"
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹"
+    },
+    {
+      "name": "Malta",
+      "iso2": "mt",
+      "flag": "🇲🇹"
+    },
+    {
+      "name": "San Marino",
+      "iso2": "sm",
+      "flag": "🇸🇲"
+    },
+    {
+      "name": "Vatican City",
+      "iso2": "va",
+      "flag": "🇻🇦"
+    }
+  ],
+  "updatedAt": "2026-08-16T04:28:36.823Z"
+}

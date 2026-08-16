@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1162,
+  "nytId": 1247,
+  "date": "2026-08-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MUSICAL PERFORMANCE",
+      "words": [
+        "CONCERT",
+        "SET",
+        "SHOW",
+        "GIG"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTICIPANT",
+      "words": [
+        "PARTY",
+        "ACTOR",
+        "PLAYER",
+        "AGENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMILY RELATIONSHIP MODIFIERS",
+      "words": [
+        "GRAND",
+        "HALF",
+        "STEP",
+        "GREAT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DESCRIPTORS FOR OUR HUMAN ANCESTORS",
+      "words": [
+        "HANDY",
+        "UPRIGHT",
+        "WISE",
+        "FROM NEANDER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-16T04:28:38.707Z"
+}
