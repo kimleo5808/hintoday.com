@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1431,
+  "date": "2026-08-19",
+  "answer": "glove",
+  "lemma": "glove",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An item of clothing other than a mitten, covering all or part of the hand and fingers, but usually allowing independent movement of the fingers.",
+    "letters": 5,
+    "firstLetter": "G",
+    "nudge": "A baseball mitt."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-17T04:34:05.957Z"
+}

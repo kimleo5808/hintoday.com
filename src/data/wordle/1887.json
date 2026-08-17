@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1887,
+  "date": "2026-08-19",
+  "answer": "grill",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A grating; a grid of wire or a sheet of material with a pattern of holes or slots, usually used to protect something while allowing the passage of air and liquids. Typical uses: to allow air through a fan while preventing fingers or objects from passing; to allow people to talk to somebody, while preventing attack.",
+    "nudge": "On a vehicle, a slotted cover as above, to protect and hide the radiator, while admitting air to cool it.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A grating; a grid of wire or a sheet of material with a pattern of holes or slots, usually used to protect something while allowing the passage of air and liquids. Typical uses: to allow air through a fan while preventing fingers or objects from passing; to allow people to talk to somebody, while preventing attack.",
+    "example": "I put some peppers and mushrooms on the grill to go with dinner.",
+    "phonetic": "/ɡɹɪl/"
+  },
+  "relatedWords": [
+    "fronts",
+    "golds"
+  ],
+  "updatedAt": "2026-08-17T04:34:08.823Z"
+}

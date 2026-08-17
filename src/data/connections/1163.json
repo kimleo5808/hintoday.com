@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1163,
+  "nytId": 1246,
+  "date": "2026-08-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "VIDEO CALL PLATFORMS",
+      "words": [
+        "MEET",
+        "ZOOM",
+        "HUDDLE",
+        "TEAMS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPREADSHEET FEATURES",
+      "words": [
+        "MACRO",
+        "SCRIPT",
+        "FUNCTION",
+        "FORMULA"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FIRST NAMES OF COUNTRY MUSIC LEGENDS",
+      "words": [
+        "DOLLY",
+        "WILLIE",
+        "PATSY",
+        "JOHNNY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH PETS",
+      "words": [
+        "DOGIE",
+        "CATTLE",
+        "FISHEYE",
+        "BIRDIE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-17T04:34:09.023Z"
+}

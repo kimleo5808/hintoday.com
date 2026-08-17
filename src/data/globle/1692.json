@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1692,
+  "date": "2026-08-19",
+  "answer": "Thailand",
+  "answerIso2": "th",
+  "flag": "🇹🇭",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "T",
+    "capital": "Bangkok"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Bangkok",
+    "population": 69428524,
+    "area": 513120,
+    "languages": [
+      "Thai"
+    ],
+    "currencies": [
+      "Thai baht"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭"
+    },
+    {
+      "name": "Laos",
+      "iso2": "la",
+      "flag": "🇱🇦"
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Brunei",
+      "iso2": "bn",
+      "flag": "🇧🇳"
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭"
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬"
+    },
+    {
+      "name": "Timor-Leste",
+      "iso2": "tl",
+      "flag": "🇹🇱"
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "vn",
+      "flag": "🇻🇳"
+    }
+  ],
+  "updatedAt": "2026-08-17T04:34:07.155Z"
+}
