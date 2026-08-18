@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1530,
+  "date": "2026-08-20",
+  "answer": "Nigeria",
+  "answerIso2": "ng",
+  "flag": "🇳🇬",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "N",
+    "capital": "Abuja",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 63.5
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 16.9
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 5
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 3.4
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 1.6
+    },
+    {
+      "name": "Special Purpose Ships",
+      "section": 17,
+      "share": 0.8
+    },
+    {
+      "name": "Other Oily Seeds",
+      "section": 2,
+      "share": 0.6
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 0.5
+    },
+    {
+      "name": "Raw Aluminium",
+      "section": 15,
+      "share": 0.5
+    },
+    {
+      "name": "Coconuts, Brazil Nuts, and Cashews",
+      "section": 2,
+      "share": 0.5
+    }
+  ],
+  "othersShare": 6.7,
+  "tradePartners": [
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 10.2
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 9.8
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 9.4
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 7.5
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 5.6
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 5.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-18T04:28:28.555Z"
+}

@@ -1,0 +1,24 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1888,
+  "date": "2026-08-20",
+  "answer": "murky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Hard to see through, as a fog or mist.",
+    "nudge": "Dark, dim, gloomy.",
+    "letters": 5,
+    "firstLetter": "M",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Hard to see through, as a fog or mist."
+  },
+  "relatedWords": [
+    "dark"
+  ],
+  "updatedAt": "2026-08-18T04:28:30.535Z"
+}

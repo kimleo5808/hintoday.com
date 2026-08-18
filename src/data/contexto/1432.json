@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1432,
+  "date": "2026-08-20",
+  "answer": "chamber",
+  "lemma": "chamber",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A room or set of rooms, particularly:",
+    "letters": 7,
+    "firstLetter": "C",
+    "nudge": "A chamberpot."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "blissom",
+    "lust"
+  ],
+  "updatedAt": "2026-08-18T04:28:27.627Z"
+}

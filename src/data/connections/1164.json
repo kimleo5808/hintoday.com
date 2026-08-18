@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1164,
+  "nytId": 1255,
+  "date": "2026-08-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SEEN AT A MOVIE PREMIERE",
+      "words": [
+        "RED CARPET",
+        "VELVET ROPE",
+        "LIMOUSINE",
+        "PAPARAZZI"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PJS",
+      "words": [
+        "PRIVATE JET",
+        "PRACTICAL JOKE",
+        "PETROLEUM JELLY",
+        "POETIC JUSTICE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT ARE ORANGE",
+      "words": [
+        "BASKETBALL",
+        "SWEET POTATO",
+        "TRAFFIC CONE",
+        "ORANGUTAN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT ARE GRITTY",
+      "words": [
+        "FILM NOIR",
+        "SANDPAPER",
+        "FLYERS MASCOT",
+        "COWBOY COFFEE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-18T04:28:30.705Z"
+}
