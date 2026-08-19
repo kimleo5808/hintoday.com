@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1165,
+  "nytId": 1201,
+  "date": "2026-08-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PIECE OF CAKE",
+      "words": [
+        "PICNIC",
+        "BREEZE",
+        "SNAP",
+        "CINCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONCEAL",
+      "words": [
+        "BLANKET",
+        "MASK",
+        "OBSCURE",
+        "HIDE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS BEFORE \"BALL\" IN SPORT NAMES",
+      "words": [
+        "BASKET",
+        "PICKLE",
+        "FOOT",
+        "BASE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF CGI-ANIMATED FILMS",
+      "words": [
+        "ANTS",
+        "COCOA",
+        "SEOUL",
+        "RHEO"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-08-19T04:30:03.995Z"
+}

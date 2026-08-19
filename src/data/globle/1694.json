@@ -1,0 +1,68 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1694,
+  "date": "2026-08-21",
+  "answer": "Monaco",
+  "answerIso2": "mc",
+  "flag": "🇲🇨",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "M",
+    "capital": "Monaco"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Monaco",
+    "population": 38682,
+    "area": 2.02,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪"
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭"
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "Liechtenstein",
+      "iso2": "li",
+      "flag": "🇱🇮"
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "lu",
+      "flag": "🇱🇺"
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱"
+    }
+  ],
+  "updatedAt": "2026-08-19T04:30:02.479Z"
+}

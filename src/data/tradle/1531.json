@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1531,
+  "date": "2026-08-21",
+  "answer": "Bahrain",
+  "answerIso2": "bh",
+  "flag": "🇧🇭",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "B",
+    "capital": "Manama",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 30.9
+    },
+    {
+      "name": "Raw Aluminium",
+      "section": 15,
+      "share": 19.1
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 8.1
+    },
+    {
+      "name": "Aluminium Wire",
+      "section": 15,
+      "share": 3.4
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 3
+    },
+    {
+      "name": "Cheese",
+      "section": 1,
+      "share": 2.4
+    },
+    {
+      "name": "Aluminium Plating",
+      "section": 15,
+      "share": 2.2
+    },
+    {
+      "name": "Iron Structures",
+      "section": 15,
+      "share": 2.1
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 1.6
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 1.4
+    }
+  ],
+  "othersShare": 25.8,
+  "tradePartners": [
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦",
+      "share": 17.1
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "share": 9.3
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 7.1
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 5.5
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 4.4
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 3.4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-19T04:30:02.044Z"
+}

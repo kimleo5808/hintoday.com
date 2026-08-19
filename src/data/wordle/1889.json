@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1889,
+  "date": "2026-08-21",
+  "answer": "trace",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An enquiry sent out for a missing article, such as a letter or an express package.",
+    "nudge": "A mark left as a sign of passage of a person or animal.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An act of tracing.",
+    "example": "Your cell phone company can put a trace on your line.",
+    "phonetic": "/tɹeɪs/"
+  },
+  "relatedWords": [
+    "track",
+    "trail"
+  ],
+  "updatedAt": "2026-08-19T04:30:03.813Z"
+}

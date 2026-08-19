@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1433,
+  "date": "2026-08-21",
+  "answer": "filet",
+  "lemma": "filet",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A headband; a ribbon or other band used to tie the hair up, or keep a headdress in place, or for decoration.",
+    "letters": 5,
+    "firstLetter": "F",
+    "nudge": "A fine strip of any material, in various technical uses."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "bone",
+    "debone"
+  ],
+  "updatedAt": "2026-08-19T04:29:59.320Z"
+}
