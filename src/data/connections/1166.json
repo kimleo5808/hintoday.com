@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1166,
+  "nytId": 1252,
+  "date": "2026-08-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF PIZZA",
+      "words": [
+        "HAWAIIAN",
+        "WHITE",
+        "DIAVOLA",
+        "MEAT LOVERS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF NUMBERS",
+      "words": [
+        "TELEPHONE",
+        "SERIAL",
+        "ATOMIC",
+        "SOCIAL SECURITY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SIMILARLY SHAPED TYPOGRAPHICAL MARKS",
+      "words": [
+        "APOSTROPHE",
+        "OKINA",
+        "COMMA",
+        "CEDILLA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH CHINESE ZODIAC ANIMALS",
+      "words": [
+        "OXFORD",
+        "RATCHET",
+        "PIGMENT",
+        "DRAGONFLY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-20T04:29:59.142Z"
+}

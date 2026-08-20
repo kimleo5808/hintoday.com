@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1434,
+  "date": "2026-08-22",
+  "answer": "mold",
+  "lemma": "mold",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hollow form or matrix for shaping a fluid or plastic substance.",
+    "letters": 4,
+    "firstLetter": "M",
+    "nudge": "A frame or model around or on which something is formed or shaped."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-20T04:29:55.052Z"
+}

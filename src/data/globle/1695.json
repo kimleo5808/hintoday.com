@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1695,
+  "date": "2026-08-22",
+  "answer": "Guyana",
+  "answerIso2": "gy",
+  "flag": "🇬🇾",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "G",
+    "capital": "Georgetown"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Georgetown",
+    "population": 779004,
+    "area": 214969,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Guyanese dollar"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "ve",
+      "flag": "🇻🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪"
+    }
+  ],
+  "updatedAt": "2026-08-20T04:29:56.319Z"
+}

@@ -1,0 +1,97 @@
+{
+  "game": "worldle",
+  "puzzleNumber": 1695,
+  "date": "2026-08-22",
+  "answer": "Burkina Faso",
+  "answerIso2": "bf",
+  "flag": "🇧🇫",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "B",
+    "capital": "Ouagadougou"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Ouagadougou",
+    "population": 19751535,
+    "area": 272967,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "West African CFA franc"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱"
+    },
+    {
+      "name": "Niger",
+      "iso2": "ne",
+      "flag": "🇳🇪"
+    },
+    {
+      "name": "Togo",
+      "iso2": "tg",
+      "flag": "🇹🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "iso2": "sh",
+      "flag": "🇸🇭"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    },
+    {
+      "name": "Liberia",
+      "iso2": "lr",
+      "flag": "🇱🇷"
+    }
+  ],
+  "outline": {
+    "path": "M46.1,71.7L44.5,76.9L46.9,84.6L47.1,89.2L46.9,94.7L47.7,95.4L47.2,96.7L47.7,97.4L48.4,98L47.7,100L46.7,99.5L43.9,94.7L39.7,91.1L30.5,90.5L27.7,91.4L21.7,93.8L21.3,95.5L20.4,96L15,94.5L12.8,94L12.4,93.2L11.9,91.8L6.7,84L3.1,84.1L0.9,83.3L0.6,80.1L1.3,75.9L1.8,74.2L0.7,71.7L0.6,70.4L2.9,69.9L4.7,67.3L5.2,61.5L6.1,55.3L9.9,54L15.4,52.2L18.7,46.7L19.2,45.4L19.8,44.7L18.4,43L18,42.4L21.7,41.5L22.8,39.6L21.9,36.8L20.4,34.7L20.8,33.7L23.4,31.8L26.8,27.8L29.8,30.3L34.6,33.5L36,33.4L35.7,32.3L35.9,31.8L39.3,30.9L39.7,24.2L45.3,24.8L46.5,18.1L53.9,14.4L58.7,16.4L60.7,11.8L71.4,6.7L82.4,0L94.8,1.6L98.7,3.7L99,5.8L99.9,12.6L101.9,14.8L100.9,16.6L105.1,24.2L108.3,24.9L112.3,27.4L112.5,28.5L115.8,29.7L116.8,30.3L115,31.1L111.8,30.1L114,36.4L129,41.3L132.6,43.1L131.9,46.9L134.7,54.2L134.5,59.7L129.6,64.2L128.9,64.4L126.9,63.9L122.5,64.9L121.8,63.9L119.5,63.7L118.6,64.2L117.7,66L115.3,67.1L110.6,71.8L103.5,72.9L102,71.3L92.4,69.3L89.9,69.1L84.1,73.3L81.3,71.8L76.1,71.8L67.8,71.8L46.1,71.7Z",
+    "viewBox": "0 0 136 100"
+  },
+  "updatedAt": "2026-08-20T04:29:56.763Z"
+}

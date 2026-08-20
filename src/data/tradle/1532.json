@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1532,
+  "date": "2026-08-22",
+  "answer": "Burundi",
+  "answerIso2": "bi",
+  "flag": "🇧🇮",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "B",
+    "capital": "Gitega",
+    "topExport": "Coffee"
+  },
+  "exports": [
+    {
+      "name": "Coffee",
+      "section": 2,
+      "share": 44.5
+    },
+    {
+      "name": "Niobium, Tantalum, Vanadium and Zirconium Ore",
+      "section": 5,
+      "share": 23.5
+    },
+    {
+      "name": "Tea",
+      "section": 2,
+      "share": 10.9
+    },
+    {
+      "name": "Tin Ores",
+      "section": 5,
+      "share": 6.4
+    },
+    {
+      "name": "Corn",
+      "section": 2,
+      "share": 1.7
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 1.4
+    },
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 1
+    },
+    {
+      "name": "Essential Oils",
+      "section": 6,
+      "share": 0.9
+    },
+    {
+      "name": "Scrap Aluminium",
+      "section": 15,
+      "share": 0.8
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 0.7
+    }
+  ],
+  "othersShare": 8.2,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 33.6
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮",
+      "share": 7.8
+    },
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪",
+      "share": 6.7
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 5.5
+    },
+    {
+      "name": "Sweden",
+      "iso2": "se",
+      "flag": "🇸🇪",
+      "share": 4.5
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 4.4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-20T04:29:55.952Z"
+}
