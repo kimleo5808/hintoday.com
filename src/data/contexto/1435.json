@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1435,
+  "date": "2026-08-23",
+  "answer": "adverb",
+  "lemma": "adverb",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(grammar) A word that modifies a verb, adjective, other ___, or various other types of words, phrases, or clauses.",
+    "letters": 6,
+    "firstLetter": "A",
+    "nudge": "To make into or become an ___."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "adverbialize"
+  ],
+  "updatedAt": "2026-08-21T04:30:43.922Z"
+}

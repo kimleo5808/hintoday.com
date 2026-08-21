@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1533,
+  "date": "2026-08-23",
+  "answer": "El Salvador",
+  "answerIso2": "sv",
+  "flag": "🇸🇻",
+  "hints": {
+    "continent": "Americas",
+    "region": "Central America",
+    "firstLetter": "E",
+    "capital": "San Salvador",
+    "topExport": "Knit T-shirts"
+  },
+  "exports": [
+    {
+      "name": "Knit T-shirts",
+      "section": 11,
+      "share": 8.6
+    },
+    {
+      "name": "Knit Sweaters",
+      "section": 11,
+      "share": 5.9
+    },
+    {
+      "name": "Plastic Lids",
+      "section": 7,
+      "share": 4.5
+    },
+    {
+      "name": "Electrical Capacitors",
+      "section": 16,
+      "share": 4.5
+    },
+    {
+      "name": "Raw Sugar",
+      "section": 4,
+      "share": 3.8
+    },
+    {
+      "name": "Toilet Paper",
+      "section": 10,
+      "share": 3.1
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 2.9
+    },
+    {
+      "name": "Flavored Water",
+      "section": 4,
+      "share": 2.5
+    },
+    {
+      "name": "Knit Socks and Hosiery",
+      "section": 11,
+      "share": 2.5
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 2.4
+    }
+  ],
+  "othersShare": 59.3,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 33.1
+    },
+    {
+      "name": "Guatemala",
+      "iso2": "gt",
+      "flag": "🇬🇹",
+      "share": 18.5
+    },
+    {
+      "name": "Honduras",
+      "iso2": "hn",
+      "flag": "🇭🇳",
+      "share": 14.4
+    },
+    {
+      "name": "Nicaragua",
+      "iso2": "ni",
+      "flag": "🇳🇮",
+      "share": 8.6
+    },
+    {
+      "name": "Costa Rica",
+      "iso2": "cr",
+      "flag": "🇨🇷",
+      "share": 4.6
+    },
+    {
+      "name": "Mexico",
+      "iso2": "mx",
+      "flag": "🇲🇽",
+      "share": 4.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-21T04:30:45.143Z"
+}

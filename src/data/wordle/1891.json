@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1891,
+  "date": "2026-08-23",
+  "answer": "olden",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "From or relating to a previous era.",
+    "nudge": "Old; ancient.",
+    "letters": 5,
+    "firstLetter": "O",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "From or relating to a previous era.",
+    "example": "olden days, olden times",
+    "phonetic": "/ˈəʊl.dn̩/"
+  },
+  "relatedWords": [
+    "elden",
+    "mature"
+  ],
+  "updatedAt": "2026-08-21T04:30:47.623Z"
+}

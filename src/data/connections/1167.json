@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1167,
+  "nytId": 1251,
+  "date": "2026-08-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS MOST ANIMALS NEED",
+      "words": [
+        "SLEEP",
+        "OXYGEN",
+        "WATER",
+        "NUTRITION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CALLS TO BEGIN A PERFORMANCE",
+      "words": [
+        "ACTION",
+        "SHOWTIME",
+        "PLACES",
+        "CURTAIN UP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___ KIDS",
+      "words": [
+        "WIMPY",
+        "COMEBACK",
+        "KARATE",
+        "SUNDANCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ONCE IN A ___",
+      "words": [
+        "WHILE",
+        "GENERATION",
+        "LIFETIME",
+        "BLUE MOON"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-08-21T04:30:47.794Z"
+}
