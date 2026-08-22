@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1892,
+  "date": "2026-08-24",
+  "answer": "runny",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Fluid; capable of flowing.",
+    "nudge": "Liable to run or drip.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Fluid; capable of flowing.",
+    "example": "runny honey",
+    "phonetic": "/ˈɹʌni/"
+  },
+  "relatedWords": [
+    "fluxive",
+    "liquid"
+  ],
+  "updatedAt": "2026-08-22T04:25:04.815Z"
+}

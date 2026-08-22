@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1168,
+  "nytId": 1249,
+  "date": "2026-08-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CARPENTRY TOOLS",
+      "words": [
+        "HAMMER",
+        "PLANE",
+        "SAW",
+        "CHISEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF MELON",
+      "words": [
+        "BITTER",
+        "WINTER",
+        "MUSK",
+        "WATER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GARDEN HOSE SETTINGS",
+      "words": [
+        "CONE",
+        "JET",
+        "MIST",
+        "SHOWER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ GIRLS OF POP CULTURE",
+      "words": [
+        "SPICE",
+        "MEAN",
+        "GOLDEN",
+        "GILMORE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-08-22T04:25:04.997Z"
+}

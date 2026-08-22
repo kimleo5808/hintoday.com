@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1436,
+  "date": "2026-08-24",
+  "answer": "chimney",
+  "lemma": "chimney",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A vertical tube or hollow column used to emit environmentally polluting gaseous and solid matter (including but not limited to by-products of burning carbon or hydrocarbon based fuels); a flue.",
+    "letters": 7,
+    "firstLetter": "C",
+    "nudge": "The glass flue surrounding the flame of an oil lamp."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-22T04:25:02.093Z"
+}
