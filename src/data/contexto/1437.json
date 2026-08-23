@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1437,
+  "date": "2026-08-25",
+  "answer": "ape",
+  "lemma": "ape",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A primate of the clade Hominoidea, generally larger than monkeys and distinguished from them by having no tail.",
+    "letters": 3,
+    "firstLetter": "A",
+    "nudge": "Any such primate other than a human."
+  },
+  "stats": {
+    "letters": 3,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-08-23T04:29:43.107Z"
+}

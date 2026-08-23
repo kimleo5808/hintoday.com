@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1169,
+  "nytId": 1253,
+  "date": "2026-08-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "POTENTIALLY EXPLOSIVE THINGS",
+      "words": [
+        "VOLCANO",
+        "TINDERBOX",
+        "POWDER KEG",
+        "TIME BOMB"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DOUBLE VOWELS",
+      "words": [
+        "ANTIFREEZE",
+        "VACUUM",
+        "SKIING",
+        "BAZAAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MADE WITH POTATOES",
+      "words": [
+        "VODKA",
+        "POTATO BATTERY",
+        "HOME FRIES",
+        "VISCHYSSOISE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOUSEHOLD STAIN REMOVERS",
+      "words": [
+        "BAKING SODA",
+        "VINEGAR",
+        "CLUB SODA",
+        "HYDROGEN PEROXIDE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-23T04:29:45.502Z"
+}

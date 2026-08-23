@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1535,
+  "date": "2026-08-25",
+  "answer": "United States",
+  "answerIso2": "us",
+  "flag": "🇺🇸",
+  "hints": {
+    "continent": "Americas",
+    "region": "North America",
+    "firstLetter": "U",
+    "capital": "Washington D.C.",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 6.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 5.4
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 4.7
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 3.4
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 3.4
+    },
+    {
+      "name": "Vaccines, blood, antisera, toxins and cultures",
+      "section": 6,
+      "share": 2.8
+    },
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 2.4
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 2.2
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 2.1
+    },
+    {
+      "name": "Planes, Helicopters, and/or Spacecraft",
+      "section": 17,
+      "share": 2.1
+    }
+  ],
+  "othersShare": 64.9,
+  "tradePartners": [
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 13.9
+    },
+    {
+      "name": "Mexico",
+      "iso2": "mx",
+      "flag": "🇲🇽",
+      "share": 12.7
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 8.3
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 4.9
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 4.3
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 3.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-23T04:29:43.718Z"
+}

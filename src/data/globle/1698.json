@@ -1,0 +1,89 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1698,
+  "date": "2026-08-25",
+  "answer": "Argentina",
+  "answerIso2": "ar",
+  "flag": "🇦🇷",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "A",
+    "capital": "Buenos Aires"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Buenos Aires",
+    "population": 44494502,
+    "area": 2780400,
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currencies": [
+      "Argentine peso"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "py",
+      "flag": "🇵🇾"
+    },
+    {
+      "name": "Uruguay",
+      "iso2": "uy",
+      "flag": "🇺🇾"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾"
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "ve",
+      "flag": "🇻🇪"
+    }
+  ],
+  "updatedAt": "2026-08-23T04:29:44.153Z"
+}

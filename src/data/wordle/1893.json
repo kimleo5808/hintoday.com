@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1893,
+  "date": "2026-08-25",
+  "answer": "click",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A brief, sharp, not particularly loud, relatively high-pitched sound produced by the impact of something small and hard against something hard, such as by the operation of a switch, a lock or a latch, or a finger pressed against the thumb and then released to strike the hand.",
+    "nudge": "An ingressive sound made by coarticulating a velar or uvular closure with another closure.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A brief, sharp, not particularly loud, relatively high-pitched sound produced by the impact of something small and hard against something hard, such as by the operation of a switch, a lock or a latch, or a finger pressed against the thumb and then released to strike the hand.",
+    "example": "I turned the key, the lock gave a click and the door opened;  a click of one’s fingers",
+    "phonetic": "/klɪk/"
+  },
+  "updatedAt": "2026-08-23T04:29:45.319Z"
+}
