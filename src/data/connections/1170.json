@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1170,
+  "nytId": 1250,
+  "date": "2026-08-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FISH",
+      "words": [
+        "SOLE",
+        "MULLET",
+        "PIKE",
+        "TANG"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRINCIPAL",
+      "words": [
+        "MAIN",
+        "PRIME",
+        "ARCH",
+        "CHIEF"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PRO-WRESTLING LINGO",
+      "words": [
+        "HEEL",
+        "KAYFABE",
+        "FACE",
+        "JOBBER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LETTER HOMOPHONE PLUS TENNIS TERM",
+      "words": [
+        "DESERVE",
+        "EYELET",
+        "EX-LOVE",
+        "BESET"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-08-24T04:37:41.529Z"
+}
