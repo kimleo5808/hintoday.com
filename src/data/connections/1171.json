@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1171,
+  "nytId": 1254,
+  "date": "2026-08-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SURFACE-LEVEL",
+      "words": [
+        "SUPERFICIAL",
+        "ONE-DIMENSIONAL",
+        "COSMETIC",
+        "SKIN-DEEP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCI-FI PHENOMENA",
+      "words": [
+        "HYPERSPACE",
+        "TIME WARP",
+        "PARALLEL UNIVERSE",
+        "TELEPORTATION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STEPHEN KING FILM ADAPTATIONS, WITH \"THE\"",
+      "words": [
+        "RUNNING MAN",
+        "LONG WALK",
+        "GREEN MILE",
+        "SHAWSHANK REDEMPTION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN ICE CREAM ORDERS",
+      "words": [
+        "HARLEM SHAKE",
+        "LICKETY-SPLIT",
+        "TRAFFIC CONE",
+        "INSIDE SCOOP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-08-25T04:32:24.345Z"
+}

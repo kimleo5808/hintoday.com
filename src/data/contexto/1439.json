@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1439,
+  "date": "2026-08-27",
+  "answer": "culinary",
+  "lemma": "culinary",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Relating to the practice of cookery or the activity of cooking.",
+    "letters": 8,
+    "firstLetter": "C",
+    "nudge": "Of or relating to a kitchen."
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "adjective"
+  },
+  "relatedWords": [
+    "cooking",
+    "magiric",
+    "magiristic",
+    "magirological"
+  ],
+  "updatedAt": "2026-08-25T04:32:19.734Z"
+}

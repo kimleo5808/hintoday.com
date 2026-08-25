@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1537,
+  "date": "2026-08-27",
+  "answer": "Thailand",
+  "answerIso2": "th",
+  "flag": "🇹🇭",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "T",
+    "capital": "Bangkok",
+    "topExport": "Office Machine Parts"
+  },
+  "exports": [
+    {
+      "name": "Office Machine Parts",
+      "section": 16,
+      "share": 6.8
+    },
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 4.6
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 4.6
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 3.6
+    },
+    {
+      "name": "Delivery Trucks",
+      "section": 17,
+      "share": 3.4
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 2.4
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 2.4
+    },
+    {
+      "name": "Rubber Tires",
+      "section": 7,
+      "share": 2.3
+    },
+    {
+      "name": "Air Conditioners",
+      "section": 16,
+      "share": 2.3
+    },
+    {
+      "name": "Computers",
+      "section": 16,
+      "share": 2.3
+    }
+  ],
+  "othersShare": 65.3,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 18.8
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 11.8
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 7
+    },
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺",
+      "share": 4.1
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 4
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾",
+      "share": 3.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-25T04:32:22.238Z"
+}

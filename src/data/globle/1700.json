@@ -1,0 +1,49 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1700,
+  "date": "2026-08-27",
+  "answer": "Fiji",
+  "answerIso2": "fj",
+  "flag": "🇫🇯",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "firstLetter": "F",
+    "capital": "Suva"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "capital": "Suva",
+    "population": null,
+    "area": 18272,
+    "languages": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "currencies": [
+      "Fijian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Papua New Guinea",
+      "iso2": "pg",
+      "flag": "🇵🇬"
+    },
+    {
+      "name": "Solomon Islands",
+      "iso2": "sb",
+      "flag": "🇸🇧"
+    },
+    {
+      "name": "Vanuatu",
+      "iso2": "vu",
+      "flag": "🇻🇺"
+    }
+  ],
+  "updatedAt": "2026-08-25T04:32:22.655Z"
+}
