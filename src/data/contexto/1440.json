@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1440,
+  "date": "2026-08-28",
+  "answer": "ground",
+  "lemma": "ground",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The surface of the Earth, as opposed to the sky or water or underground.",
+    "letters": 6,
+    "firstLetter": "G",
+    "nudge": "The bottom of a body of water."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "earth",
+    "gate",
+    "milled"
+  ],
+  "updatedAt": "2026-08-26T04:32:55.175Z"
+}

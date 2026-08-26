@@ -1,0 +1,88 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1701,
+  "date": "2026-08-28",
+  "answer": "Syria",
+  "answerIso2": "sy",
+  "flag": "🇸🇾",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "S",
+    "capital": "Damascus"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Damascus",
+    "population": 16906283,
+    "area": 185180,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Syrian pound"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    },
+    {
+      "name": "Jordan",
+      "iso2": "jo",
+      "flag": "🇯🇴"
+    },
+    {
+      "name": "Lebanon",
+      "iso2": "lb",
+      "flag": "🇱🇧"
+    },
+    {
+      "name": "Türkiye",
+      "iso2": "tr",
+      "flag": "🇹🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "kw",
+      "flag": "🇰🇼"
+    }
+  ],
+  "updatedAt": "2026-08-26T04:32:56.349Z"
+}

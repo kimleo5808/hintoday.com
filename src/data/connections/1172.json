@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1172,
+  "nytId": 1259,
+  "date": "2026-08-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"THERE YOU HAVE IT!\"",
+      "words": [
+        "PRESTO",
+        "BEHOLD",
+        "VOILÀ",
+        "SHAZAM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KNACK",
+      "words": [
+        "FORTE",
+        "GIFT",
+        "TALENT",
+        "STRENGTH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WHAT \"P\" MIGHT STAND FOR",
+      "words": [
+        "PARK",
+        "PIANO",
+        "PAGE",
+        "PHOSPHORUS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KEY ___",
+      "words": [
+        "LIME",
+        "LARGO",
+        "SIGNATURE",
+        "CHAIN"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-08-26T04:32:58.550Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1538,
+  "date": "2026-08-28",
+  "answer": "Maldives",
+  "answerIso2": "mv",
+  "flag": "🇲🇻",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "M",
+    "capital": "Malé",
+    "topExport": "Planes, Helicopters, and/or Spacecraft"
+  },
+  "exports": [
+    {
+      "name": "Planes, Helicopters, and/or Spacecraft",
+      "section": 17,
+      "share": 29
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 20.4
+    },
+    {
+      "name": "Processed Fish",
+      "section": 4,
+      "share": 14.5
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 8.5
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 5.7
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 5.5
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 3
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 2.8
+    },
+    {
+      "name": "Dried/Salted/Smoked/Brined Fish",
+      "section": 1,
+      "share": 1.7
+    },
+    {
+      "name": "Animal Meal and Pellets",
+      "section": 4,
+      "share": 1.5
+    }
+  ],
+  "othersShare": 7.4,
+  "tradePartners": [
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 34.1
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 17.8
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 8
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 6
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 5.9
+    },
+    {
+      "name": "Mauritius",
+      "iso2": "mu",
+      "flag": "🇲🇺",
+      "share": 5.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-26T04:32:55.740Z"
+}
