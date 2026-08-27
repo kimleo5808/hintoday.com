@@ -6,7 +6,7 @@ export interface Game {
   slug: string;
   name: string;
   /** Grouping used by the "daily games we cover" section. */
-  category: 'Word games' | 'Geography games' | 'Trivia & movies';
+  category: 'Word games' | 'Geography games' | 'Logic & number games';
   /** One-line what-you-do descriptor (shown on the card). */
   descriptor: string;
   status: 'live' | 'soon';
@@ -100,15 +100,6 @@ export const games: Game[] = [
     accent: '#dc2626',
   },
   {
-    slug: 'timeguessr',
-    name: 'TimeGuessr',
-    category: 'Geography games',
-    descriptor: 'Guess where and when a photo was taken',
-    status: 'soon',
-    icon: 'camera',
-    accent: '#d97706',
-  },
-  {
     slug: 'tradle',
     name: 'Tradle',
     category: 'Geography games',
@@ -118,25 +109,27 @@ export const games: Game[] = [
     icon: 'trending',
     accent: '#7c3aed',
   },
-  {
-    slug: 'framed',
-    name: 'Framed',
-    category: 'Trivia & movies',
-    descriptor: 'Name the film from six stills',
-    status: 'soon',
-    icon: 'film',
-    accent: '#e11d48',
-  },
-  {
-    slug: 'costcodle',
-    name: 'Costcodle',
-    category: 'Trivia & movies',
-    descriptor: 'Guess the Costco product price',
-    status: 'soon',
-    icon: 'dollar',
-    accent: '#ea580c',
-  },
 ];
 
 export const liveGames = games.filter((g) => g.status === 'live');
-export const gameCategories = ['Word games', 'Geography games', 'Trivia & movies'] as const;
+
+/** Display order. A category with no live game never renders — that is how the
+ *  empty "Trivia & movies" bucket used to leak into the nav. */
+const CATEGORY_ORDER: Game['category'][] = ['Word games', 'Geography games', 'Logic & number games'];
+export const gameCategories = CATEGORY_ORDER.filter((c) => liveGames.some((g) => g.category === c));
+
+export function gamesInCategory(category: Game['category']): Game[] {
+  return liveGames.filter((g) => g.category === category);
+}
+
+/**
+ * Which game a page belongs to, from its canonical path. Money pages
+ * ("/wordle-answer-today"), hubs ("/wordle/") and archive pages all resolve to
+ * the same game so the nav can highlight it. Prefix matching is deliberate and
+ * safe here: "worldle" never matches "wordle".
+ */
+export function findGameByPath(path: string): Game | undefined {
+  return liveGames.find(
+    (g) => path === g.href || path.startsWith(`/${g.slug}/`) || path.startsWith(`/${g.slug}-`),
+  );
+}

@@ -7,10 +7,10 @@ import Icon from '../components/Icon.astro';
 import GameGlyph from '../components/GameGlyph.astro';
 import Countdown from '../components/Countdown.astro';
 import { getToday } from '../lib/contexto';
-import { games, gameCategories } from '../lib/games';
+import { liveGames, gameCategories, gamesInCategory } from '../lib/games';
 
 const contexto = getToday();
-const soonNames = games.filter((g) => g.status === 'soon').map((g) => g.name);
+const gameNames = liveGames.map((g) => g.name);
 
 const title = 'HinToday — Daily Puzzle Answers & Hints';
 const description =
@@ -23,7 +23,7 @@ const faq = [
   },
   {
     q: 'Which games does HinToday cover?',
-    a: 'Contexto is live now, with ' + soonNames.slice(0, 5).join(', ') + ' and more rolling out. We focus on daily games where a quick hint or the confirmed answer genuinely helps — word games, geography games, and daily trivia.',
+    a: 'We cover ' + gameNames.length + ' daily puzzles right now — ' + gameNames.join(', ') + ' — and we add more whenever we can source their answers reliably every single day. We focus on games where a quick hint or the confirmed answer genuinely helps.',
   },
   {
     q: 'Is HinToday free?',
@@ -127,35 +127,24 @@ const faqLd = {
         <p class="eyebrow">All games</p>
         <h2>Solve every daily puzzle in one place</h2>
         <p class="intro-sub">
-          Jump straight to today's answer and hints for Contexto — with {soonNames.slice(0, 4).join(', ')} and
-          more rolling out.
+          Jump straight to today's answer and hints for any of the {gameNames.length} daily puzzles
+          we cover — updated every morning.
         </p>
       </div>
 
       <ul class="ggrid">
         {
-          games.map((g) =>
-            g.status === 'live' && g.href ? (
-              <li>
-                <a class="gcard card" href={g.href} style={`--acc:${g.accent}`}>
-                  <span class="gbadge">Live</span>
-                  <span class="gicon"><GameGlyph slug={g.slug} size={40} /></span>
-                  <span class="gname">{g.name}</span>
-                  <span class="gdesc">{g.descriptor}</span>
-                  <span class="gcta">Hints &amp; answer →</span>
-                </a>
-              </li>
-            ) : (
-              <li>
-                <div class="gcard card is-soon" style={`--acc:${g.accent}`}>
-                  <span class="gicon"><GameGlyph slug={g.slug} size={40} /></span>
-                  <span class="gname">{g.name}</span>
-                  <span class="gdesc">{g.descriptor}</span>
-                  <span class="gsoon">Coming soon</span>
-                </div>
-              </li>
-            ),
-          )
+          liveGames.map((g) => (
+            <li>
+              <a class="gcard card" href={g.href} style={`--acc:${g.accent}`}>
+                <span class="gbadge">Live</span>
+                <span class="gicon"><GameGlyph slug={g.slug} size={40} /></span>
+                <span class="gname">{g.name}</span>
+                <span class="gdesc">{g.descriptor}</span>
+                <span class="gcta">Hints &amp; answer &rarr;</span>
+              </a>
+            </li>
+          ))
         }
       </ul>
     </div>
@@ -199,12 +188,12 @@ const faqLd = {
       <div class="intro-block">
         <p class="eyebrow">Coverage</p>
         <h2>Daily games we cover</h2>
-        <p class="intro-sub">Word games, geography games, and daily trivia — with more added regularly.</p>
+        <p class="intro-sub">Word games and geography games — with more added as we make their daily data reliable.</p>
       </div>
       <div class="measure">
         {
           gameCategories.map((cat) => {
-            const inCat = games.filter((g) => g.category === cat);
+            const inCat = gamesInCategory(cat);
             return (
               <>
                 <h3>{cat}</h3>
@@ -220,9 +209,6 @@ const faqLd = {
                   )}
                   {cat === 'Geography games' && (
                     <>These test your feel for the map — country shapes, distances, exports and photo locations — where a single directional or region hint saves a long string of wild guesses. They're also a genuinely painless way to sharpen your world geography a few seconds at a time.</>
-                  )}
-                  {cat === 'Trivia & movies' && (
-                    <>These lean on recall and pattern-spotting, so our hints point you at the era, genre or ballpark before ever naming the answer. Perfect for the days when a title is right on the tip of your tongue but refuses to surface.</>
                   )}
                 </p>
               </>
@@ -310,7 +296,7 @@ const faqLd = {
       </div>
       <div class="measure">
         <ol class="steps-list">
-          <li><strong>Pick your game</strong> from the grid above. Contexto is live now, with more daily games arriving as we build reliable data for each.</li>
+          <li><strong>Pick your game</strong> from the grid above — {gameNames.length} daily puzzles, each refreshed every morning.</li>
           <li><strong>Open the hints one rung at a time.</strong> Start with the category or theme, then reveal a little more only if you need it. Stop the moment it clicks.</li>
           <li><strong>Still stuck, or short on time?</strong> Tap reveal to see the confirmed answer, plus any bonus data the game offers — like Contexto's closest related words.</li>
         </ol>
@@ -447,9 +433,6 @@ const faqLd = {
     .gname { font-weight: 700; font-size: 1.1rem; letter-spacing: -0.01em; }
     .gdesc { color: var(--muted); font-size: 0.85rem; line-height: 1.42; }
     .gcta { color: var(--brand); font-weight: 700; font-size: 0.9rem; margin-top: 0.45rem; }
-    .gsoon { font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-top: 0.45rem;
-      display: inline-flex; align-items: center; gap: 0.4rem; }
-    .gsoon::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--close); }
     .gbadge { position: absolute; top: 0.75rem; right: 0.75rem; font-size: 0.62rem; font-weight: 800; text-transform: uppercase;
       letter-spacing: 0.05em; color: var(--reveal); background: var(--reveal-soft); padding: 0.15rem 0.5rem; border-radius: 6px; }
 

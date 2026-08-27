@@ -96,15 +96,6 @@ const { slug, size = 40 } = Astro.props;
     <path d="M12 10.15 15.6 12.25v4.2L12 18.55l-3.6-2.1v-4.2z" fill="#d9910a" stroke="#b9770b" stroke-width="1.05" />
   </svg>
 )}
-{slug === 'timeguessr' && (
-  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="2" y="4" width="20" height="14" rx="2.4" fill="#fdecc8" stroke="#d97706" stroke-width="1.6" />
-    <path d="M2.8 16.6 8 10.8l3.4 3.2 4-4.8 6.6 7.2" fill="none" stroke="#d97706" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
-    <circle cx="8" cy="8.4" r="1.9" fill="#f59e0b" />
-    <circle cx="18.5" cy="17.8" r="4.9" fill="#fff" stroke="#d97706" stroke-width="1.5" />
-    <path d="M18.5 15.2v2.6l1.7 1.1" fill="none" stroke="#d97706" stroke-width="1.4" stroke-linecap="round" />
-  </svg>
-)}
 {slug === 'tradle' && (
   <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
     <rect x="7.5" y="4" width="9" height="6.6" rx="0.9" fill="#6d28d9" />
@@ -116,24 +107,5 @@ const { slug, size = 40 } = Astro.props;
       <path d="M15.1 12v5.8" /><path d="M17.6 12v5.8" />
     </g>
     <path d="M1.8 19.8h20.4" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round" />
-  </svg>
-)}
-{slug === 'framed' && (
-  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="2" y="4" width="20" height="16" rx="2.6" fill="#e11d48" />
-    <g fill="#fff" opacity="0.92">
-      <rect x="4.2" y="6" width="2.1" height="2.1" rx="0.4" />
-      <rect x="4.2" y="15.9" width="2.1" height="2.1" rx="0.4" />
-      <rect x="17.7" y="6" width="2.1" height="2.1" rx="0.4" />
-      <rect x="17.7" y="15.9" width="2.1" height="2.1" rx="0.4" />
-    </g>
-    <path d="M9.8 8.2v7.6l6-3.8z" fill="#fff" />
-  </svg>
-)}
-{slug === 'costcodle' && (
-  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
-    <path d="M11.9 2.2H4.8A2.6 2.6 0 0 0 2.2 4.8v7.1a2.6 2.6 0 0 0 .76 1.84l8 8a2.6 2.6 0 0 0 3.68 0l7.06-7.06a2.6 2.6 0 0 0 0-3.68l-8-8A2.6 2.6 0 0 0 11.9 2.2z" fill="#ea580c" />
-    <circle cx="7" cy="7" r="1.9" fill="#fff" />
-    <path d="M16 9h-3a1.7 1.7 0 0 0 0 3.4h1.5a1.7 1.7 0 0 1 0 3.4h-3M13.8 7.7v9.4" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
   </svg>
 )}

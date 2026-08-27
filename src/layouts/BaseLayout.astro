@@ -16,6 +16,8 @@ export interface Props {
   noindex?: boolean;
 }
 
+import { gameCategories, gamesInCategory, findGameByPath } from '../lib/games';
+
 const {
   title,
   description,
@@ -27,6 +29,13 @@ const {
 const robots = noindex
   ? 'noindex, follow'
   : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+
+// Second nav layer shows the category you are already browsing. Off a game page
+// (home, about, legal) it falls back to the largest category rather than going
+// blank, so the games stay one tap away everywhere.
+const currentGame = findGameByPath(canonicalPath);
+const barCategory = currentGame?.category ?? gameCategories[0];
+const barGames = barCategory ? gamesInCategory(barCategory) : [];
 const site = Astro.site ?? new URL('https://hintoday.com');
 const canonical = new URL(canonicalPath, site).href;
 const ogImageUrl = new URL(ogImage, site).href;
@@ -102,21 +111,60 @@ const gaId = 'G-KHSYWLH397';
           <img src="/favicon.svg" alt="" width="28" height="28" class="brand-mark" />
           <span class="brand-word">Hin<span class="accent">Today</span></span>
         </a>
-        <nav aria-label="Primary">
-          <a href="/">Home</a>
-          <a href="/contexto/">Contexto</a>
-          <a href="/wordle/">Wordle</a>
-          <a href="/connections/">Connections</a>
-          <a href="/spelling-bee-answers-today">Spelling Bee</a>
-          <a href="/strands-answers-today">Strands</a>
-          <a href="/tradle/">Tradle</a>
-          <a href="/globle/">Globle</a>
-          <a href="/worldle/">Worldle</a>
-          <a href="/flagle/">Flagle</a>
+        <nav class="primary" aria-label="Primary">
+          {/* One dropdown, categorised inside. Native <details name> gives an
+              exclusive accordion with zero JavaScript. */}
+          <details class="navdrop" name="hd-nav">
+            <summary>Games<span class="caret" aria-hidden="true"></span></summary>
+            <div class="drop">
+              {gameCategories.map((cat) => (
+                <div class="drop-group">
+                  <p class="drop-h">{cat}</p>
+                  <ul>
+                    {gamesInCategory(cat).map((g) => (
+                      <li>
+                        <a href={g.href} aria-current={g.slug === currentGame?.slug ? 'page' : undefined}>
+                          <span class="dot" style={`--acc:${g.accent}`} />
+                          <span class="drop-name">{g.name}</span>
+                          <span class="drop-cta">Today&rsquo;s answer</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+              <a class="drop-all" href="/">All games &amp; today&rsquo;s answers &rarr;</a>
+            </div>
+          </details>
           <a href="/about">About</a>
         </nav>
       </div>
     </header>
+
+    {/* Second layer: the games in the category you are already in. Not sticky —
+        it scrolls away, so the sticky cost of the header stays one slim row. */}
+    {barGames.length > 0 && (
+      <nav class="gamebar" aria-label={`${barCategory} we cover`}>
+        <div class="container gamebar-inner">
+          <span class="gamebar-label">{barCategory}</span>
+          <ul>
+            {barGames.map((g) => (
+              <li>
+                <a
+                  href={g.href}
+                  class:list={{ current: g.slug === currentGame?.slug }}
+                  aria-current={g.slug === currentGame?.slug ? 'page' : undefined}
+                  style={`--acc:${g.accent}`}
+                >
+                  <span class="dot" />
+                  {g.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
+    )}
 
     <main class="container">
       <slot />
@@ -299,13 +347,93 @@ const gaId = 'G-KHSYWLH397';
       .brand:hover { text-decoration: none; }
       .brand-word { white-space: nowrap; }
       .brand-word .accent { color: var(--brand); }
-      .site-header nav { display: flex; gap: 0.2rem; flex-wrap: wrap; }
-      .site-header nav a {
+      /* ── primary nav: one categorised dropdown, zero JS ───────────── */
+      .site-header nav.primary { display: flex; align-items: center; gap: 0.2rem; }
+      .site-header nav.primary > a,
+      .navdrop > summary {
         color: var(--muted); font-size: 0.92rem; font-weight: 600;
         padding: 0.4rem 0.8rem; border-radius: var(--radius-pill);
         transition: color 0.15s ease, background 0.15s ease;
+        cursor: pointer; list-style: none; white-space: nowrap;
       }
-      .site-header nav a:hover { color: var(--fg); background: var(--bg-soft); text-decoration: none; }
+      .navdrop > summary::-webkit-details-marker { display: none; }
+      .site-header nav.primary > a:hover,
+      .navdrop > summary:hover { color: var(--fg); background: var(--bg-soft); text-decoration: none; }
+      .navdrop[open] > summary { color: var(--fg); background: var(--bg-soft); }
+      .navdrop > summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+      .caret {
+        display: inline-block; width: 0; height: 0; margin-left: 0.4rem;
+        border-left: 4px solid transparent; border-right: 4px solid transparent;
+        border-top: 5px solid currentColor; vertical-align: middle;
+        transition: transform 0.15s ease;
+      }
+      .navdrop[open] .caret { transform: rotate(180deg); }
+
+      .navdrop { position: relative; }
+      .drop {
+        position: absolute; top: calc(100% + 8px); right: 0; z-index: 40;
+        min-width: 280px; padding: 0.9rem 1rem 0.7rem;
+        background: var(--card); border: 1px solid var(--line);
+        border-radius: var(--radius-sm); box-shadow: var(--shadow-lg);
+      }
+      .drop-group + .drop-group { margin-top: 0.8rem; }
+      .drop-h {
+        margin: 0 0 0.35rem; font-size: 0.68rem; font-weight: 700;
+        text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted);
+      }
+      .drop ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.1rem; }
+      .drop ul a {
+        display: flex; align-items: center; gap: 0.5rem;
+        padding: 0.4rem 0.5rem; border-radius: 8px;
+        color: var(--fg); font-size: 0.92rem; font-weight: 600;
+      }
+      .drop ul a:hover { background: var(--bg-soft); text-decoration: none; }
+      .drop ul a[aria-current='page'] { background: var(--brand-soft); }
+      .drop-name { flex: 1 1 auto; }
+      .drop-cta { font-size: 0.74rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
+      .drop-all {
+        display: block; margin-top: 0.8rem; padding-top: 0.7rem;
+        border-top: 1px solid var(--line);
+        font-size: 0.84rem; font-weight: 700; color: var(--brand);
+      }
+      .dot {
+        width: 9px; height: 9px; border-radius: 50%;
+        background: var(--acc, var(--brand)); flex: 0 0 auto;
+      }
+
+      /* ── second layer: games in the current category (not sticky) ──── */
+      .gamebar { border-bottom: 1px solid var(--line); background: var(--bg); }
+      .gamebar-inner {
+        display: flex; align-items: center; gap: 0.6rem;
+        padding-top: 0.45rem; padding-bottom: 0.45rem; flex-wrap: wrap;
+      }
+      .gamebar-label {
+        font-size: 0.66rem; font-weight: 700; text-transform: uppercase;
+        letter-spacing: 0.09em; color: var(--muted); flex: 0 0 auto;
+      }
+      .gamebar ul {
+        list-style: none; margin: 0; padding: 0;
+        display: flex; flex-wrap: wrap; gap: 0.3rem;
+      }
+      .gamebar a {
+        display: inline-flex; align-items: center; gap: 0.4rem;
+        padding: 0.3rem 0.7rem; border-radius: var(--radius-pill);
+        font-size: 0.86rem; font-weight: 600; color: var(--muted);
+        border: 1px solid transparent;
+      }
+      .gamebar a:hover { color: var(--fg); background: var(--bg-soft); text-decoration: none; }
+      .gamebar a.current {
+        color: var(--fg); background: var(--card);
+        border-color: color-mix(in srgb, var(--acc) 40%, var(--line));
+        box-shadow: var(--shadow-sm);
+      }
+      @media (max-width: 520px) {
+        /* Tighter chips keep the strip to two rows on a phone. It is not sticky,
+           so it costs the first screen only. */
+        .gamebar-inner { gap: 0.4rem; }
+        .gamebar a { font-size: 0.8rem; padding: 0.24rem 0.55rem; }
+        .drop { min-width: 0; left: 0; right: 0; }
+      }
 
       /* ── shared card + button primitives ──────────────────────────── */
       .card {
