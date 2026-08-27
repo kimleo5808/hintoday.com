@@ -1,0 +1,186 @@
+---
+// A Pips board, drawn as inline SVG.
+//
+//   solved={false}  the grid with its regions and rule badges — the puzzle as
+//                   it appears, so it is safe to show unprompted.
+//   solved={true}   the official solution: every domino outlined in place, with
+//                   its pips drawn dice-style.
+//
+// A Pips answer is a grid arrangement. Writing it out as coordinates would be
+// unreadable, which is why the pages ranking for this game hand you a clickable
+// widget or nothing at all.
+import { regionAt, badgeCell, type PipsLevel, type RuleType } from '../lib/pips';
+
+export interface Props {
+  level: PipsLevel;
+  solved?: boolean;
+  /** Rendered width in px. */
+  size?: number;
+}
+const { level, solved = false, size = 320 } = Astro.props;
+
+const CELL = 46;
+const GAP = 3;
+const step = CELL + GAP;
+const W = level.cols * step - GAP;
+const H = level.rows * step - GAP;
+
+const x = (col: number) => col * step;
+const y = (row: number) => row * step;
+
+// Tint by rule type, so the colours mean something and the legend is real.
+const TINT: Record<RuleType, string> = {
+  sum: '#fce7f3',
+  greater: '#dbeafe',
+  less: '#e0e7ff',
+  equals: '#dcfce7',
+  unequal: '#ffedd5',
+  empty: '#f1f5f9',
+};
+const EDGE: Record<RuleType, string> = {
+  sum: '#be185d',
+  greater: '#1d4ed8',
+  less: '#4338ca',
+  equals: '#15803d',
+  unequal: '#c2410c',
+  empty: '#94a3b8',
+};
+
+const cells = level.regions.flatMap((r) =>
+  r.cells.map(([row, col]) => ({ row, col, region: r })),
+);
+
+// Dice-style pip layout, in units of the cell (0–1).
+const PIPS: Record<number, [number, number][]> = {
+  0: [],
+  1: [[0.5, 0.5]],
+  2: [[0.3, 0.3], [0.7, 0.7]],
+  3: [[0.28, 0.28], [0.5, 0.5], [0.72, 0.72]],
+  4: [[0.3, 0.3], [0.7, 0.3], [0.3, 0.7], [0.7, 0.7]],
+  5: [[0.28, 0.28], [0.72, 0.28], [0.5, 0.5], [0.28, 0.72], [0.72, 0.72]],
+  6: [[0.3, 0.24], [0.3, 0.5], [0.3, 0.76], [0.7, 0.24], [0.7, 0.5], [0.7, 0.76]],
+};
+
+const label = solved
+  ? `The solved board: ${level.dominoes.length} dominoes placed`
+  : `Today's board: ${level.cellCount} squares, ${level.dominoes.length} dominoes to place`;
+---
+
+<svg
+  class:list={['pboard', { solved }]}
+  viewBox={`-6 -10 ${W + 12} ${H + 16}`}
+  role="img"
+  aria-label={label}
+  style={`--pb-w:${size}px`}
+>
+  <title>{label}</title>
+
+  {/* region cells */}
+  {
+    cells.map((c) => (
+      <rect
+        x={x(c.col)}
+        y={y(c.row)}
+        width={CELL}
+        height={CELL}
+        rx="7"
+        class="cell"
+        style={`--tint:${TINT[c.region.type]};--edge:${EDGE[c.region.type]}`}
+      />
+    ))
+  }
+
+  {/* rule badges, one per region */}
+  {
+    level.regions.filter((r) => r.type !== 'empty').map((r) => {
+      const [row, col] = badgeCell(r);
+      return (
+        <text
+          x={x(col) + 5}
+          y={y(row) + 12}
+          class="badge"
+          style={`--edge:${EDGE[r.type]}`}
+        >
+          {r.label}
+        </text>
+      );
+    })
+  }
+
+  {/* the answer: domino outlines then pips */}
+  {
+    solved &&
+      level.placements.map((p) => {
+        if (p.cells.length !== 2) return null;
+        const [[r1, c1], [r2, c2]] = p.cells;
+        const left = Math.min(c1, c2);
+        const top = Math.min(r1, r2);
+        const wide = c1 !== c2;
+        return (
+          <rect
+            x={x(left) + 3}
+            y={y(top) + 3}
+            width={(wide ? CELL * 2 + GAP : CELL) - 6}
+            height={(wide ? CELL : CELL * 2 + GAP) - 6}
+            rx="8"
+            class="domino"
+          />
+        );
+      })
+  }
+  {
+    solved &&
+      cells.map((c) => {
+        const v = level.values[`${c.row},${c.col}`];
+        if (v === undefined) return null;
+        return (
+          <g>
+            {(PIPS[v] ?? []).map(([px, py]) => (
+              <circle cx={x(c.col) + px * CELL} cy={y(c.row) + py * CELL} r="4" class="pip" />
+            ))}
+            {v === 0 && (
+              <text x={x(c.col) + CELL / 2} y={y(c.row) + CELL / 2} class="zero">0</text>
+            )}
+          </g>
+        );
+      })
+  }
+</svg>
+
+<style>
+  .pboard {
+    width: var(--pb-w, 320px);
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  .cell {
+    fill: var(--tint);
+    stroke: var(--edge);
+    stroke-width: 1.4;
+    stroke-opacity: 0.45;
+  }
+  .badge {
+    font-family: var(--font);
+    font-size: 11px;
+    font-weight: 800;
+    fill: var(--edge);
+  }
+  .domino {
+    fill: none;
+    stroke: var(--pip-ink);
+    stroke-width: 2.4;
+    opacity: 0.9;
+  }
+  .pip { fill: var(--pip-ink); }
+  .zero {
+    font-family: var(--font);
+    font-size: 13px;
+    font-weight: 700;
+    fill: var(--pip-ink);
+    opacity: 0.45;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+</style>

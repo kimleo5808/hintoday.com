@@ -110,6 +110,16 @@ export const games: Game[] = [
     accent: '#dc2626',
   },
   {
+    slug: 'pips',
+    name: 'Pips',
+    category: 'Logic & number games',
+    descriptor: 'Place dominoes to satisfy each region',
+    status: 'live',
+    href: '/nyt-pips-hints',
+    icon: 'domino',
+    accent: '#be185d',
+  },
+  {
     slug: 'tradle',
     name: 'Tradle',
     category: 'Geography games',

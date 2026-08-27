@@ -1,0 +1,165 @@
+---
+// Three-rung ladder for one Pips level. Rung 1 describes the rules in play,
+// rung 2 gives a single opening placement, rung 3 shows the solved board.
+//
+// Native <details> — works with JavaScript off.
+import PipsBoard from './PipsBoard.astro';
+import { ruleSummary, openingMove, totalPips, type PipsLevel, type LevelName } from '../lib/pips';
+
+export interface Props {
+  level: PipsLevel;
+  name: LevelName;
+  label: string;
+}
+const { level, name, label } = Astro.props;
+const rules = ruleSummary(level);
+const opening = openingMove(level);
+const pips = totalPips(level);
+---
+
+<ol class="steps">
+  <li>
+    <details class="hint">
+      <summary>
+        <span class="step-num">1</span>
+        <span class="step-label">
+          <span class="step-kicker">Hint 1 · spoiler-safe</span>
+          What the rules ask for
+        </span>
+      </summary>
+      <div class="hint-body">
+        <ul class="rules">
+          {rules.map((r) => (
+            <li>
+              <span class="rule-n">×{r.count}</span>
+              <span class="rule-t">Region {r.text}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="lede">
+          {level.dominoes.length} dominoes, {level.cellCount} squares, {pips} pips in total. Every
+          square gets filled and every domino gets used — there is nothing left over either way.
+        </p>
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint">
+      <summary>
+        <span class="step-num">2</span>
+        <span class="step-label">
+          <span class="step-kicker">Hint 2 · one move</span>
+          Where to start
+        </span>
+      </summary>
+      <div class="hint-body">
+        {opening ? (
+          <>
+            <p>
+              Place the <strong>{opening.domino[0]}–{opening.domino[1]}</strong> domino across the
+              squares at row {opening.cells[0][0] + 1}, column {opening.cells[0][1] + 1} and row{' '}
+              {opening.cells[1][0] + 1}, column {opening.cells[1][1] + 1}.
+            </p>
+            <p class="lede">{opening.why}</p>
+          </>
+        ) : (
+          <p>
+            No single square is forced on this board, so start from the tightest region — the one
+            with the fewest squares and the smallest target.
+          </p>
+        )}
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint reveal">
+      <summary>
+        <span class="step-num">3</span>
+        <span class="step-label">
+          <span class="step-kicker">Reveal · full solution</span>
+          The solved {label.toLowerCase()} board
+        </span>
+      </summary>
+      <div class="hint-body">
+        <p class="lede">
+          Every domino outlined where it belongs, with its pips. Check any region against its badge
+          and the numbers add up.
+        </p>
+        <PipsBoard level={level} solved size={name === 'hard' ? 420 : 340} />
+      </div>
+    </details>
+  </li>
+</ol>
+
+<style>
+  .steps { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; gap: 0.6rem; }
+  details.hint {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--card);
+    box-shadow: var(--shadow-sm);
+    border-left: 5px solid var(--line);
+  }
+  details.hint[open] { box-shadow: var(--shadow-md); }
+  .steps li:nth-child(1) details.hint { border-left-color: #fbcfe8; }
+  .steps li:nth-child(2) details.hint { border-left-color: var(--pip-hero-1); }
+  details.hint.reveal { border-left-color: var(--reveal); }
+
+  summary {
+    cursor: pointer;
+    padding: 0.8rem 1rem;
+    font-weight: 700;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  summary::-webkit-details-marker { display: none; }
+  .step-num {
+    flex: 0 0 auto;
+    width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--pip-soft);
+    color: var(--pip-ink);
+    font-weight: 800;
+    font-size: 0.94rem;
+  }
+  .reveal .step-num { background: var(--reveal-soft); color: #0b6b36; }
+  .step-label { display: flex; flex-direction: column; line-height: 1.2; }
+  .step-kicker {
+    font-size: 0.66rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+  }
+  .reveal .step-kicker { color: var(--reveal); }
+  summary::after { content: '＋'; margin-left: auto; color: var(--muted); font-weight: 700; }
+  details[open] > summary::after { content: '－'; }
+  summary:focus-visible { outline: 2px solid var(--pip); outline-offset: 2px; border-radius: var(--radius-sm); }
+
+  .hint-body { padding: 0 1rem 1rem 3.8rem; }
+  .lede { margin: 0.5rem 0 0; font-size: 0.94rem; color: var(--muted); }
+
+  .rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; }
+  .rules li { display: flex; align-items: baseline; gap: 0.55rem; font-size: 0.96rem; }
+  .rule-n {
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: 0.8rem;
+    color: var(--pip);
+    background: var(--pip-soft);
+    border-radius: var(--radius-pill);
+    padding: 0.1rem 0.45rem;
+    flex: 0 0 auto;
+  }
+
+  @media (max-width: 560px) {
+    .hint-body { padding-left: 1rem; }
+  }
+</style>

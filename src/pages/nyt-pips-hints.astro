@@ -1,0 +1,573 @@
+---
+// NYT Pips MONEY page.
+//
+// Keyword note: this cluster has no "answers" head term. The big numbers are
+// navigational — "pips nyt" 368K/KD76, "nyt pips" 135K/KD74 — and belong to the
+// NYT itself. The realistic informational target is "nyt pips hints" (12.1K,
+// KD 55), which is what this URL and H1 lead with. Smallest and hardest target
+// of batch 2; the reason to take it is that the game only launched in August
+// 2025 and the field is still young.
+//
+// The angle: a Pips answer is a grid arrangement. Writing it as coordinates is
+// unreadable, so every competitor either hands you a clickable widget or skips
+// the board entirely. We draw all three solved boards.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import PipsBoard from '../components/PipsBoard.astro';
+import PipsHints from '../components/PipsHints.astro';
+import Countdown from '../components/Countdown.astro';
+import AdSlot from '../components/AdSlot.astro';
+import {
+  getToday, allPuzzles, formatLongDate, formatShortDate,
+  LEVELS, LEVEL_LABEL, difficulty, totalPips, ruleSummary,
+} from '../lib/pips';
+
+const puzzle = getToday();
+const longDate = formatLongDate(puzzle.date);
+const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+  .format(new Date(`${puzzle.date}T00:00:00Z`));
+const updated = formatShortDate(puzzle.updatedAt);
+const diff = difficulty(puzzle);
+const easy = puzzle.levels.easy;
+const hard = puzzle.levels.hard;
+const recent = allPuzzles().slice(1, 10);
+const todayRules = ruleSummary(hard);
+
+const path = '/nyt-pips-hints';
+const title = `NYT Pips Hints & Answers Today (${shortDate})`;
+const description = `NYT Pips hints and solutions for all three boards — easy, medium and hard — for ${shortDate}, each drawn out with every domino in place.`;
+
+const faq = [
+  {
+    q: 'What are the NYT Pips hints for today?',
+    a: `Today (${longDate}) has three boards. The easy one places ${easy.dominoes.length} dominoes across ${easy.cellCount} squares; the hard one places ${hard.dominoes.length} across ${hard.cellCount}. Each board above opens with the rules in play, then a single opening move, then the full solution drawn out.`,
+  },
+  {
+    q: 'How do you play NYT Pips?',
+    a: 'You drop dominoes onto a grid until every square is covered. Coloured regions carry rules — a region may need its pips to add up to a number, to all match, to all differ, or to come in above or below a target. A placement is only valid if every region it touches still works.',
+  },
+  {
+    q: 'What do the symbols on a Pips region mean?',
+    a: 'A plain number means the pips in that region must add up to exactly that. "=" means every square in the region shows the same number, "≠" means they must all be different, and ">" or "<" set a floor or a ceiling on the total. Regions with no badge carry no rule at all.',
+  },
+  {
+    q: 'Are there three Pips puzzles every day?',
+    a: 'Yes — easy, medium and hard, each a separate board with its own dominoes and its own answer. The easy board is nearly always five dominoes; the hard board runs anywhere from eleven to sixteen.',
+  },
+  {
+    q: 'Is there only one solution to a Pips board?',
+    a: 'The published solution is the one the editors set, and it is the one shown here. Some boards admit an alternative arrangement that satisfies every region, so if your grid differs but every rule checks out, you solved it.',
+  },
+  {
+    q: 'Who makes NYT Pips?',
+    a: `Pips is edited by ${puzzle.editor ?? 'the New York Times Games team'} and launched in August 2025, making it the newest game in the NYT Games line-up.`,
+  },
+  {
+    q: 'What time does Pips reset?',
+    a: 'New boards go live each day at midnight Eastern Time. The countdown on this page tracks the next set.',
+  },
+  {
+    q: 'Do I have to use every domino?',
+    a: 'Yes. Every domino gets placed and every square gets covered — there is never a spare of either. That is the constraint most people forget, and it rules out a lot of otherwise tempting placements.',
+  },
+];
+
+const site = 'https://hintoday.com';
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `NYT Pips Hints & Answers – ${longDate}`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: new URL(path, site).href,
+  publisher: { '@type': 'Organization', name: 'HinToday' },
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'NYT Pips Hints', item: `${site}${path}` },
+  ],
+};
+const howToLd = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: 'How to solve an NYT Pips board',
+  description: 'Work from the most constrained region outward until every square is covered.',
+  step: [
+    { '@type': 'HowToStep', name: 'Find the forced squares', text: 'A region of one square with a fixed total has exactly one possible value. Start there.' },
+    { '@type': 'HowToStep', name: 'Check what the dominoes allow', text: 'Look at which dominoes actually contain that number. Often only one does.' },
+    { '@type': 'HowToStep', name: 'Work outward', text: 'Each placement fixes a neighbouring square, which narrows the next region.' },
+    { '@type': 'HowToStep', name: 'Count what is left', text: 'Every domino is used and every square is covered, so the leftovers have to fit exactly.' },
+  ],
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="nyt pips hints, nyt pips today, pips nyt, nyt pips answers, pips hints today, how to play pips nyt"
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(howToLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span> <span class="here">NYT Pips Hints</span>
+  </nav>
+
+  <article class="pip">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">NYT Pips · {longDate}</p>
+        <h1 class="hero-title">NYT Pips Hints</h1>
+        <p class="hero-date">Updated {updated} · three new boards every day</p>
+        <p class="hero-sub">
+          Rules first, then one opening move, then every domino drawn in place — separately for
+          the easy, medium and hard boards.
+        </p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#boards"><Icon name="unlock" size={18} /> Jump to the boards</a>
+          <a class="btn-hero-ghost" href="#easy">Start with easy →</a>
+        </div>
+      </div>
+      <div class="hero-board">
+        <PipsBoard level={easy} size={250} />
+        <p class="board-cap">Today's easy board — no spoilers</p>
+      </div>
+    </header>
+
+    <p class="authority">
+      <strong>NYT Pips</strong> is the New York Times' domino puzzle: drop dominoes onto a grid so
+      that every coloured region obeys the rule on it. Three boards ship daily — easy, medium and
+      hard — and this page covers all three. It is the newest game in the NYT line-up, launched in
+      August 2025.
+    </p>
+
+    <div class="facts" aria-label="Spoiler-free facts">
+      {
+        LEVELS.map((lvl) => (
+          <div class="fact">
+            <span class="fact-k">{LEVEL_LABEL[lvl]}</span>
+            <span class="fact-v">{puzzle.levels[lvl].dominoes.length}</span>
+            <span class="fact-s">dominoes</span>
+          </div>
+        ))
+      }
+      <div class="fact">
+        <span class="fact-k">Difficulty</span>
+        <span class="fact-v">{diff.score}/10</span>
+        <span class="fact-s">{diff.label.toLowerCase()}</span>
+      </div>
+    </div>
+
+    <section id="boards" aria-label="Today's boards">
+      {
+        LEVELS.map((lvl) => (
+          <section class="level-block" id={lvl}>
+            <div class="level-head">
+              <h2>Today's {LEVEL_LABEL[lvl]} Pips Board</h2>
+              <span class="level-meta">
+                {puzzle.levels[lvl].dominoes.length} dominoes · {puzzle.levels[lvl].cellCount} squares ·{' '}
+                {totalPips(puzzle.levels[lvl])} pips
+              </span>
+            </div>
+            <PipsBoard level={puzzle.levels[lvl]} size={lvl === 'hard' ? 400 : 320} />
+            <PipsHints level={puzzle.levels[lvl]} name={lvl} label={LEVEL_LABEL[lvl]} />
+          </section>
+        ))
+      }
+    </section>
+
+    <section class="cd-wrap" aria-label="Next puzzle">
+      <Countdown game="Pips" accent="#be185d" />
+    </section>
+
+    <AdSlot label="top" />
+
+    <section class="recent" aria-label="Recent puzzles">
+      <h2>Recent Pips Boards</h2>
+      <p class="lead-p">The last {recent.length} days, sized by the hard board.</p>
+      <ul class="rgrid">
+        {
+          recent.map((p) => (
+            <li class="rcard">
+              <span class="rc-n">{p.levels.hard.dominoes.length}d</span>
+              <span class="rc-body">
+                <span class="rc-date">{formatLongDate(p.date)}</span>
+                <span class="rc-meta">
+                  easy {p.levels.easy.dominoes.length} · medium {p.levels.medium.dominoes.length} · hard {p.levels.hard.dominoes.length}
+                </span>
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <div class="divider" role="presentation"><span>Pips guide</span></div>
+
+    <section class="guide measure" aria-label="What is Pips">
+      <h2>What Is NYT Pips?</h2>
+      <p class="pull">
+        Pips is a daily domino puzzle from the New York Times. You are given a grid split into
+        coloured regions and a set of dominoes, and you place every domino so that each region
+        satisfies the rule printed on it. Every square gets covered and every domino gets used.
+      </p>
+      <p>
+        It arrived in August 2025 and is the only number-led game in the NYT Games app — the rest
+        are built on words. That makes it a different kind of daily habit: there is no vocabulary
+        to fall back on, just constraint and deduction. If you have played Sudoku or Kakuro the
+        feeling will be familiar, though Pips is far shorter.
+      </p>
+      <h3>A short game with a long tail</h3>
+      <p>
+        The appeal is the shape of the difficulty curve. An easy board is solved almost by
+        inspection; a hard one asks you to hold three or four half-deductions in your head at once
+        and then find the placement that resolves them together. That is a lot of range for a game
+        that fits in a coffee break, and it is why the help people look for here is usually not the
+        whole answer — just the one placement that unlocks the rest.
+      </p>
+      <h3>Three boards, not one</h3>
+      <p>
+        Unlike Wordle or Connections, Pips ships three separate puzzles a day. The easy board is
+        almost always five dominoes and takes a minute; the hard board runs from eleven to sixteen
+        and can take considerably longer. Most people play all three, which is why the NYT Pips
+        hints on this page are split by board rather than merged.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="The rules">
+      <h2>What Each Region Symbol Means</h2>
+      <p>
+        Every coloured region carries a rule, and reading them correctly is most of the game.
+        There are five, plus regions with no rule at all.
+      </p>
+      <ul class="rule-legend">
+        <li><span class="rl-badge rl-sum">4</span><span><strong>A number</strong> — the pips in this region must add up to exactly that.</span></li>
+        <li><span class="rl-badge rl-eq">=</span><span><strong>Equals</strong> — every square in the region shows the same number.</span></li>
+        <li><span class="rl-badge rl-uneq">≠</span><span><strong>Not equal</strong> — every square shows a different number.</span></li>
+        <li><span class="rl-badge rl-gt">&gt;5</span><span><strong>Greater than</strong> — the region's total must come in above the number.</span></li>
+        <li><span class="rl-badge rl-lt">&lt;7</span><span><strong>Less than</strong> — the total must stay below it.</span></li>
+        <li><span class="rl-badge rl-none">—</span><span><strong>No badge</strong> — the region carries no rule; anything can sit there.</span></li>
+      </ul>
+      <p>
+        Today's hard board leans on{' '}
+        {todayRules.map((r, i) => (
+          <>{i > 0 && (i === todayRules.length - 1 ? ' and ' : ', ')}<strong>{r.count}</strong> region{r.count === 1 ? '' : 's'} that {r.text}</>
+        ))}.
+      </p>
+      <h3>The rule people misread</h3>
+      <p>
+        "Equals" and a plain number look similar but demand opposite things. A region marked 6
+        might hold a 2 and a 4; a region marked "=" holding two squares must hold the same value
+        twice, whatever it is. Getting those two confused is the single most common way a board
+        goes wrong late.
+      </p>
+    </section>
+
+    <AdSlot label="mid" />
+
+    <section class="guide measure" aria-label="Tactics">
+      <h2>6 Ways to Crack a Pips Board Faster</h2>
+      <p>
+        These are the habits that shorten a solve, roughly in the order to reach for them. Work
+        through them before you scroll back up for the NYT Pips hints — most boards give way to the
+        first two on their own.
+      </p>
+      <ol class="tactics">
+        <li>
+          <strong>Start where there is no choice.</strong> A single-square region with a fixed
+          total has exactly one possible value. Every board has one or two, and they anchor
+          everything else.
+        </li>
+        <li>
+          <strong>Read the dominoes, not just the grid.</strong> If a square must be a 6, check how
+          many of today's dominoes even contain a 6. Often the answer is one.
+        </li>
+        <li>
+          <strong>Use the "≠" regions as filters.</strong> A five-square region where everything
+          differs consumes five distinct values, which tells you a great deal about what is left
+          for everywhere else.
+        </li>
+        <li>
+          <strong>Count the total.</strong> All the pips on all the dominoes have to land somewhere.
+          Sum the fixed-total regions and compare — the gap tells you what the unconstrained squares
+          must absorb.
+        </li>
+        <li>
+          <strong>Watch orientation, not just position.</strong> A domino can go either way round.
+          Half the failed placements people make are the right domino facing the wrong direction.
+        </li>
+        <li>
+          <strong>Do the easy board first.</strong> It uses the same rule types as the hard one at a
+          quarter of the size, so it is the fastest way to warm up on the day's particular mix.
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide measure" aria-label="Why hard is harder">
+      <h2>Why the Hard Board Takes So Much Longer</h2>
+      <p>
+        The jump from easy to hard is not gentle. Across the boards we track, easy is fixed at five
+        dominoes and ten squares while hard runs between eleven and sixteen dominoes over twenty-two
+        to thirty-two squares — three times the board, and far more than three times the work.
+      </p>
+      <p>
+        The reason is that difficulty in Pips comes from interaction, not size. On a small board
+        most regions touch one or two others, so a deduction stays local: fix a square, place a
+        domino, move on. On a large board a single placement can constrain four regions at once,
+        and the wrong one does not fail immediately — it fails six moves later, when a region you
+        had not looked at turns out to be unsatisfiable. That is the experience people describe as
+        getting stuck, and it is really a bookkeeping problem rather than a logic one.
+      </p>
+      <h3>What that means for how you play it</h3>
+      <p>
+        On the hard board, resist placing anything you are not certain about. A forced square is
+        worth more than three plausible ones, because a plausible placement you later have to undo
+        takes every deduction built on top of it with it. Working only from certainties is slower
+        for the first minute and much faster overall.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="Common mistakes">
+      <h2>Common Pips Mistakes</h2>
+      <ul class="tips">
+        <li>
+          <strong>Treating "=" as a total.</strong> A region marked "=" wants matching numbers, not
+          a matching sum. This is the error that survives longest, because the board stays legal
+          until the very end.
+        </li>
+        <li>
+          <strong>Forgetting a domino can flip.</strong> Every piece has two orientations. If a
+          placement nearly works, try it the other way round before discarding it.
+        </li>
+        <li>
+          <strong>Leaving the unconstrained squares till last.</strong> Regions with no badge still
+          have to be covered, and they still consume dominoes. They are not spare space.
+        </li>
+        <li>
+          <strong>Ignoring the pip budget.</strong> The total number of pips is fixed before you
+          start. If your fixed-total regions already account for most of it, the rest of the board
+          has to be very low — that alone rules out whole sets of placements.
+        </li>
+        <li>
+          <strong>Starting with the hard board.</strong> The easy board uses the same rule mix at a
+          quarter of the size. Playing it first tells you what kind of day it is.
+        </li>
+      </ul>
+    </section>
+
+    <section class="guide measure" aria-label="Comparison">
+      <h2>Pips vs the Rest of NYT Games</h2>
+      <p>
+        Pips is the outlier in the NYT Games line-up, and it draws a different crowd for it.
+      </p>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead><tr><th scope="col">Game</th><th scope="col">Built on</th><th scope="col">Puzzles per day</th><th scope="col">Can you lose?</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Pips</th><td>Numbers and logic</td><td>Three</td><td>No — you can undo freely</td></tr>
+            <tr><th scope="row">Wordle</th><td>Vocabulary</td><td>One</td><td>Yes — six guesses</td></tr>
+            <tr><th scope="row">Connections</th><td>Association</td><td>One</td><td>Yes — four mistakes</td></tr>
+            <tr><th scope="row">Strands</th><td>Word search</td><td>One</td><td>No</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        If the word games are more your thing, here are{' '}
+        <a href="/connections-answer-today">today's Connections answer</a>,{' '}
+        <a href="/strands-answers-today">today's Strands answers</a>, and{' '}
+        <a href="/letter-boxed-answers">today's Letter Boxed answer</a>.
+      </p>
+    </section>
+
+    <section class="guide faq measure" aria-label="FAQ">
+      <h2>NYT Pips FAQ</h2>
+      <div class="faq-list">
+        {faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}
+      </div>
+    </section>
+
+    <footer class="byline">
+      <p>
+        <strong>HinToday Puzzle Desk</strong> — we publish NYT Pips hints every day for all three
+        boards, with each solution drawn out rather than written as coordinates. Board layouts and
+        solutions come from the puzzle's own data. Updated {updated}.
+      </p>
+    </footer>
+
+    <nav class="more" aria-label="More daily answers">
+      <ul>
+        <li><a href="/connections-answer-today">Today's Connections answer</a></li>
+        <li><a href="/strands-answers-today">Today's Strands answers</a></li>
+        <li><a href="/letter-boxed-answers">Today's Letter Boxed answer</a></li>
+        <li><a href="/">All of today's puzzle answers</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .hero-eyebrow, .hero-title, .hero-date, .hero-sub, .hero-cta { animation: ht-fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .hero-eyebrow { animation-delay: 0.05s; } .hero-title { animation-delay: 0.12s; } .hero-date { animation-delay: 0.2s; } .hero-sub { animation-delay: 0.27s; } .hero-cta { animation-delay: 0.34s; }
+    @keyframes ht-fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+    /* Pips rose — eleventh accent, and the first in Logic & number games. */
+    .pip {
+      --pip: #be185d;
+      --pip-hero-1: #e11d48;
+      --pip-hero-2: #9f1239;
+      --pip-soft: #fdf2f8;
+      --pip-ink: #4c0519;
+    }
+
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--pip); } .crumbs .here { color: var(--fg); }
+
+    .authority { max-width: 66ch; color: var(--muted); font-size: 0.98rem; margin: 0 0 0.4rem; }
+    .authority strong { color: var(--fg); }
+
+    .hero {
+      margin: 0.8rem 0 1rem;
+      padding: clamp(1.6rem, 4vw, 2.6rem);
+      border-radius: 26px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--pip-hero-1), var(--pip-hero-2));
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: clamp(1rem, 3vw, 2.4rem);
+      align-items: center;
+    }
+    /* faint pip dots — the game's own motif */
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0; pointer-events: none; opacity: 0.2;
+      background-image: radial-gradient(rgba(255,255,255,0.7) 1.4px, transparent 1.6px);
+      background-size: 22px 22px;
+    }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.22), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.74rem; font-weight: 700; opacity: 0.92; margin: 0 0 0.7rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-date { font-family: var(--font-mono); font-size: 0.86rem; opacity: 0.85; margin: 0 0 1rem; }
+    .hero-sub { font-size: 1.05rem; opacity: 0.96; margin: 0 0 1.4rem; max-width: 46ch; }
+    .hero-cta { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: #fff; color: var(--pip-ink); font-weight: 700;
+      padding: 0.72rem 1.25rem; border-radius: var(--radius-pill); box-shadow: var(--shadow-md);
+    }
+    .btn-primary:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-hero-ghost {
+      display: inline-flex; align-items: center;
+      padding: 0.72rem 1.15rem; border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(255,255,255,0.5); color: #fff; font-weight: 700;
+    }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .hero-board { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+    .board-cap { margin: 0; font-size: 0.74rem; color: rgba(255,255,255,0.85); font-family: var(--font-mono); }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 1rem; padding: 1.4rem 1.2rem; }
+      .hero-sub { margin-bottom: 1rem; font-size: 1rem; }
+    }
+
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 1.2rem 0 1.6rem; }
+    .fact {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 0.8rem 0.9rem; box-shadow: var(--shadow-sm); text-align: center;
+    }
+    .fact-k { display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+    .fact-v { display: block; margin-top: 0.2rem; font-family: var(--font-mono); font-size: 1.5rem; font-weight: 800; color: var(--pip-ink); line-height: 1.1; }
+    .fact-s { display: block; font-size: 0.7rem; color: var(--muted); }
+    @media (max-width: 560px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+
+    .level-block {
+      border: 1px solid var(--line); border-radius: var(--radius); background: var(--card);
+      box-shadow: var(--shadow-md); padding: clamp(1.1rem, 3vw, 1.6rem);
+      margin: 0 0 1.2rem; scroll-margin-top: 80px;
+    }
+    .level-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .level-head h2 { margin: 0; scroll-margin-top: 80px; }
+    .level-meta { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
+
+    .recent { margin: 2.2rem 0 0; }
+    .lead-p { color: var(--muted); margin: 0.3rem 0 0; max-width: 68ch; }
+    .rgrid { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0.7rem; }
+    .rcard {
+      display: flex; align-items: center; gap: 0.8rem;
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 0.75rem 0.9rem; box-shadow: var(--shadow-sm);
+    }
+    .rc-n {
+      flex: 0 0 auto; font-family: var(--font-mono); font-weight: 800; font-size: 0.82rem;
+      color: var(--pip-ink); background: var(--pip-soft); border-radius: var(--radius-pill); padding: 0.2rem 0.55rem;
+    }
+    .rc-body { display: flex; flex-direction: column; min-width: 0; }
+    .rc-date { font-weight: 700; font-size: 0.9rem; }
+    .rc-meta { font-size: 0.78rem; color: var(--muted); font-family: var(--font-mono); }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 3rem 0 1rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; background: var(--line); flex: 1; }
+    .divider span { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+
+    .guide h2 { scroll-margin-top: 80px; }
+    .guide h3 { margin: 1.6rem 0 0.3rem; color: var(--pip-ink); }
+    .pull {
+      font-size: 1.12rem; line-height: 1.55; color: var(--fg);
+      border-left: 4px solid var(--pip-hero-1); padding-left: 1rem; margin: 1rem 0 1.2rem;
+    }
+    .tactics { margin: 1.2rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.75rem; }
+    .tactics li::marker { color: var(--pip); font-weight: 800; }
+    .tactics strong { color: var(--pip-ink); }
+    .tips { margin: 1.1rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.7rem; }
+    .tips li::marker { color: var(--pip); }
+    .tips strong { color: var(--pip-ink); }
+
+    .rule-legend { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; gap: 0.55rem; }
+    .rule-legend li { display: flex; align-items: flex-start; gap: 0.7rem; font-size: 0.98rem; }
+    .rl-badge {
+      flex: 0 0 auto; width: 36px; height: 30px; display: grid; place-items: center;
+      border-radius: 7px; font-weight: 800; font-size: 0.9rem; border: 1.4px solid;
+    }
+    .rl-sum { background: #fce7f3; border-color: #be185d; color: #be185d; }
+    .rl-eq { background: #dcfce7; border-color: #15803d; color: #15803d; }
+    .rl-uneq { background: #ffedd5; border-color: #c2410c; color: #c2410c; }
+    .rl-gt { background: #dbeafe; border-color: #1d4ed8; color: #1d4ed8; }
+    .rl-lt { background: #e0e7ff; border-color: #4338ca; color: #4338ca; }
+    .rl-none { background: #f1f5f9; border-color: #94a3b8; color: #94a3b8; }
+
+    .cmp-wrap { overflow-x: auto; margin: 1.2rem 0 0; }
+    .cmp { border-collapse: collapse; width: 100%; min-width: 540px; font-size: 0.95rem; }
+    .cmp th, .cmp td { text-align: left; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--line); }
+    .cmp thead th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .cmp tbody th { font-weight: 700; color: var(--pip-ink); }
+
+    .faq-list { display: grid; gap: 0.55rem; margin-top: 1rem; }
+    .faq-item { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); }
+    .faq-item summary { cursor: pointer; padding: 0.85rem 1rem; font-weight: 700; list-style: none; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; float: right; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-item summary:focus-visible { outline: 2px solid var(--pip); outline-offset: 2px; border-radius: var(--radius-sm); }
+    .faq-body { padding: 0 1rem 1rem; color: var(--muted); }
+
+    .byline { margin: 2.6rem 0 0; padding: 1.1rem 1.2rem; background: var(--bg-soft); border-radius: var(--radius-sm); }
+    .byline p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .byline strong { color: var(--fg); }
+    .more { margin: 1.6rem 0 3rem; }
+    .more ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; }
+    .more a { font-weight: 600; color: var(--pip); }
+  </style>
+</BaseLayout>
