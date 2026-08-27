@@ -1,0 +1,361 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3025,
+  "date": "2026-08-19",
+  "displayWeekday": "Wednesday",
+  "nytId": 27767,
+  "editor": "Sam Ezersky",
+  "centerLetter": "v",
+  "outerLetters": [
+    "e",
+    "l",
+    "n",
+    "o",
+    "p",
+    "r"
+  ],
+  "validLetters": [
+    "v",
+    "e",
+    "l",
+    "n",
+    "o",
+    "p",
+    "r"
+  ],
+  "answers": [
+    {
+      "word": "eleven",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cricket team of eleven players. Hence first eleven - the team of best cricket players (at a school), second eleven…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "elver",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "envelop",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "envelope",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A paper or cardboard wrapper used to enclose small, flat items, especially letters, for mailing.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "even",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(diminutive) An even number.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "evener",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who, or that which, makes even.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "ever",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Occurring at any time, occurring even but once during a timespan.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "evolve",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move in regular procession through a system.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "levee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An embankment to prevent inundation; as, the levees along the Mississippi.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "level",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tool for finding whether a surface is level, or for creating a horizontal or vertical line of reference.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "leveler",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "lever",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(except in generalized senses below) A crowbar.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "love",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Strong affection.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "lovelorn",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who is lovelorn.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "lover",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who loves and cares for another person in a romantic way; a sweetheart, love, soulmate, boyfriend, girlfriend or…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "nerve",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bundle of neurons with their connective tissue sheaths, blood vessels and lymphatics.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "never",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "At no time; on no occasion; in no circumstance.",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "word": "novel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Newly made, formed or evolved; having no precedent; of recent origin; new.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "oven",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A chamber used for baking or heating.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "over",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A set of six legal balls bowled.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "peeve",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "plover",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "popover",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "prove",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To proofread.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "proven",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To proofread.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "provolone",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "reeve",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "reprove",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To express disapproval.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "revel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An instance of merrymaking; a celebration.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "reveler",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who attends revels; a partygoer.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "revere",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A revers",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "revolve",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The rotation of part of the scenery within a theatrical production.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "revolver",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "rollover",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The process of incrementing, especially back to an initial value.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "rove",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A copper washer upon which the end of a nail is clinched in boatbuilding.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "rover",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually in the plural) A randomly selected target.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "veep",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "veer",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To let out (a sail-line), to allow (a sheet) to run out.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "veneer",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "verve",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Excitement of imagination such as that which animates a poet, artist, or musician, in composing or performing",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "vole",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of a large number of species of small rodents of the subfamily Arvicolinae of the family Cricetidae which are…",
+      "partOfSpeech": "noun"
+    }
+  ],
+  "totalWords": 41,
+  "totalPoints": 211,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-08-27T02:00:37.039Z"
+}

@@ -1,0 +1,120 @@
+---
+// Signature element: the seven-letter hive, drawn as inline SVG (no images, no JS).
+// Flat-top hexagons on a honeycomb lattice — centre cell filled (it's the letter
+// every word must contain), outer ring outlined.
+//
+// Geometry: circumradius R, neighbour centres one edge-spacing away at 30° steps,
+// which puts two cells directly above/below and four on the diagonals — the same
+// arrangement as the real hive.
+interface Props {
+  centre: string;
+  outer: string[];
+  /** Rendered size in px (width). The viewBox scales to it. */
+  size?: number;
+  /** Width on narrow screens. Defaults to ~70% of `size`. */
+  mobileSize?: number;
+  /** Slow breathing glow on the centre cell. */
+  animate?: boolean;
+}
+const { centre, outer, size = 240, mobileSize, animate = true } = Astro.props;
+const small = mobileSize ?? Math.round(size * 0.7);
+
+const R = 34;
+const D = Math.sqrt(3) * R * 1.06; // edge spacing + a hairline gap
+
+/** Flat-top hexagon path centred on (cx, cy). */
+function hex(cx: number, cy: number): string {
+  return Array.from({ length: 6 }, (_, i) => {
+    const a = (Math.PI / 180) * (60 * i);
+    return `${(cx + R * Math.cos(a)).toFixed(2)},${(cy + R * Math.sin(a)).toFixed(2)}`;
+  }).join(' ');
+}
+
+// Six neighbours at 30°, 90°, 150°, 210°, 270°, 330°, starting top-left and
+// running clockwise so the letters read in a stable order.
+const ring = [150, 90, 30, 330, 270, 210].map((deg) => {
+  const a = (Math.PI / 180) * deg;
+  return { x: +(D * Math.cos(a)).toFixed(2), y: +(D * Math.sin(a)).toFixed(2) };
+});
+
+const letters = outer.slice(0, 6);
+const label = `Today's Spelling Bee letters: ${centre} in the centre, with ${letters.join(', ')}`;
+---
+
+<svg
+  class:list={['hive', { animate }]}
+  viewBox="-92 -96 184 192"
+  role="img"
+  aria-label={label}
+  style={`--hive-w:${size}px;--hive-w-sm:${small}px`}
+>
+  <title>{label}</title>
+  <g class="ring">
+    {
+      ring.map((p, i) => (
+        <g>
+          <polygon points={hex(p.x, p.y)} />
+          <text x={p.x} y={p.y}>{letters[i] ?? ''}</text>
+        </g>
+      ))
+    }
+  </g>
+  <g class="centre">
+    <polygon points={hex(0, 0)} />
+    <text x="0" y="0">{centre}</text>
+  </g>
+</svg>
+
+<style>
+  .hive {
+    width: var(--hive-w, 240px);
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  .hive text {
+    font-family: var(--font);
+    font-size: 30px;
+    font-weight: 800;
+    text-anchor: middle;
+    dominant-baseline: central;
+    letter-spacing: 0.02em;
+    user-select: none;
+  }
+  .ring polygon {
+    fill: #ffffff;
+    stroke: var(--bee);
+    stroke-width: 2;
+    stroke-opacity: 0.55;
+  }
+  .ring text {
+    fill: var(--bee-ink);
+  }
+  .centre polygon {
+    fill: var(--bee-hero-2);
+    stroke: var(--bee-hero-2);
+    stroke-width: 2;
+  }
+  .centre text {
+    fill: #ffffff;
+  }
+
+  /* The centre letter is the one rule of the game — give it a slow pulse. */
+  .animate .centre {
+    transform-origin: center;
+    animation: bee-pulse 3.6s ease-in-out infinite;
+  }
+  @keyframes bee-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.92; transform: scale(1.035); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .animate .centre { animation: none; }
+  }
+  /* The hive is a supporting visual on phones — the headline and stats come first. */
+  @media (max-width: 720px) {
+    .hive { width: var(--hive-w-sm, var(--hive-w, 240px)); }
+    .hive text { font-size: 32px; }
+  }
+</style>

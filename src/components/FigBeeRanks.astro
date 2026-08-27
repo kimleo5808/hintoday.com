@@ -1,0 +1,56 @@
+---
+// SVG figure: the rank ladder as a rising staircase, with today's real point
+// thresholds under each step. Genius and Queen Bee are the two anyone talks
+// about, so they get the solid treatment.
+import type { Rank } from '../lib/spelling-bee';
+interface Props {
+  ranks: Rank[];
+}
+const { ranks } = Astro.props;
+
+const stepW = 46;
+const baseY = 118;
+const maxH = 92;
+const width = ranks.length * stepW + 8;
+const height = 172;
+---
+
+<figure class="fig">
+  <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Spelling Bee rank ladder from Beginner to Queen Bee with today's point thresholds">
+    <title>Rank ladder with today's point thresholds</title>
+    {
+      ranks.map((r, i) => {
+        const h = Math.max(9, Math.round((i / (ranks.length - 1)) * maxH) + 9);
+        const x = i * stepW + 4;
+        const top = baseY - h;
+        const strong = r.name === 'Genius' || r.name === 'Queen Bee';
+        return (
+          <g>
+            <rect x={x} y={top} width={stepW - 7} height={h} rx="4" class:list={['step', { strong }]} />
+            <text class:list={['name', { strong }]} x={x + (stepW - 7) / 2} y={top - 6}>{r.name}</text>
+            <text class="pts" x={x + (stepW - 7) / 2} y={baseY + 16}>{r.points}</text>
+            <text class="pct" x={x + (stepW - 7) / 2} y={baseY + 30}>{Math.round(r.pct * 100)}%</text>
+          </g>
+        );
+      })
+    }
+    <line x1="0" y1={baseY + 1} x2={width} y2={baseY + 1} class="rule" />
+  </svg>
+  <figcaption>Point thresholds shown are today's actual numbers, not generic percentages.</figcaption>
+</figure>
+
+<style>
+  .fig { margin: 1.2rem 0 0; overflow-x: auto; }
+  .fig svg { width: 100%; min-width: 470px; height: auto; display: block; }
+  .step { fill: var(--bee); opacity: 0.28; }
+  .step.strong { opacity: 1; }
+  .name {
+    font-size: 9px; font-weight: 700; fill: var(--muted); font-family: var(--font);
+    text-anchor: middle; letter-spacing: 0.01em;
+  }
+  .name.strong { fill: var(--bee-ink); }
+  .pts { font-size: 11px; font-weight: 800; fill: var(--fg); font-family: var(--font-mono); text-anchor: middle; }
+  .pct { font-size: 9px; fill: var(--muted); font-family: var(--font); text-anchor: middle; }
+  .rule { stroke: var(--line); stroke-width: 1.5; }
+  figcaption { margin: 0.55rem 0 0; font-size: 0.86rem; color: var(--muted); }
+</style>

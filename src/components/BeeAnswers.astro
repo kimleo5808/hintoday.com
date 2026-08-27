@@ -1,0 +1,168 @@
+---
+// The full answer list: pangrams first, then every word grouped by length,
+// each with its score and a plain-English definition.
+//
+// The definitions are the differentiator — the pages ranking for this keyword
+// either dump a bare word list or, worse, redact the definitions behind dots.
+// Ours are rendered into the HTML (visually gated by <details>, never fetched
+// client-side) so search engines can read them.
+import { byLength, pangrams, type SpellingBeePuzzle } from '../lib/spelling-bee';
+
+export interface Props {
+  puzzle: SpellingBeePuzzle;
+}
+const { puzzle } = Astro.props;
+const pans = pangrams(puzzle);
+const groups = byLength(puzzle);
+---
+
+<div class="answers">
+  <section class="pan-block" aria-label="Today's pangrams">
+    <h3 class="blk-h">
+      <span class="hex" aria-hidden="true"></span>
+      {pans.length === 1 ? 'The pangram' : `The ${pans.length} pangrams`}
+    </h3>
+    <ul class="pan-list">
+      {
+        pans.map((a) => (
+          <li class="pan">
+            <div class="pan-top">
+              <span class="pan-w">{a.word}</span>
+              <span class="pan-pts">{a.points} pts</span>
+              {a.perfect && <span class="pan-badge">perfect</span>}
+            </div>
+            {a.definition && <p class="pan-def">{a.definition}</p>}
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  {
+    groups.map((g) => (
+      <section class="len-block">
+        <h3 class="blk-h">
+          {g.length}-letter words
+          <span class="blk-n">{g.words.length}</span>
+        </h3>
+        <ul class="word-list">
+          {g.words.map((a) => (
+            <li class:list={['word', { isPan: a.pangram }]}>
+              <span class="w">{a.word}</span>
+              <span class="pts">{a.points}</span>
+              <span class="def">
+                {a.partOfSpeech && <em class="pos">{a.partOfSpeech}</em>}
+                {a.definitionBase && <span class="from">from {a.definitionBase}:</span>}
+                {a.definition ?? <span class="nodef">no dictionary entry</span>}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</div>
+
+<style>
+  .answers { display: grid; gap: 1.5rem; margin: 1.1rem 0 0; }
+
+  .blk-h {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--bee-ink);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .blk-n {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--bee);
+    background: var(--bee-soft);
+    border-radius: var(--radius-pill);
+    padding: 0.12rem 0.5rem;
+  }
+  .hex {
+    width: 13px;
+    height: 15px;
+    background: var(--bee-hero-2);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    flex: 0 0 auto;
+  }
+
+  /* Pangram card — the only place the honeycomb clip-path is used, so it stays
+     a signature rather than a gimmick. */
+  .pan-block { }
+  .pan-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+  .pan {
+    background: linear-gradient(135deg, var(--bee-soft), #ffffff 70%);
+    border: 1.5px solid color-mix(in srgb, var(--bee) 35%, #ffffff);
+    border-radius: var(--radius-sm);
+    padding: 0.85rem 1rem;
+  }
+  .pan-top { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+  .pan-w {
+    font-family: var(--font-mono);
+    font-size: 1.32rem;
+    font-weight: 800;
+    color: var(--bee-ink);
+    letter-spacing: 0.02em;
+  }
+  .pan-pts {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--bee);
+  }
+  .pan-badge {
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #ffffff;
+    background: var(--bee-hero-2);
+    border-radius: var(--radius-pill);
+    padding: 0.16rem 0.5rem;
+  }
+  .pan-def { margin: 0.35rem 0 0; font-size: 0.92rem; color: var(--muted); }
+
+  .word-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; }
+  .word {
+    display: grid;
+    grid-template-columns: minmax(96px, auto) 34px 1fr;
+    align-items: baseline;
+    gap: 0.7rem;
+    padding: 0.45rem 0.6rem;
+    border-radius: 8px;
+  }
+  .word:nth-child(odd) { background: var(--bg-soft); }
+  .word.isPan { background: var(--bee-soft); }
+  .w {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--fg);
+  }
+  .word.isPan .w { color: var(--bee-ink); }
+  .pts {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--bee);
+    text-align: right;
+  }
+  .def { font-size: 0.9rem; color: var(--muted); line-height: 1.45; }
+  .pos { font-style: italic; margin-right: 0.35rem; opacity: 0.8; }
+  .from { font-weight: 700; color: var(--bee); margin-right: 0.28rem; }
+  .nodef { opacity: 0.55; }
+
+  @media (max-width: 560px) {
+    .word { grid-template-columns: 1fr auto; row-gap: 0.15rem; }
+    .def { grid-column: 1 / -1; }
+    .pts { text-align: right; }
+  }
+</style>

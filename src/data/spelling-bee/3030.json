@@ -1,0 +1,527 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3030,
+  "date": "2026-08-24",
+  "displayWeekday": "Monday",
+  "nytId": 25529,
+  "editor": "Sam Ezersky",
+  "centerLetter": "n",
+  "outerLetters": [
+    "a",
+    "d",
+    "m",
+    "o",
+    "r",
+    "t"
+  ],
+  "validLetters": [
+    "n",
+    "a",
+    "d",
+    "m",
+    "o",
+    "r",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "adamant",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An imaginary rock or mineral of impenetrable hardness; a name given to the diamond and other substances of extreme…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "adman",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person in the business of devising, writing, illustrating or selling advertisements.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "adorn",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Adornment",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "annatto",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tropical American evergreen shrub, Bixa orellana; the lipstick tree; the fruit of the tree.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "annotator",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "anon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Straight away; at once.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "arrant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Utter; complete (with a negative sense).",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "damn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The use of \"damn\" as a curse.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "darn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Euphemism of damn.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "donor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who makes a donation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "doorman",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "dormant",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A crossbeam or joist.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "madman",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "mammon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The desire for wealth personified as an evil spirit or a malign influence.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "manna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Food miraculously produced for the Israelites in the desert in the book of Exodus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "manor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A landed estate.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "manta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A kind of fabric or blanket used in Latin America and southwestern United States.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mantra",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The hymn portions of the Vedas; any passage of these used as a prayer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "maroon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An escaped negro slave of the Caribbean and the Americas or a descendant of escaped slaves.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "matron",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mature or elderly woman.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A low, mournful cry of pain, sorrow or pleasure",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "monad",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An ultimate atom, or simple, unextended point; something ultimate and indivisible.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mondo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dialogue between master and student designed to obtain an intuitive truth.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mono",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A viral infection marked by extreme fatigue, high fever, and swollen lymph nodes.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "monodrama",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A play in the form of a monologue",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The Earth's moon Luna; the sole natural satellite of the Earth, represented in astronomy and astrology by ☾.",
+      "partOfSpeech": "proper noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mordant",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "morn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "moron",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "naan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "nada",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "nana",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "narrator",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "natant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "nomad",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "nonart",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "nonrandom",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "noon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The ninth hour of the day counted from sunrise; around three o'clock in the afternoon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "norm",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "That which is normal or typical.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "notator",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "onto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of a function) Assuming each of the values in its codomain; having its range equal to its codomain.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "ottoman",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "radon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The chemical element (symbol Rn, formerly Ro) with atomic number 86. It is an odorless, colorless, chemically inert…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rand",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The border of an area of land, especially marshland.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rando",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An arbitrary person with whom one has no shared social connection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "random",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A roving motion; course without definite direction; lack of rule or method; chance.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rant",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A criticism done by ranting.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rattan",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several species of climbing palm of the genus Calamus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "roan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An animal such as a horse that has a coat of a dark base color with individual white hairs mixed in.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rondo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A musical composition, commonly of a lively, cheerful character, in which the first strain recurs after each of the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tandoor",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cylindrical clay oven used, in the cuisine of the Caucasus, Middle East, and Indian subcontinent, to make flat…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tantara",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "tantra",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "tartan",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "toon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cartoon, especially an animated television show.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "torn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To rend (a solid material) by holding or restraining in two places and pulling apart, whether intentionally or not…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tornado",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A violent windstorm characterized by a mobile, twisting, funnel-shaped cloud.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 57,
+  "totalPoints": 274,
+  "pangramCount": 2,
+  "perfectPangramCount": 2,
+  "updatedAt": "2026-08-27T02:33:12.783Z"
+}

@@ -1,0 +1,311 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3032,
+  "date": "2026-08-26",
+  "displayWeekday": "Wednesday",
+  "nytId": 19573,
+  "editor": "Sam Ezersky",
+  "centerLetter": "k",
+  "outerLetters": [
+    "c",
+    "d",
+    "e",
+    "h",
+    "n",
+    "u"
+  ],
+  "validLetters": [
+    "k",
+    "c",
+    "d",
+    "e",
+    "h",
+    "n",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "check",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A situation in which the king is directly threatened by an opposing piece.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "checked",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To inspect; to examine.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "cheek",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The soft skin on each side of the face, below the eyes; the outer surface of the sides of the oral cavity.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "chuck",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Meat from the shoulder of a cow or other animal.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "chucked",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Meat from the shoulder of a cow or other animal.",
+      "partOfSpeech": "noun",
+      "definitionBase": "chuck"
+    },
+    {
+      "word": "chunk",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A part of something that has been separated.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "chunked",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A part of something that has been separated.",
+      "partOfSpeech": "noun",
+      "definitionBase": "chunk"
+    },
+    {
+      "word": "cuke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "deck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any raised flat surface that can be walked on: a balcony; a porch; a raised patio; a flat rooftop.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "decked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To furnish with a deck, as a vessel.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "deke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A feint, fake, or other move made by the player with the puck to deceive a goaltender or defenceman.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "deked",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A feint, fake, or other move made by the player with the puck to deceive a goaltender or defenceman.",
+      "partOfSpeech": "noun",
+      "definitionBase": "deke"
+    },
+    {
+      "word": "duck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To quickly lower the head or body in order to prevent it from being struck by something.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "ducked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To quickly lower the head or body in order to prevent it from being struck by something.",
+      "partOfSpeech": "verb",
+      "definitionBase": "duck"
+    },
+    {
+      "word": "duke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "duked",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "dunk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "dunked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "eked",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Chiefly in the form eke out: to add to, to augment; to increase; to lengthen.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "heck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Hell.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "hunk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large or dense piece of something.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "keen",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make cold, to sharpen.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "keened",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make cold, to sharpen.",
+      "partOfSpeech": "verb",
+      "definitionBase": "keen"
+    },
+    {
+      "word": "knee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In humans, the joint or the region of the joint in the middle part of the leg between the thigh and the shank.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "kneed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To kneel to.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "kudu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "neck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of the body connecting the head and the trunk found in humans and some animals.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "necked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of the body connecting the head and the trunk found in humans and some animals.",
+      "partOfSpeech": "noun",
+      "definitionBase": "neck"
+    },
+    {
+      "word": "nuke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A nuclear weapon.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "nuked",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To use a nuclear weapon on a target.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "nunchuck",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "nunchuk",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "uncheck",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To remove a checkmark.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "unchecked",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "Unrestrained, not held back.",
+      "partOfSpeech": "adjective"
+    }
+  ],
+  "totalWords": 34,
+  "totalPoints": 150,
+  "pangramCount": 2,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-08-27T02:35:15.745Z"
+}

@@ -50,6 +50,16 @@ export const games: Game[] = [
     accent: '#4f46e5',
   },
   {
+    slug: 'spelling-bee',
+    name: 'Spelling Bee',
+    category: 'Word games',
+    descriptor: 'Build words from seven letters',
+    status: 'live',
+    href: '/spelling-bee-answers-today',
+    icon: 'hexagon',
+    accent: '#b9770b',
+  },
+  {
     slug: 'globle',
     name: 'Globle',
     category: 'Geography games',

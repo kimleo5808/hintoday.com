@@ -1,0 +1,78 @@
+---
+// The two-letter list: "CH × 7" — how many words start with each two-letter
+// prefix. The Bee community's second staple hint, and the one that usually
+// cracks a stuck grid without giving a single word away.
+import { twoLetterList, type SpellingBeePuzzle } from '../lib/spelling-bee';
+
+export interface Props {
+  puzzle: SpellingBeePuzzle;
+}
+const { puzzle } = Astro.props;
+const list = twoLetterList(puzzle);
+
+// Group by first letter so the eye can scan letter block by letter block.
+const groups = [...new Map(list.map((e) => [e.prefix[0], [] as typeof list])).entries()].map(
+  ([letter]) => ({ letter, entries: list.filter((e) => e.prefix[0] === letter) }),
+);
+---
+
+<div class="tl">
+  {
+    groups.map((g) => (
+      <div class="tl-group">
+        <span class="tl-letter">{g.letter.toUpperCase()}</span>
+        <ul class="tl-chips">
+          {g.entries.map((e) => (
+            <li class="chip">
+              <span class="chip-p">{e.prefix.toUpperCase()}</span>
+              <span class="chip-x">×</span>
+              <span class="chip-n">{e.count}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))
+  }
+</div>
+
+<style>
+  .tl { display: grid; gap: 0.55rem; margin: 0.9rem 0 0; }
+  .tl-group {
+    display: grid;
+    grid-template-columns: 26px 1fr;
+    align-items: start;
+    gap: 0.5rem;
+  }
+  .tl-letter {
+    font-weight: 800;
+    color: var(--bee-ink);
+    font-size: 1rem;
+    line-height: 30px;
+    text-align: center;
+    background: var(--bee-soft);
+    border-radius: 7px;
+  }
+  .tl-chips {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.28rem;
+    padding: 0.3rem 0.6rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-pill);
+    background: var(--card);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    line-height: 1;
+  }
+  .chip-p { font-weight: 700; color: var(--fg); letter-spacing: 0.03em; }
+  .chip-x { color: var(--muted); font-size: 0.78rem; }
+  .chip-n { font-weight: 800; color: var(--bee); }
+</style>

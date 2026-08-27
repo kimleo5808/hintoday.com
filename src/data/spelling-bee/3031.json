@@ -1,0 +1,355 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3031,
+  "date": "2026-08-25",
+  "displayWeekday": "Tuesday",
+  "nytId": 21453,
+  "editor": "Sam Ezersky",
+  "centerLetter": "b",
+  "outerLetters": [
+    "g",
+    "i",
+    "n",
+    "o",
+    "t",
+    "u"
+  ],
+  "validLetters": [
+    "b",
+    "g",
+    "i",
+    "n",
+    "o",
+    "t",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "bigot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who is narrow-mindedly devoted to one's own ideas and groups, and intolerant of (people of) differing ideas…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "binging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To engage in a short period of excessive consumption, especially of excessive alcohol consumption.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "bingo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A game of chance for two or more players, who mark off numbers on a grid as they are announced by the caller; the…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "binning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To dispose of (something) by putting it into a bin, or as if putting it into a bin.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "biotin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sulfur-containing member of the vitamin B complex…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "biting",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cut into something by clamping the teeth.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "bobbin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A spool or cylinder around which wire is coiled.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bobbing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move gently and vertically, in either a single motion or repeatedly up and down, at or near the surface of a body…",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "bogging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(now often with \"down\") To sink or submerge someone or something into bogland.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "boing",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sound made by an elastic object (such as a spring) when bouncing; the sound of a bounce.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bonbon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sweet, especially a small chocolate-covered candy.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The clang of a large bell.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bongo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A striped bovine mammal found in Africa, Tragelaphus eurycerus.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "boning",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To prepare (meat, etc) by removing the bone or bones from.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "bonito",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various marine fish of the genus Sarda, that are related to and resemble the tuna.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bonobo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The pygmy chimpanzee, Pan paniscus, from Africa south of the Congo river.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "boob",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Idiot, fool.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "booboo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mistake or error.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "booing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To shout extended boos derisively.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "boon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A prayer; petition.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "boot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A heavy shoe that covers part of the leg.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "booting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To kick.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "bout",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A period of something, usually painful or unpleasant.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bugging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To annoy.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bung",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stopper, alternative to a cork, often made of rubber used to prevent fluid passing through the neck of a bottle…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bunion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bump or bulge on the first joint of the big toe caused by the swelling of a sac of fluid under the skin.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bunt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The middle part, cavity, or belly of a sail; the part of a furled sail which is at the center of the yard.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bunting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Strips of material used as festive decoration, especially in the colours of the national flag.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "butt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The larger or thicker end of something; the blunt end, in distinction from the sharp or narrow end",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "butting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To join at the butt, end, or outward extremity; to terminate; to be bounded; to abut.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "button",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who adjusts, especially for the insurance industry's employment title \"loss adjuster\" (or \"claims adjuster\" in…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "buttoning",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To fasten with a button.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "gibbon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small ape of the family Hylobatidae with long limbs, which it uses to travel through rainforests by swinging from…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "gibing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Alternative spelling of gybe",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "noob",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(often pejorative) A newb or newbie; refers to the idea that someone is new to a game, concept, or idea; implying a…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "nubbin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stub, especially a stub of undeveloped corn or fruit or nipple.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "obit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Death of a person.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tubing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To supply with, or enclose in, a tube.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "unbutton",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To open (something) by undoing its buttons.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "unbuttoning",
+      "points": 18,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To open (something) by undoing its buttons.",
+      "partOfSpeech": "verb"
+    }
+  ],
+  "totalWords": 40,
+  "totalPoints": 218,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-08-27T02:33:14.644Z"
+}

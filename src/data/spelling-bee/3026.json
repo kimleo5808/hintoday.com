@@ -1,0 +1,421 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3026,
+  "date": "2026-08-20",
+  "displayWeekday": "Thursday",
+  "nytId": 9545,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "g",
+    "i",
+    "n",
+    "o",
+    "q",
+    "u"
+  ],
+  "validLetters": [
+    "t",
+    "g",
+    "i",
+    "n",
+    "o",
+    "q",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "gout",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An extremely painful inflammation of joints, especially of the big toe, caused by a metabolic defect resulting in…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "gutting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To eviscerate.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "igniting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To set fire to (something), to light (something)",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "ignition",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of igniting.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "ingot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "into",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To or towards the inside of.",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "word": "intoning",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To give tone or variety of tone to; to vocalize.",
+      "partOfSpeech": "verb",
+      "definitionBase": "intone"
+    },
+    {
+      "word": "intuit",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "intuiting",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "intuition",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Immediate cognition without the use of conscious rational processes.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "noting",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To notice with care; to observe; to remark; to heed.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "notion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Mental apprehension of whatever may be known, thought, or imagined; idea, concept.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "onto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of a function) Assuming each of the values in its codomain; having its range equal to its codomain.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "outgo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act or process of going out.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "outgoing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go out, to set forth.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "outgun",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "outgunning",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "outing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To eject; to expel.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "quint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "quit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pay (a debt, fine etc.).",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "quitting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pay (a debt, fine etc.).",
+      "partOfSpeech": "verb",
+      "definitionBase": "quit"
+    },
+    {
+      "word": "quoting",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A quotation; a statement attributed to a person.",
+      "partOfSpeech": "noun",
+      "definitionBase": "quote"
+    },
+    {
+      "word": "tinging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sound made when a small bell is struck.",
+      "partOfSpeech": "noun",
+      "definitionBase": "ting"
+    },
+    {
+      "word": "tinning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A malleable, ductile, metallic element, resistant to corrosion, with atomic number 50 and symbol Sn.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tin"
+    },
+    {
+      "word": "tint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A slight coloring.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tinting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A slight coloring.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tint"
+    },
+    {
+      "word": "togging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cloak.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tog"
+    },
+    {
+      "word": "tong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An instrument or tool used for manipulating things in a fire without touching them with the hands.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tonging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An instrument or tool used for manipulating things in a fire without touching them with the hands.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tong"
+    },
+    {
+      "word": "tonguing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The flexible muscular organ in the mouth that is used to move food around, for tasting and that is moved into…",
+      "partOfSpeech": "noun",
+      "definitionBase": "tongue"
+    },
+    {
+      "word": "toning",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A unit of weight (mass) equal to 2240 pounds (a long ton) or 2000 pounds (a short ton) or 1000 kilograms (a metric ton).",
+      "partOfSpeech": "noun",
+      "definitionBase": "ton"
+    },
+    {
+      "word": "toon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cartoon, especially an animated television show.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "toot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The noise of a horn or whistle.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tooting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stand out, or be prominent.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "toting",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small child.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tot"
+    },
+    {
+      "word": "tout",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Someone advertising for customers in an aggressive way.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "touting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Someone advertising for customers in an aggressive way.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tout"
+    },
+    {
+      "word": "tugging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pull or drag with great effort",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "tuition",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sum of money paid for instruction (such as in a high school, boarding school, university, or college).",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tuning",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To adjust (a musical instrument) so that it produces the correct pitches.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "tutti",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A passage in which all members of an orchestra are playing",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tutting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "tutu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "unit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A particular, minute unit of mass, defined differently for different substances, but so that varying substances of…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "uniting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bring together as one.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "unto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Up to, indicating a motion towards a thing and then stopping at it.",
+      "partOfSpeech": "preposition"
+    },
+    {
+      "word": "untuning",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    }
+  ],
+  "totalWords": 47,
+  "totalPoints": 262,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-08-27T02:42:14.614Z"
+}

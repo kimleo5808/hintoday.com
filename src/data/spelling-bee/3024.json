@@ -1,0 +1,381 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3024,
+  "date": "2026-08-18",
+  "displayWeekday": "Tuesday",
+  "nytId": 19513,
+  "editor": "Sam Ezersky",
+  "centerLetter": "b",
+  "outerLetters": [
+    "a",
+    "d",
+    "e",
+    "g",
+    "h",
+    "n"
+  ],
+  "validLetters": [
+    "b",
+    "a",
+    "d",
+    "e",
+    "g",
+    "h",
+    "n"
+  ],
+  "answers": [
+    {
+      "word": "abed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "baaed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The characteristic cry or bleating of a sheep.",
+      "partOfSpeech": "noun",
+      "definitionBase": "baa"
+    },
+    {
+      "word": "baba",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A kind of sponge cake soaked in rum-flavoured syrup.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "babe",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A baby or infant; a very young human or animal.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bade",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "badge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A distinctive mark, token, sign, emblem or cognizance, worn on one's clothing, as an insignia of some rank, or of…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "badged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A distinctive mark, token, sign, emblem or cognizance, worn on one's clothing, as an insignia of some rank, or of…",
+      "partOfSpeech": "noun",
+      "definitionBase": "badge"
+    },
+    {
+      "word": "baggage",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually uncountable) Luggage; traveling equipment",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bagged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flexible container made of cloth, paper, plastic, etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": "bag"
+    },
+    {
+      "word": "banana",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An elongated curved tropical fruit that grows in bunches and has a creamy flesh and a smooth skin.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "band",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strip of material used for strengthening or coupling.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bandage",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strip of gauze or similar material used to protect or support a wound or injury.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bandaged",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strip of gauze or similar material used to protect or support a wound or injury.",
+      "partOfSpeech": "noun",
+      "definitionBase": "bandage"
+    },
+    {
+      "word": "bandana",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large kerchief, usually colourful and used either as headgear or as a handkerchief, neckerchief, bikini, or sweatband.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bandanna",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "banded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strip of material used for strengthening or coupling.",
+      "partOfSpeech": "noun",
+      "definitionBase": "band"
+    },
+    {
+      "word": "bane",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cause of misery or death.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "bang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sudden percussive noise.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "banged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sudden percussive noise.",
+      "partOfSpeech": "noun",
+      "definitionBase": "bang"
+    },
+    {
+      "word": "banned",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To summon; to call out.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "bead",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Prayer, later especially with a rosary.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "beaded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Prayer, later especially with a rosary.",
+      "partOfSpeech": "noun",
+      "definitionBase": "bead"
+    },
+    {
+      "word": "bean",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A reusable software component written in Java.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "beanbag",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "beaned",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A reusable software component written in Java.",
+      "partOfSpeech": "noun",
+      "definitionBase": "bean"
+    },
+    {
+      "word": "bedded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A piece of furniture, usually flat and soft, on which to rest or sleep.",
+      "partOfSpeech": "noun",
+      "definitionBase": "bed"
+    },
+    {
+      "word": "bedhead",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "been",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flying insect, of the clade Anthophila within the hymenopteran superfamily Apoidea, known for its organised…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "began",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To start, to initiate or take the first step into something.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "begged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of begging; an imploring request.",
+      "partOfSpeech": "noun",
+      "definitionBase": "beg"
+    },
+    {
+      "word": "behead",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "beheaded",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To remove the head of; to cut someone's head off.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "bend",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A curve.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "dabbed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A soft tap or blow; a blow or peck from a bird's beak; an aimed blow.",
+      "partOfSpeech": "noun",
+      "definitionBase": "dab"
+    },
+    {
+      "word": "ebbed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The receding movement of the tide.",
+      "partOfSpeech": "noun",
+      "definitionBase": "ebb"
+    },
+    {
+      "word": "gabbed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "handbag",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(mainly Commonwealth) A small bag used by women (or sometimes by men) for carrying various small personal items.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "headband",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strip of fabric worn around the head.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "headbang",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "headbanged",
+      "points": 17,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "henbane",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A poisonous plant, Hyoscyamus niger, used sometimes as a drug that causes at least hallucinations, dilated pupils…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "nabbed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    }
+  ],
+  "totalWords": 42,
+  "totalPoints": 228,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-08-27T02:39:10.294Z"
+}

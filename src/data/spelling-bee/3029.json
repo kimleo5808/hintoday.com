@@ -1,0 +1,367 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3029,
+  "date": "2026-08-23",
+  "displayWeekday": "Sunday",
+  "nytId": 15943,
+  "editor": "Sam Ezersky",
+  "centerLetter": "m",
+  "outerLetters": [
+    "b",
+    "e",
+    "i",
+    "n",
+    "t",
+    "u"
+  ],
+  "validLetters": [
+    "m",
+    "b",
+    "e",
+    "i",
+    "n",
+    "t",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "benumb",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make numb, as by cold or anesthetic.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "biennium",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A period of two years.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bitumen",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "Mineral pitch; a black, tarry substance, burning with a bright flame. It occurs as an abundant natural product in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "eminent",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "High, lofty.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "emit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To send out or give off",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "imbibe",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To drink (used frequently of alcoholic beverages).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "imbue",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To wet or stain an object completely with some physical quality.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "imminent",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "About to happen, occur, or take place very soon, especially of something which won't last long.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "immune",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who is not susceptible to infection by a particular disease",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "item",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A distinct physical object.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "meet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sports competition, especially for track and field (a track meet) or swimming (a swim meet).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "meme",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any unit of cultural information, such as a practice or idea, that is transmitted verbally or by repeated action…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mentee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "menu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The details of the food to be served at a banquet; a bill of fare.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mete",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To measure.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mien",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Demeanor; facial expression or attitude, especially one which is intended by its bearer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mime",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A form of acting without words; pantomime.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "My; belonging to me; that which belongs to me.",
+      "partOfSpeech": "pronoun",
+      "definitionBase": null
+    },
+    {
+      "word": "mini",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Miniature, tiny, small.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "minim",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "minimum",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The lowest limit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A building or institution where money (originally, only coins) is produced under government licence.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "minuet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "minute",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A unit of time equal to sixty seconds (one-sixtieth of an hour).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "minutemen",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "mite",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of many minute arachnids which, along with the ticks, comprise subclass Acarina (aka Acari).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mitt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "mitten",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of glove or garment that covers a hand with a separate sheath for the thumb, but not for other fingers, which…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mute",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stopped consonant; a stop.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mutt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mongrel dog (or sometimes cat); an animal of mixed breed or uncertain origin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "muumuu",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "nimbi",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A circle of light; a halo.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "numb",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to become numb (physically or emotionally).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "teem",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To be stocked to overflowing.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tenement",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A building that is rented to multiple tenants, especially a low-rent, run-down one.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "time",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The inevitable progression into the future with the passing of present and past events.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "unmet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "unmute",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    }
+  ],
+  "totalWords": 38,
+  "totalPoints": 153,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-08-27T02:32:33.669Z"
+}

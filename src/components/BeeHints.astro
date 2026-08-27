@@ -1,0 +1,223 @@
+---
+// The five-step spoiler ladder. Every rung says exactly what opening it will
+// show, so nobody gets spoiled by accident — the failure mode on half the pages
+// ranking for this keyword, which print the answers with no gate at all.
+//
+// Native <details>: works with JavaScript disabled, costs nothing to load.
+// Rungs 1–3 are spoiler-safe; 4–5 are the real reveal and wear the site-wide
+// green "unlock" treatment.
+import HintGrid from './HintGrid.astro';
+import TwoLetterList from './TwoLetterList.astro';
+import BeeAnswers from './BeeAnswers.astro';
+import { pangrams, twoLetterList, type SpellingBeePuzzle } from '../lib/spelling-bee';
+
+export interface Props {
+  puzzle: SpellingBeePuzzle;
+}
+const { puzzle } = Astro.props;
+
+const pans = pangrams(puzzle);
+const lead = pans[0];
+const prefixes = twoLetterList(puzzle);
+const biggest = [...prefixes].sort((a, b) => b.count - a.count)[0];
+
+/** Keep the pangram's own definition from naming it. */
+function mask(text: string | null, word: string): string | null {
+  if (!text) return null;
+  const stem = word.length > 5 ? word.slice(0, word.length - 2) : word;
+  return text.replace(new RegExp(`\\b${stem}\\w*\\b`, 'gi'), '———');
+}
+const leadClue = lead ? mask(lead.definition, lead.word) : null;
+---
+
+<ol class="steps">
+  <li>
+    <details class="hint">
+      <summary>
+        <span class="step-num">1</span>
+        <span class="step-label">
+          <span class="step-kicker">Hint 1 · spoiler-safe</span>
+          How many words start with each letter
+        </span>
+      </summary>
+      <div class="hint-body">
+        <p class="lede">
+          Today's {puzzle.totalWords} words, counted by first letter and length. No words are
+          shown — just where they hide.
+        </p>
+        <HintGrid puzzle={puzzle} />
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint">
+      <summary>
+        <span class="step-num">2</span>
+        <span class="step-label">
+          <span class="step-kicker">Hint 2 · spoiler-safe</span>
+          Two-letter starts
+        </span>
+      </summary>
+      <div class="hint-body">
+        <p class="lede">
+          {biggest && (
+            <>
+              The busiest opening today is <strong>{biggest.prefix.toUpperCase()}</strong> with{' '}
+              {biggest.count} word{biggest.count === 1 ? '' : 's'}.
+            </>
+          )}
+          {' '}Read <strong>CH × 7</strong> as “seven words begin CH”.
+        </p>
+        <TwoLetterList puzzle={puzzle} />
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint">
+      <summary>
+        <span class="step-num">3</span>
+        <span class="step-label">
+          <span class="step-kicker">Hint 3 · spoiler-safe</span>
+          A nudge toward the pangram
+        </span>
+      </summary>
+      <div class="hint-body">
+        {
+          lead ? (
+            <>
+              <p>
+                There {pans.length === 1 ? 'is one pangram' : `are ${pans.length} pangrams`} today.
+                The longest runs <strong>{lead.word.length} letters</strong> and starts with{' '}
+                <strong>{lead.word[0].toUpperCase()}</strong>{lead.perfect && <> — and it's a <strong>perfect pangram</strong>, using each letter exactly once</>}.
+              </p>
+              {leadClue && <p class="clue">Roughly: “{leadClue}”</p>}
+            </>
+          ) : (
+            <p>No pangram in today's list — rare, but it happens.</p>
+          )
+        }
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint reveal">
+      <summary>
+        <span class="step-num">4</span>
+        <span class="step-label">
+          <span class="step-kicker">Reveal</span>
+          {pans.length === 1 ? "Today's pangram" : `Today's ${pans.length} pangrams`}
+        </span>
+      </summary>
+      <div class="hint-body">
+        <ul class="pan-quick">
+          {
+            pans.map((a) => (
+              <li>
+                <strong>{a.word}</strong> <span class="q-pts">{a.points} pts</span>
+                {a.perfect && <span class="q-badge">perfect</span>}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint reveal">
+      <summary>
+        <span class="step-num">5</span>
+        <span class="step-label">
+          <span class="step-kicker">Reveal</span>
+          All {puzzle.totalWords} answers, with definitions
+        </span>
+      </summary>
+      <div class="hint-body">
+        <BeeAnswers puzzle={puzzle} />
+      </div>
+    </details>
+  </li>
+</ol>
+
+<style>
+  .steps { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+  details.hint {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--card);
+    box-shadow: var(--shadow-sm);
+    border-left: 5px solid var(--line);
+  }
+  details.hint[open] { box-shadow: var(--shadow-md); }
+  .steps li:nth-child(1) details.hint { border-left-color: #f7d98a; }
+  .steps li:nth-child(2) details.hint { border-left-color: var(--bee-hero-1); }
+  .steps li:nth-child(3) details.hint { border-left-color: var(--bee-hero-2); }
+  details.hint.reveal { border-left-color: var(--reveal); }
+
+  summary {
+    cursor: pointer;
+    padding: 0.9rem 1.1rem;
+    font-weight: 700;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+  }
+  summary::-webkit-details-marker { display: none; }
+  .step-num {
+    flex: 0 0 auto;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    background: var(--bee-soft);
+    color: var(--bee-ink);
+    font-weight: 800;
+    font-size: 0.98rem;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  }
+  .reveal .step-num { background: var(--reveal-soft); color: #0b6b36; }
+  .step-label { display: flex; flex-direction: column; line-height: 1.2; }
+  .step-kicker {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+  }
+  .reveal .step-kicker { color: var(--reveal); }
+  summary::after { content: '＋'; margin-left: auto; color: var(--muted); font-weight: 700; }
+  details[open] > summary::after { content: '－'; }
+  summary:focus-visible { outline: 2px solid var(--bee); outline-offset: 2px; border-radius: var(--radius-sm); }
+
+  .hint-body { padding: 0 1.1rem 1.1rem 4.1rem; }
+  .lede { margin: 0 0 0.2rem; font-size: 0.95rem; color: var(--muted); }
+  .clue { margin: 0.4rem 0 0; color: var(--muted); font-style: italic; }
+
+  .pan-quick { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+  .pan-quick li { display: flex; align-items: baseline; gap: 0.55rem; flex-wrap: wrap; }
+  .pan-quick strong {
+    font-family: var(--font-mono);
+    font-size: 1.24rem;
+    color: var(--bee-ink);
+    letter-spacing: 0.02em;
+  }
+  .q-pts { font-family: var(--font-mono); font-size: 0.85rem; color: var(--bee); font-weight: 700; }
+  .q-badge {
+    font-size: 0.66rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #ffffff;
+    background: var(--bee-hero-2);
+    border-radius: var(--radius-pill);
+    padding: 0.14rem 0.45rem;
+  }
+
+  @media (max-width: 560px) {
+    .hint-body { padding-left: 1.1rem; }
+  }
+</style>

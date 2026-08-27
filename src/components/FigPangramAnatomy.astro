@@ -1,0 +1,79 @@
+---
+// SVG figure: what makes a pangram a pangram. A sample word in letter tiles,
+// with the day's seven letters underneath, each ticked off as the word uses it.
+// Deliberately uses a neutral example word (not today's answer) so the figure
+// can sit in the long-form section without spoiling anything.
+interface Props {
+  /** Example word — must use all seven of `letters`. */
+  word?: string;
+  letters?: string[];
+}
+// MACHINE is a perfect pangram for a letter set we invented — never today's.
+const { word = 'MACHINE', letters = ['M', 'A', 'C', 'H', 'I', 'N', 'E'] } = Astro.props;
+
+const tiles = word.toUpperCase().split('');
+const used = new Set(tiles);
+const tileW = 34;
+const gap = 5;
+const rowW = tiles.length * (tileW + gap) - gap;
+const chipW = 30;
+const chipRowW = letters.length * (chipW + gap) - gap;
+const width = Math.max(rowW, chipRowW) + 8;
+const startX = (width - rowW) / 2;
+const chipX = (width - chipRowW) / 2;
+---
+
+<figure class="fig">
+  <svg viewBox={`0 0 ${width} 146`} role="img" aria-label={`A pangram uses all seven letters: ${word} covers ${letters.join(', ')}`}>
+    <title>Pangram anatomy</title>
+
+    {
+      tiles.map((t, i) => (
+        <g>
+          <rect x={startX + i * (tileW + gap)} y="6" width={tileW} height={tileW} rx="6" class="tile" />
+          <text class="tile-t" x={startX + i * (tileW + gap) + tileW / 2} y={6 + tileW / 2 + 1}>{t}</text>
+        </g>
+      ))
+    }
+
+    <text class="cap" x={width / 2} y="62">example — uses every one of the seven letters</text>
+
+    {
+      letters.map((l, i) => {
+        const x = chipX + i * (chipW + gap);
+        return (
+          <g>
+            <rect x={x} y="76" width={chipW} height={chipW} rx="5" class:list={['chip', { on: used.has(l.toUpperCase()) }]} />
+            <text class="chip-t" x={x + chipW / 2} y={76 + chipW / 2 + 1}>{l.toUpperCase()}</text>
+            {used.has(l.toUpperCase()) && (
+              <path
+                class="tick"
+                d={`M${x + 8} ${118} l4 4 l9 -9`}
+              />
+            )}
+          </g>
+        );
+      })
+    }
+  </svg>
+  <figcaption>Worked example, not today's answer. A <strong>perfect pangram</strong> does it in exactly seven letters, with none repeated.</figcaption>
+</figure>
+
+<style>
+  .fig { margin: 1.1rem 0 0; }
+  .fig svg { width: 100%; max-width: 330px; height: auto; display: block; margin: 0 auto; }
+  .tile { fill: var(--bee-hero-1); stroke: var(--bee); stroke-width: 1.5; }
+  .tile-t {
+    font-size: 17px; font-weight: 800; fill: var(--bee-ink);
+    font-family: var(--font); text-anchor: middle; dominant-baseline: central;
+  }
+  .cap { font-size: 10px; fill: var(--muted); font-family: var(--font); text-anchor: middle; }
+  .chip { fill: #ffffff; stroke: var(--line); stroke-width: 1.5; }
+  .chip.on { stroke: var(--bee); stroke-opacity: 0.7; fill: var(--bee-soft); }
+  .chip-t {
+    font-size: 14px; font-weight: 700; fill: var(--fg);
+    font-family: var(--font-mono); text-anchor: middle; dominant-baseline: central;
+  }
+  .tick { fill: none; stroke: var(--bee); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  figcaption { margin: 0.6rem 0 0; font-size: 0.86rem; color: var(--muted); text-align: center; }
+</style>

@@ -1,0 +1,87 @@
+---
+// SVG figure: how to read the hint grid. A miniature, deliberately fake matrix
+// with callouts — rows are first letters, columns are word lengths, the edges
+// are totals. Static by design: it explains the tool without spoiling today.
+const cols = [4, 5, 6, 7];
+const rows = [
+  { letter: 'C', counts: [3, 2, 1, 1] },
+  { letter: 'D', counts: [4, 2, 0, 1] },
+  { letter: 'H', counts: [2, 1, 1, 0] },
+];
+const colTotals = cols.map((_, i) => rows.reduce((s, r) => s + r.counts[i], 0));
+const grand = colTotals.reduce((s, n) => s + n, 0);
+
+const cw = 34;
+const rh = 26;
+const originX = 74;
+const originY = 44;
+---
+
+<figure class="fig">
+  <svg viewBox="0 0 330 208" role="img" aria-label="How to read the hint grid: rows are starting letters, columns are word lengths, edges are totals">
+    <title>Reading the hint grid</title>
+
+    <text class="hd" x={originX + cols.length * cw / 2} y="18" text-anchor="middle">word length →</text>
+    {cols.map((c, i) => <text class="hd" x={originX + i * cw + cw / 2} y={originY - 8} text-anchor="middle">{c}</text>)}
+    <text class="hd" x={originX + cols.length * cw + 18} y={originY - 8} text-anchor="middle">Σ</text>
+
+    {
+      rows.map((r, ri) => (
+        <g>
+          <text class="hd" x={originX - 12} y={originY + ri * rh + rh / 2 + 4} text-anchor="end">{r.letter}</text>
+          {r.counts.map((n, ci) => (
+            <g>
+              <rect
+                x={originX + ci * cw}
+                y={originY + ri * rh}
+                width={cw - 3}
+                height={rh - 3}
+                rx="4"
+                class="cell"
+                fill-opacity={n === 0 ? 0.05 : 0.14 + n * 0.16}
+              />
+              <text class="n" x={originX + ci * cw + (cw - 3) / 2} y={originY + ri * rh + rh / 2 + 1}>
+                {n === 0 ? '–' : n}
+              </text>
+            </g>
+          ))}
+          <text class="tot" x={originX + cols.length * cw + 18} y={originY + ri * rh + rh / 2 + 1}>
+            {r.counts.reduce((s, n) => s + n, 0)}
+          </text>
+        </g>
+      ))
+    }
+
+    {
+      colTotals.map((t, i) => (
+        <text class="tot" x={originX + i * cw + (cw - 3) / 2} y={originY + rows.length * rh + 14}>{t}</text>
+      ))
+    }
+    <text class="tot grand" x={originX + cols.length * cw + 18} y={originY + rows.length * rh + 14}>{grand}</text>
+
+    <text class="hd rot" x="20" y={originY + rows.length * rh / 2} transform={`rotate(-90 20 ${originY + rows.length * rh / 2})`} text-anchor="middle">first letter ↓</text>
+
+    <path class="lead" d={`M${originX + cols.length * cw + 18} ${originY + rows.length * rh + 26} v14 h-92`} />
+    <text class="note" x={originX + cols.length * cw + 22} y={originY + rows.length * rh + 56} text-anchor="end">every word, counted once</text>
+  </svg>
+  <figcaption>A cell reads “this many words start with this letter and are this long”.</figcaption>
+</figure>
+
+<style>
+  .fig { margin: 1.1rem 0 0; }
+  .fig svg { width: 100%; max-width: 400px; height: auto; display: block; margin: 0 auto; }
+  .cell { fill: var(--bee); }
+  .hd { font-size: 11px; font-weight: 700; fill: var(--muted); font-family: var(--font); }
+  .n {
+    font-size: 12px; font-weight: 700; fill: var(--bee-ink);
+    font-family: var(--font-mono); text-anchor: middle; dominant-baseline: central;
+  }
+  .tot {
+    font-size: 12px; font-weight: 800; fill: var(--fg);
+    font-family: var(--font-mono); text-anchor: middle; dominant-baseline: central;
+  }
+  .tot.grand { fill: var(--bee); }
+  .lead { fill: none; stroke: var(--line); stroke-width: 1.5; }
+  .note { font-size: 10px; fill: var(--muted); font-family: var(--font); }
+  figcaption { margin: 0.6rem 0 0; font-size: 0.86rem; color: var(--muted); text-align: center; }
+</style>

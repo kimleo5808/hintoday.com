@@ -1,0 +1,498 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3028,
+  "date": "2026-08-22",
+  "displayWeekday": "Saturday",
+  "nytId": 19807,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "a",
+    "c",
+    "n",
+    "r",
+    "t",
+    "u"
+  ],
+  "validLetters": [
+    "i",
+    "a",
+    "c",
+    "n",
+    "r",
+    "t",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "acacia",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "acai",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several South American palms, of the genus Euterpe, having a dark purple drupe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "antarctic",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of, from, or pertaining to Antarctica and the south polar regions.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "anti",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person opposed to a concept or principle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "antic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "arancini",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "arctic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A warm waterproof overshoe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aria",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A musical piece written typically for a solo voice with orchestral accompaniment in an opera or cantata.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arnica",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "atria",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A central room or space in ancient Roman homes, open to the sky in the middle; a similar space in other buildings.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attain",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To gain (an object or desired result).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "attic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The space, often unfinished and with sloped walls, directly below the roof in the uppermost part of a house or other…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cacti",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any member of the family Cactaceae, a family of flowering New World succulent plants suited to a hot, semi-desert…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cairn",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rounded or conical heap of stones erected by early inhabitants of the British Isles, apparently as a sepulchral…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cantina",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "circa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Approximately, about, around (typically in relation to time)",
+      "partOfSpeech": "preposition",
+      "definitionBase": null
+    },
+    {
+      "word": "circuit",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of moving or revolving around, or as in a circle or orbit; a revolution",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cirri",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "citric",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "crania",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "critic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who appraises the works of others.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "curtain",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A piece of cloth covering a window, bed, etc. to offer privacy and keep out light.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "incant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "incur",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bring upon oneself or expose oneself to, especially something inconvenient, harmful, or onerous; to become liable…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "intact",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Left complete or whole; not touched, defiled, sullied or otherwise damaged",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "intuit",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "inurn",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To place (the remains of a person who has died) in an urn or other container.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "irritant",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "niacin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "nitric",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Nitric acid",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "rain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Condensed water falling from a cloud.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "raita",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "rani",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "ricin",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "ruin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(sometimes in the plural) The remains of a destroyed or dilapidated construction, such as a house or castle.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "runic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "tacit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Expressed in silence; implied, but not made explicit; silent.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "taciturn",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "Silent; temperamentally untalkative; disinclined to speak.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "tactic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A maneuver, or action calculated to achieve some end.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tactician",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "taint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A contamination, decay or putrefaction, especially in food",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tannic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "tannin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "tantric",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "tiara",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The papal crown.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tinct",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "tint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A slight coloring.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "titan",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something or someone of very large stature, greatness, or godliness.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "titanic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Having great size, or great strength, force or power.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "train",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Elongated portion.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "trait",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An identifying characteristic, habit or trend.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tunic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A garment worn over the torso, with or without sleeves, and of various lengths reaching from the hips to the ankles.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "tutti",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A passage in which all members of an orchestra are playing",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "unit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A particular, minute unit of mass, defined differently for different substances, but so that varying substances of…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "unitarian",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "uric",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    }
+  ],
+  "totalWords": 56,
+  "totalPoints": 304,
+  "pangramCount": 2,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-08-27T02:31:45.056Z"
+}

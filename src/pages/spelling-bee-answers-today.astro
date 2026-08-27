@@ -1,0 +1,643 @@
+---
+// Spelling Bee MONEY page. Core first: hive, at-a-glance stats, then the five-rung
+// spoiler ladder that ends in every answer with a definition. Long-form guide sits
+// below the divider so the answers stay above the fold.
+//
+// URL is deliberately plural (`answers`) — unlike the other games' `-answer-today`
+// pages — because the keyword this page exists for is "spelling bee answers today".
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import BeeHive from '../components/BeeHive.astro';
+import BeeHints from '../components/BeeHints.astro';
+import Countdown from '../components/Countdown.astro';
+import AdSlot from '../components/AdSlot.astro';
+import FigBeeScoring from '../components/FigBeeScoring.astro';
+import FigBeeRanks from '../components/FigBeeRanks.astro';
+import FigPangramAnatomy from '../components/FigPangramAnatomy.astro';
+import FigHintGrid from '../components/FigHintGrid.astro';
+import {
+  getToday, allPuzzles, formatLongDate, formatShortDate,
+  pangrams, ranks, geniusPoints, hiveLetters, difficulty, twoLetterList,
+} from '../lib/spelling-bee';
+
+const puzzle = getToday();
+const longDate = formatLongDate(puzzle.date);
+const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+  .format(new Date(`${puzzle.date}T00:00:00Z`));
+const updated = formatShortDate(puzzle.updatedAt);
+const hive = hiveLetters(puzzle);
+const pans = pangrams(puzzle);
+const lead = pans[0];
+const rankLadder = ranks(puzzle);
+const genius = geniusPoints(puzzle);
+const diff = difficulty(puzzle);
+const prefixes = twoLetterList(puzzle);
+const busiest = [...prefixes].sort((a, b) => b.count - a.count)[0];
+const maxLength = Math.max(...puzzle.answers.map((a) => a.word.length));
+const recent = allPuzzles().slice(1, 10);
+const letterList = [hive.centre, ...hive.outer].join(', ');
+
+const path = '/spelling-bee-answers-today';
+const title = `Spelling Bee Answers Today – Hints & Pangram (${shortDate})`;
+const description = `Today's NYT Spelling Bee answers, pangram, hint grid and two-letter list for ${shortDate} — ${puzzle.totalWords} words, ${puzzle.totalPoints} points. Hints first, answers after.`;
+
+const faq = [
+  {
+    q: "What are today's Spelling Bee answers?",
+    a: `The Spelling Bee answers today (${longDate}) are ${puzzle.totalWords} accepted words worth ${puzzle.totalPoints} points in total, built from the letters ${letterList}. Every one is listed above with a definition — open the final step of the hint ladder to see the full list.`,
+  },
+  {
+    q: 'How many words are in the Spelling Bee today?',
+    a: `There are ${puzzle.totalWords} words today, ${puzzle.pangramCount === 1 ? 'including a single pangram' : `including ${puzzle.pangramCount} pangrams`}. The count swings a lot day to day: a tight letter set can drop under 25 words, while a vowel-rich one can pass 60.`,
+  },
+  {
+    q: 'What is the pangram in the Spelling Bee today?',
+    a: lead
+      ? `Today's longest pangram is ${lead.word.length} letters and starts with ${lead.word[0].toUpperCase()}${lead.perfect ? ', and it is a perfect pangram — it uses each of the seven letters exactly once' : ''}. Step 4 of the hint ladder reveals it without showing the rest of the answers.`
+      : 'There is no pangram in today\'s puzzle, which happens a handful of times a year.',
+  },
+  {
+    q: 'How many points do you need for Genius today?',
+    a: `Genius is 70% of the day's total, so today it takes ${genius} points out of ${puzzle.totalPoints}. Queen Bee — every single word — needs the full ${puzzle.totalPoints}.`,
+  },
+  {
+    q: 'Why is there never a letter S in Spelling Bee?',
+    a: 'The editors leave S out on purpose. With an S in the hive, most answers would just be plurals of other answers, and the puzzle would balloon into hundreds of near-duplicate words instead of rewarding you for finding genuinely different ones.',
+  },
+  {
+    q: 'Is the NYT Spelling Bee free to play?',
+    a: 'You can play part of each day free on the NYT Games site, and a Games subscription unlocks the whole puzzle plus the archive. Reading the NYT Spelling Bee answers today on this page is free either way, with no account and no paywall.',
+  },
+  {
+    q: 'What time does the Spelling Bee reset?',
+    a: 'A new hive goes live at 3:00 AM Eastern Time every day — not at your local midnight, which is why the Bee often refreshes at an odd hour where you live. The countdown on this page tracks the real reset.',
+  },
+  {
+    q: 'Can I see previous Spelling Bee answers?',
+    a: `Recent puzzles are listed further down this page, and today's answers are archived here the moment the next hive replaces them. The NYT itself only exposes about two weeks of history publicly, so a complete back-catalogue of every Bee since 2018 is not something any site can fetch reliably.`,
+  },
+];
+
+const site = 'https://hintoday.com';
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Spelling Bee Answers Today – ${longDate}`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: new URL(path, site).href,
+  publisher: { '@type': 'Organization', name: 'HinToday' },
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Spelling Bee Answers Today', item: `${site}${path}` },
+  ],
+};
+const howToLd = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: "How to read the Spelling Bee hint grid",
+  description: 'Use the hint grid and two-letter list to find the words you are missing without seeing any answers.',
+  step: [
+    { '@type': 'HowToStep', name: 'Find your letter row', text: 'Each row is a starting letter. Read across it to see how many words begin with that letter at each length.' },
+    { '@type': 'HowToStep', name: 'Compare against what you have', text: 'Count the words you have already found for that letter and length. Any gap is a word still out there.' },
+    { '@type': 'HowToStep', name: 'Narrow with the two-letter list', text: 'The two-letter list shows how many words start with each two-letter pair, so CH x 7 means seven words begin CH.' },
+    { '@type': 'HowToStep', name: 'Check the column totals', text: 'Column totals show how many words exist at each length, which tells you whether you are missing short words or long ones.' },
+  ],
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="spelling bee answers today, today's spelling bee answers, nyt spelling bee answers today, spelling bee hints, spelling bee pangram today, spelling bee answers"
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(howToLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span> <span class="here">Spelling Bee Answers Today</span>
+  </nav>
+
+  <article class="bee">
+    <!-- ══ Hero — hive first, copy short ═══ -->
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">NYT Spelling Bee · {longDate}</p>
+        <h1 class="hero-title">Spelling Bee Answers Today</h1>
+        <p class="hero-date">Updated {updated} · new hive at 3:00 AM ET</p>
+        <p class="hero-sub">
+          Today's letters, the hint grid, the pangram{pans.length === 1 ? '' : 's'} and all
+          {' '}{puzzle.totalWords} words — each one gated, so nothing is spoiled before you ask for it.
+        </p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#answers"><Icon name="unlock" size={18} /> Jump to the answers</a>
+          <a class="btn-hero-ghost" href="#hints">Start with hints →</a>
+        </div>
+      </div>
+      <div class="hero-hive">
+        <BeeHive centre={hive.centre} outer={hive.outer} size={230} mobileSize={158} />
+      </div>
+    </header>
+
+    <p class="authority">
+      Today's Spelling Bee answers are for <strong>{longDate}</strong>, published as soon as the
+      new hive goes live at 3:00 AM Eastern. This page covers the New York Times Spelling Bee — the
+      seven-letter honeycomb — not a school spelling contest.
+    </p>
+
+    <!-- ══ CORE: stats + the ladder ═══ -->
+    <div class="facts" aria-label="Spoiler-free facts">
+      <div class="fact"><span class="fact-k">Words</span><span class="fact-v">{puzzle.totalWords}</span></div>
+      <div class="fact"><span class="fact-k">Points</span><span class="fact-v">{puzzle.totalPoints}</span></div>
+      <div class="fact"><span class="fact-k">Pangrams</span><span class="fact-v">{puzzle.pangramCount}</span></div>
+      <div class="fact"><span class="fact-k">Genius at</span><span class="fact-v">{genius}</span></div>
+    </div>
+
+    <section class="answer-panel" aria-label="Today's hints and answers" id="answers">
+      <div class="ap-head">
+        <h2 id="hints">Today's Spelling Bee Hints &amp; Answers</h2>
+        <span class="ap-badge">{hive.centre}</span>
+      </div>
+      <p class="ap-lead">
+        Five steps, hardest clue last. The first three give nothing away; the last two are the
+        real reveal.
+      </p>
+      <BeeHints puzzle={puzzle} />
+    </section>
+
+    <div class="inforow">
+      <div class="info-card card">
+        <h3><Icon name="target" size={17} /> Today's difficulty</h3>
+        <p class="info-p">
+          We rate today <strong>{diff.score}/10 ({diff.label.toLowerCase()})</strong> — weighing how
+          many words there are, how long the longest ones run, and whether the
+          pangram{pans.length === 1 ? '' : 's'} hide{pans.length === 1 ? 's' : ''} in plain sight.
+        </p>
+      </div>
+      <div class="info-card card">
+        <h3><Icon name="ladder" size={17} /> Where the words hide</h3>
+        <p class="info-p">
+          {busiest && (
+            <>
+              <strong>{busiest.prefix.toUpperCase()}</strong> is today's busiest opening with{' '}
+              {busiest.count} word{busiest.count === 1 ? '' : 's'}, and the longest answer runs{' '}
+              <strong>{maxLength} letters</strong>. The hint grid in step 1 breaks down the rest.
+            </>
+          )}
+        </p>
+      </div>
+    </div>
+
+    <section class="cd-wrap" aria-label="Next puzzle">
+      <Countdown game="Spelling Bee" tz="America/New_York" hour={3} accent="#b9770b" />
+    </section>
+
+    <AdSlot label="top" />
+
+    <!-- ══ Recent puzzles (no links yet — archive pages aren't built) ═══ -->
+    <section class="recent" aria-label="Recent Spelling Bee puzzles">
+      <h2>Recent Spelling Bee Puzzles</h2>
+      <p class="lead-p">
+        The last {recent.length} hives, with the centre letter and what each one was worth.
+      </p>
+      <ul class="rgrid">
+        {
+          recent.map((p) => (
+            <li class="rcard">
+              <span class="rc-letter">{p.centerLetter.toUpperCase()}</span>
+              <span class="rc-body">
+                <span class="rc-date">{formatLongDate(p.date)}</span>
+                <span class="rc-meta">{p.totalWords} words · {p.totalPoints} pts · {p.pangramCount} pangram{p.pangramCount === 1 ? '' : 's'}</span>
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <div class="divider" role="presentation"><span>Spelling Bee guide</span></div>
+
+    <!-- ══ Long-form ═══ -->
+    <section class="guide measure" aria-label="What is Spelling Bee">
+      <h2>What Is the NYT Spelling Bee?</h2>
+      <p class="pull">
+        The New York Times Spelling Bee is a daily word puzzle where you build words of four
+        letters or more from seven given letters, and every word must contain the letter in the
+        centre of the hive. Letters can be reused as often as you like, and the letter S never
+        appears.
+      </p>
+      <p>
+        That single centre-letter rule is what makes the Bee different from every other word game.
+        In Wordle you are hunting one answer; here you are mining a letter set for everything it
+        will yield, and a good day can hide sixty words in seven letters. The puzzle is edited by
+        Sam Ezersky and refreshes at 3:00 AM Eastern, which is why the Bee often flips at an
+        awkward hour wherever you live.
+      </p>
+      <h3>Why the letter S is banned</h3>
+      <p>
+        Leaving S out is the smartest design decision in the game. Put an S in the hive and most
+        of the word list becomes plurals — find one word and you have found two. Without it,
+        every answer has to be genuinely different, which is why the Bee rewards vocabulary rather
+        than typing speed. It also keeps the daily count in a range a person can actually finish.
+      </p>
+      <h3>What counts as a word</h3>
+      <p>
+        The Bee uses its own curated list, not a Scrabble dictionary. Proper nouns, hyphenated
+        words and anything the editors judge obscure or offensive are out, while a handful of
+        informal words are in. This is the single most common source of frustration: a word can be
+        perfectly real and still be rejected, and there is no appeal. When you check today's
+        Spelling Bee answers below and find something you swore was valid missing, that is
+        usually why.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="Scoring">
+      <h2>How Spelling Bee Scoring Works</h2>
+      <p>
+        Scoring is simple enough to do in your head, which matters when you are chasing a rank.
+        Four-letter words are worth exactly one point no matter what. Every longer word scores its
+        own length: a five-letter word is five points, a seven-letter word is seven. A pangram — a
+        word using all seven letters — adds a seven-point bonus on top of its length.
+      </p>
+      <FigBeeScoring maxLength={maxLength} />
+      <p>
+        Today that arithmetic gives <strong>{puzzle.totalPoints} points</strong> across{' '}
+        <strong>{puzzle.totalWords} words</strong>.
+        {lead && (
+          <> The longest pangram alone is worth <strong>{lead.points} points</strong> — {lead.word.length} for its letters plus the 7-point bonus, which is
+          {' '}{Math.round((lead.points / puzzle.totalPoints) * 100)}% of the entire day in one word.</>
+        )}
+      </p>
+      <h3>Perfect pangrams</h3>
+      <p>
+        A <strong>perfect pangram</strong> uses each of the seven letters exactly once — seven
+        letters, seven points, plus the bonus. They are rare, roughly one week in three, and they
+        are usually easier to spot than long pangrams because there is nowhere for extra letters
+        to hide. {puzzle.perfectPangramCount > 0
+          ? `Today has ${puzzle.perfectPangramCount} of them.`
+          : 'Today does not have one.'}
+      </p>
+      <h3>Why the four-letter rule matters</h3>
+      <p>
+        Because four-letter words are capped at a single point, they are worth almost nothing for
+        rank but everything for momentum. Clearing the short words first tells you which letter
+        pairs actually work in today's hive, and that is what leads you to the long words where
+        the points really are. It is also why a bare list of the Spelling Bee answers today tells
+        you less than the point column beside it does.
+      </p>
+    </section>
+
+    <section class="guide" aria-label="Ranks">
+      <h2>Every Spelling Bee Rank, From Beginner to Queen Bee</h2>
+      <p class="measure">
+        Ranks are percentages of the day's total score, so the same rank costs a different number
+        of points every day. That is why generic rank tables are close to useless — here is the
+        ladder resolved to today's real thresholds.
+      </p>
+      <FigBeeRanks ranks={rankLadder} />
+      <div class="rank-table-wrap">
+        <table class="rank-table">
+          <thead><tr><th scope="col">Rank</th><th scope="col">Share of total</th><th scope="col">Points today</th></tr></thead>
+          <tbody>
+            {
+              rankLadder.map((r) => (
+                <tr class:list={{ hi: r.name === 'Genius' || r.name === 'Queen Bee' }}>
+                  <th scope="row">{r.name}</th>
+                  <td>{Math.round(r.pct * 100)}%</td>
+                  <td class="num">{r.points}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="measure">
+        <strong>Genius at 70%</strong> is the rank almost everyone actually plays for — today that
+        is {genius} points, and it does not require finding every word. Queen Bee does: all{' '}
+        {puzzle.totalWords} of them, {puzzle.totalPoints} points, no exceptions. The gap between
+        those two is where most of the day's difficulty lives, because the last few words are
+        always the obscure ones. Thresholds move with the word list, so the Spelling Bee answers today
+        are worth a different number of points than yesterday's were.
+      </p>
+    </section>
+
+    <AdSlot label="mid" />
+
+    <section class="guide measure" aria-label="Pangram tactics">
+      <h2>How to Find the Pangram Faster: 6 Tactics</h2>
+      <p>
+        The pangram is the single highest-value word of the day and the one most people give up
+        on — it is the first thing most solvers look for in any day's answer list. These six
+        habits find it far more often than staring at the hive does.
+      </p>
+      {/* Neutral worked example on purpose — this section sits below the spoiler
+          ladder but is not itself gated, so it must not name today's pangram. */}
+      <FigPangramAnatomy />
+      <ol class="tactics">
+        <li>
+          <strong>Anchor on the centre letter.</strong> Every pangram contains it by definition, so
+          start by asking where that letter naturally sits in a word — the front, the middle, or a
+          doubled pair.
+        </li>
+        <li>
+          <strong>Run the suffixes.</strong> Try <em>-ING</em>, <em>-ED</em>, <em>-ER</em>,
+          <em>-ION</em> and <em>-ABLE</em> against the set. Long pangrams are very often an
+          ordinary word wearing a suffix.
+        </li>
+        <li>
+          <strong>Then run the prefixes.</strong> <em>UN-</em>, <em>RE-</em>, <em>OUT-</em>,
+          <em>OVER-</em> and <em>DE-</em> soak up the awkward leftover letters that block
+          shorter attempts.
+        </li>
+        <li>
+          <strong>Look for the consonant cluster.</strong> Scan the seven letters for a pair that
+          only works together — CH, TH, NK, PH, SH. If the hive contains one, the pangram almost
+          certainly uses it.
+        </li>
+        <li>
+          <strong>Think in two halves.</strong> Bee pangrams are frequently compounds or a stem
+          plus an affix. Split the letters into a plausible short word and see what the rest could
+          become.
+        </li>
+        <li>
+          <strong>Trust the length range.</strong> Most pangrams land between seven and nine
+          letters. If you are trying to force an eleven-letter monster, you are probably on the
+          wrong track.
+        </li>
+      </ol>
+      <p>
+        One more thing worth knowing: the vowels do the steering. A hive with a single vowel forces
+        a narrow set of shapes and the pangram usually falls quickly; three or more vowels open the
+        field and the pangram tends to be longer and better hidden.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="How to read the hint grid">
+      <h2>How to Read Today's Hint Grid and Two-Letter List</h2>
+      <p>
+        These two tables are what serious Bee solvers check daily, and they are the reason this
+        page exists in the shape it does — most pages carrying the Spelling Bee answers today skip
+        straight to the word dump.
+      </p>
+      <FigHintGrid />
+      <p>
+        The <strong>hint grid</strong> in step 1 is a matrix: each row is a starting letter, each
+        column is a word length, and each cell counts the words that match both. Read across your
+        letter, compare against what you have already found, and any gap is a word still waiting.
+        The row and column totals tell you the shape of the day — whether you are missing a pile of
+        short words or one long straggler.
+      </p>
+      <p>
+        The <strong>two-letter list</strong> in step 2 goes one level finer. It counts words by
+        their first two letters, so <strong>CH × 7</strong> means seven words begin with CH.
+        {busiest && <> Today the busiest pair is <strong>{busiest.prefix.toUpperCase()}</strong>, with {busiest.count}.</>}
+        {' '}This is usually the hint that breaks a stuck grid: knowing that a handful of words
+        open with the same pair sends you hunting in one direction without ever showing you a word.
+      </p>
+      <p>
+        Used together they let you finish the puzzle yourself. That is a deliberate design choice —
+        the full answers are here whenever you want them, but you should not have to be spoiled to
+        get unstuck.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="Comparison">
+      <h2>Spelling Bee vs Wordle vs Connections</h2>
+      <p>
+        The three big daily word games ask for completely different things, which is why people who
+        love one often bounce off another.
+      </p>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead><tr><th scope="col">Game</th><th scope="col">What you produce</th><th scope="col">Typical length</th><th scope="col">Can you finish it?</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Spelling Bee</th><td>Dozens of words from 7 letters</td><td>20–45 min, on and off all day</td><td>Rarely — Queen Bee is the whole list</td></tr>
+            <tr><th scope="row">Wordle</th><td>One five-letter word</td><td>3–5 min</td><td>Usually</td></tr>
+            <tr><th scope="row">Connections</th><td>Four groups of four</td><td>5–10 min</td><td>Often, with four lives</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The Bee is the only one of the three you can keep picking at. There is no lose state and no
+        guess limit, so it behaves less like a puzzle with an answer and more like a slow grind
+        toward a rank — which is exactly why the hint grid matters more here than a straight answer
+        list would. If all you came for is the answer list, it is at the top of this page. If you want the quick daily hit instead, see{' '}
+        <a href="/wordle-answer-today">today's Wordle answer</a> or{' '}
+        <a href="/connections-answer-today">today's Connections answer</a>; for a guess-by-meaning
+        game there is <a href="/contexto-answer-today">Contexto</a>.
+      </p>
+    </section>
+
+    <section class="guide faq measure" aria-label="FAQ">
+      <h2>Spelling Bee Answers FAQ</h2>
+      <div class="faq-list">
+        {faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}
+      </div>
+    </section>
+
+    <footer class="byline">
+      <p>
+        <strong>HinToday Puzzle Desk</strong> — we publish the Spelling Bee answers today, every
+        day, with the hint grid, the two-letter list and a definition beside every word. Scores and
+        rank thresholds on this page are calculated from the day's own word list, not copied.
+        Updated {updated}.
+      </p>
+    </footer>
+
+    <nav class="more" aria-label="More daily answers">
+      <ul>
+        <li><a href="/wordle-answer-today">Today's Wordle answer</a></li>
+        <li><a href="/connections-answer-today">Today's Connections answer</a></li>
+        <li><a href="/contexto-answer-today">Today's Contexto answer</a></li>
+        <li><a href="/">All of today's puzzle answers</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .hero-eyebrow, .hero-title, .hero-date, .hero-sub, .hero-cta { animation: ht-fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .hero-eyebrow { animation-delay: 0.05s; } .hero-title { animation-delay: 0.12s; } .hero-date { animation-delay: 0.2s; } .hero-sub { animation-delay: 0.27s; } .hero-cta { animation-delay: 0.34s; }
+    @keyframes ht-fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+    /* Spelling Bee honey palette — seventh game accent. */
+    .bee {
+      --bee: #b9770b;
+      --bee-hero-1: #f7c948;
+      --bee-hero-2: #d9910a;
+      --bee-soft: #fdf3dc;
+      --bee-ink: #3d2a05;
+    }
+
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--bee); } .crumbs .here { color: var(--fg); }
+
+    .authority { max-width: 62ch; color: var(--muted); font-size: 0.98rem; margin: 0 0 0.4rem; }
+    .authority strong { color: var(--fg); }
+
+    /* ── hero ── */
+    .hero {
+      margin: 0.8rem 0 1rem;
+      padding: clamp(1.6rem, 4vw, 2.6rem);
+      border-radius: 26px;
+      color: var(--bee-ink);
+      background: linear-gradient(135deg, var(--bee-hero-1), var(--bee-hero-2));
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: clamp(1rem, 3vw, 2.4rem);
+      align-items: center;
+    }
+    /* honeycomb texture — the game's motif, kept to a whisper */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.16;
+      background-image:
+        linear-gradient(30deg, rgba(255,255,255,0.5) 12%, transparent 12.5%, transparent 87%, rgba(255,255,255,0.5) 87.5%),
+        linear-gradient(150deg, rgba(255,255,255,0.5) 12%, transparent 12.5%, transparent 87%, rgba(255,255,255,0.5) 87.5%);
+      background-size: 34px 60px;
+    }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.34), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.74rem; font-weight: 700; opacity: 0.85; margin: 0 0 0.7rem; }
+    .hero-title { color: var(--bee-ink); margin: 0 0 0.4rem; }
+    .hero-date { font-family: var(--font-mono); font-size: 0.86rem; opacity: 0.78; margin: 0 0 1rem; }
+    .hero-sub { font-size: 1.05rem; opacity: 0.94; margin: 0 0 1.4rem; max-width: 46ch; }
+    .hero-cta { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--bee-ink); color: #fff; font-weight: 700;
+      padding: 0.72rem 1.25rem; border-radius: var(--radius-pill); box-shadow: var(--shadow-md);
+    }
+    .btn-primary:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-hero-ghost {
+      display: inline-flex; align-items: center;
+      padding: 0.72rem 1.15rem; border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(61, 42, 5, 0.35); color: var(--bee-ink); font-weight: 700;
+    }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.35); }
+    .hero-hive { display: flex; justify-content: center; }
+    @media (max-width: 720px) {
+      /* Headline and stats stay above the fold — the hive shrinks and sits
+         under the copy rather than pushing it off screen. */
+      .hero { grid-template-columns: 1fr; gap: 0.4rem; padding: 1.4rem 1.2rem; }
+      .hero-hive { order: 0; }
+      .hero-sub { margin-bottom: 1rem; font-size: 1rem; }
+      .hero-date { margin-bottom: 0.7rem; }
+    }
+
+    /* ── at-a-glance ── */
+    .facts {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 1.2rem 0 1.6rem;
+    }
+    .fact {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 0.85rem 0.9rem; box-shadow: var(--shadow-sm); text-align: center;
+    }
+    .fact-k { display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+    .fact-v { display: block; margin-top: 0.25rem; font-family: var(--font-mono); font-size: 1.5rem; font-weight: 800; color: var(--bee-ink); line-height: 1.1; }
+    @media (max-width: 560px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+
+    /* ── answer panel ── */
+    .answer-panel {
+      border: 1px solid var(--line); border-radius: var(--radius); background: var(--card);
+      box-shadow: var(--shadow-md); padding: clamp(1.1rem, 3vw, 1.8rem); scroll-margin-top: 80px;
+    }
+    .ap-head { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
+    .ap-head h2 { margin: 0; scroll-margin-top: 80px; }
+    .ap-badge {
+      font-family: var(--font-mono); font-weight: 800; font-size: 1.05rem; color: #fff;
+      background: var(--bee-hero-2); width: 40px; height: 46px; display: grid; place-items: center;
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); flex: 0 0 auto;
+    }
+    .ap-lead { color: var(--muted); margin: 0.4rem 0 0; }
+
+    /* ── info cards ── */
+    .inforow { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.4rem 0; }
+    .info-card { padding: 1.1rem 1.2rem; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .info-card h3 { margin: 0 0 0.4rem; display: flex; align-items: center; gap: 0.45rem; color: var(--bee-ink); }
+    .info-p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    @media (max-width: 640px) { .inforow { grid-template-columns: 1fr; } }
+
+    /* ── recent ── */
+    .recent { margin: 2.2rem 0 0; }
+    .lead-p { color: var(--muted); margin: 0.3rem 0 0; }
+    .rgrid { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 0.7rem; }
+    .rcard {
+      display: flex; align-items: center; gap: 0.8rem;
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 0.75rem 0.9rem; box-shadow: var(--shadow-sm);
+    }
+    .rc-letter {
+      width: 34px; height: 39px; flex: 0 0 auto; display: grid; place-items: center;
+      background: var(--bee-soft); color: var(--bee-ink); font-weight: 800; font-family: var(--font-mono);
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+    .rc-body { display: flex; flex-direction: column; min-width: 0; }
+    .rc-date { font-weight: 700; font-size: 0.92rem; }
+    .rc-meta { font-size: 0.8rem; color: var(--muted); font-family: var(--font-mono); }
+
+    /* ── divider ── */
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 3rem 0 1rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; background: var(--line); flex: 1; }
+    .divider span { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+
+    /* ── long-form ── */
+    .guide h2 { scroll-margin-top: 80px; }
+    .guide h3 { margin: 1.6rem 0 0.3rem; color: var(--bee-ink); }
+    .pull {
+      font-size: 1.12rem; line-height: 1.55; color: var(--fg);
+      border-left: 4px solid var(--bee-hero-1); padding-left: 1rem; margin: 1rem 0 1.2rem;
+    }
+    .tactics { margin: 1.2rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.75rem; }
+    .tactics li::marker { color: var(--bee); font-weight: 800; }
+    .tactics strong { color: var(--bee-ink); }
+    .tactics em { font-family: var(--font-mono); font-style: normal; font-size: 0.92em; }
+
+    .rank-table-wrap, .cmp-wrap { overflow-x: auto; margin: 1.2rem 0 0; }
+    .rank-table, .cmp { border-collapse: collapse; width: 100%; min-width: 340px; font-size: 0.95rem; }
+    .rank-table th, .rank-table td, .cmp th, .cmp td { text-align: left; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--line); }
+    .rank-table thead th, .cmp thead th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .rank-table .num { font-family: var(--font-mono); font-weight: 700; }
+    .rank-table tr.hi { background: var(--bee-soft); }
+    .rank-table tr.hi th, .rank-table tr.hi td { color: var(--bee-ink); font-weight: 700; }
+    .cmp { min-width: 520px; }
+    .cmp tbody th { font-weight: 700; color: var(--bee-ink); }
+
+    /* ── FAQ ── */
+    .faq-list { display: grid; gap: 0.55rem; margin-top: 1rem; }
+    .faq-item { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); }
+    .faq-item summary { cursor: pointer; padding: 0.85rem 1rem; font-weight: 700; list-style: none; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; float: right; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-item summary:focus-visible { outline: 2px solid var(--bee); outline-offset: 2px; border-radius: var(--radius-sm); }
+    .faq-body { padding: 0 1rem 1rem; color: var(--muted); }
+
+    /* ── byline + more ── */
+    .byline { margin: 2.6rem 0 0; padding: 1.1rem 1.2rem; background: var(--bg-soft); border-radius: var(--radius-sm); }
+    .byline p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .byline strong { color: var(--fg); }
+    .more { margin: 1.6rem 0 3rem; }
+    .more ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; }
+    .more a { font-weight: 600; color: var(--bee); }
+  </style>
+</BaseLayout>

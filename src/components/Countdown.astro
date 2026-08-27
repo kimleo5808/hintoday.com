@@ -1,11 +1,35 @@
 ---
-// Reusable "next puzzle unlocks in HH:MM:SS" countdown (to local midnight).
-// Safe to place multiple times per page — the script updates every instance.
+// Reusable "next puzzle unlocks in HH:MM:SS" countdown.
+//
+// Default target is the visitor's local midnight, which is when most of the
+// games we cover roll over. Games with a fixed publisher reset (the NYT Spelling
+// Bee flips at 3:00 AM New York time, not at your midnight) pass `tz` + `hour`
+// and get a DST-correct countdown to that instead.
+//
+// Each instance carries its own target in data attributes and is ticked
+// independently, so two countdowns with different targets can coexist.
 import Icon from './Icon.astro';
-interface Props { nextN?: number; game?: string }
-const { nextN, game = 'Contexto' } = Astro.props;
+interface Props {
+  nextN?: number;
+  game?: string;
+  /** IANA zone, e.g. "America/New_York". Requires `hour`. */
+  tz?: string;
+  /** Hour of day (0–23) in `tz` at which the puzzle resets. */
+  hour?: number;
+  /** Accent colour for the digits (defaults to the site brand blue). */
+  accent?: string;
+}
+const { nextN, game = 'Contexto', tz, hour, accent } = Astro.props;
+const useZone = Boolean(tz && hour !== undefined);
 ---
-<section class="countdown" aria-label="Next puzzle countdown">
+<section
+  class="countdown"
+  aria-label="Next puzzle countdown"
+  data-cd
+  data-cd-tz={useZone ? tz : undefined}
+  data-cd-hour={useZone ? String(hour) : undefined}
+  style={accent ? `--cd-accent:${accent}` : undefined}
+>
   <p class="cd-lead">
     <Icon name="clock" size={17} /> Next {game}{nextN && <> <strong>#{nextN}</strong></>} unlocks in
   </p>
@@ -19,14 +43,39 @@ const { nextN, game = 'Contexto' } = Astro.props;
 <script is:inline>
   (function () {
     function p(n) { return String(n).padStart(2, '0'); }
-    function tick() {
+
+    /* Milliseconds until the next HH:00:00 in an IANA zone. Reads the wall clock
+       in that zone via Intl, so daylight saving is handled for free. */
+    function msUntilZoneHour(tz, hour) {
+      var parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: tz, hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit',
+      }).formatToParts(new Date());
+      var get = function (t) { for (var i = 0; i < parts.length; i++) if (parts[i].type === t) return +parts[i].value; return 0; };
+      var h = get('hour') % 24, m = get('minute'), s = get('second');
+      var secsNow = h * 3600 + m * 60 + s;
+      var target = hour * 3600;
+      var delta = target - secsNow;
+      if (delta <= 0) delta += 86400;
+      return delta * 1000;
+    }
+
+    function msUntilLocalMidnight() {
       var now = new Date(), mid = new Date(now);
       mid.setHours(24, 0, 0, 0);
-      var d = Math.max(0, mid - now);
-      var h = p(Math.floor(d / 3600000)), m = p(Math.floor((d % 3600000) / 60000)), s = p(Math.floor((d % 60000) / 1000));
-      document.querySelectorAll('[data-cd-h]').forEach(function (e) { e.textContent = h; });
-      document.querySelectorAll('[data-cd-m]').forEach(function (e) { e.textContent = m; });
-      document.querySelectorAll('[data-cd-s]').forEach(function (e) { e.textContent = s; });
+      return Math.max(0, mid - now);
+    }
+
+    function tick() {
+      document.querySelectorAll('[data-cd]').forEach(function (root) {
+        var tz = root.getAttribute('data-cd-tz');
+        var hour = root.getAttribute('data-cd-hour');
+        var d = tz && hour !== null ? msUntilZoneHour(tz, +hour) : msUntilLocalMidnight();
+        var h = p(Math.floor(d / 3600000));
+        var m = p(Math.floor((d % 3600000) / 60000));
+        var s = p(Math.floor((d % 60000) / 1000));
+        var set = function (sel, v) { var e = root.querySelector(sel); if (e) e.textContent = v; };
+        set('[data-cd-h]', h); set('[data-cd-m]', m); set('[data-cd-s]', s);
+      });
     }
     tick();
     setInterval(tick, 1000);
@@ -34,11 +83,11 @@ const { nextN, game = 'Contexto' } = Astro.props;
 </script>
 
 <style>
-  .countdown { text-align: center; margin: 2rem 0; }
+  .countdown { text-align: center; margin: 2rem 0; --cd-accent: var(--brand); }
   .cd-lead { color: var(--muted); font-size: 1rem; margin: 0 0 0.9rem; display: inline-flex; align-items: center; gap: 0.4rem; }
   .cd-lead strong { color: var(--fg); }
   .cd-cells { display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; }
   .cd-cell { min-width: 96px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.9rem 1rem; box-shadow: var(--shadow-sm); }
-  .cd-n { display: block; font-family: var(--font-mono); font-size: 2.1rem; font-weight: 700; color: var(--brand); line-height: 1; letter-spacing: -0.02em; }
+  .cd-n { display: block; font-family: var(--font-mono); font-size: 2.1rem; font-weight: 700; color: var(--cd-accent); line-height: 1; letter-spacing: -0.02em; }
   .cd-u { display: block; margin-top: 0.35rem; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
 </style>

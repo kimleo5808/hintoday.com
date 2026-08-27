@@ -1,0 +1,54 @@
+---
+// SVG figure: how a word's length turns into points, plus the pangram bonus.
+// Four-letter words are the outlier (1 point flat); everything longer scores its
+// own length; a pangram adds seven on top. Bars are drawn to scale.
+interface Props {
+  /** Longest answer today — the chart stops there. */
+  maxLength?: number;
+}
+const { maxLength = 8 } = Astro.props;
+
+const lengths = Array.from({ length: Math.max(3, Math.min(9, maxLength) - 3) }, (_, i) => i + 4);
+const base = (n: number) => (n === 4 ? 1 : n);
+const scale = 15.5; // px per point
+const rowH = 26;
+const labelW = 62;
+const height = lengths.length * rowH + 40;
+const maxPoints = Math.max(...lengths.map(base)) + 7;
+const width = labelW + maxPoints * scale + 54;
+---
+
+<figure class="fig">
+  <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Spelling Bee scoring: four-letter words score one point, longer words score their length, and a pangram adds seven points">
+    <title>Spelling Bee scoring by word length</title>
+    {
+      lengths.map((n, i) => {
+        const y = i * rowH + 8;
+        const w = base(n) * scale;
+        return (
+          <g>
+            <text class="k" x="0" y={y + 12}>{n} letters</text>
+            <rect x={labelW} y={y} width={w} height="16" rx="4" class="bar" />
+            <text class="v" x={labelW + w + 8} y={y + 12}>{base(n)} pt{base(n) === 1 ? '' : 's'}</text>
+          </g>
+        );
+      })
+    }
+    <g>
+      <text class="k" x="0" y={lengths.length * rowH + 20}>pangram</text>
+      <rect x={labelW} y={lengths.length * rowH + 8} width={7 * scale} height="16" rx="4" class="bar bonus" />
+      <text class="v" x={labelW + 7 * scale + 8} y={lengths.length * rowH + 20}>+7 bonus</text>
+    </g>
+  </svg>
+  <figcaption>Four-letter words are the exception — they always score a single point.</figcaption>
+</figure>
+
+<style>
+  .fig { margin: 1.1rem 0 0; }
+  .fig svg { width: 100%; max-width: 380px; height: auto; display: block; }
+  .k { font-size: 11px; font-weight: 600; fill: var(--muted); font-family: var(--font); }
+  .v { font-size: 11px; font-weight: 700; fill: var(--fg); font-family: var(--font-mono); }
+  .bar { fill: var(--bee); opacity: 0.75; }
+  .bar.bonus { fill: var(--bee-hero-1); opacity: 1; stroke: var(--bee); stroke-width: 1.5; }
+  figcaption { margin: 0.55rem 0 0; font-size: 0.86rem; color: var(--muted); }
+</style>

@@ -1,0 +1,119 @@
+---
+// The hint grid: how many words start with each letter, at each length.
+// This is what serious Bee solvers check every day, and none of the pages
+// currently ranking for "spelling bee answers today" provide it.
+//
+// Rendered as a real <table> (scope'd headers) so it is readable by screen
+// readers and by search engines. Cell shading scales with the count.
+import { hintGrid, type SpellingBeePuzzle } from '../lib/spelling-bee';
+
+export interface Props {
+  puzzle: SpellingBeePuzzle;
+}
+const { puzzle } = Astro.props;
+const grid = hintGrid(puzzle);
+---
+
+<div class="grid-wrap">
+  <table class="hint-grid">
+    <caption class="sr-only">
+      Word counts by starting letter and word length for today's Spelling Bee
+    </caption>
+    <thead>
+      <tr>
+        <th scope="col"><span class="sr-only">Starting letter</span></th>
+        {grid.lengths.map((len) => <th scope="col">{len}</th>)}
+        <th scope="col" class="tot">Σ</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        grid.rows.map((row) => (
+          <tr>
+            <th scope="row">{row.letter.toUpperCase()}</th>
+            {row.counts.map((n) => (
+              <td
+                class:list={['cell', { zero: n === 0 }]}
+                style={n === 0 ? undefined : `--heat:${(0.16 + (n / grid.max) * 0.62).toFixed(2)}`}
+              >
+                {n === 0 ? '–' : n}
+              </td>
+            ))}
+            <td class="tot">{row.total}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+    <tfoot>
+      <tr>
+        <th scope="row" class="tot">Σ</th>
+        {grid.columnTotals.map((t) => <td class="tot">{t}</td>)}
+        <td class="tot grand">{grid.total}</td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
+
+<style>
+  /* Scrolls inside its own box — the page itself never scrolls sideways. */
+  .grid-wrap {
+    overflow-x: auto;
+    margin: 0.9rem 0 0;
+    -webkit-overflow-scrolling: touch;
+  }
+  .hint-grid {
+    border-collapse: separate;
+    border-spacing: 3px;
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    margin: 0 auto;
+  }
+  .hint-grid th,
+  .hint-grid td {
+    width: 40px;
+    height: 34px;
+    text-align: center;
+    border-radius: 7px;
+    padding: 0;
+  }
+  .hint-grid thead th,
+  .hint-grid tbody th {
+    font-weight: 800;
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  .hint-grid tbody th {
+    color: var(--bee-ink);
+    text-transform: uppercase;
+  }
+  .cell {
+    background: color-mix(in srgb, var(--bee) calc(var(--heat) * 100%), #ffffff);
+    color: var(--bee-ink);
+    font-weight: 700;
+  }
+  .cell.zero {
+    background: transparent;
+    color: var(--line);
+    font-weight: 400;
+  }
+  .tot {
+    font-weight: 800;
+    color: var(--fg);
+    background: var(--bg-soft);
+  }
+  .tot.grand {
+    background: var(--bee-soft);
+    color: var(--bee-ink);
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>

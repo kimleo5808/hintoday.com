@@ -1,0 +1,217 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3027,
+  "date": "2026-08-21",
+  "displayWeekday": "Friday",
+  "nytId": 27728,
+  "editor": "Sam Ezersky",
+  "centerLetter": "u",
+  "outerLetters": [
+    "d",
+    "g",
+    "h",
+    "n",
+    "o",
+    "r"
+  ],
+  "validLetters": [
+    "u",
+    "d",
+    "g",
+    "h",
+    "n",
+    "o",
+    "r"
+  ],
+  "answers": [
+    {
+      "word": "dough",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thick, malleable substance made by mixing flour with other ingredients such as water, eggs, and/or butter, that is…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "dour",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Stern, harsh and forbidding.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "drug",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A substance used to treat an illness, relieve a symptom, or modify a chemical process in the body for a specific…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "dugong",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "dung",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Manure; animal excrement.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "dunno",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An utterance of the word dunno.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "gourd",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of the trailing or climbing vines producing fruit with a hard rind or shell, from the genera Lagenaria and…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "ground",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The surface of the Earth, as opposed to the sky or water or underground.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "groundhog",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "guru",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A Hindu or Sikh spiritual teacher.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "hound",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dog, particularly a breed with a good sense of smell developed for hunting other animals.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "hour",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A time period of sixty minutes; one twenty-fourth of a day.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "hung",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To be or remain suspended.",
+      "partOfSpeech": "verb"
+    },
+    {
+      "word": "noun",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(grammar, narrow sense) A word that can be used to refer to a person, animal, place, thing, phenomenon, substance…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "nunhood",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "rough",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The unmowed part of a golf course.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "round",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "So as to form a circle or trace a circular path, or approximation thereof.",
+      "partOfSpeech": "adverb"
+    },
+    {
+      "word": "rung",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A crosspiece forming a step of a ladder; a round.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "udon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A Japanese wheat noodle",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "undo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An operation that reverses a previous action.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "unground",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "unhood",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "unhung",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    }
+  ],
+  "totalWords": 23,
+  "totalPoints": 95,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-08-27T01:57:31.262Z"
+}

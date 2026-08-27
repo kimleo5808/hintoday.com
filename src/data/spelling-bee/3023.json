@@ -1,0 +1,337 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3023,
+  "date": "2026-08-17",
+  "displayWeekday": "Monday",
+  "nytId": 23497,
+  "editor": "Sam Ezersky",
+  "centerLetter": "o",
+  "outerLetters": [
+    "d",
+    "g",
+    "i",
+    "p",
+    "r",
+    "y"
+  ],
+  "validLetters": [
+    "o",
+    "d",
+    "g",
+    "i",
+    "p",
+    "r",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "dodgy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Evasive and shifty",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "dodo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large, flightless bird, †Raphus cucullatus, related to the pigeon, that is now extinct (since the 1600s) and was…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "doggo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dog.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "doggy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dog, especially a small one.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "door",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A portal of entry into a building, room, or vehicle, consisting of a rigid plane movable on a hinge. Doors are…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "dopy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "dory",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small flat-bottomed boat with pointed or somewhat pointed ends, used for fishing both offshore and on rivers.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "droid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "droop",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something which is limp or sagging",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "droopy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "drop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small quantity of liquid, just large enough to hold its own round shape via surface tension, especially one that…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "good",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of people)",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "goody",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A good character in a story, often a hero.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "goop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually uncountable) A thick, slimy substance; goo.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "goopy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "gorp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "gory",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Covered with blood, very bloody",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "grody",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Nasty, dirty, disgusting, foul, revolting, yucky, grotesque.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "grog",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(original meaning) An alcoholic beverage made with rum and water, especially that once issued to sailors of the…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "groggy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "gyro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A gyroscope",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "odor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any smell, whether fragrant or offensive.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "opioid",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "orgy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "pogo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "poop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Fecal matter, feces.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "poor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(with \"the\") Those who have little or no possessions or money, taken as a group.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "poppy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any plant of the genus Papaver or the family Papaveraceae, with crumpled, often red, petals and a milky juice having…",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "prior",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A high-ranking member of a monastery, usually lower in rank than an abbot.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "priory",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A monastery or convent governed by a prior or prioress.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "prod",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "prodigy",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "An extraordinary thing seen as an omen; a portent.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "prop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An object placed against or under another, to support it; anything that supports.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "pyro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pyromaniac",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "rigor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Short for rigor mortis.",
+      "partOfSpeech": "noun"
+    },
+    {
+      "word": "rood",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null
+    },
+    {
+      "word": "ropy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Resembling rope in appearance or texture, used especially of muscles that are thick or hard to the touch.",
+      "partOfSpeech": "adjective"
+    },
+    {
+      "word": "yogi",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A devotee or adherent of yoga.",
+      "partOfSpeech": "noun"
+    }
+  ],
+  "totalWords": 38,
+  "totalPoints": 115,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-08-27T02:03:42.972Z"
+}
