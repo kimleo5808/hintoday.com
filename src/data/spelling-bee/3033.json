@@ -1,0 +1,492 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3033,
+  "date": "2026-08-27",
+  "displayWeekday": "Thursday",
+  "nytId": 16960,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "a",
+    "m",
+    "o",
+    "r",
+    "w",
+    "y"
+  ],
+  "validLetters": [
+    "t",
+    "a",
+    "m",
+    "o",
+    "r",
+    "w",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "amatory",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "aorta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The great artery which carries the blood from the heart to all parts of the body except the lungs; the main trunk of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arrowroot",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "arty",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "atom",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The smallest possible amount of matter which still retains its identity as a chemical element, now known to consist…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "marmot",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A market.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "martyr",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who willingly accepts being put to death for adhering openly to one's religious beliefs; notably, saints…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A deep, wide defensive ditch, normally filled with water, surrounding a fortified habitation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A moot court.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mortar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mixture of lime or cement, sand and water used for bonding building blocks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "motor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A machine or device that converts other energy forms into mechanical energy, or imparts motion.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "motorway",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "motto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sentence, phrase, or word, forming part of an heraldic achievement.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "oaty",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "orator",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oratory",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ratatat",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ratty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Similar to a rat; ratlike.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "root",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of a plant, generally underground, that anchors and supports the plant body, absorbs and stores water and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rotary",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A traffic circle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rotator",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotatory",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rotating part of a mechanical device, for example in an electric motor, generator, alternator or pump.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Colocasia esculenta, raised as a food primarily for its corm, which distantly resembles potato.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tarot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(singular or plural) A card game played in various different variations.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tarry",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sojourn.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Sharp to the taste; acid; sour.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "tartar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A red compound deposited during wine making; mostly potassium hydrogen tartrate - a source of cream of tartar.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tattoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An image made in the skin with ink and a needle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tatty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Potato",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tomato",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A widely cultivated plant, Solanum lycopersicum, having edible fruit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tommyrot",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Nonsense, rot.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tomorrow",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The day after the present day.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "toot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The noise of a horn or whistle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "toro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A traditional Japanese lantern.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tort",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An injury or wrong.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "torta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tram",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A passenger vehicle for public use that runs on tracks in the road (called a streetcar or trolley in North America).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tramway",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tray",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, typically rectangular or round, flat, and rigid object upon which things are carried.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "trot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several animals related to Equus ferus caballus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "troy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tyro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A beginner; a novice.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "wart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of deformed growth occurring on the skin caused by the human papillomavirus (HPV).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "warty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "watt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In the International System of Units, the derived unit of power; the power of a system in which one joule of energy…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "woot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "worrywart",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "wort",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 51,
+  "totalPoints": 216,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-08-27T14:55:17.019Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1897,
+  "date": "2026-08-29",
+  "answer": "blood",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A member of the Los Angeles gang The ___.",
+    "nudge": "A vital liquid flowing in the bodies of many types of animals that usually conveys nutrients and oxygen. In vertebrates, it is colored red by hemoglobin, is conveyed by arteries and veins, is pumped by the heart and is usually generated in bone marrow.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A member of the Los Angeles gang The Bloods.",
+    "example": "The cultists gathered around a chalice of blood.",
+    "phonetic": "/blʊd/"
+  },
+  "relatedWords": [
+    "purging",
+    "background",
+    "descent",
+    "heritage"
+  ],
+  "updatedAt": "2026-08-27T14:54:10.159Z"
+}

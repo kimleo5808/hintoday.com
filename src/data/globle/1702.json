@@ -1,0 +1,39 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1702,
+  "date": "2026-08-29",
+  "answer": "New Zealand",
+  "answerIso2": "nz",
+  "flag": "🇳🇿",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "firstLetter": "N",
+    "capital": "Wellington"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "Wellington",
+    "population": 4841000,
+    "area": 270467,
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "currencies": [
+      "New Zealand dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺"
+    }
+  ],
+  "updatedAt": "2026-08-27T14:54:08.562Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1441,
+  "date": "2026-08-29",
+  "answer": "bank",
+  "lemma": "bank",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An institution where one can place and borrow money and take care of financial affairs.",
+    "letters": 4,
+    "firstLetter": "B",
+    "nudge": "A branch office of such an institution."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "banker",
+    "block",
+    "grid",
+    "line"
+  ],
+  "updatedAt": "2026-08-27T14:54:05.581Z"
+}
