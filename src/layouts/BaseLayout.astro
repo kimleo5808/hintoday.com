@@ -112,10 +112,13 @@ const gaId = 'G-KHSYWLH397';
           <span class="brand-word">Hin<span class="accent">Today</span></span>
         </a>
         <nav class="primary" aria-label="Primary">
-          {/* One dropdown, categorised inside. Native <details name> gives an
-              exclusive accordion with zero JavaScript. */}
+          {/* Labelled by content type, not by subject: everything behind this
+              menu is an answer page. Playable "unlimited" versions of the same
+              games would sit under a separate Play menu, which is why this is
+              not called "Games". Native <details name> gives an exclusive
+              accordion with zero JavaScript. */}
           <details class="navdrop" name="hd-nav">
-            <summary>Games<span class="caret" aria-hidden="true"></span></summary>
+            <summary>Answers<span class="caret" aria-hidden="true"></span></summary>
             <div class="drop">
               {gameCategories.map((cat) => (
                 <div class="drop-group">
@@ -133,7 +136,7 @@ const gaId = 'G-KHSYWLH397';
                   </ul>
                 </div>
               ))}
-              <a class="drop-all" href="/">All games &amp; today&rsquo;s answers &rarr;</a>
+              <a class="drop-all" href="/">Every game we answer &rarr;</a>
             </div>
           </details>
           <a href="/about">About</a>
