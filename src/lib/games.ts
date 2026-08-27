@@ -70,6 +70,16 @@ export const games: Game[] = [
     accent: '#a21caf',
   },
   {
+    slug: 'letter-boxed',
+    name: 'Letter Boxed',
+    category: 'Word games',
+    descriptor: 'Link words around a box of letters',
+    status: 'live',
+    href: '/letter-boxed-answers',
+    icon: 'box',
+    accent: '#334155',
+  },
+  {
     slug: 'globle',
     name: 'Globle',
     category: 'Geography games',

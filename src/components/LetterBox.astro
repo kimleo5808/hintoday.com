@@ -1,0 +1,158 @@
+---
+// The Letter Boxed board: a square with three letters on each side.
+//
+//   solution={false}  just the twelve letters — the puzzle as you see it, so it
+//                     is safe above the fold.
+//   solution={true}   the NYT's own answer traced from letter to letter, with
+//                     the hinge letter (last of one word, first of the next)
+//                     called out.
+//
+// Letters are placed clockwise from the top-left. Which letter sits in which
+// slot along a side is our rendering choice; what the data fixes — and what the
+// rules actually depend on — is which side each letter belongs to.
+import { boxLetters, type LetterBoxedPuzzle } from '../lib/letter-boxed';
+
+export interface Props {
+  puzzle: LetterBoxedPuzzle;
+  solution?: boolean;
+  size?: number;
+  mobileSize?: number;
+}
+const { puzzle, solution = false, size = 280, mobileSize } = Astro.props;
+const small = mobileSize ?? Math.round(size * 0.85);
+
+const S = 240;
+const R = 17;
+const letters = boxLetters(puzzle);
+
+/** Clockwise from the top-left corner. */
+function pos(sideIndex: number, slot: number): { x: number; y: number } {
+  const t = [0.25, 0.5, 0.75][slot];
+  if (sideIndex === 0) return { x: S * t, y: 0 };           // top, left → right
+  if (sideIndex === 1) return { x: S, y: S * t };           // right, top → bottom
+  if (sideIndex === 2) return { x: S * (1 - t), y: S };     // bottom, right → left
+  return { x: 0, y: S * (1 - t) };                          // left, bottom → top
+}
+
+const place = new Map(letters.map((l) => [l.letter, pos(l.sideIndex, l.slot)]));
+
+// One polyline per word, so each answer reads as its own stroke.
+const strokes = solution
+  ? puzzle.ourSolution.map((word) => ({
+      word,
+      points: [...word]
+        .map((l) => place.get(l))
+        .filter(Boolean)
+        .map((p) => `${p!.x.toFixed(1)},${p!.y.toFixed(1)}`)
+        .join(' '),
+    }))
+  : [];
+
+// The letter each word hands to the next.
+const hinges = new Set(puzzle.ourSolution.slice(0, -1).map((w) => w[w.length - 1]));
+const used = new Set(solution ? puzzle.ourSolution.join('').split('') : []);
+
+const label = solution
+  ? `Today's Letter Boxed solution: ${puzzle.ourSolution.join(' then ')}`
+  : `Today's Letter Boxed letters: ${puzzle.sides.join(', ')}`;
+---
+
+<svg
+  class:list={['box', { solved: solution }]}
+  viewBox={`-${R + 7} -${R + 7} ${S + (R + 7) * 2} ${S + (R + 7) * 2}`}
+  role="img"
+  aria-label={label}
+  style={`--box-w:${size}px;--box-w-sm:${small}px`}
+>
+  <title>{label}</title>
+
+  <rect x="0" y="0" width={S} height={S} rx="6" class="frame" />
+
+  {
+    strokes.map((s, i) => (
+      <polyline points={s.points} class:list={['stroke', { second: i > 0 }]} />
+    ))
+  }
+
+  {
+    letters.map((l) => {
+      const p = place.get(l.letter)!;
+      return (
+        <g>
+          <circle
+            cx={p.x}
+            cy={p.y}
+            r={R}
+            class:list={['cell', { on: used.has(l.letter), hinge: solution && hinges.has(l.letter) }]}
+          />
+          <text
+            x={p.x}
+            y={p.y}
+            class:list={['ltr', { on: used.has(l.letter), hinge: solution && hinges.has(l.letter) }]}
+          >
+            {l.letter}
+          </text>
+        </g>
+      );
+    })
+  }
+</svg>
+
+<style>
+  .box {
+    width: var(--box-w, 280px);
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  .frame {
+    fill: none;
+    stroke: var(--line);
+    stroke-width: 2;
+  }
+  .cell {
+    fill: #ffffff;
+    stroke: var(--lb);
+    stroke-width: 2;
+    stroke-opacity: 0.4;
+  }
+  .cell.on {
+    fill: var(--lb-soft);
+    stroke-opacity: 0.85;
+  }
+  /* the letter that carries one word into the next */
+  .cell.hinge {
+    fill: var(--lb-ink);
+    stroke: var(--lb-ink);
+    stroke-opacity: 1;
+  }
+  .ltr {
+    font-family: var(--font);
+    font-size: 17px;
+    font-weight: 800;
+    fill: var(--lb-ink);
+    text-anchor: middle;
+    dominant-baseline: central;
+    user-select: none;
+  }
+  .ltr.hinge { fill: #ffffff; }
+
+  .stroke {
+    fill: none;
+    stroke: var(--lb);
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0.85;
+  }
+  /* the second word runs dashed so two strokes never read as one */
+  .stroke.second {
+    stroke-dasharray: 9 6;
+    opacity: 0.7;
+  }
+
+  @media (max-width: 720px) {
+    .box { width: var(--box-w-sm, var(--box-w, 280px)); }
+  }
+</style>

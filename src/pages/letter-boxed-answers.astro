@@ -1,0 +1,631 @@
+---
+// Letter Boxed MONEY page.
+//
+// URL has no "today" on purpose: the head term is "letter boxed answers"
+// (18.1K/mo, KD 19) and the today-variants together are less than half that.
+// KD 19 is the lowest target on the site by a wide margin.
+//
+// The angle: a Letter Boxed board has countless valid solutions, so "the
+// answer" only means one thing — the one the NYT publishes. Every competitor
+// prints a solution their own solver produced. We print the editors'.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import LetterBox from '../components/LetterBox.astro';
+import LetterBoxHints from '../components/LetterBoxHints.astro';
+import Countdown from '../components/Countdown.astro';
+import AdSlot from '../components/AdSlot.astro';
+import FigLetterBoxRules from '../components/FigLetterBoxRules.astro';
+import FigPar from '../components/FigPar.astro';
+import {
+  getToday, getYesterday, allPuzzles, formatLongDate, formatShortDate,
+  difficulty, solutionShape, linkLetters, longestWords,
+} from '../lib/letter-boxed';
+
+const puzzle = getToday();
+const yesterday = getYesterday();
+const longDate = formatLongDate(puzzle.date);
+const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+  .format(new Date(`${puzzle.date}T00:00:00Z`));
+const updated = formatShortDate(puzzle.updatedAt);
+const diff = difficulty(puzzle);
+const shape = solutionShape(puzzle);
+const links = linkLetters(puzzle);
+const long = longestWords(puzzle, 60);
+const recent = allPuzzles().slice(1, 10);
+const par = puzzle.par ?? 5;
+
+const path = '/letter-boxed-answers';
+const title = `Letter Boxed Answers Today – NYT Solution (${shortDate})`;
+const description = `Today's NYT Letter Boxed answers: the official ${shape.words}-word solution, par ${par}, every valid word, and the answer drawn on the box. Hints first, answer after.`;
+
+const faq = [
+  {
+    q: "What is today's Letter Boxed answer?",
+    a: `Today's board (${longDate}) is built from the letters ${puzzle.sides.join(', ')}. The New York Times solves it in ${shape.words} word${shape.words === 1 ? '' : 's'}, and par is ${par}. Looking for the Letter Boxed answer today in full? It is behind step 4 above.`,
+  },
+  {
+    q: 'Is there only one correct Letter Boxed answer?',
+    a: `No — any chain that uses all twelve letters within the word limit wins, and today's board accepts ${puzzle.dictionaryCount} different words. That is why "the answer" here means the solution the NYT itself publishes; your own may be completely different and just as valid.`,
+  },
+  {
+    q: 'What does par mean in Letter Boxed?',
+    a: `Par is the word count the editors consider a good result. Today's par is ${par}, so finishing in ${par} words or fewer is a solid game. The published solution beats it comfortably, which is normal.`,
+  },
+  {
+    q: 'How many words are valid in today’s puzzle?',
+    a: `${puzzle.dictionaryCount} words are accepted today. The list is further down this page — reading it spoils nothing, because knowing which words are legal is not the same as finding a chain that uses all twelve letters.`,
+  },
+  {
+    q: 'Can you use two letters from the same side in a row?',
+    a: 'No. Every move has to cross to a different side of the box. Letters can be reused as often as you like, and both rules together are what make a two-word solution hard to spot.',
+  },
+  {
+    q: 'What time does Letter Boxed reset?',
+    a: 'A new board goes live each day at midnight Eastern Time. The countdown on this page tracks the next one.',
+  },
+  {
+    q: 'Is this the same as Letterboxd?',
+    a: 'No. Letterboxd is a film site, and a letter box is where post arrives. This page is about the New York Times word puzzle called Letter Boxed, where you link words around a square of twelve letters.',
+  },
+  {
+    q: 'Can I play past Letter Boxed puzzles?',
+    a: 'The NYT Games archive holds past boards for subscribers. Recent puzzles are listed further down this page with their letters and official solutions.',
+  },
+];
+
+const site = 'https://hintoday.com';
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Letter Boxed Answers – ${longDate}`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: new URL(path, site).href,
+  publisher: { '@type': 'Organization', name: 'HinToday' },
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Letter Boxed Answers', item: `${site}${path}` },
+  ],
+};
+const howToLd = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: 'How to read the solved Letter Boxed board',
+  description: "Read the NYT's own solution traced across the twelve letters of the box.",
+  step: [
+    { '@type': 'HowToStep', name: 'Follow the solid line', text: 'The solid line traces the first word from its opening letter to its last.' },
+    { '@type': 'HowToStep', name: 'Find the dark circle', text: 'The dark circle is the hinge: the letter that ends one word and starts the next.' },
+    { '@type': 'HowToStep', name: 'Follow the dashed line', text: 'The dashed line traces the second word onward from that hinge letter.' },
+    { '@type': 'HowToStep', name: 'Check every side', text: 'Between them the two words touch all twelve letters, and no line ever runs along one side of the box.' },
+  ],
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="letter boxed answers, letter boxed answer today, letter boxed answers today, letter box answers, nyt letter boxed solution, letter boxed hints"
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(howToLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span> <span class="here">Letter Boxed Answers</span>
+  </nav>
+
+  <article class="lb">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">NYT Letter Boxed · {longDate}</p>
+        <h1 class="hero-title">Letter Boxed Answers</h1>
+        <p class="hero-date">Updated {updated} · new box every day</p>
+        <p class="hero-sub">
+          Today's letters, the official New York Times solution, par, and every word the board
+          accepts — each behind a step.
+        </p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#answers"><Icon name="unlock" size={18} /> Jump to the answer</a>
+          <a class="btn-hero-ghost" href="#hints">Start with hints →</a>
+        </div>
+      </div>
+      <div class="hero-box">
+        <LetterBox puzzle={puzzle} size={260} mobileSize={214} />
+        <p class="box-cap">Today's box — no spoilers, just the letters</p>
+      </div>
+    </header>
+
+    <p class="authority">
+      This is <strong>NYT Letter Boxed</strong>, the word puzzle where you link words around a
+      square of twelve letters — not <strong>Letterboxd</strong>, the film site, and not a postal
+      letter box. Today's board is {puzzle.sides.join(' · ')}.
+    </p>
+
+    <div class="facts" aria-label="Spoiler-free facts">
+      <div class="fact"><span class="fact-k">Par</span><span class="fact-v">{par}</span></div>
+      <div class="fact"><span class="fact-k">NYT solved it in</span><span class="fact-v">{shape.words}</span></div>
+      <div class="fact"><span class="fact-k">Valid words</span><span class="fact-v">{puzzle.dictionaryCount}</span></div>
+      <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+    </div>
+
+    <section class="answer-panel" aria-label="Today's hints and answer" id="answers">
+      <div class="ap-head">
+        <h2 id="hints">Today's Letter Boxed Hints &amp; Answer</h2>
+      </div>
+      <p class="ap-lead">
+        Five steps, deepest spoiler last. The first two give shape only; the last draws the
+        answer onto the board.
+      </p>
+      <LetterBoxHints puzzle={puzzle} />
+    </section>
+
+    <div class="inforow">
+      <div class="info-card card">
+        <h3><Icon name="target" size={17} /> Today's difficulty</h3>
+        <p class="info-p">
+          We rate today <strong>{diff.score}/10 ({diff.label.toLowerCase()})</strong> — weighing
+          par, how many words the board accepts at all, and how many awkward letters
+          ({puzzle.letters.filter((l) => 'JQXZVKW'.includes(l)).join(', ') || 'none today'}) have to
+          be cleared.
+        </p>
+      </div>
+      <div class="info-card card">
+        <h3><Icon name="ladder" size={17} /> The hinge</h3>
+        <p class="info-p">
+          {links.length > 0 ? (
+            <>Today's answer turns on <strong>{links.join(', ')}</strong> — the letter that ends one
+            word and has to start the next. Finding the hinge is usually the moment a board
+            cracks.</>
+          ) : (
+            <>Today's official answer is a single word, so there is no hinge to find — rare, and
+            the hardest kind of board to spot.</>
+          )}
+        </p>
+      </div>
+    </div>
+
+    <section class="cd-wrap" aria-label="Next puzzle">
+      <Countdown game="Letter Boxed" accent="#334155" />
+    </section>
+
+    <AdSlot label="top" />
+
+    <section class="pool" aria-label="Valid words">
+      <h2>Every Word Today's Box Accepts</h2>
+      <p class="lead-p">
+        {puzzle.dictionaryCount} words are legal on this board. Reading them spoils nothing —
+        knowing which words count is a long way from finding a chain that uses all twelve letters.
+        Longest first, since those are the ones that carry a short solution.
+      </p>
+      <details class="pool-details">
+        <summary>Show the {long.length} longest valid words</summary>
+        <ul class="pool-list">{long.map((w) => <li>{w}</li>)}</ul>
+      </details>
+    </section>
+
+    {yesterday && (
+      <section class="yday" aria-label="Yesterday's puzzle">
+        <h2>Yesterday's Letter Boxed</h2>
+        <p class="lead-p">
+          {formatLongDate(yesterday.date)} — letters {yesterday.sides.join(' · ')}, par{' '}
+          {yesterday.par}.
+        </p>
+        <details class="pool-details">
+          <summary>Show yesterday's official answer</summary>
+          <ol class="answer-chain">{yesterday.ourSolution.map((w) => <li>{w}</li>)}</ol>
+        </details>
+      </section>
+    )}
+
+    <section class="recent" aria-label="Recent puzzles">
+      <h2>Recent Letter Boxed Puzzles</h2>
+      <p class="lead-p">The last {recent.length} boards, with the par each one carried.</p>
+      <ul class="rgrid">
+        {
+          recent.map((p) => (
+            <li class="rcard">
+              <span class="rc-sides">{p.sides.join(' ')}</span>
+              <span class="rc-body">
+                <span class="rc-date">{formatLongDate(p.date)}</span>
+                <span class="rc-meta">par {p.par} · NYT in {p.ourSolution.length}</span>
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <div class="divider" role="presentation"><span>Letter Boxed guide</span></div>
+
+    <section class="guide measure" aria-label="What is Letter Boxed">
+      <h2>What Is NYT Letter Boxed?</h2>
+      <p class="pull">
+        Letter Boxed is a daily New York Times word puzzle. Twelve letters sit three to a side
+        around a square, and you build a chain of words that uses every one of them. Consecutive
+        letters may not come from the same side, and each word has to start on the letter the
+        previous word ended with.
+      </p>
+      <FigLetterBoxRules />
+      <p>
+        Those two rules do all the work. The same-side restriction stops you sliding along an easy
+        run of letters, and the chaining rule means a word is only as good as the letter it leaves
+        you on. A brilliant nine-letter word that ends on Q can be worse than a plain five-letter
+        one that ends on E.
+      </p>
+      <h3>Letters can repeat, and that matters</h3>
+      <p>
+        There is no limit on reusing a letter, which is why long words are far more available than
+        they look. You are not spending letters, you are ticking them off — the goal is coverage,
+        not economy. That single fact changes how most people search the board.
+      </p>
+      <h3>The board is built backwards</h3>
+      <p>
+        Boards are not generated and then solved. The editors pick a pair of long words that
+        between them cover twelve distinct letters and hinge on a shared one, then arrange those
+        letters around the square so that the pair stays legal — no two consecutive letters on the
+        same side. Everything else the board accepts is a by-product of that arrangement. Knowing
+        this changes how you search: there is always at least one clean pair hiding in there,
+        because the board was constructed around it.
+      </p>
+      <h3>Why the Letter Boxed answers today are not one fixed thing</h3>
+      <p>
+        Today's board accepts <strong>{puzzle.dictionaryCount} words</strong>, and any chain
+        covering all twelve letters is a legitimate win. So unlike Wordle, this puzzle has no
+        single correct response — which is exactly why the solution the NYT publishes matters. It
+        is the one answer everybody can point at.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="Par">
+      <h2>What Par Means, and Why Today's Is {par}</h2>
+      <p>
+        Par is the number of words the editors think a good game takes. Today it is{' '}
+        <strong>{par}</strong>, so finishing in {par} words or fewer is a solid result. It is not a
+        limit — you can keep going — but it is the bar the game quietly sets for you.
+      </p>
+      <FigPar par={par} official={shape.words} />
+      <p>
+        The gap in that chart is the thing worth understanding. Across the boards we track, par
+        runs between four and six while the published solution is almost always two words. The
+        editors are not solving the puzzle the way you are: they build the board around a pair of
+        long words first, then set par at something a person can realistically reach.
+      </p>
+      <h3>So how good is two words, really?</h3>
+      <p>
+        Extremely. A two-word solution has to split twelve letters into two chains averaging six or
+        seven letters each, joined at a shared letter, with no move ever staying on a side. On the
+        very first Letter Boxed board, in December 2018, the editors managed it in
+        <strong> one word</strong>. That has almost never happened since.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="Reading the solved board">
+      <h2>How to Read Today's Solution Path</h2>
+      <p>
+        Step 5 above draws the official answer straight onto the box. The solid line is the first
+        word, the dashed line is the second, and the dark circle is the hinge they share. Trace it
+        once and the shape of a good solution becomes obvious in a way a list of words never
+        manages.
+      </p>
+      <p>
+        Two things are worth noticing when you look at it. No line ever runs along a side — every
+        segment crosses the square, because it has to. And the lines cover all twelve circles
+        between them, which is the win condition made visible. Most people who are stuck are
+        hunting words; the picture shows that the real task is covering the board.
+      </p>
+      <p>
+        It is also the quickest way to check your own game against the official one. If you
+        finished in four words and the Letter Boxed answers today show two, tracing both routes
+        side by side usually reveals the same thing: your first word left too many letters
+        stranded on one side, and everything after it was cleanup. That is a more useful lesson
+        than the answer itself.
+      </p>
+    </section>
+
+    <AdSlot label="mid" />
+
+    <section class="guide measure" aria-label="Two-word solutions">
+      <h2>How to Find a Two-Word Solution</h2>
+      <p>
+        Two words is the standard the editors set themselves, and it is reachable far more often
+        than people think. These six habits get you there.
+      </p>
+      <ol class="tactics">
+        <li>
+          <strong>Clear the awkward letters first.</strong> J, Q, X, Z, K and V are the letters that
+          strand a chain. Find where they can live before you plan anything else.
+        </li>
+        <li>
+          <strong>Work backwards from the ending.</strong> A word is only useful if its last letter
+          starts another good word. Endings in E, R, S, T and Y open doors; endings in Q, J and X
+          slam them.
+        </li>
+        <li>
+          <strong>Aim for six letters and up.</strong> Twelve letters over two words means each has
+          to cover a lot of ground. Short words cannot get you there.
+        </li>
+        <li>
+          <strong>Use the side rule as a filter.</strong> Before you test a word, check that no two
+          of its consecutive letters share a side. This kills most candidates in a second and is
+          the step people skip.
+        </li>
+        <li>
+          <strong>Lean on suffixes.</strong> Endings like -ING, -ION, -ATE, -IVE and -ABLE absorb
+          several letters at once and usually leave you on a friendly final letter.
+        </li>
+        <li>
+          <strong>Count what is left.</strong> After your first word, list the letters you have not
+          touched. If more than six remain, your first word was too weak — start again rather than
+          forcing a third.
+        </li>
+      </ol>
+      <p>
+        None of this needs the Letter Boxed answers today to work. The board is small enough that
+        a systematic pass beats inspiration nearly every time, and the six habits above are just
+        that pass written down. Come back for the official solution when you want to see how the
+        editors did it, not because you ran out of moves.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="Common mistakes">
+      <h2>Common Letter Boxed Mistakes</h2>
+      <ul class="tips">
+        <li>
+          <strong>Playing it like a word search.</strong> Finding long words is not the goal;
+          covering twelve letters is. A seven-letter word that repeats four letters you already
+          have is worth less than a plain five-letter one that adds three new ones.
+        </li>
+        <li>
+          <strong>Ignoring which side a letter is on.</strong> Two letters that look adjacent on
+          the board may sit on the same side, which makes the move illegal. Check the side before
+          the spelling.
+        </li>
+        <li>
+          <strong>Chasing a rare word.</strong> The dictionary here is broad but not exotic —
+          today it holds {puzzle.dictionaryCount} words. If a word feels like a gamble, it
+          probably is not in the list.
+        </li>
+        <li>
+          <strong>Accepting a bad ending.</strong> A word that leaves you on Q, J or X has cost
+          you the turn. Look at the last letter before you commit.
+        </li>
+        <li>
+          <strong>Stopping at par.</strong> Par is a good result, not the target. Once you have a
+          finish, try to fold it into fewer words — that is where the game actually lives.
+        </li>
+      </ul>
+    </section>
+
+    <section class="guide measure" aria-label="Comparison">
+      <h2>Letter Boxed vs Spelling Bee vs Strands</h2>
+      <p>
+        All three ask you to mine a small set of letters, and they reward completely different
+        instincts.
+      </p>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead><tr><th scope="col">Game</th><th scope="col">What you produce</th><th scope="col">One right answer?</th><th scope="col">Typical time</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Letter Boxed</th><td>A chain of words covering 12 letters</td><td>No — many valid solutions</td><td>5–20 min</td></tr>
+            <tr><th scope="row">Spelling Bee</th><td>As many words as you can from 7 letters</td><td>No — a whole word list</td><td>20–45 min</td></tr>
+            <tr><th scope="row">Strands</th><td>Every hidden theme word on a board</td><td>Yes — one fixed set</td><td>5–15 min</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Letter Boxed sits in the middle: fixed goal, open solution. If you want the others, here are{' '}
+        <a href="/spelling-bee-answers-today">today's Spelling Bee answers</a>,{' '}
+        <a href="/strands-answers-today">today's Strands answers</a>, and{' '}
+        <a href="/connections-answer-today">today's Connections answer</a>.
+      </p>
+    </section>
+
+    <section class="guide faq measure" aria-label="FAQ">
+      <h2>Letter Boxed Answers FAQ</h2>
+      <div class="faq-list">
+        {faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}
+      </div>
+    </section>
+
+    <footer class="byline">
+      <p>
+        <strong>HinToday Puzzle Desk</strong> — we publish today's Letter Boxed answers every day
+        with the official New York Times solution, par, and every word the board accepts. The
+        solution here is the editors' own, not one produced by a solver. Updated {updated}.
+      </p>
+    </footer>
+
+    <nav class="more" aria-label="More daily answers">
+      <ul>
+        <li><a href="/spelling-bee-answers-today">Today's Spelling Bee answers</a></li>
+        <li><a href="/strands-answers-today">Today's Strands answers</a></li>
+        <li><a href="/connections-answer-today">Today's Connections answer</a></li>
+        <li><a href="/">All of today's puzzle answers</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .hero-eyebrow, .hero-title, .hero-date, .hero-sub, .hero-cta { animation: ht-fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .hero-eyebrow { animation-delay: 0.05s; } .hero-title { animation-delay: 0.12s; } .hero-date { animation-delay: 0.2s; } .hero-sub { animation-delay: 0.27s; } .hero-cta { animation-delay: 0.34s; }
+    @keyframes ht-fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+    /* Letter Boxed slate — tenth accent. The motif is a plain square, so a
+       neutral reads better here than squeezing in another hue. */
+    .lb {
+      --lb: #334155;
+      --lb-hero-1: #475569;
+      --lb-hero-2: #1e293b;
+      --lb-soft: #f1f5f9;
+      --lb-ink: #0f172a;
+    }
+
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--lb); } .crumbs .here { color: var(--fg); }
+
+    .authority { max-width: 66ch; color: var(--muted); font-size: 0.98rem; margin: 0 0 0.4rem; }
+    .authority strong { color: var(--fg); }
+
+    .hero {
+      margin: 0.8rem 0 1rem;
+      padding: clamp(1.6rem, 4vw, 2.6rem);
+      border-radius: 26px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--lb-hero-1), var(--lb-hero-2));
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: clamp(1rem, 3vw, 2.4rem);
+      align-items: center;
+    }
+    /* faint graph-paper grid — the box motif, kept quiet */
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0; pointer-events: none; opacity: 0.14;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.6) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.6) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.2), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.74rem; font-weight: 700; opacity: 0.9; margin: 0 0 0.7rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-date { font-family: var(--font-mono); font-size: 0.86rem; opacity: 0.82; margin: 0 0 1rem; }
+    .hero-sub { font-size: 1.05rem; opacity: 0.95; margin: 0 0 1.4rem; max-width: 44ch; }
+    .hero-cta { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: #fff; color: var(--lb-ink); font-weight: 700;
+      padding: 0.72rem 1.25rem; border-radius: var(--radius-pill); box-shadow: var(--shadow-md);
+    }
+    .btn-primary:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-hero-ghost {
+      display: inline-flex; align-items: center;
+      padding: 0.72rem 1.15rem; border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(255,255,255,0.45); color: #fff; font-weight: 700;
+    }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.12); }
+    .hero-box { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+    .box-cap { margin: 0; font-size: 0.74rem; color: rgba(255,255,255,0.82); font-family: var(--font-mono); }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 1rem; padding: 1.4rem 1.2rem; }
+      .hero-sub { margin-bottom: 1rem; font-size: 1rem; }
+    }
+
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 1.2rem 0 1.6rem; }
+    .fact {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 0.85rem 0.9rem; box-shadow: var(--shadow-sm); text-align: center;
+    }
+    .fact-k { display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+    .fact-v { display: block; margin-top: 0.25rem; font-family: var(--font-mono); font-size: 1.5rem; font-weight: 800; color: var(--lb-ink); line-height: 1.1; }
+    @media (max-width: 560px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+
+    .answer-panel {
+      border: 1px solid var(--line); border-radius: var(--radius); background: var(--card);
+      box-shadow: var(--shadow-md); padding: clamp(1.1rem, 3vw, 1.8rem); scroll-margin-top: 80px;
+    }
+    .ap-head h2 { margin: 0; scroll-margin-top: 80px; }
+    .ap-lead { color: var(--muted); margin: 0.4rem 0 0; }
+
+    .inforow { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.4rem 0; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .info-card { padding: 1.1rem 1.2rem; }
+    .info-card h3 { margin: 0 0 0.4rem; display: flex; align-items: center; gap: 0.45rem; color: var(--lb-ink); }
+    .info-p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    @media (max-width: 640px) { .inforow { grid-template-columns: 1fr; } }
+
+    .pool, .yday, .recent { margin: 2.2rem 0 0; }
+    .lead-p { color: var(--muted); margin: 0.3rem 0 0; max-width: 68ch; }
+    .pool-details { margin: 1rem 0 0; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); }
+    .pool-details summary { cursor: pointer; padding: 0.85rem 1rem; font-weight: 700; list-style: none; }
+    .pool-details summary::-webkit-details-marker { display: none; }
+    .pool-details summary::after { content: '＋'; float: right; color: var(--muted); }
+    .pool-details[open] summary::after { content: '－'; }
+    .pool-details summary:focus-visible { outline: 2px solid var(--lb); outline-offset: 2px; border-radius: var(--radius-sm); }
+    .pool-list {
+      list-style: none; margin: 0; padding: 0 1rem 1rem;
+      display: flex; flex-wrap: wrap; gap: 0.35rem;
+      font-family: var(--font-mono); font-size: 0.85rem;
+    }
+    .pool-list li { background: var(--bg-soft); border-radius: 6px; padding: 0.2rem 0.5rem; }
+
+    .answer-chain { list-style: none; margin: 0; padding: 0 1rem 1rem; display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .answer-chain li {
+      font-family: var(--font-mono); font-size: 1.1rem; font-weight: 800; letter-spacing: 0.04em;
+      color: var(--lb-ink); background: var(--lb-soft);
+      border: 1px solid color-mix(in srgb, var(--lb) 25%, #ffffff);
+      border-radius: var(--radius-sm); padding: 0.3rem 0.7rem;
+    }
+    .answer-chain li + li::before { content: '→'; color: var(--muted); font-family: var(--font); font-weight: 600; margin-right: 0.5rem; }
+
+    .rgrid { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0.7rem; }
+    .rcard {
+      display: flex; align-items: center; gap: 0.8rem;
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 0.75rem 0.9rem; box-shadow: var(--shadow-sm);
+    }
+    .rc-sides {
+      flex: 0 0 auto; font-family: var(--font-mono); font-weight: 700; font-size: 0.76rem;
+      color: var(--lb-ink); background: var(--lb-soft); border-radius: 7px; padding: 0.28rem 0.5rem;
+      letter-spacing: 0.04em;
+    }
+    .rc-body { display: flex; flex-direction: column; min-width: 0; }
+    .rc-date { font-weight: 700; font-size: 0.9rem; }
+    .rc-meta { font-size: 0.78rem; color: var(--muted); font-family: var(--font-mono); }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 3rem 0 1rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; background: var(--line); flex: 1; }
+    .divider span { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+
+    .guide h2 { scroll-margin-top: 80px; }
+    .guide h3 { margin: 1.6rem 0 0.3rem; color: var(--lb-ink); }
+    .pull {
+      font-size: 1.12rem; line-height: 1.55; color: var(--fg);
+      border-left: 4px solid var(--lb-hero-1); padding-left: 1rem; margin: 1rem 0 1.2rem;
+    }
+    .tactics { margin: 1.2rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.75rem; }
+    .tactics li::marker { color: var(--lb); font-weight: 800; }
+    .tactics strong { color: var(--lb-ink); }
+    .tips { margin: 1.1rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.7rem; }
+    .tips li::marker { color: var(--lb); }
+    .tips strong { color: var(--lb-ink); }
+
+    .cmp-wrap { overflow-x: auto; margin: 1.2rem 0 0; }
+    .cmp { border-collapse: collapse; width: 100%; min-width: 540px; font-size: 0.95rem; }
+    .cmp th, .cmp td { text-align: left; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--line); }
+    .cmp thead th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .cmp tbody th { font-weight: 700; color: var(--lb-ink); }
+
+    .faq-list { display: grid; gap: 0.55rem; margin-top: 1rem; }
+    .faq-item { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); }
+    .faq-item summary { cursor: pointer; padding: 0.85rem 1rem; font-weight: 700; list-style: none; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; float: right; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-item summary:focus-visible { outline: 2px solid var(--lb); outline-offset: 2px; border-radius: var(--radius-sm); }
+    .faq-body { padding: 0 1rem 1rem; color: var(--muted); }
+
+    .byline { margin: 2.6rem 0 0; padding: 1.1rem 1.2rem; background: var(--bg-soft); border-radius: var(--radius-sm); }
+    .byline p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .byline strong { color: var(--fg); }
+    .more { margin: 1.6rem 0 3rem; }
+    .more ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; }
+    .more a { font-weight: 600; color: var(--lb); }
+  </style>
+</BaseLayout>

@@ -42,13 +42,14 @@ jobs:
           node scripts/fetch-wordle.mjs --days 3
           node scripts/fetch-connections.mjs --days 1
           node scripts/fetch-strands.mjs --days 3
+          node scripts/fetch-letter-boxed.mjs --days 3
           node scripts/fetch-spelling-bee.mjs
 
       - name: Commit & push if changed
         run: |
           git config user.name "hintoday-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/contexto src/data/tradle src/data/globle src/data/worldle src/data/flagle src/data/wordle src/data/connections src/data/spelling-bee src/data/strands public/flags
+          git add src/data/contexto src/data/tradle src/data/globle src/data/worldle src/data/flagle src/data/wordle src/data/connections src/data/spelling-bee src/data/strands src/data/letter-boxed public/flags
           if git diff --cached --quiet; then
             echo "No data changes — nothing to commit."
           else

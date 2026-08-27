@@ -1,0 +1,52 @@
+---
+// SVG figure: the two rules that decide every Letter Boxed move — you may not
+// take two letters from the same side in a row, and each word must start on the
+// letter the last one ended with. Generic board, unrelated to today.
+const S = 150;
+const R = 13;
+const pos = (side: number, slot: number) => {
+  const t = [0.25, 0.5, 0.75][slot];
+  if (side === 0) return { x: S * t, y: 0 };
+  if (side === 1) return { x: S, y: S * t };
+  if (side === 2) return { x: S * (1 - t), y: S };
+  return { x: 0, y: S * (1 - t) };
+};
+const cells = [0, 1, 2, 3].flatMap((side) => [0, 1, 2].map((slot) => ({ side, slot, ...pos(side, slot) })));
+
+// legal hop: side 0 -> side 1. illegal hop: side 0 slot 0 -> side 0 slot 1.
+const legal = [pos(0, 0), pos(1, 1)];
+const illegal = [pos(2, 0), pos(2, 1)];
+---
+
+<figure class="fig">
+  <svg viewBox={`-24 -30 ${S + 48} ${S + 74}`} role="img" aria-label="Two Letter Boxed rules: consecutive letters cannot share a side, and each word starts where the last one ended">
+    <title>The two rules</title>
+    <rect x="0" y="0" width={S} height={S} rx="4" class="frame" />
+    {cells.map((c) => <circle cx={c.x} cy={c.y} r={R} class="cell" />)}
+
+    <polyline class="ok" points={legal.map((p) => `${p.x},${p.y}`).join(' ')} />
+    <text class="tag ok-t" x={(legal[0].x + legal[1].x) / 2 + 6} y={(legal[0].y + legal[1].y) / 2 - 6}>ok</text>
+
+    <polyline class="bad" points={illegal.map((p) => `${p.x},${p.y}`).join(' ')} />
+    <text class="tag bad-t" x={(illegal[0].x + illegal[1].x) / 2} y={illegal[0].y + 26} text-anchor="middle">same side</text>
+
+    <text class="cap" x={S / 2} y="-14" text-anchor="middle">a move must cross to another side</text>
+  </svg>
+  <figcaption>
+    And the next word has to begin on the letter the last one ended with — the chain never breaks.
+  </figcaption>
+</figure>
+
+<style>
+  .fig { margin: 1.1rem 0 0; }
+  .fig svg { width: 100%; max-width: 300px; height: auto; display: block; margin: 0 auto; }
+  .frame { fill: none; stroke: var(--line); stroke-width: 1.6; }
+  .cell { fill: #ffffff; stroke: var(--lb); stroke-width: 1.6; stroke-opacity: 0.35; }
+  .ok { fill: none; stroke: var(--reveal); stroke-width: 3; stroke-linecap: round; }
+  .bad { fill: none; stroke: #ef6a52; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 5 4; }
+  .tag { font-size: 9px; font-weight: 700; font-family: var(--font); }
+  .ok-t { fill: var(--reveal); }
+  .bad-t { fill: #ef6a52; }
+  .cap { font-size: 10px; fill: var(--muted); font-family: var(--font); }
+  figcaption { margin: 0.6rem 0 0; font-size: 0.86rem; color: var(--muted); text-align: center; }
+</style>
