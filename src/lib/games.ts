@@ -60,6 +60,16 @@ export const games: Game[] = [
     accent: '#b9770b',
   },
   {
+    slug: 'strands',
+    name: 'Strands',
+    category: 'Word games',
+    descriptor: 'Find the hidden theme words',
+    status: 'live',
+    href: '/strands-answers-today',
+    icon: 'strand',
+    accent: '#a21caf',
+  },
+  {
     slug: 'globle',
     name: 'Globle',
     category: 'Geography games',

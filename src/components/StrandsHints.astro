@@ -1,0 +1,259 @@
+---
+// The six-rung Strands ladder. Rungs 1-3 give nothing away; 4-6 are the reveal,
+// ending in the solved board — the deepest spoiler on the page, so its summary
+// says exactly that.
+//
+// Native <details> throughout: works with JavaScript off, costs nothing to load.
+import StrandsBoard from './StrandsBoard.astro';
+import { spangramShape, themeSkeletons, wordsToHintEverything, type StrandsPuzzle } from '../lib/strands';
+
+export interface Props {
+  puzzle: StrandsPuzzle;
+}
+const { puzzle } = Astro.props;
+const shape = spangramShape(puzzle);
+const skeletons = themeSkeletons(puzzle);
+const toHintAll = wordsToHintEverything(puzzle);
+
+const edgeText =
+  shape.orientation === 'across'
+    ? 'runs all the way from the left edge to the right'
+    : shape.orientation === 'down'
+      ? 'runs from the top edge down to the bottom'
+      : `touches the ${shape.edges.join(' and ')} edges`;
+---
+
+<ol class="steps">
+  <li>
+    <details class="hint">
+      <summary>
+        <span class="step-num">1</span>
+        <span class="step-label">
+          <span class="step-kicker">Hint 1 · spoiler-safe</span>
+          Today's official clue
+        </span>
+      </summary>
+      <div class="hint-body">
+        <p class="clue">“{puzzle.clue}”</p>
+        <p class="lede">
+          This is the theme line the game itself shows you — no spoiler, just the same
+          starting point every player gets.
+        </p>
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint">
+      <summary>
+        <span class="step-num">2</span>
+        <span class="step-label">
+          <span class="step-kicker">Hint 2 · spoiler-safe</span>
+          The shape of the spangram
+        </span>
+      </summary>
+      <div class="hint-body">
+        <p>
+          Today's spangram is <strong>{shape.length} letters</strong>, starts with{' '}
+          <strong>{shape.firstLetter}</strong>, and has <strong>{shape.vowels} vowels</strong>.
+          On the board it {edgeText}.
+        </p>
+        <p class="lede">
+          Long spangrams are usually phrases run together rather than single words — worth
+          remembering before you rule an answer out.
+        </p>
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint">
+      <summary>
+        <span class="step-num">3</span>
+        <span class="step-label">
+          <span class="step-kicker">Hint 3 · spoiler-safe</span>
+          First letter and length of every theme word
+        </span>
+      </summary>
+      <div class="hint-body">
+        <ul class="skel">
+          {
+            skeletons.map((s) => (
+              <li>
+                <span class="skel-first">{s.first}</span>
+                <span class="skel-dashes">{'– '.repeat(Math.max(0, s.length - 1)).trim()}</span>
+                <span class="skel-len">{s.length}</span>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="lede">
+          {puzzle.themeWords.length} theme words plus the spangram. Every letter on the board
+          belongs to exactly one of them.
+        </p>
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint reveal">
+      <summary>
+        <span class="step-num">4</span>
+        <span class="step-label">
+          <span class="step-kicker">Reveal</span>
+          Today's spangram
+        </span>
+      </summary>
+      <div class="hint-body">
+        <p class="big-answer">{puzzle.spangram}</p>
+        <p class="lede">{shape.length} letters · {edgeText}</p>
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint reveal">
+      <summary>
+        <span class="step-num">5</span>
+        <span class="step-label">
+          <span class="step-kicker">Reveal</span>
+          All {puzzle.themeWords.length} theme words
+        </span>
+      </summary>
+      <div class="hint-body">
+        <ul class="themes">
+          {puzzle.themeWords.map((w) => <li>{w}</li>)}
+        </ul>
+        <p class="lede">
+          Find these and the board is clear — together with the spangram they use every
+          letter on it.
+        </p>
+      </div>
+    </details>
+  </li>
+
+  <li>
+    <details class="hint reveal">
+      <summary>
+        <span class="step-num">6</span>
+        <span class="step-label">
+          <span class="step-kicker">Reveal · full spoiler</span>
+          The solved board — where every word sits
+        </span>
+      </summary>
+      <div class="hint-body">
+        <p class="lede">
+          Each answer traced through the grid. The spangram is the dark path; every other
+          colour is one theme word.
+        </p>
+        <StrandsBoard puzzle={puzzle} solved size={330} mobileSize={280} />
+        <p class="board-note">
+          You could have lit up every one of these yourself for the price of{' '}
+          <strong>{toHintAll} non-theme finds</strong> — see how below.
+        </p>
+      </div>
+    </details>
+  </li>
+</ol>
+
+<style>
+  .steps { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+  details.hint {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--card);
+    box-shadow: var(--shadow-sm);
+    border-left: 5px solid var(--line);
+  }
+  details.hint[open] { box-shadow: var(--shadow-md); }
+  .steps li:nth-child(1) details.hint { border-left-color: #f0abfc; }
+  .steps li:nth-child(2) details.hint { border-left-color: #e879f9; }
+  .steps li:nth-child(3) details.hint { border-left-color: var(--str-hero-1); }
+  details.hint.reveal { border-left-color: var(--reveal); }
+
+  summary {
+    cursor: pointer;
+    padding: 0.9rem 1.1rem;
+    font-weight: 700;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+  }
+  summary::-webkit-details-marker { display: none; }
+  .step-num {
+    flex: 0 0 auto;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--str-soft);
+    color: var(--str-ink);
+    font-weight: 800;
+    font-size: 0.98rem;
+  }
+  .reveal .step-num { background: var(--reveal-soft); color: #0b6b36; }
+  .step-label { display: flex; flex-direction: column; line-height: 1.2; }
+  .step-kicker {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+  }
+  .reveal .step-kicker { color: var(--reveal); }
+  summary::after { content: '＋'; margin-left: auto; color: var(--muted); font-weight: 700; }
+  details[open] > summary::after { content: '－'; }
+  summary:focus-visible { outline: 2px solid var(--str); outline-offset: 2px; border-radius: var(--radius-sm); }
+
+  .hint-body { padding: 0 1.1rem 1.1rem 4.1rem; }
+  .lede { margin: 0.5rem 0 0; font-size: 0.95rem; color: var(--muted); }
+
+  .clue {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--str-ink);
+    font-style: italic;
+  }
+
+  .big-answer {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: clamp(1.5rem, 5vw, 2.1rem);
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: var(--str-ink);
+    word-break: break-word;
+  }
+
+  .themes { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .themes li {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.03em;
+    color: var(--str-ink);
+    background: var(--str-soft);
+    border: 1px solid color-mix(in srgb, var(--str) 25%, #ffffff);
+    border-radius: var(--radius-pill);
+    padding: 0.32rem 0.75rem;
+  }
+
+  .skel { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+  .skel li { display: flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); }
+  .skel-first {
+    width: 28px; height: 28px; display: grid; place-items: center;
+    background: var(--str-soft); color: var(--str-ink);
+    border-radius: 7px; font-weight: 800;
+  }
+  .skel-dashes { color: var(--line); letter-spacing: 0.1em; font-size: 0.85rem; }
+  .skel-len { margin-left: auto; font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+
+  .board-note { margin: 0.9rem 0 0; font-size: 0.9rem; color: var(--muted); }
+
+  @media (max-width: 560px) {
+    .hint-body { padding-left: 1.1rem; }
+  }
+</style>

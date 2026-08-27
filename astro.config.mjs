@@ -11,7 +11,7 @@ import { readFileSync } from 'node:fs';
 // noindex'd and dropped here so a new domain doesn't hand Google thousands of
 // thin back-catalogue URLs. Money/hub/archive-index pages are never gated.
 const INDEX_WINDOW = 90;
-const GAMES = ['contexto', 'wordle', 'connections', 'spelling-bee', 'globle', 'worldle', 'flagle', 'tradle'];
+const GAMES = ['contexto', 'wordle', 'connections', 'spelling-bee', 'strands', 'globle', 'worldle', 'flagle', 'tradle'];
 const current = {};
 for (const g of GAMES) {
   try {

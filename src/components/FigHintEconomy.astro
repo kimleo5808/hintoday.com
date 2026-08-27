@@ -1,0 +1,71 @@
+---
+// SVG figure: the hint economy. Three non-theme words buy one hint, and a hint
+// lights up the letters of one theme word without naming it. This is the
+// spoiler-free route out of a stuck board, and it is the thing the pages
+// ranking for this keyword never explain.
+interface Props {
+  /** How many hints today's non-theme pool could fund. */
+  available?: number;
+}
+const { available } = Astro.props;
+---
+
+<figure class="fig">
+  <svg viewBox="0 0 340 118" role="img" aria-label="Three non-theme words earn one hint, which lights up the letters of one theme word">
+    <title>How Strands hints are earned</title>
+
+    {
+      [0, 1, 2].map((i) => (
+        <g>
+          <rect x={4 + i * 52} y="26" width="46" height="22" rx="11" class="chip" />
+          <text class="chip-t" x={4 + i * 52 + 23} y="38">word</text>
+        </g>
+      ))
+    }
+    <text class="lbl" x="80" y="16" text-anchor="middle">any 3 non-theme words</text>
+
+    <path class="arrow" d="M170 37 h28" />
+    <path class="arrow" d="M191 31 l7 6 l-7 6" />
+
+    <rect x="206" y="20" width="52" height="34" rx="9" class="hint-box" />
+    <text class="hint-t" x="232" y="38">1 hint</text>
+
+    <path class="arrow" d="M266 37 h28" />
+    <path class="arrow" d="M287 31 l7 6 l-7 6" />
+
+    {
+      [0, 1, 2, 3].map((i) => (
+        <circle cx={306 + (i % 2) * 22} cy={26 + Math.floor(i / 2) * 22} r="9" class="lit" />
+      ))
+    }
+    <text class="lbl" x="317" y="76" text-anchor="middle">letters light up</text>
+    <text class="cap" x="170" y="106" text-anchor="middle">
+      the hint shows you where a theme word is — never what it says
+    </text>
+  </svg>
+  <figcaption>
+    {available
+      ? <>Today's board can fund all <strong>{available} hints</strong> you could possibly use, many times over.</>
+      : <>The bigger the non-theme pool, the more hints a board can fund.</>}
+  </figcaption>
+</figure>
+
+<style>
+  .fig { margin: 1.1rem 0 0; }
+  .fig svg { width: 100%; max-width: 380px; height: auto; display: block; margin: 0 auto; }
+  .chip { fill: #ffffff; stroke: var(--line); stroke-width: 1.4; }
+  .chip-t {
+    font-size: 10px; fill: var(--muted); font-family: var(--font);
+    text-anchor: middle; dominant-baseline: central;
+  }
+  .hint-box { fill: color-mix(in srgb, var(--str) 12%, #ffffff); stroke: var(--str); stroke-width: 1.5; }
+  .hint-t {
+    font-size: 12px; font-weight: 800; fill: var(--str-ink); font-family: var(--font);
+    text-anchor: middle; dominant-baseline: central;
+  }
+  .lit { fill: color-mix(in srgb, var(--str) 30%, #ffffff); stroke: var(--str); stroke-width: 1.4; }
+  .arrow { fill: none; stroke: var(--muted); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .lbl { font-size: 9px; font-weight: 700; fill: var(--muted); font-family: var(--font); }
+  .cap { font-size: 10px; fill: var(--muted); font-family: var(--font); }
+  figcaption { margin: 0.6rem 0 0; font-size: 0.86rem; color: var(--muted); text-align: center; }
+</style>

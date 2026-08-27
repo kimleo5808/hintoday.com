@@ -1,0 +1,160 @@
+---
+// The Strands board, drawn as inline SVG. Two states from one component:
+//
+//   solved={false}  the plain 8x6 letter grid — NOT a spoiler, it is exactly
+//                   what you see when you open the game, so it sits above the
+//                   fold as the page's anchor.
+//   solved={true}   every answer's path drawn through the letters, each theme
+//                   word in its own tint and the spangram locked in dark.
+//
+// No page ranking for this keyword draws the board at all, let alone the solved
+// one. This component is the reason this page exists.
+import { boardCells, allPaths, type StrandsPuzzle } from '../lib/strands';
+
+export interface Props {
+  puzzle: StrandsPuzzle;
+  solved?: boolean;
+  /** Rendered width in px. */
+  size?: number;
+  mobileSize?: number;
+}
+const { puzzle, solved = false, size = 300, mobileSize } = Astro.props;
+const small = mobileSize ?? Math.round(size * 0.86);
+
+const PITCH = 46;
+const R = 20;
+const cells = boardCells(puzzle);
+const paths = allPaths(puzzle);
+
+const cx = (c: number) => R + c * PITCH;
+const cy = (r: number) => R + r * PITCH;
+const W = (puzzle.cols - 1) * PITCH + R * 2;
+const H = (puzzle.rows - 1) * PITCH + R * 2;
+
+// One tint per theme word so adjacent answers stay readable where they touch.
+// All drawn from the plum family so the board still reads as one object.
+const TINTS = ['#a21caf', '#7e22ce', '#be185d', '#9333ea', '#c026d3', '#db2777', '#6d28d9', '#a855f7'];
+const tintFor = (word: string) => {
+  const i = puzzle.themeWords.indexOf(word);
+  return TINTS[(i < 0 ? 0 : i) % TINTS.length];
+};
+
+const pointsFor = (coords: [number, number][]) =>
+  coords.map(([r, c]) => `${cx(c)},${cy(r)}`).join(' ');
+
+const label = solved
+  ? `Today's solved Strands board. Spangram ${puzzle.spangram}. Theme words: ${puzzle.themeWords.join(', ')}.`
+  : `Today's Strands board, ${puzzle.rows} rows of ${puzzle.cols} letters: ${puzzle.board.join(' ')}`;
+---
+
+<svg
+  class:list={['board', { solved }]}
+  viewBox={`-8 -8 ${W + 16} ${H + 16}`}
+  role="img"
+  aria-label={label}
+  style={`--board-w:${size}px;--board-w-sm:${small}px`}
+>
+  <title>{label}</title>
+
+  {/* cells */}
+  {
+    cells.map((row) =>
+      row.map((cell) => (
+        <circle
+          cx={cx(cell.col)}
+          cy={cy(cell.row)}
+          r={R}
+          class:list={[
+            'cell',
+            { on: solved && cell.word !== null, span: solved && cell.isSpangram },
+          ]}
+          style={solved && cell.word && !cell.isSpangram ? `--tint:${tintFor(cell.word)}` : undefined}
+        />
+      )),
+    )
+  }
+
+  {/* paths, drawn over the cells but under the letters */}
+  {
+    solved &&
+      paths.map((p) => (
+        <polyline
+          points={pointsFor(p.coords as [number, number][])}
+          class:list={['path', { span: p.isSpangram }]}
+          style={p.isSpangram ? undefined : `--tint:${tintFor(p.word)}`}
+        />
+      ))
+  }
+
+  {/* letters */}
+  {
+    cells.map((row) =>
+      row.map((cell) => (
+        <text
+          x={cx(cell.col)}
+          y={cy(cell.row)}
+          class:list={['ltr', { span: solved && cell.isSpangram }]}
+        >
+          {cell.letter}
+        </text>
+      )),
+    )
+  }
+</svg>
+
+<style>
+  .board {
+    width: var(--board-w, 300px);
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .cell {
+    fill: #ffffff;
+    stroke: var(--line);
+    stroke-width: 1.5;
+  }
+  /* solved: theme cells take their word's tint, spangram locks in dark */
+  .cell.on {
+    fill: color-mix(in srgb, var(--tint) 14%, #ffffff);
+    stroke: color-mix(in srgb, var(--tint) 45%, #ffffff);
+  }
+  .cell.span {
+    fill: var(--str-ink);
+    stroke: var(--str-ink);
+  }
+
+  .path {
+    fill: none;
+    stroke: var(--tint);
+    stroke-width: 7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0.55;
+  }
+  .path.span {
+    stroke: var(--str-ink);
+    stroke-width: 9;
+    opacity: 0.9;
+  }
+
+  .ltr {
+    font-family: var(--font);
+    font-size: 19px;
+    font-weight: 700;
+    fill: var(--fg);
+    text-anchor: middle;
+    dominant-baseline: central;
+    user-select: none;
+  }
+  .ltr.span {
+    fill: #ffffff;
+    font-weight: 800;
+  }
+
+  @media (max-width: 720px) {
+    .board { width: var(--board-w-sm, var(--board-w, 300px)); }
+  }
+</style>

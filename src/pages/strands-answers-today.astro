@@ -1,0 +1,607 @@
+---
+// Strands MONEY page. The board goes above the fold — it is not a spoiler, it is
+// the thing you stare at while playing, and no page ranking for this keyword
+// draws it at all. Answers sit behind a six-rung ladder that ends in the solved
+// board. Long-form guide lives below the divider.
+//
+// URL is plural on purpose: "strands answers today" is 74.0K/mo against 6.6K for
+// the singular. Same deliberate break from /{game}-answer-today as Spelling Bee.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import StrandsBoard from '../components/StrandsBoard.astro';
+import StrandsHints from '../components/StrandsHints.astro';
+import Countdown from '../components/Countdown.astro';
+import AdSlot from '../components/AdSlot.astro';
+import FigSpangram from '../components/FigSpangram.astro';
+import FigStrandsRules from '../components/FigStrandsRules.astro';
+import FigHintEconomy from '../components/FigHintEconomy.astro';
+import {
+  getToday, allPuzzles, formatLongDate, formatShortDate,
+  spangramShape, difficulty, hintsAvailable, wordsToHintEverything, hintWordSample,
+} from '../lib/strands';
+
+const puzzle = getToday();
+const n = puzzle.puzzleNumber;
+const longDate = formatLongDate(puzzle.date);
+const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+  .format(new Date(`${puzzle.date}T00:00:00Z`));
+const updated = formatShortDate(puzzle.updatedAt);
+const shape = spangramShape(puzzle);
+const diff = difficulty(puzzle);
+const hints = hintsAvailable(puzzle);
+const toHintAll = wordsToHintEverything(puzzle);
+const sample = hintWordSample(puzzle, 120);
+const recent = allPuzzles().slice(1, 10);
+const themeCount = puzzle.themeWords.length;
+
+const path = '/strands-answers-today';
+const title = `Strands Answers Today – Spangram & Hints (#${n})`;
+const description = `Today's NYT Strands answers, spangram and all ${themeCount} theme words for ${shortDate} (#${n}), plus the solved board. Hints first, answers when you're ready.`;
+
+const faq = [
+  {
+    q: "What are today's Strands answers?",
+    a: `The Strands answers today (${longDate}, puzzle #${n}) are ${themeCount} theme words plus the spangram, all built around the clue “${puzzle.clue}”. Every one is listed above behind a reveal step, along with a map of where each sits on the board.`,
+  },
+  {
+    q: "What is today's Strands spangram?",
+    a: `Today's spangram is ${shape.length} letters long and starts with ${shape.firstLetter}. It ${shape.orientation === 'across' ? 'runs from the left edge to the right' : shape.orientation === 'down' ? 'runs from the top edge to the bottom' : `touches the ${shape.edges.join(' and ')} edges`}. Step 4 of the ladder reveals it on its own, without giving away the theme words.`,
+  },
+  {
+    q: 'How many theme words are in Strands today?',
+    a: `There are ${themeCount} theme words today plus the spangram. Together they use every single letter on the eight-by-six board — nothing is left over, which is the constraint that makes a stuck board solvable.`,
+  },
+  {
+    q: "What is today's Strands clue?",
+    a: `Today's theme clue is “${puzzle.clue}”. That is the same line the game shows you, so reading it here spoils nothing. Treat it as a riddle rather than a category label — Strands clues are usually wordplay.`,
+  },
+  {
+    q: 'How do you get hints in Strands?',
+    a: `Find any three words of four letters or more that are not theme words, and the game gives you a hint that lights up the letters of one theme word without naming it. Today's board holds ${puzzle.hintWordCount} such words, so hints are effectively unlimited — ${toHintAll} finds would cover all ${themeCount} theme words.`,
+  },
+  {
+    q: 'Does every letter on the Strands board get used?',
+    a: 'Yes. Every letter belongs to exactly one answer, with none shared and none spare. So each word you find carves the remaining letters into smaller islands, and those islands have to form whole answers by themselves.',
+  },
+  {
+    q: 'What time does Strands reset?',
+    a: 'A new Strands goes live at midnight Eastern Time each day. The countdown on this page tracks the next board.',
+  },
+  {
+    q: 'Can I play past Strands puzzles?',
+    a: 'The NYT Games archive holds past boards for subscribers. Recent puzzles are listed further down this page with their clues and spangrams, and the Strands answers today are archived here the moment the next board replaces them.',
+  },
+];
+
+const site = 'https://hintoday.com';
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Strands Answers Today – ${longDate} (Puzzle #${n})`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: new URL(path, site).href,
+  publisher: { '@type': 'Organization', name: 'HinToday' },
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Strands Answers Today', item: `${site}${path}` },
+  ],
+};
+const howToLd = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: 'How to read the solved Strands board',
+  description: 'Use the solved board to see where every theme word and the spangram sit on the grid.',
+  step: [
+    { '@type': 'HowToStep', name: 'Find the dark path', text: 'The dark path is the spangram. It always reaches two opposite edges of the board.' },
+    { '@type': 'HowToStep', name: 'Follow one colour at a time', text: 'Every other colour traces a single theme word from its first letter to its last.' },
+    { '@type': 'HowToStep', name: 'Check the leftovers', text: 'No letter is shared and none is spare, so if a cell has no colour you have misread a path.' },
+    { '@type': 'HowToStep', name: 'Work backwards to the theme', text: 'Read the words together against the clue to see the connection the puzzle was built on.' },
+  ],
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="strands answers today, today's strands answers, strands answer today, strands spangram today, strands hint today, nyt strands answers"
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(howToLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span> <span class="here">Strands Answers Today</span>
+  </nav>
+
+  <article class="str">
+    <!-- ══ Hero — the board is the anchor ═══ -->
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">NYT Strands · #{n} · {longDate}</p>
+        <h1 class="hero-title">Strands Answers Today</h1>
+        <p class="hero-date">Updated {updated} · new board every day</p>
+        <p class="hero-sub">
+          Today's clue, the spangram and all {themeCount} theme words — then the solved
+          board showing exactly where each one sits.
+        </p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#answers"><Icon name="unlock" size={18} /> Jump to the answers</a>
+          <a class="btn-hero-ghost" href="#hints">Start with hints →</a>
+        </div>
+      </div>
+      <div class="hero-board">
+        <StrandsBoard puzzle={puzzle} size={280} mobileSize={236} />
+        <p class="board-cap">Today's board — no spoilers, just the letters</p>
+      </div>
+    </header>
+
+    <p class="authority">
+      The Strands answers today are for <strong>puzzle #{n}</strong>, {longDate}. Strands is the
+      New York Times word-search game where every letter on the board belongs to one answer —
+      not <a href="/wordle-answer-today">Wordle</a> (one five-letter word) or{' '}
+      <a href="/connections-answer-today">Connections</a> (four groups of four).
+    </p>
+
+    <!-- ══ CORE ═══ -->
+    <div class="facts" aria-label="Spoiler-free facts">
+      <div class="fact"><span class="fact-k">Clue</span><span class="fact-v fact-clue">“{puzzle.clue}”</span></div>
+      <div class="fact"><span class="fact-k">Theme words</span><span class="fact-v">{themeCount}</span></div>
+      <div class="fact"><span class="fact-k">Spangram</span><span class="fact-v">{shape.length} letters</span></div>
+      <div class="fact"><span class="fact-k">Difficulty</span><span class="fact-v">{diff.score}/10</span></div>
+    </div>
+
+    <section class="answer-panel" aria-label="Today's hints and answers" id="answers">
+      <div class="ap-head">
+        <h2 id="hints">Today's Strands Hints &amp; Answers</h2>
+        <span class="ap-badge">#{n}</span>
+      </div>
+      <p class="ap-lead">
+        Six steps, deepest spoiler last. The first three give nothing away; the last one draws
+        every word onto the board.
+      </p>
+      <StrandsHints puzzle={puzzle} />
+    </section>
+
+    <div class="inforow">
+      <div class="info-card card">
+        <h3><Icon name="target" size={17} /> Today's difficulty</h3>
+        <p class="info-p">
+          We rate #{n} at <strong>{diff.score}/10 ({diff.label.toLowerCase()})</strong> — weighing
+          how many theme words there are, how long the spangram runs, and how many non-theme
+          words the board hides to fund hints.
+        </p>
+      </div>
+      <div class="info-card card">
+        <h3><Icon name="ladder" size={17} /> Hints you can earn</h3>
+        <p class="info-p">
+          Today's grid hides <strong>{puzzle.hintWordCount} non-theme words</strong>. Three of
+          them buy one hint, so <strong>{toHintAll} finds</strong> would light up all{' '}
+          {themeCount} theme words — you cannot run out. That is the spoiler-free way off a
+          stuck board.
+        </p>
+      </div>
+    </div>
+
+    <section class="cd-wrap" aria-label="Next puzzle">
+      <Countdown game="Strands" nextN={n + 1} accent="#a21caf" />
+    </section>
+
+    <AdSlot label="top" />
+
+    <!-- ══ Hint-word pool ═══ -->
+    <section class="pool" aria-label="Non-theme words">
+      <h2>Words That Earn Hints Today</h2>
+      <p class="lead-p">
+        Any of these count toward a hint and none of them is an answer, so reading this list
+        spoils nothing — it is the one list here that is not part of the Strands answers today.
+        Longest first, since long words are the easiest to spot on the board.
+      </p>
+      <details class="pool-details">
+        <summary>Show {sample.length} of today's {puzzle.hintWordCount} non-theme words</summary>
+        <ul class="pool-list">
+          {sample.map((w) => <li>{w}</li>)}
+        </ul>
+      </details>
+    </section>
+
+    <!-- ══ Recent (no links yet — archive pages aren't built) ═══ -->
+    <section class="recent" aria-label="Recent Strands puzzles">
+      <h2>Recent Strands Puzzles</h2>
+      <p class="lead-p">The last {recent.length} boards, with the clue each one was built on.</p>
+      <ul class="rgrid">
+        {
+          recent.map((p) => (
+            <li class="rcard">
+              <span class="rc-n">#{p.puzzleNumber}</span>
+              <span class="rc-body">
+                <span class="rc-clue">“{p.clue}”</span>
+                <span class="rc-meta">{formatLongDate(p.date)} · {p.themeWords.length} theme words</span>
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <div class="divider" role="presentation"><span>Strands guide</span></div>
+
+    <!-- ══ Long-form ═══ -->
+    <section class="guide measure" aria-label="What is Strands">
+      <h2>What Is NYT Strands?</h2>
+      <p class="pull">
+        NYT Strands is a daily word-search puzzle on an eight-by-six letter board. Every letter
+        belongs to exactly one answer: a set of theme words plus one spangram, which touches two
+        opposite sides of the board and names the theme.
+      </p>
+      <p>
+        It launched in March 2024 and sits alongside Wordle and Connections in the NYT Games app,
+        edited by Tracy Bennett. Unlike a normal word search there is no list of words to find and
+        no grid of junk letters — the board is built so that the answers tile it completely. You
+        drag through adjacent letters in any direction, including diagonally, and a correct answer
+        locks in.
+      </p>
+      <h3>Why it plays differently from a word search</h3>
+      <p>
+        In a supermarket word search, most of the grid is filler. In Strands there is no filler at
+        all, and that changes the whole approach: the letters you have not used yet are a real
+        clue about what is left. That single rule is the reason people who treat Strands like a
+        word search find it maddening, and people who treat it like a logic puzzle finish it.
+      </p>
+      <h3>There is no lose state</h3>
+      <p>
+        You cannot fail a Strands board and there is no guess limit. What you can do is get stuck,
+        which is why so many people end up searching for the Strands answers today rather than the
+        result of a game they lost. That changes what a page like this owes you: not a verdict on
+        how you did, but the smallest nudge that gets you moving again. The hint mechanic below is
+        that middle path, and it costs you nothing.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="What is a spangram">
+      <h2>What Is a Spangram?</h2>
+      <p>
+        The spangram is the one answer that spans the board, touching two opposite edges — left to
+        right, or top to bottom. It is also the answer that names the theme, which makes it the
+        single most valuable word to find: get the spangram and the other answers usually fall
+        out of it.
+      </p>
+      <FigSpangram />
+      <p>
+        Today's is <strong>{shape.length} letters</strong> and{' '}
+        {shape.orientation === 'across'
+          ? 'runs left to right across the board'
+          : shape.orientation === 'down'
+            ? 'runs top to bottom down the board'
+            : `touches the ${shape.edges.join(' and ')} edges`}.
+      </p>
+      <h3>Spangrams are often phrases</h3>
+      <p>
+        This is where most solvers lose time. A spangram does not have to be one word — it is
+        frequently a phrase run together, so a ten or twelve letter answer that looks like
+        gibberish may be three short words in a row. If you are scanning for a single long noun
+        you will look straight past it.
+      </p>
+      <h3>Start from the edges</h3>
+      <p>
+        Because the spangram has to reach two opposite sides, at least one of its letters sits in
+        the first or last column, or the top or bottom row. That is a much smaller set of starting
+        points than the whole board, and it is the fastest way into a puzzle you have not cracked.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="How to read the solved board">
+      <h2>How to Read Today's Solved Board</h2>
+      <p>
+        The solved board in step 6 traces every answer through the grid: the dark path is the
+        spangram, and each other colour is one theme word running from its first letter to its
+        last. It is the part of today's Strands answers that a plain word list cannot give you —
+        knowing the answer is one thing, seeing how it snaked through the letters you were
+        staring at is another.
+      </p>
+      <FigStrandsRules />
+      <p>
+        The rule the picture makes obvious is the one worth internalising: no letter is shared
+        between answers, and no letter is left over. So every word you lock in does double duty —
+        it scores, and it removes its letters from play, cutting the remaining board into smaller
+        islands. Late in a puzzle those islands are often only one shape, which means the last
+        answer is frequently forced rather than found.
+      </p>
+    </section>
+
+    <AdSlot label="mid" />
+
+    <section class="guide measure" aria-label="Hints">
+      <h2>How to Earn Hints Without Spoiling the Answer</h2>
+      <p>
+        Strands has a hint system most players underuse. Find any three words of four letters or
+        more that are <em>not</em> theme words, and the game hands you a hint: it lights up the
+        letters of one theme word on the board without telling you what the word is. You still
+        have to read it.
+      </p>
+      <FigHintEconomy available={hints} />
+      <p>
+        That is the key difference from looking up the answers. A hint tells you <em>where</em>,
+        never <em>what</em>, so the puzzle stays yours to finish. And the supply is generous:
+        today's board hides <strong>{puzzle.hintWordCount} non-theme words</strong>. You can only
+        ever spend {hints} hints — one per theme word — so at three finds apiece the pool is
+        never the constraint. Most people who look up the Strands answers today were three quick
+        four-letter words away from not needing to.
+      </p>
+      <h3>How to farm them quickly</h3>
+      <p>
+        Sweep a small area of the board rather than hunting the whole grid. Four-letter words come
+        fast out of any cluster of vowels, and they count exactly the same as long ones. Three
+        quick finds in one corner buy a hint that may unlock the opposite corner. The list of
+        today's non-theme words further up this page is there for exactly this — it is the one
+        list on this page that is not a spoiler.
+      </p>
+    </section>
+
+    <section class="guide measure" aria-label="Tactics">
+      <h2>6 Tactics for Cracking the Theme Faster</h2>
+      <p>
+        These are the habits that shorten a solve, roughly in the order you should reach for them.
+        None of them requires today's Strands answers — they are how the board gets read.
+      </p>
+      <ol class="tactics">
+        <li>
+          <strong>Read the clue as a riddle.</strong> Strands clues are wordplay, not categories.
+          “{puzzle.clue}” is a nudge toward a connection, not a description of a word list.
+        </li>
+        <li>
+          <strong>Hunt the spangram first.</strong> It reaches two opposite edges, so start on the
+          rim. Finding it names the theme and everything else gets easier.
+        </li>
+        <li>
+          <strong>Think long, not short.</strong> Forty-eight letters split between six or seven
+          answers means the average answer is seven to nine letters. Short guesses are usually
+          non-theme words — useful for hints, but not answers.
+        </li>
+        <li>
+          <strong>Use the leftovers.</strong> After each find, look at what is unclaimed. Isolated
+          letters have to belong to something, and their shape limits what that something can be.
+        </li>
+        <li>
+          <strong>Buy a hint before you look anything up.</strong> Three non-theme words cost you
+          nothing and keep the solve yours.
+        </li>
+        <li>
+          <strong>Say it out loud.</strong> Run-together phrases read as nonsense on screen and
+          land instantly when spoken. This is the trick that cracks most long spangrams.
+        </li>
+      </ol>
+    </section>
+
+    <section class="guide measure" aria-label="Comparison">
+      <h2>Strands vs Wordle vs Connections</h2>
+      <p>
+        The three NYT word games ask for completely different kinds of thinking, which is why
+        people who breeze through one can stall badly on another.
+      </p>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead><tr><th scope="col">Game</th><th scope="col">What you do</th><th scope="col">Can you lose?</th><th scope="col">Typical time</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Strands</th><td>Find every answer hidden in a letter board</td><td>No — no guess limit</td><td>5–15 min</td></tr>
+            <tr><th scope="row">Wordle</th><td>Deduce one five-letter word</td><td>Yes — six guesses</td><td>3–5 min</td></tr>
+            <tr><th scope="row">Connections</th><td>Sort 16 words into four groups</td><td>Yes — four mistakes</td><td>5–10 min</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Strands is the only one you cannot fail, which changes what people want from a page like
+        this: not a verdict, but a way out of being stuck. That is why today's Strands answers are
+        stacked behind six steps that run from the official clue all the way to the solved board,
+        in that order, instead of being dumped at the top of the page. If you want the other two,
+        here are <a href="/wordle-answer-today">today's Wordle answer</a>,{' '}
+        <a href="/connections-answer-today">today's Connections answer</a> and{' '}
+        <a href="/spelling-bee-answers-today">today's Spelling Bee answers</a>.
+      </p>
+    </section>
+
+    <section class="guide faq measure" aria-label="FAQ">
+      <h2>Strands Answers FAQ</h2>
+      <div class="faq-list">
+        {faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}
+      </div>
+    </section>
+
+    <footer class="byline">
+      <p>
+        <strong>HinToday Puzzle Desk</strong> — we publish today's Strands answers every day, with
+        the official clue, the spangram, and a solved board showing where each word sits. Board
+        positions come from the puzzle's own data, not from guesswork. Updated {updated}.
+      </p>
+    </footer>
+
+    <nav class="more" aria-label="More daily answers">
+      <ul>
+        <li><a href="/connections-answer-today">Today's Connections answer</a></li>
+        <li><a href="/wordle-answer-today">Today's Wordle answer</a></li>
+        <li><a href="/spelling-bee-answers-today">Today's Spelling Bee answers</a></li>
+        <li><a href="/">All of today's puzzle answers</a></li>
+      </ul>
+    </nav>
+  </article>
+
+  <style>
+    .hero-eyebrow, .hero-title, .hero-date, .hero-sub, .hero-cta { animation: ht-fade-up 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .hero-eyebrow { animation-delay: 0.05s; } .hero-title { animation-delay: 0.12s; } .hero-date { animation-delay: 0.2s; } .hero-sub { animation-delay: 0.27s; } .hero-cta { animation-delay: 0.34s; }
+    @keyframes ht-fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+    /* Strands plum — ninth game accent. Distinct from Tradle's blue-violet by
+       sitting on the magenta side of purple. */
+    .str {
+      --str: #a21caf;
+      --str-hero-1: #c026d3;
+      --str-hero-2: #86198f;
+      --str-soft: #fbeafd;
+      --str-ink: #4a044e;
+    }
+
+    .crumbs { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); margin: 1rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .crumbs a { color: var(--muted); } .crumbs a:hover { color: var(--str); } .crumbs .here { color: var(--fg); }
+
+    .authority { max-width: 64ch; color: var(--muted); font-size: 0.98rem; margin: 0 0 0.4rem; }
+    .authority strong { color: var(--fg); }
+
+    /* ── hero ── */
+    .hero {
+      margin: 0.8rem 0 1rem;
+      padding: clamp(1.6rem, 4vw, 2.6rem);
+      border-radius: 26px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--str-hero-1), var(--str-hero-2));
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: clamp(1rem, 3vw, 2.4rem);
+      align-items: center;
+    }
+    .hero::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 100% 0%, rgba(255,255,255,0.24), transparent 55%); }
+    .hero > * { position: relative; z-index: 1; }
+    .hero-eyebrow { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.74rem; font-weight: 700; opacity: 0.92; margin: 0 0 0.7rem; }
+    .hero-title { color: #fff; margin: 0 0 0.4rem; }
+    .hero-date { font-family: var(--font-mono); font-size: 0.86rem; opacity: 0.85; margin: 0 0 1rem; }
+    .hero-sub { font-size: 1.05rem; opacity: 0.96; margin: 0 0 1.4rem; max-width: 44ch; }
+    .hero-cta { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: #fff; color: var(--str-ink); font-weight: 700;
+      padding: 0.72rem 1.25rem; border-radius: var(--radius-pill); box-shadow: var(--shadow-md);
+    }
+    .btn-primary:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-hero-ghost {
+      display: inline-flex; align-items: center;
+      padding: 0.72rem 1.15rem; border-radius: var(--radius-pill);
+      border: 1.5px solid rgba(255,255,255,0.5); color: #fff; font-weight: 700;
+    }
+    .btn-hero-ghost:hover { text-decoration: none; background: rgba(255,255,255,0.14); }
+    .hero-board { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+    .board-cap { margin: 0; font-size: 0.74rem; color: rgba(255,255,255,0.85); font-family: var(--font-mono); }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 1rem; padding: 1.4rem 1.2rem; }
+      .hero-sub { margin-bottom: 1rem; font-size: 1rem; }
+    }
+
+    /* ── at-a-glance ── */
+    .facts { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 0.7rem; margin: 1.2rem 0 1.6rem; }
+    .fact {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 0.85rem 0.9rem; box-shadow: var(--shadow-sm); text-align: center;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .fact-k { display: block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+    .fact-v { display: block; margin-top: 0.25rem; font-family: var(--font-mono); font-size: 1.4rem; font-weight: 800; color: var(--str-ink); line-height: 1.15; }
+    .fact-clue { font-family: var(--font); font-size: 0.98rem; font-weight: 700; font-style: italic; }
+    @media (max-width: 640px) { .facts { grid-template-columns: 1fr 1fr; } .fact-clue { font-size: 0.92rem; } }
+
+    /* ── answer panel ── */
+    .answer-panel {
+      border: 1px solid var(--line); border-radius: var(--radius); background: var(--card);
+      box-shadow: var(--shadow-md); padding: clamp(1.1rem, 3vw, 1.8rem); scroll-margin-top: 80px;
+    }
+    .ap-head { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; }
+    .ap-head h2 { margin: 0; scroll-margin-top: 80px; }
+    .ap-badge {
+      font-family: var(--font-mono); font-weight: 800; font-size: 0.95rem; color: #fff;
+      background: var(--str); border-radius: var(--radius-pill); padding: 0.3rem 0.8rem; flex: 0 0 auto;
+    }
+    .ap-lead { color: var(--muted); margin: 0.4rem 0 0; }
+
+    /* ── info cards ── */
+    .inforow { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.4rem 0; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); }
+    .info-card { padding: 1.1rem 1.2rem; }
+    .info-card h3 { margin: 0 0 0.4rem; display: flex; align-items: center; gap: 0.45rem; color: var(--str-ink); }
+    .info-p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+    @media (max-width: 640px) { .inforow { grid-template-columns: 1fr; } }
+
+    /* ── hint-word pool ── */
+    .pool { margin: 2.2rem 0 0; }
+    .lead-p { color: var(--muted); margin: 0.3rem 0 0; max-width: 68ch; }
+    .pool-details { margin: 1rem 0 0; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); }
+    .pool-details summary { cursor: pointer; padding: 0.85rem 1rem; font-weight: 700; list-style: none; }
+    .pool-details summary::-webkit-details-marker { display: none; }
+    .pool-details summary::after { content: '＋'; float: right; color: var(--muted); }
+    .pool-details[open] summary::after { content: '－'; }
+    .pool-details summary:focus-visible { outline: 2px solid var(--str); outline-offset: 2px; border-radius: var(--radius-sm); }
+    .pool-list {
+      list-style: none; margin: 0; padding: 0 1rem 1rem;
+      display: flex; flex-wrap: wrap; gap: 0.35rem;
+      font-family: var(--font-mono); font-size: 0.85rem;
+    }
+    .pool-list li { background: var(--bg-soft); border-radius: 6px; padding: 0.2rem 0.5rem; color: var(--fg); }
+
+    /* ── recent ── */
+    .recent { margin: 2.2rem 0 0; }
+    .rgrid { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.7rem; }
+    .rcard {
+      display: flex; align-items: center; gap: 0.8rem;
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm);
+      padding: 0.75rem 0.9rem; box-shadow: var(--shadow-sm);
+    }
+    .rc-n {
+      flex: 0 0 auto; font-family: var(--font-mono); font-weight: 800; font-size: 0.82rem;
+      color: var(--str-ink); background: var(--str-soft); border-radius: var(--radius-pill); padding: 0.2rem 0.55rem;
+    }
+    .rc-body { display: flex; flex-direction: column; min-width: 0; }
+    .rc-clue { font-weight: 700; font-size: 0.92rem; font-style: italic; }
+    .rc-meta { font-size: 0.78rem; color: var(--muted); font-family: var(--font-mono); }
+
+    /* ── divider ── */
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 3rem 0 1rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; background: var(--line); flex: 1; }
+    .divider span { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+
+    /* ── long-form ── */
+    .guide h2 { scroll-margin-top: 80px; }
+    .guide h3 { margin: 1.6rem 0 0.3rem; color: var(--str-ink); }
+    .pull {
+      font-size: 1.12rem; line-height: 1.55; color: var(--fg);
+      border-left: 4px solid var(--str-hero-1); padding-left: 1rem; margin: 1rem 0 1.2rem;
+    }
+    .tactics { margin: 1.2rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.75rem; }
+    .tactics li::marker { color: var(--str); font-weight: 800; }
+    .tactics strong { color: var(--str-ink); }
+
+    .cmp-wrap { overflow-x: auto; margin: 1.2rem 0 0; }
+    .cmp { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.95rem; }
+    .cmp th, .cmp td { text-align: left; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--line); }
+    .cmp thead th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .cmp tbody th { font-weight: 700; color: var(--str-ink); }
+
+    /* ── FAQ ── */
+    .faq-list { display: grid; gap: 0.55rem; margin-top: 1rem; }
+    .faq-item { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card); }
+    .faq-item summary { cursor: pointer; padding: 0.85rem 1rem; font-weight: 700; list-style: none; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; float: right; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-item summary:focus-visible { outline: 2px solid var(--str); outline-offset: 2px; border-radius: var(--radius-sm); }
+    .faq-body { padding: 0 1rem 1rem; color: var(--muted); }
+
+    /* ── byline + more ── */
+    .byline { margin: 2.6rem 0 0; padding: 1.1rem 1.2rem; background: var(--bg-soft); border-radius: var(--radius-sm); }
+    .byline p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .byline strong { color: var(--fg); }
+    .more { margin: 1.6rem 0 3rem; }
+    .more ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; }
+    .more a { font-weight: 600; color: var(--str); }
+  </style>
+</BaseLayout>
