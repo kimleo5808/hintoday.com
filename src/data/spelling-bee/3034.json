@@ -1,0 +1,222 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3034,
+  "date": "2026-08-28",
+  "displayWeekday": "Friday",
+  "nytId": 21042,
+  "editor": "Sam Ezersky",
+  "centerLetter": "v",
+  "outerLetters": [
+    "a",
+    "d",
+    "i",
+    "l",
+    "t",
+    "y"
+  ],
+  "validLetters": [
+    "v",
+    "a",
+    "d",
+    "i",
+    "l",
+    "t",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "avail",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "avid",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Enthusiastic; keen; eager; showing great interest in something or desire to do something",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "avidity",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "avidly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diva",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "divvy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lava",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The molten rock ejected by a volcano from its crater or fissured sides.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "livid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lividity",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lividly",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "valid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Well grounded or justifiable, pertinent.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "validity",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "validly",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vial",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "villa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vital",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Relating to, or characteristic of life.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "vitality",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vitally",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vivid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A felt-tipped permanent marker.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "vividity",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vividly",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 21,
+  "totalPoints": 119,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-08-28T15:51:18.875Z"
+}

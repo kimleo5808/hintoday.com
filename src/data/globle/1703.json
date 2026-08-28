@@ -1,0 +1,68 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1703,
+  "date": "2026-08-30",
+  "answer": "Dominican Republic",
+  "answerIso2": "do",
+  "flag": "🇩🇴",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "D",
+    "capital": "Santo Domingo"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Santo Domingo",
+    "population": 10627165,
+    "area": 48671,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      "Dominican peso"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Haiti",
+      "iso2": "ht",
+      "flag": "🇭🇹"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    },
+    {
+      "name": "Dominica",
+      "iso2": "dm",
+      "flag": "🇩🇲"
+    },
+    {
+      "name": "Grenada",
+      "iso2": "gd",
+      "flag": "🇬🇩"
+    }
+  ],
+  "updatedAt": "2026-08-28T15:49:56.618Z"
+}

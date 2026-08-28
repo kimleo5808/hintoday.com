@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1174,
+  "nytId": 1260,
+  "date": "2026-08-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BEDTIME PARTING WORDS",
+      "words": [
+        "SWEET DREAMS",
+        "NIGHT",
+        "REST EASY",
+        "SLEEP TIGHT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PALINDROMES",
+      "words": [
+        "TOP SPOT",
+        "NOON",
+        "MOM",
+        "SIS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MODERN ADD-ONS/COMBINING FORMS",
+      "words": [
+        "ERA",
+        "BRO",
+        "MAXXING",
+        "CODED"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TOP OF THE ___",
+      "words": [
+        "MORNING",
+        "POPS",
+        "HOUR",
+        "LINE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-08-28T15:49:58.652Z"
+}

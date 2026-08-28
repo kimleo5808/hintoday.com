@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1898,
+  "date": "2026-08-30",
+  "answer": "intel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Intelligence (secret information)",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Intelligence (secret information)",
+    "example": "Intel is important in espionage.",
+    "phonetic": "/ˈɪn.tɛl/"
+  },
+  "updatedAt": "2026-08-28T15:49:58.432Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1540,
+  "date": "2026-08-30",
+  "answer": "Belarus",
+  "answerIso2": "by",
+  "flag": "🇧🇾",
+  "hints": {
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "firstLetter": "B",
+    "capital": "Minsk",
+    "topExport": "Potassic Fertilizers"
+  },
+  "exports": [
+    {
+      "name": "Potassic Fertilizers",
+      "section": 6,
+      "share": 16.6
+    },
+    {
+      "name": "Rapeseed Oil",
+      "section": 3,
+      "share": 7.7
+    },
+    {
+      "name": "Sawn Wood",
+      "section": 9,
+      "share": 7.2
+    },
+    {
+      "name": "Poultry Meat",
+      "section": 1,
+      "share": 3.5
+    },
+    {
+      "name": "Tractors",
+      "section": 17,
+      "share": 3.4
+    },
+    {
+      "name": "Concentrated Milk",
+      "section": 1,
+      "share": 2.9
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 2.4
+    },
+    {
+      "name": "Bovine Meat",
+      "section": 1,
+      "share": 2.3
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.3
+    },
+    {
+      "name": "Other Furniture",
+      "section": 20,
+      "share": 1.7
+    }
+  ],
+  "othersShare": 50,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 28.2
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "kz",
+      "flag": "🇰🇿",
+      "share": 11.6
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "uz",
+      "flag": "🇺🇿",
+      "share": 8.1
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 7.9
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿",
+      "share": 7.1
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 3.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-08-28T15:49:55.987Z"
+}
