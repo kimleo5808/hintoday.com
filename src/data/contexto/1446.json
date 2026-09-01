@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1446,
+  "date": "2026-09-03",
+  "answer": "skill",
+  "lemma": "skill",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Capacity to do something well; technique, ability. ___ are usually acquired or learned, as opposed to abilities, which are often thought of as innate.",
+    "letters": 5,
+    "firstLetter": "S",
+    "nudge": "Discrimination; judgment; propriety; reason; cause."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "ability",
+    "talent",
+    "split"
+  ],
+  "updatedAt": "2026-09-01T09:04:34.280Z"
+}

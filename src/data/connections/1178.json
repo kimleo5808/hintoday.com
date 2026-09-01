@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1178,
+  "nytId": 1257,
+  "date": "2026-09-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"I PROMISE!\"",
+      "words": [
+        "FOR REAL",
+        "CROSS MY HEART",
+        "PINKY SWEAR",
+        "ON GOD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LONG, SKINNY THINGS OFTEN SEEN TOGETHER",
+      "words": [
+        "ARROW",
+        "GOLF CLUB",
+        "PICK-UP STICK",
+        "SPAGHETTO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PRIVATE INVESTIGATORS OF FICTION",
+      "words": [
+        "SAM SPADE",
+        "MIKE HAMMER",
+        "SHERLOCK HOLMES",
+        "HERCULE POIROT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH WORDS OF INTENTION",
+      "words": [
+        "PLANETARIUM",
+        "HOPE DIAMOND",
+        "WISHY-WASHY",
+        "AIMEE MANN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-01T09:05:17.034Z"
+}

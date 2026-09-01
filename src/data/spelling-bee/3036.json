@@ -1,0 +1,420 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3036,
+  "date": "2026-08-30",
+  "displayWeekday": "Sunday",
+  "nytId": 23583,
+  "editor": "Sam Ezersky",
+  "centerLetter": "e",
+  "outerLetters": [
+    "c",
+    "g",
+    "i",
+    "n",
+    "t",
+    "x"
+  ],
+  "validLetters": [
+    "e",
+    "c",
+    "g",
+    "i",
+    "n",
+    "t",
+    "x"
+  ],
+  "answers": [
+    {
+      "word": "cent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cite",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To quote; to repeat, as a passage from a book, or the words of another.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "egging",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "engine",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large construction used in warfare, such as a battering ram, catapult etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "entente",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "entice",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "enticing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "excite",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stir the emotions of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "exciting",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To stir the emotions of.",
+      "partOfSpeech": "verb",
+      "definitionBase": "excite"
+    },
+    {
+      "word": "exec",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "exigent",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "exit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of going out or going away, or leaving; a departure.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "exiting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of going out or going away, or leaving; a departure.",
+      "partOfSpeech": "noun",
+      "definitionBase": "exit"
+    },
+    {
+      "word": "extent",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "extinct",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make extinct; to extinguish or annihilate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gene",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "genetic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "genie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A jinn, a being descended from the jann, normally invisible to the human eye, but who may also appear in animal or…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "genii",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "getting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(ditransitive) To obtain; to acquire.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ignite",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "incite",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stir up or excite; to rouse or goad into action.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "innie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "intent",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A purpose; something that is intended.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nene",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The Hawaiian goose, Branta sandvicensis, which was designated the state bird of Hawaii in 1957.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "netting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "next",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nice",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Niceness.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "niece",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A daughter of one’s sibling, brother-in-law, or sister-in-law; either the daughter of one's brother (\"fraternal…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nineteen",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The cardinal number occurring after eighteen and before twenty, represented in Roman numerals as XIX and in Arabic…",
+      "partOfSpeech": "numeral",
+      "definitionBase": null
+    },
+    {
+      "word": "nite",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teeing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teen",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A teenager.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tenet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tenting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "text",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "texting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tinge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tingeing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 43,
+  "totalPoints": 201,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-09-01T09:11:29.440Z"
+}

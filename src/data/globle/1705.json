@@ -1,0 +1,93 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1705,
+  "date": "2026-09-01",
+  "answer": "South Sudan",
+  "answerIso2": "ss",
+  "flag": "🇸🇸",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "S",
+    "capital": "Juba"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Juba",
+    "population": 10975920,
+    "area": 619745,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "South Sudanese pound"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    },
+    {
+      "name": "Uganda",
+      "iso2": "ug",
+      "flag": "🇺🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "gq",
+      "flag": "🇬🇶"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "st",
+      "flag": "🇸🇹"
+    }
+  ],
+  "updatedAt": "2026-09-01T09:04:35.644Z"
+}

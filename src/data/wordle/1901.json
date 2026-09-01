@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1901,
+  "date": "2026-09-02",
+  "answer": "ruler",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A (usually rigid), flat, rectangular measuring or drawing device with graduations in units of measurement; a straightedge with markings.",
+    "nudge": "A person who rules or governs; someone or something that exercises dominion or controlling power over others.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A (usually rigid), flat, rectangular measuring or drawing device with graduations in units of measurement; a straightedge with markings.",
+    "phonetic": "/ˈɹuːlə(ɹ)/"
+  },
+  "relatedWords": [
+    "rule"
+  ],
+  "updatedAt": "2026-09-01T09:04:57.301Z"
+}
