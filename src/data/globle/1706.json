@@ -1,0 +1,93 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1706,
+  "date": "2026-09-02",
+  "answer": "Ethiopia",
+  "answerIso2": "et",
+  "flag": "🇪🇹",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "E",
+    "capital": "Addis Ababa"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Addis Ababa",
+    "population": 109224559,
+    "area": 1104300,
+    "languages": [
+      "Amharic"
+    ],
+    "currencies": [
+      "Ethiopian birr"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    },
+    {
+      "name": "Somalia",
+      "iso2": "so",
+      "flag": "🇸🇴"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "mg",
+      "flag": "🇲🇬"
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    },
+    {
+      "name": "Mauritius",
+      "iso2": "mu",
+      "flag": "🇲🇺"
+    },
+    {
+      "name": "Malawi",
+      "iso2": "mw",
+      "flag": "🇲🇼"
+    }
+  ],
+  "updatedAt": "2026-09-02T08:17:33.538Z"
+}

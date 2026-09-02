@@ -1,0 +1,312 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3039,
+  "date": "2026-09-02",
+  "displayWeekday": "Wednesday",
+  "nytId": 20917,
+  "editor": "Sam Ezersky",
+  "centerLetter": "f",
+  "outerLetters": [
+    "a",
+    "i",
+    "l",
+    "n",
+    "p",
+    "t"
+  ],
+  "validLetters": [
+    "f",
+    "a",
+    "i",
+    "l",
+    "n",
+    "p",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "affiant",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "alfalfa",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "antifa",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "faint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fantail",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fatal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fatality; an event that leads to death.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fiat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "filial",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fillip",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "final",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A final examination; a test or examination given at the end of a term or class; the test that concludes a class.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "finial",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flail",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tool used for threshing, consisting of a long handle with a shorter stick attached with a short piece of chain…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Baked tart with sweet or savoury filling in an open-topped pastry case. (Compare quiche.)",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flip",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flippant",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "infant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "infill",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lift",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of lifting or raising.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "naif",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pfft",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pilaf",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pitfall",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "plaintiff",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tiff",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 31,
+  "totalPoints": 138,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-09-02T08:19:59.136Z"
+}

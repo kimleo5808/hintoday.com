@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1545,
+  "date": "2026-09-04",
+  "answer": "Chile",
+  "answerIso2": "cl",
+  "flag": "🇨🇱",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "C",
+    "capital": "Santiago",
+    "topExport": "Copper Ore"
+  },
+  "exports": [
+    {
+      "name": "Copper Ore",
+      "section": 5,
+      "share": 29.8
+    },
+    {
+      "name": "Refined Copper",
+      "section": 15,
+      "share": 17.1
+    },
+    {
+      "name": "Pitted Fruits",
+      "section": 2,
+      "share": 4.4
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 4
+    },
+    {
+      "name": "Sulfate Chemical Woodpulp",
+      "section": 10,
+      "share": 3
+    },
+    {
+      "name": "Carbonates",
+      "section": 6,
+      "share": 2.8
+    },
+    {
+      "name": "Raw Copper",
+      "section": 15,
+      "share": 2.1
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 2
+    },
+    {
+      "name": "Molybdenum Ore",
+      "section": 5,
+      "share": 1.9
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 31.3,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 37.3
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 16
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 7.9
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "share": 5
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 4.6
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 2.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-02T08:17:32.785Z"
+}

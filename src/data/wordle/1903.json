@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1903,
+  "date": "2026-09-04",
+  "answer": "wager",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something deposited, laid, or hazarded on the event of a contest or an unsettled question; a bet; a stake; a pledge.",
+    "nudge": "That on which bets are laid; the subject of a bet.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Something deposited, laid, or hazarded on the event of a contest or an unsettled question; a bet; a stake; a pledge.",
+    "example": "I'd wager my boots on it.",
+    "phonetic": "/ˈweɪdʒɚ/"
+  },
+  "updatedAt": "2026-09-02T08:17:54.091Z"
+}

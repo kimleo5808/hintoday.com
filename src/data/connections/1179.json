@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1179,
+  "nytId": 1273,
+  "date": "2026-09-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FLABBERGAST",
+      "words": [
+        "WOW",
+        "FLOOR",
+        "DAZZLE",
+        "STUN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS IN A VIOLIN CASE",
+      "words": [
+        "BOW",
+        "ROSIN",
+        "SHOULDER REST",
+        "MUTE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___ DOGS (THAT ARE DOGS)",
+      "words": [
+        "SAUSAGE",
+        "SHEEP",
+        "RESCUE",
+        "HUNTING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DOGS (THAT AREN'T DOGS)",
+      "words": [
+        "TOP",
+        "CORN",
+        "SALTY",
+        "PRAIRIE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-09-02T08:17:54.246Z"
+}
