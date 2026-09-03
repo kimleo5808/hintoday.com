@@ -1,0 +1,62 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1707,
+  "date": "2026-09-03",
+  "answer": "São Tomé and Príncipe",
+  "answerIso2": "st",
+  "flag": "🇸🇹",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "S",
+    "capital": "São Tomé"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "São Tomé",
+    "population": null,
+    "area": 964,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      "São Tomé and Príncipe dobra"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    }
+  ],
+  "updatedAt": "2026-09-03T08:26:55.336Z"
+}

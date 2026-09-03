@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1180,
+  "nytId": 1278,
+  "date": "2026-09-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TWO SHAKES OF A LAMB'S TAIL",
+      "words": [
+        "BLINK",
+        "FLASH",
+        "HEARTBEAT",
+        "TRICE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SHADES OF RED",
+      "words": [
+        "MAROON",
+        "CARMINE",
+        "CINNABAR",
+        "VERMILLION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TOY CAR BRANDS",
+      "words": [
+        "MATCHBOX",
+        "TONKA",
+        "HOT WHEELS",
+        "MICRO MACHINES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SPREADSHEET FUNCTIONS",
+      "words": [
+        "MAX",
+        "AVERAGE",
+        "SUM",
+        "COUNT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-03T08:27:15.910Z"
+}

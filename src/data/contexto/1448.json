@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1448,
+  "date": "2026-09-05",
+  "answer": "downtown",
+  "lemma": "downtown",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The main business part of a city or town, usually located at or near its center.",
+    "letters": 8,
+    "firstLetter": "D",
+    "nudge": "Of, relating to, or situated in the central business district"
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "cbd",
+    "central business district",
+    "city",
+    "city center"
+  ],
+  "updatedAt": "2026-09-03T08:26:54.542Z"
+}
