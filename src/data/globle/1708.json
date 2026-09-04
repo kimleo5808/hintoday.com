@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1708,
+  "date": "2026-09-04",
+  "answer": "Hungary",
+  "answerIso2": "hu",
+  "flag": "🇭🇺",
+  "hints": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "firstLetter": "H",
+    "capital": "Budapest"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Budapest",
+    "population": 9775564,
+    "area": 93028,
+    "languages": [
+      "Hungarian"
+    ],
+    "currencies": [
+      "Hungarian forint"
+    ],
+    "neighbourCount": 7
+  },
+  "neighbours": [
+    {
+      "name": "Austria",
+      "iso2": "at",
+      "flag": "🇦🇹"
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷"
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴"
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸"
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "sk",
+      "flag": "🇸🇰"
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "si",
+      "flag": "🇸🇮"
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "ua",
+      "flag": "🇺🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Czechia",
+      "iso2": "cz",
+      "flag": "🇨🇿"
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱"
+    }
+  ],
+  "updatedAt": "2026-09-04T08:22:49.576Z"
+}

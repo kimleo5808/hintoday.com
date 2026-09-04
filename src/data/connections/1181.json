@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1181,
+  "nytId": 1275,
+  "date": "2026-09-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SPHERICAL THINGS",
+      "words": [
+        "MOON",
+        "EYE",
+        "ORANGE",
+        "BOWLING BALL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FOOD WHOSE NAME IS TWO FOODS",
+      "words": [
+        "PIZZA PIE",
+        "CANDY CORN",
+        "CAKE DONUT",
+        "CHERRY TOMATO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF EELS",
+      "words": [
+        "MORAY",
+        "RIBBON",
+        "CONGER",
+        "GULPER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ACCESSORIES INSIDE STARTING AND ENDING LETTERS",
+      "words": [
+        "THAT'S",
+        "OPINE",
+        "STIED",
+        "CRINGY"
+      ]
+    }
+  ],
+  "purpleTrick": "Hidden word",
+  "updatedAt": "2026-09-04T08:23:11.216Z"
+}

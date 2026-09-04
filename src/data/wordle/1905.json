@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1905,
+  "date": "2026-09-06",
+  "answer": "beige",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "updatedAt": "2026-09-04T08:23:11.013Z"
+}
