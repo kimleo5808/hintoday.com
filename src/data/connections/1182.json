@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1182,
+  "nytId": 1289,
+  "date": "2026-09-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MOVE UNSTEADILY",
+      "words": [
+        "WOBBLE",
+        "TODDLE",
+        "SWAY",
+        "TOTTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BIRD ONOMATOPOEIA",
+      "words": [
+        "HONK",
+        "GOBBLE",
+        "WARBLE",
+        "COO"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___HEAD",
+      "words": [
+        "SLEEPY",
+        "BOBBLE",
+        "HAMMER",
+        "JUG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DESSERTS MINUS LAST LETTER",
+      "words": [
+        "COBBLE",
+        "TAR",
+        "PI",
+        "TORT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-05T07:58:41.340Z"
+}

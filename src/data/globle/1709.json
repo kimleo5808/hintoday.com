@@ -1,0 +1,80 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1709,
+  "date": "2026-09-05",
+  "answer": "Eritrea",
+  "answerIso2": "er",
+  "flag": "🇪🇷",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "E",
+    "capital": "Asmara"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Asmara",
+    "population": 6213972,
+    "area": 117600,
+    "languages": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "currencies": [
+      "Eritrean nakfa"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "mg",
+      "flag": "🇲🇬"
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    },
+    {
+      "name": "Mauritius",
+      "iso2": "mu",
+      "flag": "🇲🇺"
+    }
+  ],
+  "updatedAt": "2026-09-05T07:58:20.060Z"
+}

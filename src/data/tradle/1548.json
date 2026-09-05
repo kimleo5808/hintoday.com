@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1548,
+  "date": "2026-09-07",
+  "answer": "Peru",
+  "answerIso2": "pe",
+  "flag": "🇵🇪",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "P",
+    "capital": "Lima",
+    "topExport": "Copper Ore"
+  },
+  "exports": [
+    {
+      "name": "Copper Ore",
+      "section": 5,
+      "share": 26.7
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 17.1
+    },
+    {
+      "name": "Other Fruits",
+      "section": 2,
+      "share": 3.4
+    },
+    {
+      "name": "Refined Copper",
+      "section": 15,
+      "share": 3.3
+    },
+    {
+      "name": "Precious Metal Ore",
+      "section": 5,
+      "share": 3
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.8
+    },
+    {
+      "name": "Tropical Fruits",
+      "section": 2,
+      "share": 2.6
+    },
+    {
+      "name": "Zinc Ore",
+      "section": 5,
+      "share": 2.5
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 2.4
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 2.3
+    }
+  ],
+  "othersShare": 33.9,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 32.9
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 12.9
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 6.1
+    },
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 5.3
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 4.2
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-05T07:58:19.649Z"
+}

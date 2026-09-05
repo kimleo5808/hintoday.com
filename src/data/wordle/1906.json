@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1906,
+  "date": "2026-09-07",
+  "answer": "blind",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A covering for a window to keep out light. The covering may be made of cloth or of narrow slats that can block light or allow it to pass.",
+    "nudge": "A destination sign mounted on a public transport vehicle displaying the route destination, number, name and/or via points, etc.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A covering for a window to keep out light. The covering may be made of cloth or of narrow slats that can block light or allow it to pass.",
+    "example": "a duck blind",
+    "phonetic": "/blaɪnd/"
+  },
+  "relatedWords": [
+    "rollsign"
+  ],
+  "updatedAt": "2026-09-05T07:58:41.186Z"
+}
