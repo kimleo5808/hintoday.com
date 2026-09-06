@@ -1,0 +1,58 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1710,
+  "date": "2026-09-06",
+  "answer": "Uzbekistan",
+  "answerIso2": "uz",
+  "flag": "🇺🇿",
+  "hints": {
+    "continent": "Asia",
+    "region": "Central Asia",
+    "firstLetter": "U",
+    "capital": "Tashkent"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Central Asia",
+    "capital": "Tashkent",
+    "population": 32955400,
+    "area": 447400,
+    "languages": [
+      "Russian",
+      "Uzbek"
+    ],
+    "currencies": [
+      "Uzbekistani soʻm"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Afghanistan",
+      "iso2": "af",
+      "flag": "🇦🇫"
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "kz",
+      "flag": "🇰🇿"
+    },
+    {
+      "name": "Kyrgyzstan",
+      "iso2": "kg",
+      "flag": "🇰🇬"
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "tj",
+      "flag": "🇹🇯"
+    },
+    {
+      "name": "Turkmenistan",
+      "iso2": "tm",
+      "flag": "🇹🇲"
+    }
+  ],
+  "nearby": [],
+  "updatedAt": "2026-09-06T08:16:28.144Z"
+}

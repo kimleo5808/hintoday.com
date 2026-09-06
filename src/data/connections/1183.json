@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1183,
+  "nytId": 1277,
+  "date": "2026-09-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNRESTRICTED PERMISSION",
+      "words": [
+        "BLANK CHECK",
+        "CARTE BLANCHE",
+        "FREE REIGN",
+        "FULL AUTHORITY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PLACES TO INSERT SOMETHING INTO ON A COMPUTER",
+      "words": [
+        "USB PORT",
+        "CARD SLOT",
+        "OPTICAL DRIVE",
+        "HEADPHONE JACK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ABBREVIATIONS FOLLOWED BY REDUNDANT WORD",
+      "words": [
+        "UPC CODE",
+        "ATM MACHINE",
+        "PIN NUMBER",
+        "LCD DISPLAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING WITH WAYS TO CARVE A SURFACE",
+      "words": [
+        "SAT SCORE",
+        "COURT SCRIBE",
+        "DIRECTOR'S CUT",
+        "PIZZA SLICE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-06T08:16:49.592Z"
+}
