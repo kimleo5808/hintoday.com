@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1184,
+  "nytId": 1262,
+  "date": "2026-09-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "QUITE THE SAGA",
+      "words": [
+        "YARN",
+        "FABRICATION",
+        "TALL TALE",
+        "FISH STORY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A BRA",
+      "words": [
+        "CUP",
+        "HOOK",
+        "STRAP",
+        "UNDERWIRE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH PINE TREES",
+      "words": [
+        "NEEDLES",
+        "CHRISTMAS",
+        "TURPENTINE",
+        "CAR AIR FRESHENER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH DISNEY CHARACTERS",
+      "words": [
+        "TRAMPOLINE",
+        "PLUTONIUM",
+        "SCAR TISSUE",
+        "STITCH MARKER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-07T08:49:08.024Z"
+}
