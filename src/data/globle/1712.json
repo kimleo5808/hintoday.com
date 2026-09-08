@@ -1,0 +1,58 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1712,
+  "date": "2026-09-08",
+  "answer": "Tunisia",
+  "answerIso2": "tn",
+  "flag": "🇹🇳",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "T",
+    "capital": "Tunis"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Tunis",
+    "population": 11565204,
+    "area": 163610,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Tunisian dinar"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Algeria",
+      "iso2": "dz",
+      "flag": "🇩🇿"
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬"
+    },
+    {
+      "name": "Morocco",
+      "iso2": "ma",
+      "flag": "🇲🇦"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    }
+  ],
+  "updatedAt": "2026-09-08T08:29:16.649Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1551,
+  "date": "2026-09-10",
+  "answer": "Mexico",
+  "answerIso2": "mx",
+  "flag": "🇲🇽",
+  "hints": {
+    "continent": "Americas",
+    "region": "North America",
+    "firstLetter": "M",
+    "capital": "Mexico City",
+    "topExport": "Cars"
+  },
+  "exports": [
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 10.5
+    },
+    {
+      "name": "Computers",
+      "section": 16,
+      "share": 8.2
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 6.5
+    },
+    {
+      "name": "Delivery Trucks",
+      "section": 17,
+      "share": 5.8
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 4.1
+    },
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 3
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 2.9
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 2.3
+    },
+    {
+      "name": "Video Displays",
+      "section": 16,
+      "share": 1.9
+    },
+    {
+      "name": "Tractors",
+      "section": 17,
+      "share": 1.7
+    }
+  ],
+  "othersShare": 53.1,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 76.2
+    },
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 5
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 2
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 1.5
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 1.1
+    },
+    {
+      "name": "Chinese Taipei",
+      "iso2": "tw",
+      "flag": "🇹🇼",
+      "share": 1.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-08T08:29:16.247Z"
+}

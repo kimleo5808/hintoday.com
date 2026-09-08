@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1453,
+  "date": "2026-09-10",
+  "answer": "grief",
+  "lemma": "grief",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Suffering, hardship.",
+    "letters": 5,
+    "firstLetter": "G",
+    "nudge": "Pain of mind arising from misfortune, significant personal loss, bereavement, misconduct of oneself or others, etc.; sorrow; sadness."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-09-08T08:29:15.485Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1185,
+  "nytId": 1274,
+  "date": "2026-09-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CLASSIC AMERICAN PERFORMANCE CARS",
+      "words": [
+        "CORVETTE",
+        "VIPER",
+        "MUSTANG",
+        "FIREBIRD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURES OF A MIME COSTUME",
+      "words": [
+        "STRIPES",
+        "GLOVES",
+        "BERET",
+        "SUSPENDERS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___ HEART",
+      "words": [
+        "PURPLE",
+        "ARTICHOKE",
+        "SACRED",
+        "TAKE TO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "CANDY BARS PLUS A LETTER",
+      "words": [
+        "SKORT",
+        "DOVES",
+        "MARSH",
+        "TWIXT"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-09-08T08:29:37.580Z"
+}
