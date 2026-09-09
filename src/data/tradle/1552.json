@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1552,
+  "date": "2026-09-11",
+  "answer": "Togo",
+  "answerIso2": "tg",
+  "flag": "🇹🇬",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "T",
+    "capital": "Lomé",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 16.4
+    },
+    {
+      "name": "Calcium Phosphates",
+      "section": 5,
+      "share": 13
+    },
+    {
+      "name": "Soybeans",
+      "section": 2,
+      "share": 9
+    },
+    {
+      "name": "Coconuts, Brazil Nuts, and Cashews",
+      "section": 2,
+      "share": 8
+    },
+    {
+      "name": "Other Oily Seeds",
+      "section": 2,
+      "share": 7.5
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 4.7
+    },
+    {
+      "name": "Plastic Lids",
+      "section": 7,
+      "share": 3.4
+    },
+    {
+      "name": "Cement",
+      "section": 5,
+      "share": 3
+    },
+    {
+      "name": "Soybean Meal",
+      "section": 4,
+      "share": 2.7
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 2.4
+    }
+  ],
+  "othersShare": 29.9,
+  "tradePartners": [
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 28.1
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 7.6
+    },
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯",
+      "share": 7
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "iso2": "ci",
+      "flag": "🇨🇮",
+      "share": 6.5
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫",
+      "share": 4.8
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 4.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-09T12:55:24.080Z"
+}
