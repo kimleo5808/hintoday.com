@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1186,
+  "nytId": 1272,
+  "date": "2026-09-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HARD TO UNDERSTAND",
+      "words": [
+        "INCOMPREHENSIBLE",
+        "BEWILDERING",
+        "ESOTERIC",
+        "OPAQUE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS WITH \"SMALL\" PREFIXES",
+      "words": [
+        "NANOTECHNOLOGY",
+        "MICROBREWERY",
+        "PICOSECOND",
+        "MINIVAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HORROR MOVIES",
+      "words": [
+        "ARACHNOPHOBIA",
+        "HALLOWEEN",
+        "SAW",
+        "IT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE \"FORCE\"",
+      "words": [
+        "ELECTROMAGNETIC",
+        "BRUTE",
+        "TASK",
+        "G"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-09T08:31:58.486Z"
+}
