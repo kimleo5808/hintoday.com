@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1911,
+  "date": "2026-09-12",
+  "answer": "nifty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-09-10T08:34:01.001Z"
+}

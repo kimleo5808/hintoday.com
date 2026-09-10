@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1187,
+  "nytId": 1286,
+  "date": "2026-09-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CHEMICAL ELEMENTS",
+      "words": [
+        "LEAD",
+        "ACTINIUM",
+        "SULFUR",
+        "KRYPTON"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WHAT YOU MIGHT SEE STICKING OUT OF A WINDOW",
+      "words": [
+        "CATIO",
+        "CLOTHESLINE",
+        "AIR CONDITIONER",
+        "FLOWER BOX"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BRUCE SPRINGSTEEN CLASSICS",
+      "words": [
+        "ATLANTIC CITY",
+        "BADLANDS",
+        "THUNDER ROAD",
+        "BORN TO RUN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR \"HAPPENING NOW\"",
+      "words": [
+        "ALTERNATING CURRENT",
+        "REPRESENT",
+        "ADULT CONTEMPORARY",
+        "SEXTANT"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-10T08:34:01.159Z"
+}
