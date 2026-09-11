@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1188,
+  "nytId": 1284,
+  "date": "2026-09-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PEOPLE HIRED FOR AN EVENT",
+      "words": [
+        "PLANNER",
+        "BAND",
+        "PHOTOGRAPHER",
+        "FLORIST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INTERNALIZE",
+      "words": [
+        "PROCESS",
+        "DIGEST",
+        "ABSORB",
+        "TAKE IN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WAYS TO PRACTICE SELF-CARE",
+      "words": [
+        "JOURNAL",
+        "EXERCISE",
+        "UNPLUG",
+        "MEDITATE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT ARE PUSHED METAPHORICALLY",
+      "words": [
+        "LUCK",
+        "ENVELOPE",
+        "AGENDA",
+        "LIMITS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-11T08:28:27.601Z"
+}

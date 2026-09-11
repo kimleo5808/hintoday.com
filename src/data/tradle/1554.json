@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1554,
+  "date": "2026-09-13",
+  "answer": "Singapore",
+  "answerIso2": "sg",
+  "flag": "🇸🇬",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "S",
+    "capital": "Singapore",
+    "topExport": "Integrated Circuits"
+  },
+  "exports": [
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 21.3
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 16.4
+    },
+    {
+      "name": "Machinery Having Individual Functions",
+      "section": 16,
+      "share": 5.3
+    },
+    {
+      "name": "Vaccines, blood, antisera, toxins and cultures",
+      "section": 6,
+      "share": 4.8
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 3.2
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 2.5
+    },
+    {
+      "name": "Computers",
+      "section": 16,
+      "share": 2
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 1.8
+    },
+    {
+      "name": "Other Edible Preparations",
+      "section": 4,
+      "share": 1.7
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 39.4,
+  "tradePartners": [
+    {
+      "name": "Hong Kong",
+      "iso2": "hk",
+      "flag": "🇭🇰",
+      "share": 15.5
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 11.9
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 10.6
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾",
+      "share": 10.6
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩",
+      "share": 6.3
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "vn",
+      "flag": "🇻🇳",
+      "share": 5.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-11T08:28:06.092Z"
+}
