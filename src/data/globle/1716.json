@@ -1,0 +1,63 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1716,
+  "date": "2026-09-12",
+  "answer": "Philippines",
+  "answerIso2": "ph",
+  "flag": "🇵🇭",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "P",
+    "capital": "Manila"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Manila",
+    "population": 106651922,
+    "area": 342353,
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "currencies": [
+      "Philippine peso"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Brunei",
+      "iso2": "bn",
+      "flag": "🇧🇳"
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭"
+    },
+    {
+      "name": "Laos",
+      "iso2": "la",
+      "flag": "🇱🇦"
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾"
+    }
+  ],
+  "updatedAt": "2026-09-12T08:16:40.602Z"
+}

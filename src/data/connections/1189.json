@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1189,
+  "nytId": 1285,
+  "date": "2026-09-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WAYS TO PERSONALIZE A CAR",
+      "words": [
+        "BUMPER STICKER",
+        "VANITY PLATE",
+        "FUZZY DICE",
+        "HOOD ORNAMENT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PEOPLE IN AN ONLINE FORUM",
+      "words": [
+        "POSTER",
+        "TROLL",
+        "SPAMMER",
+        "LURKER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT BLINK",
+      "words": [
+        "TURN SIGNAL",
+        "CURSOR",
+        "SMOKE DETECTOR",
+        "EYELIDS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ ALERT",
+      "words": [
+        "WEATHER",
+        "SPOILER",
+        "NERD",
+        "RED"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-09-12T08:17:01.796Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1555,
+  "date": "2026-09-14",
+  "answer": "Czechia",
+  "answerIso2": "cz",
+  "flag": "🇨🇿",
+  "hints": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "firstLetter": "C",
+    "capital": "Prague",
+    "topExport": "Cars"
+  },
+  "exports": [
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 15.3
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 7
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 4
+    },
+    {
+      "name": "Computers",
+      "section": 16,
+      "share": 3.9
+    },
+    {
+      "name": "Office Machine Parts",
+      "section": 16,
+      "share": 2.1
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 1.6
+    },
+    {
+      "name": "Electric Batteries",
+      "section": 16,
+      "share": 1.5
+    },
+    {
+      "name": "Centrifuges",
+      "section": 16,
+      "share": 1.4
+    },
+    {
+      "name": "Seats",
+      "section": 20,
+      "share": 1.3
+    },
+    {
+      "name": "Low-voltage Protection Equipment",
+      "section": 16,
+      "share": 1.3
+    }
+  ],
+  "othersShare": 60.6,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 28.5
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "sk",
+      "flag": "🇸🇰",
+      "share": 6.6
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 6.3
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 4.9
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 4.7
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 4.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-12T08:16:40.057Z"
+}
