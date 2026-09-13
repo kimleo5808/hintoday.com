@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1717,
+  "date": "2026-09-13",
+  "answer": "Lithuania",
+  "answerIso2": "lt",
+  "flag": "🇱🇹",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "L",
+    "capital": "Vilnius"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Vilnius",
+    "population": 2801543,
+    "area": 65300,
+    "languages": [
+      "Lithuanian"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Belarus",
+      "iso2": "by",
+      "flag": "🇧🇾"
+    },
+    {
+      "name": "Latvia",
+      "iso2": "lv",
+      "flag": "🇱🇻"
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    },
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪"
+    },
+    {
+      "name": "Iceland",
+      "iso2": "is",
+      "flag": "🇮🇸"
+    }
+  ],
+  "updatedAt": "2026-09-13T08:41:17.975Z"
+}

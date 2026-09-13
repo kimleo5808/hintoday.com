@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1556,
+  "date": "2026-09-15",
+  "answer": "Senegal",
+  "answerIso2": "sn",
+  "flag": "🇸🇳",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "S",
+    "capital": "Dakar",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 17.4
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 13.4
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 12.1
+    },
+    {
+      "name": "Phosphoric Acid",
+      "section": 6,
+      "share": 6.6
+    },
+    {
+      "name": "Ground Nuts",
+      "section": 2,
+      "share": 4.6
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 3.5
+    },
+    {
+      "name": "Cement",
+      "section": 5,
+      "share": 2.5
+    },
+    {
+      "name": "Calcium Phosphates",
+      "section": 5,
+      "share": 2.5
+    },
+    {
+      "name": "Titanium Ore",
+      "section": 5,
+      "share": 2.5
+    },
+    {
+      "name": "Soups and Broths",
+      "section": 4,
+      "share": 2.2
+    }
+  ],
+  "othersShare": 32.7,
+  "tradePartners": [
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱",
+      "share": 19.2
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 15
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 9.9
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 8.8
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 4.3
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 4.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-13T08:41:17.554Z"
+}

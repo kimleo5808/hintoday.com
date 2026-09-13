@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1190,
+  "nytId": 1287,
+  "date": "2026-09-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LACKING IN FIRMNESS",
+      "words": [
+        "DROOPY",
+        "SLACK",
+        "SAGGING",
+        "FLACCID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "U.S. PRESIDENTS",
+      "words": [
+        "GARFIELD",
+        "GRANT",
+        "MADISON",
+        "CLEVELAND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS THAT SOUND LIKE TWO LETTERS",
+      "words": [
+        "EMPTY",
+        "EXCESS",
+        "ODIE",
+        "KEWPIE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN ELEVATED LANDFORMS",
+      "words": [
+        "PORRIDGE",
+        "HEATHCLIFF",
+        "PARAMOUNT",
+        "DOUBLESPEAK"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-13T08:41:38.753Z"
+}
