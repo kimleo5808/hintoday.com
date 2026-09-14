@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1191,
+  "nytId": 1288,
+  "date": "2026-09-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WATERBIRDS",
+      "words": [
+        "COOT",
+        "TEAL",
+        "LOON",
+        "GOOSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INFORMANT",
+      "words": [
+        "CANARY",
+        "RAT",
+        "SNITCH",
+        "STOOLIE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COMMON SINGLE-USE PLASTIC ITEMS",
+      "words": [
+        "STRAW",
+        "BAG",
+        "CUTLERY",
+        "STIRRER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___GRASS",
+      "words": [
+        "CRAB",
+        "LEMON",
+        "BLUE",
+        "WHEAT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-09-14T09:27:59.048Z"
+}

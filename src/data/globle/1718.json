@@ -1,0 +1,63 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1718,
+  "date": "2026-09-14",
+  "answer": "Madagascar",
+  "answerIso2": "mg",
+  "flag": "🇲🇬",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "M",
+    "capital": "Antananarivo"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Antananarivo",
+    "population": 26262368,
+    "area": 587041,
+    "languages": [
+      "French",
+      "Malagasy"
+    ],
+    "currencies": [
+      "Malagasy ariary"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    }
+  ],
+  "updatedAt": "2026-09-14T09:27:37.667Z"
+}
