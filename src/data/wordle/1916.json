@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1916,
+  "date": "2026-09-17",
+  "answer": "theta",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "updatedAt": "2026-09-15T09:07:07.892Z"
+}

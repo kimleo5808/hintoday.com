@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1192,
+  "nytId": 1283,
+  "date": "2026-09-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INSTRUCT",
+      "words": [
+        "COACH",
+        "DIRECT",
+        "TRAIN",
+        "GUIDE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A WHISTLING KETTLE",
+      "words": [
+        "WHISTLE",
+        "HANDLE",
+        "LID",
+        "SPOUT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "UNDERCOVER OPERATIVE",
+      "words": [
+        "PLANT",
+        "SLEEPER",
+        "ASSET",
+        "MOLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT APPEAR AT THE END",
+      "words": [
+        "DESSERT",
+        "CABOOSE",
+        "DECEMBER",
+        "EPILOGUE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-15T09:07:08.050Z"
+}

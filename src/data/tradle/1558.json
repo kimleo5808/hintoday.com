@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1558,
+  "date": "2026-09-17",
+  "answer": "Kiribati",
+  "answerIso2": "ki",
+  "flag": "🇰🇮",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "firstLetter": "K",
+    "capital": "South Tarawa",
+    "topExport": "Non-fillet Frozen Fish"
+  },
+  "exports": [
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 83.6
+    },
+    {
+      "name": "Passenger and Cargo Ships",
+      "section": 17,
+      "share": 7
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 5.4
+    },
+    {
+      "name": "Live Fish",
+      "section": 1,
+      "share": 0.9
+    },
+    {
+      "name": "Coconut Oil",
+      "section": 3,
+      "share": 0.7
+    },
+    {
+      "name": "Copra",
+      "section": 2,
+      "share": 0.4
+    },
+    {
+      "name": "Processed Crustaceans",
+      "section": 4,
+      "share": 0.3
+    },
+    {
+      "name": "Other Domestic Electric Housewares",
+      "section": 16,
+      "share": 0.2
+    },
+    {
+      "name": "Flexible Metal Tubing",
+      "section": 15,
+      "share": 0.2
+    },
+    {
+      "name": "Other Cloth Articles",
+      "section": 11,
+      "share": 0.2
+    }
+  ],
+  "othersShare": 1.1,
+  "tradePartners": [
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 63
+    },
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴",
+      "share": 12.7
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩",
+      "share": 7
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 4.5
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭",
+      "share": 2.9
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 2.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-15T09:06:46.424Z"
+}
