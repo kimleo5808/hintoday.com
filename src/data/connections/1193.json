@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1193,
+  "nytId": 1295,
+  "date": "2026-09-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ENDING IN METAL ELEMENTS",
+      "words": [
+        "LATIN",
+        "LONG JOHN SILVER",
+        "STEAM IRON",
+        "MARIGOLD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STARTING WITH U.S. COINS",
+      "words": [
+        "PENNYWISE",
+        "NICKELODEON",
+        "DIMENSION",
+        "QUARTERBACK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "POETS' MIDDLE NAMES",
+      "words": [
+        "WADSWORTH",
+        "ST. VINCENT",
+        "CARLOS",
+        "BARRETT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SAUSAGES PLUS A LETTER",
+      "words": [
+        "FRANK-N-FURTER",
+        "CLINK",
+        "BORAT",
+        "WIDENER"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-09-16T08:59:12.702Z"
+}

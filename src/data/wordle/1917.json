@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1917,
+  "date": "2026-09-18",
+  "answer": "snowy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-09-16T08:59:12.570Z"
+}

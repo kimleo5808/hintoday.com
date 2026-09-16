@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1559,
+  "date": "2026-09-18",
+  "answer": "Saudi Arabia",
+  "answerIso2": "sa",
+  "flag": "🇸🇦",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "S",
+    "capital": "Riyadh",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 60.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 9.7
+    },
+    {
+      "name": "Ethylene Polymers",
+      "section": 7,
+      "share": 3.6
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 2.1
+    },
+    {
+      "name": "Acyclic alcohol derivatives (halogenated, sulphonated, nitrated)",
+      "section": 6,
+      "share": 1.7
+    },
+    {
+      "name": "Propylene Polymers",
+      "section": 7,
+      "share": 1.6
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 1.5
+    },
+    {
+      "name": "Mixed Mineral or Chemical Fertilizers",
+      "section": 6,
+      "share": 1.1
+    },
+    {
+      "name": "Other Sea Vessels",
+      "section": 17,
+      "share": 1
+    },
+    {
+      "name": "Cyclic Hydrocarbons",
+      "section": 6,
+      "share": 0.9
+    }
+  ],
+  "othersShare": 16.2,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 18.8
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 10.2
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 10
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 9.7
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "share": 6.1
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 4.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-16T08:58:51.637Z"
+}

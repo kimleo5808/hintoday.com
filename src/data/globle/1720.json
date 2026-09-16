@@ -1,0 +1,37 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1720,
+  "date": "2026-09-16",
+  "answer": "Australia",
+  "answerIso2": "au",
+  "flag": "🇦🇺",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "firstLetter": "A",
+    "capital": "Canberra"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "capital": "Canberra",
+    "population": 24982688,
+    "area": 7692024,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Australian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "New Zealand",
+      "iso2": "nz",
+      "flag": "🇳🇿"
+    }
+  ],
+  "updatedAt": "2026-09-16T08:58:51.947Z"
+}
