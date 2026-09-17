@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1194,
+  "nytId": 1296,
+  "date": "2026-09-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ELASTICITY",
+      "words": [
+        "SPRING",
+        "GIVE",
+        "BOUNCE",
+        "FLEXIBILITY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT ARE UNDERGROUND",
+      "words": [
+        "SUBWAY STATION",
+        "WELL",
+        "SEWER LINE",
+        "MINE SHAFT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "HUGH JACKMAN MOVIES, WITH \"THE\"",
+      "words": [
+        "PRESTIGE",
+        "FOUNTAIN",
+        "SHEEP DETECTIVES",
+        "WOLVERINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LOVE ___",
+      "words": [
+        "TRIANGLE",
+        "TAP",
+        "LANGUAGE",
+        "HANDLES"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-09-17T09:05:52.191Z"
+}
