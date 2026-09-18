@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1195,
+  "nytId": 1294,
+  "date": "2026-09-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SEGMENT OF A PROCESS",
+      "words": [
+        "STEP",
+        "ROUND",
+        "STAGE",
+        "PHASE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSORTMENTS OF FOOD/DRINK",
+      "words": [
+        "FLIGHT",
+        "PLATTER",
+        "MEDLEY",
+        "SAMPLER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A FLIGHT",
+      "words": [
+        "CRUISE",
+        "LANDING",
+        "TAKEOFF",
+        "BOARDING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___CASE",
+      "words": [
+        "PILLOW",
+        "UPPER",
+        "STAIR",
+        "BRIEF"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-09-18T08:39:43.767Z"
+}

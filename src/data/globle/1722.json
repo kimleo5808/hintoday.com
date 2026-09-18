@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1722,
+  "date": "2026-09-18",
+  "answer": "Austria",
+  "answerIso2": "at",
+  "flag": "🇦🇹",
+  "hints": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "firstLetter": "A",
+    "capital": "Vienna"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Vienna",
+    "population": 8840521,
+    "area": 83871,
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 8
+  },
+  "neighbours": [
+    {
+      "name": "Czechia",
+      "iso2": "cz",
+      "flag": "🇨🇿"
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "Hungary",
+      "iso2": "hu",
+      "flag": "🇭🇺"
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹"
+    },
+    {
+      "name": "Liechtenstein",
+      "iso2": "li",
+      "flag": "🇱🇮"
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "sk",
+      "flag": "🇸🇰"
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "si",
+      "flag": "🇸🇮"
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱"
+    }
+  ],
+  "updatedAt": "2026-09-18T08:39:22.676Z"
+}
