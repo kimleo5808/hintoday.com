@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1562,
+  "date": "2026-09-21",
+  "answer": "Saint Lucia",
+  "answerIso2": "lc",
+  "flag": "🇱🇨",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "S",
+    "capital": "Castries",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 45.3
+    },
+    {
+      "name": "Beer",
+      "section": 4,
+      "share": 11.8
+    },
+    {
+      "name": "Gravel and Crushed Stone",
+      "section": 5,
+      "share": 5.5
+    },
+    {
+      "name": "Paper Containers",
+      "section": 10,
+      "share": 3.9
+    },
+    {
+      "name": "Petroleum Coke",
+      "section": 5,
+      "share": 3.1
+    },
+    {
+      "name": "Hard Liquor",
+      "section": 4,
+      "share": 2.2
+    },
+    {
+      "name": "Wheat Flours",
+      "section": 2,
+      "share": 1.8
+    },
+    {
+      "name": "Other Processed Fruits and Nuts",
+      "section": 4,
+      "share": 1.8
+    },
+    {
+      "name": "Asphalt Mixtures",
+      "section": 5,
+      "share": 1.7
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 21.3,
+  "tradePartners": [
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷",
+      "share": 46.1
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾",
+      "share": 13.2
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "tt",
+      "flag": "🇹🇹",
+      "share": 8
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧",
+      "share": 6.5
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 5.8
+    },
+    {
+      "name": "Grenada",
+      "iso2": "gd",
+      "flag": "🇬🇩",
+      "share": 4.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-19T08:26:20.329Z"
+}

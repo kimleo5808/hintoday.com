@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1196,
+  "nytId": 1299,
+  "date": "2026-09-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WIDEN ONE'S SCOPE",
+      "words": [
+        "BRANCH OUT",
+        "GROW",
+        "EXPAND",
+        "DIVERSIFY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEATURES OF A KID'S DRAWING",
+      "words": [
+        "STICK FIGURE",
+        "SUN",
+        "HOUSE",
+        "TREE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ASSOCIATED WITH SWINGING LONDON IN THE 1960S",
+      "words": [
+        "MINISKIRT",
+        "TWIGGY",
+        "MOD",
+        "CARNABY STREET"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH ABBREVIATED MATH FUNCTIONS",
+      "words": [
+        "LOG CABIN",
+        "TAN LINE",
+        "SIN CITY",
+        "COS LETTUCE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-19T08:26:41.303Z"
+}
