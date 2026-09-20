@@ -1,0 +1,84 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1724,
+  "date": "2026-09-20",
+  "answer": "Central African Republic",
+  "answerIso2": "cf",
+  "flag": "🇨🇫",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "C",
+    "capital": "Bangui"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Bangui",
+    "population": 4666377,
+    "area": 622984,
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "currencies": [
+      "Central African CFA franc"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "gq",
+      "flag": "🇬🇶"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "st",
+      "flag": "🇸🇹"
+    }
+  ],
+  "updatedAt": "2026-09-20T08:58:12.659Z"
+}

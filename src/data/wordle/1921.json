@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1921,
+  "date": "2026-09-22",
+  "answer": "stoke",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-09-20T08:58:33.830Z"
+}

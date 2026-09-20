@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1563,
+  "date": "2026-09-22",
+  "answer": "Mauritania",
+  "answerIso2": "mr",
+  "flag": "🇲🇷",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "M",
+    "capital": "Nouakchott",
+    "topExport": "Iron Ore"
+  },
+  "exports": [
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 35.1
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 27.9
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 11
+    },
+    {
+      "name": "Processed Crustaceans",
+      "section": 4,
+      "share": 9.9
+    },
+    {
+      "name": "Copper Ore",
+      "section": 5,
+      "share": 5
+    },
+    {
+      "name": "Animal Meal and Pellets",
+      "section": 4,
+      "share": 2.3
+    },
+    {
+      "name": "Molluscs",
+      "section": 1,
+      "share": 1.7
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 1.1
+    },
+    {
+      "name": "Fish Oil",
+      "section": 3,
+      "share": 1.1
+    },
+    {
+      "name": "Melons",
+      "section": 2,
+      "share": 0.8
+    }
+  ],
+  "othersShare": 4.1,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 31.3
+    },
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 16.1
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 8.9
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 8.5
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "share": 3.4
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "iso2": "ci",
+      "flag": "🇨🇮",
+      "share": 3.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-20T08:58:12.145Z"
+}

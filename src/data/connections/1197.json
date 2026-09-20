@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1197,
+  "nytId": 1298,
+  "date": "2026-09-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROUND FLAT THINGS",
+      "words": [
+        "TORTILLA",
+        "COASTER",
+        "BLU-RAY",
+        "SAND DOLLAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSOCIATED WITH KENTUCKY",
+      "words": [
+        "DERBY",
+        "FRIED CHICKEN",
+        "BLUEGRASS",
+        "BOURBON"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "VAMPIRE MOVIES",
+      "words": [
+        "TWILIGHT",
+        "BLADE",
+        "NEAR DARK",
+        "SINNERS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BOARDS YOU RIDE ON",
+      "words": [
+        "SNOW",
+        "SKATE",
+        "HOVER",
+        "SURF"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-09-20T08:58:33.986Z"
+}
