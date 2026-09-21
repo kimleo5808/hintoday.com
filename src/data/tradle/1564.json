@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1564,
+  "date": "2026-09-23",
+  "answer": "Lesotho",
+  "answerIso2": "ls",
+  "flag": "🇱🇸",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "L",
+    "capital": "Maseru",
+    "topExport": "Diamonds"
+  },
+  "exports": [
+    {
+      "name": "Diamonds",
+      "section": 14,
+      "share": 38.9
+    },
+    {
+      "name": "Non-Knit Men's Suits",
+      "section": 11,
+      "share": 6
+    },
+    {
+      "name": "Wool",
+      "section": 11,
+      "share": 5.7
+    },
+    {
+      "name": "Non-Knit Women's Suits",
+      "section": 11,
+      "share": 5.2
+    },
+    {
+      "name": "Knit Women's Suits",
+      "section": 11,
+      "share": 4.7
+    },
+    {
+      "name": "Low-voltage Protection Equipment",
+      "section": 16,
+      "share": 4
+    },
+    {
+      "name": "Knit T-shirts",
+      "section": 11,
+      "share": 3.6
+    },
+    {
+      "name": "Bedspreads",
+      "section": 11,
+      "share": 3.4
+    },
+    {
+      "name": "Knit Men's Shirts",
+      "section": 11,
+      "share": 3.2
+    },
+    {
+      "name": "Knit Sweaters",
+      "section": 11,
+      "share": 1.7
+    }
+  ],
+  "othersShare": 23.6,
+  "tradePartners": [
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 37
+    },
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪",
+      "share": 25.8
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 24.1
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 4.3
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 2.8
+    },
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 0.9
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-21T09:29:28.494Z"
+}

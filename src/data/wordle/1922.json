@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1922,
+  "date": "2026-09-23",
+  "answer": "forth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-09-21T09:29:50.586Z"
+}

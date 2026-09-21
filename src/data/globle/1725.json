@@ -1,0 +1,74 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1725,
+  "date": "2026-09-21",
+  "answer": "Kosovo",
+  "answerIso2": "xk",
+  "flag": "🇽🇰",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "K",
+    "capital": "Pristina"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Pristina",
+    "population": null,
+    "area": 10908,
+    "languages": [
+      "Albanian",
+      "Serbian"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Albania",
+      "iso2": "al",
+      "flag": "🇦🇱"
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "mk",
+      "flag": "🇲🇰"
+    },
+    {
+      "name": "Montenegro",
+      "iso2": "me",
+      "flag": "🇲🇪"
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Bulgaria",
+      "iso2": "bg",
+      "flag": "🇧🇬"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "ba",
+      "flag": "🇧🇦"
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷"
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴"
+    }
+  ],
+  "updatedAt": "2026-09-21T09:29:29.025Z"
+}

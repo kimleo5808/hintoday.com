@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1198,
+  "nytId": 1293,
+  "date": "2026-09-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EMAIL BUTTONS",
+      "words": [
+        "COMPOSE",
+        "SPAM",
+        "SENT",
+        "DRAFTS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO ATTRACT FISH",
+      "words": [
+        "FLY",
+        "WORM",
+        "CHUM",
+        "SPINNER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CHESS VERBS",
+      "words": [
+        "CHECK",
+        "MATE",
+        "CASTLE",
+        "CAPTURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF COMPOSERS' NAMES",
+      "words": [
+        "BEET",
+        "BRAH",
+        "VIVA",
+        "CHOP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-21T09:29:50.793Z"
+}
