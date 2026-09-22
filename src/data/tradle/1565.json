@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1565,
+  "date": "2026-09-24",
+  "answer": "Bhutan",
+  "answerIso2": "bt",
+  "flag": "🇧🇹",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "B",
+    "capital": "Thimphu",
+    "topExport": "Ferroalloys"
+  },
+  "exports": [
+    {
+      "name": "Ferroalloys",
+      "section": 15,
+      "share": 43.8
+    },
+    {
+      "name": "Planes, Helicopters, and/or Spacecraft",
+      "section": 17,
+      "share": 21.1
+    },
+    {
+      "name": "Dolomite",
+      "section": 5,
+      "share": 10
+    },
+    {
+      "name": "Cement",
+      "section": 5,
+      "share": 3.9
+    },
+    {
+      "name": "Gravel and Crushed Stone",
+      "section": 5,
+      "share": 3.2
+    },
+    {
+      "name": "Semi-Finished Iron",
+      "section": 15,
+      "share": 2.5
+    },
+    {
+      "name": "Gypsum",
+      "section": 5,
+      "share": 2.5
+    },
+    {
+      "name": "Beer",
+      "section": 4,
+      "share": 2.4
+    },
+    {
+      "name": "Carbides",
+      "section": 6,
+      "share": 2.1
+    },
+    {
+      "name": "Nutmeg, mace and cardamons",
+      "section": 2,
+      "share": 1.1
+    }
+  ],
+  "othersShare": 7.4,
+  "tradePartners": [
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 94.5
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 2.8
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 0.7
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 0.7
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 0.2
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "share": 0.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-22T08:56:37.478Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1199,
+  "nytId": 1307,
+  "date": "2026-09-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DEMONSTRATIVES",
+      "words": [
+        "THIS",
+        "THAT",
+        "THOSE",
+        "THESE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EMBELLISHMENT",
+      "words": [
+        "ACCENT",
+        "TOUCH",
+        "DETAIL",
+        "FLOURISH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OPTIONS ON A MULTIPLE CHOICE SURVEY",
+      "words": [
+        "OTHER",
+        "AGREE",
+        "NEUTRAL",
+        "DISAGREE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEVERAGES WITH ACUTE ACCENTS REMOVED",
+      "words": [
+        "THE",
+        "CAFE",
+        "PATRON",
+        "ROSE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-22T08:56:59.135Z"
+}
