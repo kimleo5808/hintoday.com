@@ -1,0 +1,62 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1727,
+  "date": "2026-09-23",
+  "answer": "Grenada",
+  "answerIso2": "gd",
+  "flag": "🇬🇩",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "G",
+    "capital": "St. George's"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "St. George's",
+    "population": 111454,
+    "area": 344,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Eastern Caribbean dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    },
+    {
+      "name": "Dominica",
+      "iso2": "dm",
+      "flag": "🇩🇲"
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "do",
+      "flag": "🇩🇴"
+    }
+  ],
+  "updatedAt": "2026-09-23T08:59:06.664Z"
+}

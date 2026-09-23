@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1200,
+  "nytId": 1301,
+  "date": "2026-09-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS YOU GRAB BEFORE LEAVING THE HOUSE",
+      "words": [
+        "WALLET",
+        "PHONE",
+        "KEYS",
+        "SUNGLASSES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WEBSITE HURDLES",
+      "words": [
+        "CAPTCHA",
+        "AGE VERIFICATION",
+        "PAYWALL",
+        "COOKIE CONSENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT COME IN CANS",
+      "words": [
+        "PAINT",
+        "SPAM",
+        "CONDENSED MILK",
+        "SHAVING CREAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR \"TERM\"",
+      "words": [
+        "BITCOIN",
+        "RECORD LABEL",
+        "SURINAME",
+        "RUB-A-DUB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-23T08:59:27.660Z"
+}
