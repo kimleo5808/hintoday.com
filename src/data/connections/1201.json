@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1201,
+  "nytId": 1302,
+  "date": "2026-09-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A VAMPIRE COSTUME",
+      "words": [
+        "FACE PAINT",
+        "CAPE",
+        "FANGS",
+        "FAKE BLOOD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH SPRING/S",
+      "words": [
+        "POGO STICK",
+        "BOBBLEHEAD",
+        "TRAMPOLINE",
+        "SNAKES IN A CAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURING POINTING",
+      "words": [
+        "FOAM FINGER",
+        "UNCLE SAM",
+        "CREATION OF ADAM",
+        "I'M WITH STUPID SHIRT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ANAGRAMS",
+      "words": [
+        "THE BEAR",
+        "BEER HAT",
+        "BREATHE",
+        "HERB TEA"
+      ]
+    }
+  ],
+  "purpleTrick": "Anagram",
+  "updatedAt": "2026-09-24T08:55:23.544Z"
+}

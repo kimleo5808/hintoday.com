@@ -1,0 +1,91 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1728,
+  "date": "2026-09-24",
+  "answer": "Bolivia",
+  "answerIso2": "bo",
+  "flag": "🇧🇴",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "B",
+    "capital": "Sucre"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Sucre",
+    "population": 11353142,
+    "area": 1098581,
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "currencies": [
+      "Bolivian boliviano"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "py",
+      "flag": "🇵🇾"
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    },
+    {
+      "name": "Uruguay",
+      "iso2": "uy",
+      "flag": "🇺🇾"
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "ve",
+      "flag": "🇻🇪"
+    }
+  ],
+  "updatedAt": "2026-09-24T08:55:02.067Z"
+}

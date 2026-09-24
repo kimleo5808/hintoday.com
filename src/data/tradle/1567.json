@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1567,
+  "date": "2026-09-26",
+  "answer": "Algeria",
+  "answerIso2": "dz",
+  "flag": "🇩🇿",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "A",
+    "capital": "Algiers",
+    "topExport": "Petroleum Gas"
+  },
+  "exports": [
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 45
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 27.4
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 17.8
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 2.2
+    },
+    {
+      "name": "Hydrogen, rare gases and other non-metals",
+      "section": 6,
+      "share": 1.2
+    },
+    {
+      "name": "Ammonia",
+      "section": 6,
+      "share": 1
+    },
+    {
+      "name": "Cement",
+      "section": 5,
+      "share": 0.7
+    },
+    {
+      "name": "Semi-Finished Iron",
+      "section": 15,
+      "share": 0.7
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 0.6
+    },
+    {
+      "name": "Raw Iron Bars",
+      "section": 15,
+      "share": 0.5
+    }
+  ],
+  "othersShare": 2.9,
+  "tradePartners": [
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 24.5
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 14.4
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 12.5
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 7.5
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 5.2
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "tn",
+      "flag": "🇹🇳",
+      "share": 4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-24T08:55:01.547Z"
+}
