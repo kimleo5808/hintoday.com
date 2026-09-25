@@ -1,0 +1,90 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1731,
+  "date": "2026-09-27",
+  "answer": "Pitcairn Islands",
+  "answerIso2": "pn",
+  "flag": "🇵🇳",
+  "flagSvg": "/flags/pn.svg",
+  "colours": [
+    {
+      "hex": "#f7e017",
+      "name": "Gold"
+    },
+    {
+      "hex": "#337321",
+      "name": "Green"
+    },
+    {
+      "hex": "#96877d",
+      "name": "Grey"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#c8102e",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Gold, Green, Grey, White and Red",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "P",
+    "capital": "Adamstown"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Adamstown",
+    "population": null,
+    "area": 47,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "New Zealand dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "American Samoa",
+      "iso2": "as",
+      "flag": "🇦🇸"
+    },
+    {
+      "name": "Cook Islands",
+      "iso2": "ck",
+      "flag": "🇨🇰"
+    },
+    {
+      "name": "Niue",
+      "iso2": "nu",
+      "flag": "🇳🇺"
+    },
+    {
+      "name": "French Polynesia",
+      "iso2": "pf",
+      "flag": "🇵🇫"
+    },
+    {
+      "name": "Tokelau",
+      "iso2": "tk",
+      "flag": "🇹🇰"
+    },
+    {
+      "name": "Tonga",
+      "iso2": "to",
+      "flag": "🇹🇴"
+    }
+  ],
+  "outline": {
+    "path": "M218.1,11.2L217.7,11.6L217,11.6L216.3,11.3L215.3,10.5L213.5,8.7L211.8,5.9L211.5,5.2L211.2,3.8L211.2,2.1L211.5,1.4L212.4,0.6L213,0.3L213.6,0.1L215.2,0L215.9,0.2L216.4,0.7L216.9,1.8L217.6,3.6L218.4,8.1L218.6,9.7L218.4,10.5L218.1,11.2ZM3.7,99.7L3.1,100L2.3,99.9L1.7,99.7L0.8,99.2L0.4,98.8L0,98.1L0,97.5L0.4,96.9L0.8,96.5L1.6,96.4L2.4,96.6L5.1,97.5L5.5,98L5.2,98.6L3.7,99.7ZM639,46.3L638.2,46.4L637.6,46.1L637.1,45.7L637.2,45.2L637.2,45L637.9,44.8L638.8,44.6L640,45.2L640.2,45.7L639.7,46.1L639,46.3Z",
+    "viewBox": "0 0 640.2 100"
+  },
+  "updatedAt": "2026-09-25T09:15:49.772Z"
+}

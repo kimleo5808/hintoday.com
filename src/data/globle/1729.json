@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1729,
+  "date": "2026-09-25",
+  "answer": "Ghana",
+  "answerIso2": "gh",
+  "flag": "🇬🇭",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "G",
+    "capital": "Accra"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Accra",
+    "population": 29767108,
+    "area": 238533,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Ghanaian cedi"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Togo",
+      "iso2": "tg",
+      "flag": "🇹🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    },
+    {
+      "name": "Liberia",
+      "iso2": "lr",
+      "flag": "🇱🇷"
+    }
+  ],
+  "updatedAt": "2026-09-25T09:15:48.533Z"
+}

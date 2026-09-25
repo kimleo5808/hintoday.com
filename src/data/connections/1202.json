@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1202,
+  "nytId": 1297,
+  "date": "2026-09-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "LUXE",
+      "words": [
+        "BOUGIE",
+        "SWANK",
+        "FANCY",
+        "POSH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A MECHANICAL CLOCK",
+      "words": [
+        "SPRING",
+        "RATCHET",
+        "PENDULUM",
+        "ESCAPEMENT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMOUS DANS",
+      "words": [
+        "RATHER",
+        "SAVAGE",
+        "LEVY",
+        "AYKROYD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "TAXONOMIC RANKS PLUS A LETTER",
+      "words": [
+        "GENIUS",
+        "BORDER",
+        "CLASSY",
+        "FOAMILY"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-09-25T09:16:09.832Z"
+}

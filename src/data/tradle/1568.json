@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1568,
+  "date": "2026-09-27",
+  "answer": "Bangladesh",
+  "answerIso2": "bd",
+  "flag": "🇧🇩",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "B",
+    "capital": "Dhaka",
+    "topExport": "Knit T-shirts"
+  },
+  "exports": [
+    {
+      "name": "Knit T-shirts",
+      "section": 11,
+      "share": 14.5
+    },
+    {
+      "name": "Non-Knit Men's Suits",
+      "section": 11,
+      "share": 14.2
+    },
+    {
+      "name": "Knit Sweaters",
+      "section": 11,
+      "share": 12.4
+    },
+    {
+      "name": "Non-Knit Women's Suits",
+      "section": 11,
+      "share": 10.6
+    },
+    {
+      "name": "Knit Women's Suits",
+      "section": 11,
+      "share": 5.7
+    },
+    {
+      "name": "Non-Knit Men's Shirts",
+      "section": 11,
+      "share": 4.3
+    },
+    {
+      "name": "Knit Women's Undergarments",
+      "section": 11,
+      "share": 2.5
+    },
+    {
+      "name": "Knit Men's Shirts",
+      "section": 11,
+      "share": 2.3
+    },
+    {
+      "name": "Non-Knit Men's Coats",
+      "section": 11,
+      "share": 2.3
+    },
+    {
+      "name": "Non-Knit Women's Coats",
+      "section": 11,
+      "share": 2.2
+    }
+  ],
+  "othersShare": 29,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 14.8
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 14.6
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 7.3
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 7.1
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 6.8
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 6.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-25T09:15:47.981Z"
+}
