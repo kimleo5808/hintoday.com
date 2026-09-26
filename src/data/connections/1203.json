@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1203,
+  "nytId": 1303,
+  "date": "2026-09-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BREATH FRESHENERS",
+      "words": [
+        "MINT",
+        "GUM",
+        "MOUTHWASH",
+        "SPRAY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS DONE TO A DRESS SHIRT AT THE LAUNDRY",
+      "words": [
+        "PRESS",
+        "STARCH",
+        "FOLD",
+        "WASH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURES OF WOOD",
+      "words": [
+        "GRAIN",
+        "RINGS",
+        "KNOTS",
+        "BURL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "\"COOL\" THINGS, IN EXPRESSIONS",
+      "words": [
+        "BEANS",
+        "CAT",
+        "CUCUMBER",
+        "CUSTOMER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-26T08:58:47.024Z"
+}
