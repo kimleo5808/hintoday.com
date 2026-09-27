@@ -1,0 +1,68 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1731,
+  "date": "2026-09-27",
+  "answer": "Libya",
+  "answerIso2": "ly",
+  "flag": "🇱🇾",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "L",
+    "capital": "Tripoli"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Tripoli",
+    "population": 6678567,
+    "area": 1759540,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Libyan dinar"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Algeria",
+      "iso2": "dz",
+      "flag": "🇩🇿"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    },
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬"
+    },
+    {
+      "name": "Niger",
+      "iso2": "ne",
+      "flag": "🇳🇪"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "tn",
+      "flag": "🇹🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Morocco",
+      "iso2": "ma",
+      "flag": "🇲🇦"
+    }
+  ],
+  "updatedAt": "2026-09-27T09:42:29.845Z"
+}

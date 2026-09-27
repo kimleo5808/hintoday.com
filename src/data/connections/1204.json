@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1204,
+  "nytId": 1306,
+  "date": "2026-09-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SCULPTURE MEDIA",
+      "words": [
+        "MARBLE",
+        "CLAY",
+        "BRONZE",
+        "PLASTER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RESTAURANT SEATING OPTIONS",
+      "words": [
+        "BOOTH",
+        "STOOL",
+        "BANQUETTE",
+        "CHAIR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TELECOM",
+      "words": [
+        "CARRIER",
+        "OPERATOR",
+        "NETWORK",
+        "PROVIDER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN CHINESE DYNASTIES",
+      "words": [
+        "WU-TANG",
+        "HOMING",
+        "BBQING",
+        "LOHAN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-27T09:42:50.923Z"
+}

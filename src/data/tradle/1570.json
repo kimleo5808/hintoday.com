@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1570,
+  "date": "2026-09-29",
+  "answer": "Albania",
+  "answerIso2": "al",
+  "flag": "🇦🇱",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "A",
+    "capital": "Tirana",
+    "topExport": "Footwear Parts"
+  },
+  "exports": [
+    {
+      "name": "Footwear Parts",
+      "section": 12,
+      "share": 7.3
+    },
+    {
+      "name": "Leather Footwear",
+      "section": 12,
+      "share": 6
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 4.4
+    },
+    {
+      "name": "Non-Knit Men's Suits",
+      "section": 11,
+      "share": 4
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 3.9
+    },
+    {
+      "name": "Chromium Ore",
+      "section": 5,
+      "share": 3
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 2.9
+    },
+    {
+      "name": "Ferroalloys",
+      "section": 15,
+      "share": 2.8
+    },
+    {
+      "name": "Non-Knit Women's Suits",
+      "section": 11,
+      "share": 2.2
+    },
+    {
+      "name": "Copper Ore",
+      "section": 5,
+      "share": 1.8
+    }
+  ],
+  "othersShare": 61.7,
+  "tradePartners": [
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 39.5
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷",
+      "share": 9.2
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 5.9
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 4.6
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸",
+      "share": 4.5
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 3.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-27T09:42:29.434Z"
+}
