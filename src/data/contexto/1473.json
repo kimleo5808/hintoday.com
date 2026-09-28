@@ -1,0 +1,16 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1473,
+  "date": "2026-09-30",
+  "answer": "perimeter",
+  "lemma": "perimeter",
+  "hints": {
+    "theme": "A common word — use the length and first letter below to narrow it down.",
+    "letters": 9,
+    "firstLetter": "P"
+  },
+  "stats": {
+    "letters": 9
+  },
+  "updatedAt": "2026-09-28T10:22:53.283Z"
+}

@@ -1,0 +1,63 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1732,
+  "date": "2026-09-28",
+  "answer": "Cuba",
+  "answerIso2": "cu",
+  "flag": "🇨🇺",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "C",
+    "capital": "Havana"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Havana",
+    "population": 11338138,
+    "area": 109884,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      "Cuban convertible peso",
+      "Cuban peso"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    },
+    {
+      "name": "Dominica",
+      "iso2": "dm",
+      "flag": "🇩🇲"
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "do",
+      "flag": "🇩🇴"
+    },
+    {
+      "name": "Grenada",
+      "iso2": "gd",
+      "flag": "🇬🇩"
+    }
+  ],
+  "updatedAt": "2026-09-28T10:22:54.429Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1205,
+  "nytId": 1305,
+  "date": "2026-09-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS WITH STALKS",
+      "words": [
+        "BAMBOO",
+        "CELERY",
+        "WHEAT",
+        "CORN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OYSTER CONDIMENTS",
+      "words": [
+        "LEMON",
+        "TABASCO",
+        "HORSERADISH",
+        "MIGNONETTE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DODGE MODELS",
+      "words": [
+        "VIPER",
+        "DURANGO",
+        "CHARGER",
+        "CHALLENGER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THREE LETTERS PLUS REPEATED TRIGRAMS",
+      "words": [
+        "CHIHUAHUA",
+        "ARKANSANS",
+        "SPRINGING",
+        "POSSESSES"
+      ]
+    }
+  ],
+  "purpleTrick": "Added / dropped letter",
+  "updatedAt": "2026-09-28T10:23:15.134Z"
+}
