@@ -1,0 +1,321 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3066,
+  "date": "2026-09-29",
+  "displayWeekday": "Tuesday",
+  "nytId": 19165,
+  "editor": "Sam Ezersky",
+  "centerLetter": "v",
+  "outerLetters": [
+    "e",
+    "g",
+    "i",
+    "n",
+    "o",
+    "t"
+  ],
+  "validLetters": [
+    "v",
+    "e",
+    "g",
+    "i",
+    "n",
+    "o",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "even",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "evening",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "event",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "give",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "given",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "giving",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "invent",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "inventing",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "invention",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "inventive",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "invite",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "invitee",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "inviting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nonevent",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nonvoting",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ogive",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oven",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ovine",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "veggie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vegging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vein",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "veining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "venting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "veto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vetoing",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vetting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vignette",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vote",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "voting",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "votive",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 32,
+  "totalPoints": 180,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-09-29T10:20:38.195Z"
+}

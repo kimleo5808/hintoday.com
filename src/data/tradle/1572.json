@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1572,
+  "date": "2026-10-01",
+  "answer": "Namibia",
+  "answerIso2": "na",
+  "flag": "🇳🇦",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "N",
+    "capital": "Windhoek",
+    "topExport": "Diamonds"
+  },
+  "exports": [
+    {
+      "name": "Diamonds",
+      "section": 14,
+      "share": 13.8
+    },
+    {
+      "name": "Uranium and Thorium Ore",
+      "section": 5,
+      "share": 13.6
+    },
+    {
+      "name": "Radioactive Chemicals",
+      "section": 6,
+      "share": 10.7
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 10.1
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 4.8
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 4.5
+    },
+    {
+      "name": "Refined Copper",
+      "section": 15,
+      "share": 4.5
+    },
+    {
+      "name": "Raw Copper",
+      "section": 15,
+      "share": 4.4
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 3.6
+    },
+    {
+      "name": "Nickel Ore",
+      "section": 5,
+      "share": 2.7
+    }
+  ],
+  "othersShare": 27.3,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 22.9
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 15.5
+    },
+    {
+      "name": "Botswana",
+      "iso2": "bw",
+      "flag": "🇧🇼",
+      "share": 12.3
+    },
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪",
+      "share": 9
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲",
+      "share": 6
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 3.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-09-29T10:18:12.094Z"
+}

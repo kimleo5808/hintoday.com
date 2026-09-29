@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1206,
+  "nytId": 1304,
+  "date": "2026-09-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SECLUDED",
+      "words": [
+        "HIDDEN",
+        "SECRET",
+        "REMOTE",
+        "TUCKED AWAY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "RIVER FEATURES",
+      "words": [
+        "DELTA",
+        "MOUTH",
+        "STREAM BED",
+        "DRAINAGE BASIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FIRST WORDS OF PIXAR FILMS",
+      "words": [
+        "INSIDE",
+        "MONSTERS",
+        "FINDING",
+        "TOY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "PHRASES HIDING GREEK LETTERS",
+      "words": [
+        "MODEL TANK",
+        "FREEZE TAG",
+        "ORAL PHASE",
+        "HOME GAME"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-09-29T10:18:33.245Z"
+}

@@ -1,0 +1,80 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1733,
+  "date": "2026-09-29",
+  "answer": "Palestine",
+  "answerIso2": "ps",
+  "flag": "🇵🇸",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "P",
+    "capital": "Ramallah"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Ramallah",
+    "population": 4569087,
+    "area": 6220,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Egyptian pound",
+      "Israeli new shekel",
+      "Jordanian dinar"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    },
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬"
+    },
+    {
+      "name": "Jordan",
+      "iso2": "jo",
+      "flag": "🇯🇴"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    }
+  ],
+  "updatedAt": "2026-09-29T10:18:12.540Z"
+}
