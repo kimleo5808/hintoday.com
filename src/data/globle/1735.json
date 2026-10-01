@@ -1,0 +1,62 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1735,
+  "date": "2026-10-01",
+  "answer": "Barbados",
+  "answerIso2": "bb",
+  "flag": "🇧🇧",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "B",
+    "capital": "Bridgetown"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Bridgetown",
+    "population": 286641,
+    "area": 430,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Barbadian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    },
+    {
+      "name": "Dominica",
+      "iso2": "dm",
+      "flag": "🇩🇲"
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "do",
+      "flag": "🇩🇴"
+    },
+    {
+      "name": "Grenada",
+      "iso2": "gd",
+      "flag": "🇬🇩"
+    }
+  ],
+  "updatedAt": "2026-10-01T10:38:30.600Z"
+}

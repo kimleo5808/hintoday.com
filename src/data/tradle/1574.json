@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1574,
+  "date": "2026-10-03",
+  "answer": "Nauru",
+  "answerIso2": "nr",
+  "flag": "🇳🇷",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "firstLetter": "N",
+    "capital": "Yaren",
+    "topExport": "Non-fillet Frozen Fish"
+  },
+  "exports": [
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 75.6
+    },
+    {
+      "name": "Calcium Phosphates",
+      "section": 5,
+      "share": 11.2
+    },
+    {
+      "name": "Wheat",
+      "section": 2,
+      "share": 4.7
+    },
+    {
+      "name": "Centrifuges",
+      "section": 16,
+      "share": 1.4
+    },
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 1.3
+    },
+    {
+      "name": "Seats",
+      "section": 20,
+      "share": 0.4
+    },
+    {
+      "name": "Sports Equipment",
+      "section": 20,
+      "share": 0.4
+    },
+    {
+      "name": "Other Headwear",
+      "section": 12,
+      "share": 0.4
+    },
+    {
+      "name": "Optical Fibers and optical fibre bundles",
+      "section": 18,
+      "share": 0.3
+    },
+    {
+      "name": "Other Furniture",
+      "section": 20,
+      "share": 0.3
+    }
+  ],
+  "othersShare": 4,
+  "tradePartners": [
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 70.1
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭",
+      "share": 4.9
+    },
+    {
+      "name": "Senegal",
+      "iso2": "sn",
+      "flag": "🇸🇳",
+      "share": 4.7
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 4.4
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 4.1
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "nz",
+      "flag": "🇳🇿",
+      "share": 2.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-01T10:38:30.283Z"
+}

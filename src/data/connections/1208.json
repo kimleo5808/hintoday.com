@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1208,
+  "nytId": 1314,
+  "date": "2026-10-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PUT",
+      "words": [
+        "STICK",
+        "SITUATE",
+        "PLACE",
+        "POSITION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "DRESS SHIRT MEASUREMENTS",
+      "words": [
+        "NECK",
+        "WAIST",
+        "SLEEVE",
+        "CHEST"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "2000S INDIE ROCK BANDS, WITH \"THE\"",
+      "words": [
+        "NATIONAL",
+        "SHINS",
+        "WALKMEN",
+        "DECEMBERISTS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF NYT PRINT PUZZLES",
+      "words": [
+        "KEN",
+        "ACRO",
+        "CROSS",
+        "SUD"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-01T10:39:11.736Z"
+}

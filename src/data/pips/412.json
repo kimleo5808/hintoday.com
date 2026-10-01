@@ -1,0 +1,1157 @@
+{
+  "game": "pips",
+  "puzzleNumber": 412,
+  "date": "2026-10-03",
+  "editor": "Ian Livengood",
+  "levels": {
+    "easy": {
+      "constructors": "Ian Livengood",
+      "rows": 4,
+      "cols": 4,
+      "cellCount": 10,
+      "dominoes": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "type": "greater",
+          "target": 4,
+          "label": ">4",
+          "text": "must add up to more than 4",
+          "cells": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "type": "equals",
+          "target": null,
+          "label": "=",
+          "text": "must all show the same number",
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "index": 2,
+          "type": "sum",
+          "target": 8,
+          "label": "8",
+          "text": "must add up to 8",
+          "cells": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "index": 3,
+          "type": "equals",
+          "target": null,
+          "label": "=",
+          "text": "must all show the same number",
+          "cells": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "index": 4,
+          "type": "less",
+          "target": 1,
+          "label": "<1",
+          "text": "must add up to less than 1",
+          "cells": [
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "index": 5,
+          "type": "sum",
+          "target": 6,
+          "label": "6",
+          "text": "must add up to 6",
+          "cells": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        }
+      ],
+      "placements": [
+        {
+          "domino": [
+            2,
+            1
+          ],
+          "cells": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "domino": [
+            1,
+            5
+          ],
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "domino": [
+            2,
+            0
+          ],
+          "cells": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "domino": [
+            6,
+            4
+          ],
+          "cells": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "domino": [
+            6,
+            6
+          ],
+          "cells": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "values": {
+        "1,2": 2,
+        "1,1": 1,
+        "0,1": 1,
+        "0,0": 5,
+        "3,1": 2,
+        "3,0": 0,
+        "2,2": 6,
+        "3,2": 4,
+        "1,3": 6,
+        "2,3": 6
+      },
+      "ruleMix": [
+        "equals",
+        "greater",
+        "less",
+        "sum"
+      ]
+    },
+    "medium": {
+      "constructors": "Rodolfo Kurchan",
+      "rows": 4,
+      "cols": 5,
+      "cellCount": 14,
+      "dominoes": [
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "type": "equals",
+          "target": null,
+          "label": "=",
+          "text": "must all show the same number",
+          "cells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "type": "less",
+          "target": 5,
+          "label": "<5",
+          "text": "must add up to less than 5",
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "index": 2,
+          "type": "sum",
+          "target": 6,
+          "label": "6",
+          "text": "must add up to 6",
+          "cells": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "index": 3,
+          "type": "sum",
+          "target": 6,
+          "label": "6",
+          "text": "must add up to 6",
+          "cells": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "index": 4,
+          "type": "unequal",
+          "target": null,
+          "label": "≠",
+          "text": "must all show different numbers",
+          "cells": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "index": 5,
+          "type": "greater",
+          "target": 0,
+          "label": ">0",
+          "text": "must add up to more than 0",
+          "cells": [
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "index": 6,
+          "type": "sum",
+          "target": 2,
+          "label": "2",
+          "text": "must add up to 2",
+          "cells": [
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "index": 7,
+          "type": "empty",
+          "target": null,
+          "label": "—",
+          "text": "has no rule — any pips may sit here",
+          "cells": [
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "index": 8,
+          "type": "less",
+          "target": 5,
+          "label": "<5",
+          "text": "must add up to less than 5",
+          "cells": [
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ],
+      "placements": [
+        {
+          "domino": [
+            6,
+            3
+          ],
+          "cells": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "domino": [
+            1,
+            0
+          ],
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "domino": [
+            0,
+            2
+          ],
+          "cells": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "domino": [
+            5,
+            4
+          ],
+          "cells": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "domino": [
+            0,
+            0
+          ],
+          "cells": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "domino": [
+            4,
+            2
+          ],
+          "cells": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "domino": [
+            5,
+            6
+          ],
+          "cells": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "values": {
+        "1,2": 6,
+        "0,2": 3,
+        "0,1": 1,
+        "0,0": 0,
+        "3,1": 0,
+        "3,2": 2,
+        "3,3": 5,
+        "3,4": 4,
+        "1,0": 0,
+        "2,0": 0,
+        "2,2": 4,
+        "2,3": 2,
+        "2,1": 5,
+        "1,1": 6
+      },
+      "ruleMix": [
+        "empty",
+        "equals",
+        "greater",
+        "less",
+        "sum",
+        "unequal"
+      ]
+    },
+    "hard": {
+      "constructors": "Rodolfo Kurchan",
+      "rows": 5,
+      "cols": 7,
+      "cellCount": 28,
+      "dominoes": [
+        [
+          5,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "regions": [
+        {
+          "index": 0,
+          "type": "greater",
+          "target": 4,
+          "label": ">4",
+          "text": "must add up to more than 4",
+          "cells": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "index": 1,
+          "type": "sum",
+          "target": 1,
+          "label": "1",
+          "text": "must add up to 1",
+          "cells": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "index": 2,
+          "type": "sum",
+          "target": 0,
+          "label": "0",
+          "text": "must add up to 0",
+          "cells": [
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "index": 3,
+          "type": "empty",
+          "target": null,
+          "label": "—",
+          "text": "has no rule — any pips may sit here",
+          "cells": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "index": 4,
+          "type": "empty",
+          "target": null,
+          "label": "—",
+          "text": "has no rule — any pips may sit here",
+          "cells": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "index": 5,
+          "type": "sum",
+          "target": 8,
+          "label": "8",
+          "text": "must add up to 8",
+          "cells": [
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "index": 6,
+          "type": "greater",
+          "target": 3,
+          "label": ">3",
+          "text": "must add up to more than 3",
+          "cells": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "index": 7,
+          "type": "sum",
+          "target": 4,
+          "label": "4",
+          "text": "must add up to 4",
+          "cells": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "index": 8,
+          "type": "equals",
+          "target": null,
+          "label": "=",
+          "text": "must all show the same number",
+          "cells": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        },
+        {
+          "index": 9,
+          "type": "equals",
+          "target": null,
+          "label": "=",
+          "text": "must all show the same number",
+          "cells": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        },
+        {
+          "index": 10,
+          "type": "sum",
+          "target": 3,
+          "label": "3",
+          "text": "must add up to 3",
+          "cells": [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "index": 11,
+          "type": "empty",
+          "target": null,
+          "label": "—",
+          "text": "has no rule — any pips may sit here",
+          "cells": [
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "index": 12,
+          "type": "empty",
+          "target": null,
+          "label": "—",
+          "text": "has no rule — any pips may sit here",
+          "cells": [
+            [
+              2,
+              5
+            ]
+          ]
+        },
+        {
+          "index": 13,
+          "type": "sum",
+          "target": 5,
+          "label": "5",
+          "text": "must add up to 5",
+          "cells": [
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "index": 14,
+          "type": "sum",
+          "target": 3,
+          "label": "3",
+          "text": "must add up to 3",
+          "cells": [
+            [
+              3,
+              5
+            ]
+          ]
+        },
+        {
+          "index": 15,
+          "type": "sum",
+          "target": 10,
+          "label": "10",
+          "text": "must add up to 10",
+          "cells": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        },
+        {
+          "index": 16,
+          "type": "sum",
+          "target": 0,
+          "label": "0",
+          "text": "must add up to 0",
+          "cells": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "index": 17,
+          "type": "sum",
+          "target": 2,
+          "label": "2",
+          "text": "must add up to 2",
+          "cells": [
+            [
+              4,
+              5
+            ]
+          ]
+        },
+        {
+          "index": 18,
+          "type": "sum",
+          "target": 2,
+          "label": "2",
+          "text": "must add up to 2",
+          "cells": [
+            [
+              4,
+              6
+            ]
+          ]
+        }
+      ],
+      "placements": [
+        {
+          "domino": [
+            5,
+            5
+          ],
+          "cells": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "domino": [
+            3,
+            5
+          ],
+          "cells": [
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "domino": [
+            5,
+            2
+          ],
+          "cells": [
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        {
+          "domino": [
+            1,
+            3
+          ],
+          "cells": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "domino": [
+            2,
+            0
+          ],
+          "cells": [
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "domino": [
+            4,
+            5
+          ],
+          "cells": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "domino": [
+            3,
+            4
+          ],
+          "cells": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "domino": [
+            2,
+            4
+          ],
+          "cells": [
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        },
+        {
+          "domino": [
+            2,
+            1
+          ],
+          "cells": [
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "domino": [
+            1,
+            0
+          ],
+          "cells": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "domino": [
+            0,
+            5
+          ],
+          "cells": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "domino": [
+            4,
+            1
+          ],
+          "cells": [
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "domino": [
+            3,
+            3
+          ],
+          "cells": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "domino": [
+            3,
+            6
+          ],
+          "cells": [
+            [
+              3,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        }
+      ],
+      "values": {
+        "1,6": 5,
+        "2,6": 5,
+        "0,5": 3,
+        "0,6": 5,
+        "3,6": 5,
+        "4,6": 2,
+        "2,1": 1,
+        "1,1": 3,
+        "4,5": 2,
+        "4,4": 0,
+        "1,0": 4,
+        "0,0": 5,
+        "4,0": 3,
+        "4,1": 4,
+        "4,2": 2,
+        "4,3": 4,
+        "3,3": 2,
+        "2,3": 1,
+        "0,1": 1,
+        "0,2": 0,
+        "2,4": 0,
+        "3,4": 5,
+        "0,4": 4,
+        "0,3": 1,
+        "2,0": 3,
+        "3,0": 3,
+        "3,5": 3,
+        "2,5": 6
+      },
+      "ruleMix": [
+        "empty",
+        "equals",
+        "greater",
+        "sum"
+      ]
+    }
+  },
+  "updatedAt": "2026-10-01T10:39:13.253Z"
+}
