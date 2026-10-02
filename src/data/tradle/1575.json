@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1575,
+  "date": "2026-10-04",
+  "answer": "Dominican Republic",
+  "answerIso2": "do",
+  "flag": "🇩🇴",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "D",
+    "capital": "Santo Domingo",
+    "topExport": "Medical Instruments"
+  },
+  "exports": [
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 17.7
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 10.8
+    },
+    {
+      "name": "Rolled Tobacco",
+      "section": 4,
+      "share": 7.9
+    },
+    {
+      "name": "Low-voltage Protection Equipment",
+      "section": 16,
+      "share": 6.4
+    },
+    {
+      "name": "Knit T-shirts",
+      "section": 11,
+      "share": 3.5
+    },
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 3.1
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 2.9
+    },
+    {
+      "name": "Other Plastic Products",
+      "section": 7,
+      "share": 2.6
+    },
+    {
+      "name": "Bananas",
+      "section": 2,
+      "share": 1.9
+    },
+    {
+      "name": "Raw Tobacco",
+      "section": 4,
+      "share": 1.4
+    }
+  ],
+  "othersShare": 41.8,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 52.4
+    },
+    {
+      "name": "Haiti",
+      "iso2": "ht",
+      "flag": "🇭🇹",
+      "share": 6.2
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 5.2
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 5.2
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 4.1
+    },
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 2.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-02T10:13:26.888Z"
+}

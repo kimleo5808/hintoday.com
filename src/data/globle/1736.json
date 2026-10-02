@@ -1,0 +1,73 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1736,
+  "date": "2026-10-02",
+  "answer": "Yemen",
+  "answerIso2": "ye",
+  "flag": "🇾🇪",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "Y",
+    "capital": "Sana'a"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Sana'a",
+    "population": 28498687,
+    "area": 527968,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Yemeni rial"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Oman",
+      "iso2": "om",
+      "flag": "🇴🇲"
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    }
+  ],
+  "updatedAt": "2026-10-02T10:13:27.245Z"
+}
