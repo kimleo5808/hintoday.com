@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1210,
+  "nytId": 1313,
+  "date": "2026-10-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STARTING WITH TERMS FOR \"TOILET\"",
+      "words": [
+        "JOHN DENVER",
+        "CAN OPENER",
+        "HEAD WAITER",
+        "W.C. FIELDS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ENDING IN MUSICALS",
+      "words": [
+        "LINDA HAMILTON",
+        "ELBOW GREASE",
+        "SOMETHING WICKED",
+        "FAT CATS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STARTING WITH U.S. MUSEUMS",
+      "words": [
+        "WHITNEY HOUSTON",
+        "GETTY IMAGES",
+        "BROAD BEAN",
+        "MET HALFWAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN FANTASY CREATURES",
+      "words": [
+        "RIVER PHOENIX",
+        "MERV GRIFFIN",
+        "NY GIANT",
+        "DIET SPRITE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-03T09:35:08.877Z"
+}

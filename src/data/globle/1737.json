@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1737,
+  "date": "2026-10-03",
+  "answer": "Liberia",
+  "answerIso2": "lr",
+  "flag": "🇱🇷",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "L",
+    "capital": "Monrovia"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Monrovia",
+    "population": 4818977,
+    "area": 111369,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Liberian dollar"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Sierra Leone",
+      "iso2": "sl",
+      "flag": "🇸🇱"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    }
+  ],
+  "updatedAt": "2026-10-03T09:34:47.619Z"
+}
