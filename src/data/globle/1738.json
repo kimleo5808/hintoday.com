@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1738,
+  "date": "2026-10-04",
+  "answer": "Poland",
+  "answerIso2": "pl",
+  "flag": "🇵🇱",
+  "hints": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "firstLetter": "P",
+    "capital": "Warsaw"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Warsaw",
+    "population": 37974750,
+    "area": 312679,
+    "languages": [
+      "Polish"
+    ],
+    "currencies": [
+      "Polish złoty"
+    ],
+    "neighbourCount": 7
+  },
+  "neighbours": [
+    {
+      "name": "Belarus",
+      "iso2": "by",
+      "flag": "🇧🇾"
+    },
+    {
+      "name": "Czechia",
+      "iso2": "cz",
+      "flag": "🇨🇿"
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "sk",
+      "flag": "🇸🇰"
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "ua",
+      "flag": "🇺🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Austria",
+      "iso2": "at",
+      "flag": "🇦🇹"
+    },
+    {
+      "name": "Hungary",
+      "iso2": "hu",
+      "flag": "🇭🇺"
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "si",
+      "flag": "🇸🇮"
+    }
+  ],
+  "updatedAt": "2026-10-04T10:20:37.313Z"
+}

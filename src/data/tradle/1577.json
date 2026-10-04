@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1577,
+  "date": "2026-10-06",
+  "answer": "Burkina Faso",
+  "answerIso2": "bf",
+  "flag": "🇧🇫",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "B",
+    "capital": "Ouagadougou",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 87.2
+    },
+    {
+      "name": "Raw Cotton",
+      "section": 11,
+      "share": 3.7
+    },
+    {
+      "name": "Coconuts, Brazil Nuts, and Cashews",
+      "section": 2,
+      "share": 1.6
+    },
+    {
+      "name": "Other Oily Seeds",
+      "section": 2,
+      "share": 1.5
+    },
+    {
+      "name": "Cement",
+      "section": 5,
+      "share": 0.7
+    },
+    {
+      "name": "Soybeans",
+      "section": 2,
+      "share": 0.7
+    },
+    {
+      "name": "Tropical Fruits",
+      "section": 2,
+      "share": 0.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 0.5
+    },
+    {
+      "name": "Other Pure Vegetable Oils",
+      "section": 3,
+      "share": 0.4
+    },
+    {
+      "name": "Tomatoes",
+      "section": 2,
+      "share": 0.2
+    }
+  ],
+  "othersShare": 2.9,
+  "tradePartners": [
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 66.8
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "share": 15.6
+    },
+    {
+      "name": "Uganda",
+      "iso2": "ug",
+      "flag": "🇺🇬",
+      "share": 4.6
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 1.8
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "iso2": "ci",
+      "flag": "🇨🇮",
+      "share": 1.8
+    },
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱",
+      "share": 1.4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-04T10:20:36.953Z"
+}

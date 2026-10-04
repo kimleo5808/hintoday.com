@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1935,
+  "date": "2026-10-06",
+  "answer": "dimly",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-10-04T10:20:57.782Z"
+}

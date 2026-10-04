@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1479,
+  "date": "2026-10-06",
+  "answer": "material",
+  "lemma": "material",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Matter which may be shaped or manipulated, particularly in making something.",
+    "letters": 8,
+    "firstLetter": "M",
+    "nudge": "Text written for a specific purpose."
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "mundane"
+  ],
+  "updatedAt": "2026-10-04T10:20:36.064Z"
+}

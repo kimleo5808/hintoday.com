@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1211,
+  "nytId": 1315,
+  "date": "2026-10-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONSIDERABLE AMOUNT",
+      "words": [
+        "LOT",
+        "BUNCH",
+        "HEAP",
+        "STACK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TABLE TENNIS NEEDS",
+      "words": [
+        "TABLE",
+        "PADDLE",
+        "BALL",
+        "NET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A JUDGE COSTUME",
+      "words": [
+        "WIG",
+        "COLLAR",
+        "GAVEL",
+        "ROBE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SILENT ___",
+      "words": [
+        "FILM",
+        "AUCTION",
+        "PARTNER",
+        "TREATMENT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-10-04T10:20:57.927Z"
+}
