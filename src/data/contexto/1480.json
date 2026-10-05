@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1480,
+  "date": "2026-10-07",
+  "answer": "critic",
+  "lemma": "critic",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who appraises the works of others.",
+    "letters": 6,
+    "firstLetter": "C",
+    "nudge": "A specialist in judging works of art."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-10-05T11:03:43.400Z"
+}

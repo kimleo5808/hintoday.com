@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1212,
+  "nytId": 1309,
+  "date": "2026-10-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CALM",
+      "words": [
+        "CONTENT",
+        "SERENE",
+        "PEACEFUL",
+        "PLACID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ADJECTIVES FOR MATURE CONTENT",
+      "words": [
+        "EXPLICIT",
+        "GRAPHIC",
+        "STRONG",
+        "SUGGESTIVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BOARDS",
+      "words": [
+        "ADVISORY",
+        "CHESS",
+        "MESSAGE",
+        "IRONING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN WAYS TO TEMPORARILY ACQUIRE",
+      "words": [
+        "PARENT",
+        "PLEASE",
+        "SAPPHIRE",
+        "SLOAN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-05T11:04:05.670Z"
+}

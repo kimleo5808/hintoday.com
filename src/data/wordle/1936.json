@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1936,
+  "date": "2026-10-07",
+  "answer": "prove",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-10-05T11:04:05.529Z"
+}

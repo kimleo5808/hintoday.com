@@ -1,0 +1,95 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1739,
+  "date": "2026-10-05",
+  "answer": "Afghanistan",
+  "answerIso2": "af",
+  "flag": "🇦🇫",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "A",
+    "capital": "Kabul"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Kabul",
+    "population": 37172386,
+    "area": 652230,
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "currencies": [
+      "Afghan afghani"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    },
+    {
+      "name": "Pakistan",
+      "iso2": "pk",
+      "flag": "🇵🇰"
+    },
+    {
+      "name": "Turkmenistan",
+      "iso2": "tm",
+      "flag": "🇹🇲"
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "uz",
+      "flag": "🇺🇿"
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "tj",
+      "flag": "🇹🇯"
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Bangladesh",
+      "iso2": "bd",
+      "flag": "🇧🇩"
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "bt",
+      "flag": "🇧🇹"
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳"
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "lk",
+      "flag": "🇱🇰"
+    },
+    {
+      "name": "Maldives",
+      "iso2": "mv",
+      "flag": "🇲🇻"
+    },
+    {
+      "name": "Nepal",
+      "iso2": "np",
+      "flag": "🇳🇵"
+    }
+  ],
+  "updatedAt": "2026-10-05T11:03:44.644Z"
+}
