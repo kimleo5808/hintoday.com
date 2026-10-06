@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1213,
+  "nytId": 1316,
+  "date": "2026-10-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FINANCIAL FIRMS, FOR SHORT",
+      "words": [
+        "BERKSHIRE",
+        "MERRILL",
+        "CITI",
+        "GOLDMAN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF CHAIRS",
+      "words": [
+        "ADIRONDACK",
+        "WINDSOR",
+        "WINGBACK",
+        "EAMES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___ INN HOTELS",
+      "words": [
+        "HOLIDAY",
+        "COMFORT",
+        "HAMPTON",
+        "DAYS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN TALENTS",
+      "words": [
+        "KNICKKNACK",
+        "CATSKILL",
+        "STABILITY",
+        "PIANOFORTE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-06T10:57:51.104Z"
+}

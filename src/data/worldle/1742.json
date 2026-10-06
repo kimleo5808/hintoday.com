@@ -1,0 +1,92 @@
+{
+  "game": "worldle",
+  "puzzleNumber": 1742,
+  "date": "2026-10-08",
+  "answer": "Jordan",
+  "answerIso2": "jo",
+  "flag": "🇯🇴",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "J",
+    "capital": "Amman"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Amman",
+    "population": 9956011,
+    "area": 89342,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Jordanian dinar"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    },
+    {
+      "name": "Palestine",
+      "iso2": "ps",
+      "flag": "🇵🇸"
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦"
+    },
+    {
+      "name": "Syria",
+      "iso2": "sy",
+      "flag": "🇸🇾"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "kw",
+      "flag": "🇰🇼"
+    }
+  ],
+  "outline": {
+    "path": "M0,95.9L0,95.5L0.1,93.8L0.4,93.1L0.9,92.1L0.9,91.8L0.4,91.5L0.3,90.7L2.4,84L2.3,83.4L2.3,82.5L2.9,79.6L3,79.3L3.4,78.8L4,78L4.2,77.6L4.1,73L4.1,70L5.3,65.8L6.8,62.5L7.7,59.5L8.2,58.6L8.8,58.1L9,57.8L10.3,53.9L10.2,53L9.6,52L10.1,48.4L10.5,46.9L10.6,46L10.6,44.1L10.8,42.3L11.6,39.8L12.1,38.6L12,37L11.6,33L11.5,32.9L11.4,31.9L12.4,27.8L12.5,27.5L12.2,23.7L12.1,23.5L12.5,17.5L13.4,16.6L13.7,16.5L14.7,16L15.1,15.8L17,15.1L19.9,15.7L21.8,18.2L23.8,20.3L25.3,20.2L28.3,22.5L31.2,23.9L31.8,24.2L36,24.9L38.9,24.7L51.7,16.5L51.8,16.4L61.2,10.5L72.9,3.3L78.3,0L82.2,21.5L87.8,24.4L86.5,29.2L82.6,32.8L61.8,38.8L56.1,40.4L45.8,43.5L47.7,51.6L53.1,57.9L55.3,72.6L50,81L36.4,83.9L26.8,96.5L11.9,98L0,95.9Z",
+    "viewBox": "0 0 88.6 100"
+  },
+  "updatedAt": "2026-10-06T10:57:30.531Z"
+}
