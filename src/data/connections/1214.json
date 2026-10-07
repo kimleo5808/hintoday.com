@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1214,
+  "nytId": 1320,
+  "date": "2026-10-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SAVE FOR LATER",
+      "words": [
+        "SQUIRREL",
+        "BANK",
+        "STORE",
+        "STASH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF BUNS",
+      "words": [
+        "CINNAMON",
+        "HOT DOG",
+        "STICKY",
+        "HAMBURGER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GREEK NUMERICAL PREFIXES",
+      "words": [
+        "TRIDENT",
+        "MONOLOGUE",
+        "DICHOTOMY",
+        "TETRACYCLINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BEST ___ TONY AWARDS",
+      "words": [
+        "MUSICAL",
+        "PLAY",
+        "CHOREOGRAPHY",
+        "ORCHESTRATIONS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-10-07T10:46:07.066Z"
+}

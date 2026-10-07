@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1580,
+  "date": "2026-10-09",
+  "answer": "Barbados",
+  "answerIso2": "bb",
+  "flag": "🇧🇧",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "B",
+    "capital": "Bridgetown",
+    "topExport": "Hard Liquor"
+  },
+  "exports": [
+    {
+      "name": "Hard Liquor",
+      "section": 4,
+      "share": 19
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 8.3
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 6.3
+    },
+    {
+      "name": "Passenger and Cargo Ships",
+      "section": 17,
+      "share": 4.6
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 3.3
+    },
+    {
+      "name": "Baked Goods",
+      "section": 4,
+      "share": 3.3
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 3.1
+    },
+    {
+      "name": "Margarine",
+      "section": 3,
+      "share": 2.9
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 2.7
+    },
+    {
+      "name": "Pesticides",
+      "section": 6,
+      "share": 2.7
+    }
+  ],
+  "othersShare": 43.8,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 23.4
+    },
+    {
+      "name": "Jamaica",
+      "iso2": "jm",
+      "flag": "🇯🇲",
+      "share": 7.7
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "tt",
+      "flag": "🇹🇹",
+      "share": 6.8
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 6.3
+    },
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 5.8
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 5.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-07T10:45:46.003Z"
+}
