@@ -1,0 +1,63 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1742,
+  "date": "2026-10-08",
+  "answer": "Bahamas",
+  "answerIso2": "bs",
+  "flag": "🇧🇸",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "B",
+    "capital": "Nassau"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Nassau",
+    "population": 385640,
+    "area": 13943,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Bahamian dollar",
+      "United States dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    },
+    {
+      "name": "Dominica",
+      "iso2": "dm",
+      "flag": "🇩🇲"
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "do",
+      "flag": "🇩🇴"
+    },
+    {
+      "name": "Grenada",
+      "iso2": "gd",
+      "flag": "🇬🇩"
+    }
+  ],
+  "updatedAt": "2026-10-08T11:05:01.710Z"
+}

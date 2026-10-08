@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1215,
+  "nytId": 1322,
+  "date": "2026-10-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FOLLOWS, AS RULES",
+      "words": [
+        "MINDS",
+        "REGARDS",
+        "RESPECTS",
+        "HEEDS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OUTDO",
+      "words": [
+        "BEST",
+        "ECLIPSE",
+        "TOP",
+        "SURPASS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT COME IN THREES",
+      "words": [
+        "STOOGES",
+        "WISHES",
+        "CHEERS",
+        "STRIKES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN ACTORS NAMED TOM",
+      "words": [
+        "FOOLHARDY",
+        "THANKS",
+        "MULHOLLAND",
+        "AUTOCRUISE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-08T11:05:23.321Z"
+}

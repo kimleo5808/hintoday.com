@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1581,
+  "date": "2026-10-10",
+  "answer": "Ecuador",
+  "answerIso2": "ec",
+  "flag": "🇪🇨",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "E",
+    "capital": "Quito",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 34.6
+    },
+    {
+      "name": "Crustaceans",
+      "section": 1,
+      "share": 16.4
+    },
+    {
+      "name": "Bananas",
+      "section": 2,
+      "share": 11.7
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 7
+    },
+    {
+      "name": "Processed Fish",
+      "section": 4,
+      "share": 4.2
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 3.1
+    },
+    {
+      "name": "Copper Ore",
+      "section": 5,
+      "share": 3
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.5
+    },
+    {
+      "name": "Cut Flowers",
+      "section": 2,
+      "share": 2.3
+    },
+    {
+      "name": "Precious Metal Ore",
+      "section": 5,
+      "share": 2.1
+    }
+  ],
+  "othersShare": 13.1,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 20.2
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 16.6
+    },
+    {
+      "name": "Panama",
+      "iso2": "pa",
+      "flag": "🇵🇦",
+      "share": 15
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪",
+      "share": 4.1
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 3.3
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 2.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-08T11:05:01.061Z"
+}
