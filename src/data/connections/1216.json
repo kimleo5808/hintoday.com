@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1216,
+  "nytId": 1319,
+  "date": "2026-10-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DECISIVE VICTORY",
+      "words": [
+        "BLOWOUT",
+        "SWEEP",
+        "ROMP",
+        "ROUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "CONTROLLED BY A TV REMOTE",
+      "words": [
+        "POWER",
+        "VOLUME",
+        "INPUT",
+        "CHANNEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FEATURES OF A SPORTS SHOW",
+      "words": [
+        "HIGHLIGHTS",
+        "SCORES",
+        "STATS",
+        "RECAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "AIR ___",
+      "words": [
+        "GUITAR",
+        "CONDITIONER",
+        "KISS",
+        "QUOTES"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-10-09T11:04:20.389Z"
+}

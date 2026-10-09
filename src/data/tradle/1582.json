@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1582,
+  "date": "2026-10-11",
+  "answer": "Belgium",
+  "answerIso2": "be",
+  "flag": "🇧🇪",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "B",
+    "capital": "Brussels",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 8.9
+    },
+    {
+      "name": "Vaccines, blood, antisera, toxins and cultures",
+      "section": 6,
+      "share": 7.3
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 5.8
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 5.7
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 4.7
+    },
+    {
+      "name": "Diamonds",
+      "section": 14,
+      "share": 2.3
+    },
+    {
+      "name": "Industrial Fatty Acids, Oils and Alcohols",
+      "section": 6,
+      "share": 1.3
+    },
+    {
+      "name": "Chocolate",
+      "section": 4,
+      "share": 1.3
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 1.3
+    },
+    {
+      "name": "Other Frozen Vegetables",
+      "section": 4,
+      "share": 1.1
+    }
+  ],
+  "othersShare": 60.3,
+  "tradePartners": [
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 15.4
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 14.8
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 13.5
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 6.9
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 6.7
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 4.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-09T11:03:59.345Z"
+}

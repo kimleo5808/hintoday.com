@@ -1,0 +1,62 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1743,
+  "date": "2026-10-09",
+  "answer": "Trinidad and Tobago",
+  "answerIso2": "tt",
+  "flag": "🇹🇹",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "T",
+    "capital": "Port of Spain"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Port of Spain",
+    "population": 1389858,
+    "area": 5130,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Trinidad and Tobago dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    },
+    {
+      "name": "Dominica",
+      "iso2": "dm",
+      "flag": "🇩🇲"
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "do",
+      "flag": "🇩🇴"
+    }
+  ],
+  "updatedAt": "2026-10-09T11:03:59.718Z"
+}
