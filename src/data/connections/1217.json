@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1217,
+  "nytId": 1318,
+  "date": "2026-10-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "USEFUL WHEN WRITING A PAPER",
+      "words": [
+        "OUTLINE",
+        "DRAFT",
+        "NOTES",
+        "THESIS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PRESUME",
+      "words": [
+        "FIGURE",
+        "IMAGINE",
+        "GATHER",
+        "SUPPOSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SOCIAL MEDIA SECTIONS",
+      "words": [
+        "FEED",
+        "NOTIFICATIONS",
+        "MESSAGES",
+        "PROFILE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___BOXING",
+      "words": [
+        "SHADOW",
+        "KICK",
+        "UN",
+        "BEAT"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-10-10T10:21:26.172Z"
+}

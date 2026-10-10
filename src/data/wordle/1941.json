@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1941,
+  "date": "2026-10-12",
+  "answer": "yodel",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "Y",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-10-10T10:21:26.020Z"
+}

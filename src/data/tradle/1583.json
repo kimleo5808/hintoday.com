@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1583,
+  "date": "2026-10-12",
+  "answer": "Argentina",
+  "answerIso2": "ar",
+  "flag": "🇦🇷",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "A",
+    "capital": "Buenos Aires",
+    "topExport": "Soybean Meal"
+  },
+  "exports": [
+    {
+      "name": "Soybean Meal",
+      "section": 4,
+      "share": 11.6
+    },
+    {
+      "name": "Corn",
+      "section": 2,
+      "share": 9.7
+    },
+    {
+      "name": "Soybean Oil",
+      "section": 3,
+      "share": 7.7
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 7.1
+    },
+    {
+      "name": "Delivery Trucks",
+      "section": 17,
+      "share": 6.3
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 4.4
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 3.5
+    },
+    {
+      "name": "Frozen Bovine Meat",
+      "section": 1,
+      "share": 2.8
+    },
+    {
+      "name": "Wheat",
+      "section": 2,
+      "share": 2.7
+    },
+    {
+      "name": "Soybeans",
+      "section": 2,
+      "share": 2.6
+    }
+  ],
+  "othersShare": 41.6,
+  "tradePartners": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "share": 17.3
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱",
+      "share": 9.1
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 8.9
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 7.8
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 5.1
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "vn",
+      "flag": "🇻🇳",
+      "share": 4.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-10T10:21:04.958Z"
+}
