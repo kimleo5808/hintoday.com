@@ -1,0 +1,398 @@
+---
+import PostLayout from '../../layouts/PostLayout.astro';
+
+const slug = 'learn-new-words-from-daily-word-games';
+const metaTitle = 'Learn New Words From Daily Word Games: A 10-Minute Routine';
+const description =
+  'Turn Wordle, Spelling Bee and Connections answers into words you actually use: a 10-minute routine with text-to-speech, speech-to-text and spaced review.';
+const keywords =
+  'learn new words, word games to improve vocabulary, learn vocabulary from word games, spelling bee vocabulary, build vocabulary daily, speech to text pronunciation';
+const dek =
+  'Daily word games hand you new words every morning. This five-step routine uses text-to-speech, speech-to-text and spaced review to make them stick.';
+
+const toc = [
+  { id: 'why', label: "Why solving isn't learning" },
+  { id: 'what-you-need', label: 'What you need' },
+  { id: 'routine', label: 'The 10-minute routine' },
+  { id: 'sources', label: 'Where the new words hide' },
+  { id: 'say-check', label: 'Say it, check it' },
+  { id: 'review', label: 'Spaced review' },
+  { id: 'habit', label: 'Make it a habit' },
+  { id: 'language-learners', label: 'For language learners' },
+  { id: 'mistakes', label: '5 mistakes to avoid' },
+];
+
+const faq = [
+  {
+    q: 'Do word games actually improve your vocabulary?',
+    a: 'They expose you to new words, but exposure alone rarely makes a word stick. Recognizing a word in a grid is different from recalling and using it. Pair the game with a short routine, such as saying the word aloud, using it in a sentence and reviewing it a few days later, and the gains are far more likely to last.',
+  },
+  {
+    q: 'Which daily word game is best for learning new words?',
+    a: 'Spelling Bee exposes you to the most new words, because each puzzle accepts dozens of answers and many are uncommon. Connections is best for second meanings and idioms. Wordle is the gentlest for language learners, with one common five-letter word a day.',
+  },
+  {
+    q: 'Can speech-to-text check my pronunciation?',
+    a: "It can tell you whether you're understandable. If you say a word in a full sentence and the transcript shows that word, a listener would most likely understand you too. It can't grade fine details, and it can't separate homophones such as flour and flower, so treat it as a quick check rather than a score.",
+  },
+  {
+    q: 'How many new words should I learn a day?',
+    a: 'Three is a sustainable number. It fits a 10-minute routine and adds up to roughly 1,000 words a year. Harvesting more feels productive at first, but the reviews pile up fast, and a routine you drop in the second week teaches nothing.',
+  },
+  {
+    q: 'When should I review new words?',
+    a: 'Review each word one, three, seven and fourteen days after you first learn it. Spreading reviews out like this, instead of cramming, is backed by decades of memory research on the spacing effect. Each review takes seconds: hear the word, say its meaning and spell it.',
+  },
+];
+---
+
+<PostLayout {slug} {metaTitle} {description} {keywords} {dek} {toc} {faq}>
+  <p>
+    Every morning, daily word games hand you words you'd never pick yourself. Spelling Bee accepts
+    words you didn't know existed. Connections hides a second meaning in its purple group. Then you
+    close the tab, and by lunch the word is gone.
+  </p>
+  <p>
+    Solving and learning feel like the same thing, but they aren't. Spotting a word in a grid is not
+    the same as being able to say it, spell it and use it in a sentence.
+  </p>
+  <p>
+    This guide is a 10-minute routine that closes the gap. It uses two voice tools, text-to-speech to
+    hear a word and speech-to-text to check you can say it, plus the oldest trick in memory research:
+    coming back to it later. It's the fastest way we know to learn new words from the games you
+    already play.
+  </p>
+
+  <div class="learn">
+    <p class="learn-h">What you'll learn</p>
+    <ul>
+      <li>Why solving a puzzle doesn't make a word stick</li>
+      <li>A five-step, 10-minute routine you can run after any daily game</li>
+      <li>Where the best new words hide in Spelling Bee, Connections, Strands and Wordle</li>
+      <li>How to check your pronunciation with speech-to-text</li>
+      <li>A simple review schedule that keeps new words from fading</li>
+    </ul>
+  </div>
+
+  <h2 id="why">Why solving isn't the same as learning</h2>
+  <p>
+    Word games mostly train recognition. You spot a word among some letters or in a grid. Using a
+    word takes recall: pulling it out of memory, saying it, and fitting it into a sentence.
+  </p>
+  <p class="define">
+    <strong>Testing yourself beats re-reading.</strong> In a well-known 2006 study, students who
+    practiced recalling a passage remembered more of it a week later than students who simply
+    re-read it (Roediger &amp; Karpicke, 2006).
+  </p>
+  <p>
+    Two more findings shape the routine. Saying a word out loud helps you remember it better than
+    reading it silently, which psychologists call the production effect (MacLeod et al., 2010). And
+    reviews spread over several days beat the same study time crammed into one sitting: the spacing
+    effect (Cepeda et al., 2006).
+  </p>
+  <p>The routine below uses all three: recall, your own voice, and spacing.</p>
+
+  <h2 id="what-you-need">What you need</h2>
+  <p>You need three things to learn new words this way, and you probably have two already.</p>
+  <ul>
+    <li>
+      <strong>Today's answers.</strong> Our answer pages for
+      <a href="/spelling-bee-answers-today">Spelling Bee</a>,
+      <a href="/connections-answer-today">Connections</a>,
+      <a href="/strands-answers-today">Strands</a> and
+      <a href="/wordle-answer-today">Wordle</a> show the full solution once you've played. The
+      Spelling Bee page also gives a short definition for every word.
+    </li>
+    <li>
+      <strong>Text-to-speech and speech-to-text.</strong>
+      <a href="https://anyspeech.io/">AnySpeech</a> does both: it reads text aloud and turns what
+      you say into text. Steps 2 to 5 use one or the other.
+    </li>
+    <li>
+      <strong>A word list.</strong> A notes app, a paper notebook or a spreadsheet. One line per
+      word, with the date you added it.
+    </li>
+  </ul>
+
+  <h2 id="routine">The 10-minute routine to learn new words</h2>
+  <p>Run it right after your daily games, while the words are still fresh.</p>
+  <figure class="fig">
+    <img
+      src="/blog/learn-new-words-from-daily-word-games/routine.svg"
+      alt="The 10-minute routine as a ring chart: harvest 2 minutes, hear it 1, say it 2, use it 3, review 2"
+      width="800" height="440" loading="lazy" decoding="async"
+    />
+    <figcaption>Five steps, ten minutes. "Use it" gets the most time because it does the most work.</figcaption>
+  </figure>
+
+  <h3 id="step-harvest">Step 1: Harvest three words (2 minutes)</h3>
+  <p>
+    Open today's answers and pick three words you couldn't define with confidence. Three is enough.
+    Go past five and the routine stops being a ten-minute habit.
+  </p>
+  <p>
+    Pick words you might actually use. "Lucid" is worth learning. A plant genus you'll never meet
+    again isn't.
+  </p>
+
+  <h3 id="step-hear">Step 2: Hear it (1 minute)</h3>
+  <p>
+    Paste the word and a short example sentence into text-to-speech and listen two or three times.
+    Notice where the stress falls: LU-cid, not lu-CID.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Text to paste <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre><mark>[word]</mark>. ... <mark>[word]</mark>. ... <mark>[a short sentence that uses the word]</mark>.</pre>
+  </div>
+
+  <h3 id="step-say">Step 3: Say it, check it (2 minutes)</h3>
+  <p>
+    Say the word in a full sentence into a
+    <a href="https://anyspeech.io/">speech-to-text tool like AnySpeech</a>, then read the
+    transcript. If your word shows up, your pronunciation is clear enough. If something else shows
+    up, go back to step 2. There's more on <a href="#say-check">getting this check right</a> below.
+  </p>
+
+  <h3 id="step-use">Step 4: Use it (3 minutes)</h3>
+  <p>
+    Dictate one sentence of your own that uses the word, ideally about your own life: "After coffee,
+    my thinking is a lot more lucid." Read the transcript back and check the word means what you
+    think it means.
+  </p>
+  <p>
+    If the sentence feels forced, try another. This is the step that turns recognition into recall,
+    so it gets the most time.
+  </p>
+
+  <h3 id="step-review">Step 5: Review (2 minutes)</h3>
+  <p>
+    Have text-to-speech read out the words that are due for review, one at a time. Pause after each,
+    say what it means and spell it out loud, then check your list. The schedule is in the
+    <a href="#review">spaced review</a> section.
+  </p>
+
+  <div class="tool-card">
+    <span class="tool-ico" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="8" stroke="#ffe08a" stroke-width="2.4"/><path d="M12 9v4l3 2M9 2h6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </span>
+    <p>
+      <strong>Try it tomorrow:</strong> after your daily games, pick one word and run all five steps
+      on it. One word takes about three minutes, so three words fit comfortably in ten.
+    </p>
+  </div>
+
+  <h2 id="sources">Where the new words hide, game by game</h2>
+  <figure class="fig">
+    <img
+      src="/blog/learn-new-words-from-daily-word-games/word-sources.svg"
+      alt="Where new words hide: Spelling Bee's long words, the Connections purple group, Strands theme words, and the Wordle answer plus your guesses"
+      width="800" height="610" loading="lazy" decoding="async"
+    />
+    <figcaption>Every daily game has one spot where the unfamiliar words cluster.</figcaption>
+  </figure>
+
+  <h3>Spelling Bee</h3>
+  <p>
+    Every answer has at least four letters, uses only the seven letters on the board, and always
+    includes the center one. The pangrams get the glory, but the best vocabulary hides in the long
+    words you didn't find. Our <a href="/spelling-bee-answers-today">Spelling Bee answers</a> list
+    every accepted word with a short definition, which makes harvesting quick.
+  </p>
+
+  <h3>Connections</h3>
+  <p>
+    Sixteen words, four groups, and the purple group is usually the trickiest. It often leans on a
+    second meaning or wordplay, so familiar words show up in unfamiliar senses. Harvest the meaning,
+    not just the word: "pitch" as in a sticky, tar-like substance counts as new. Our
+    <a href="/connections-answer-today">Connections hints</a> explain each group's link.
+  </p>
+
+  <h3>Strands</h3>
+  <p>
+    Every board hides a set of theme words plus a spangram that runs across the grid. Themes often
+    pull in specialist vocabulary, such as fabrics or cooking terms, which makes them good harvest
+    material. See today's <a href="/strands-answers-today">Strands answers</a>.
+  </p>
+
+  <h3>Wordle</h3>
+  <p>
+    One five-letter answer a day, usually a common word. The learning is often in your guesses: the
+    valid words you typed and couldn't define. Harvest one of those instead. Today's
+    <a href="/wordle-answer-today">Wordle answer</a> is a tap away.
+  </p>
+
+  <h3>Letter Boxed and Contexto</h3>
+  <p>
+    They work too. <a href="/letter-boxed-answers">Letter Boxed</a> rewards long, unusual words, and
+    <a href="/contexto-answer-today">Contexto</a> is all about meaning, so its closest words make
+    ready-made synonym sets.
+  </p>
+
+  <h2 id="say-check">Say it, check it: pronunciation with speech-to-text</h2>
+  <figure class="fig">
+    <img
+      src="/blog/learn-new-words-from-daily-word-games/say-check.svg"
+      alt="Say it, check it: say the word in a sentence, read the transcript; if your word is there move on, if not listen again with text-to-speech and retry"
+      width="800" height="456" loading="lazy" decoding="async"
+    />
+    <figcaption>A loop you can run alone, at any hour, with no one listening.</figcaption>
+  </figure>
+  <p>
+    Speech-to-text is a fair, impatient listener. It doesn't know which word you meant, so if it
+    writes yours, you said it clearly. Four habits make the check reliable.
+  </p>
+
+  <h3>Say it in a full sentence</h3>
+  <p>
+    Transcription uses context to choose between similar-sounding words. A full sentence gives it the
+    same context a real listener would have.
+  </p>
+
+  <h3>Use a quiet room and a normal pace</h3>
+  <p>
+    Background noise and rushing cause plenty of misses that have nothing to do with your
+    pronunciation. Speak the way you would to a friend across a table.
+  </p>
+
+  <h3>Know its blind spots</h3>
+  <p>
+    Homophones such as flour and flower sound identical, so a transcript can't tell you which one you
+    meant. For those, check that the sentence makes sense rather than the spelling.
+  </p>
+
+  <h3>Treat it as a check, not a verdict</h3>
+  <p>
+    A matching transcript means you're understandable. It doesn't mean every vowel is perfect. For
+    fine-tuning, play the text-to-speech version next to a recording of yourself.
+  </p>
+  <div class="callout tip">
+    <span class="callout-ico" aria-hidden="true">!</span>
+    <p>
+      <strong>Pro tip:</strong> if a word fails three times in a row, the problem is usually stress,
+      not sounds. Listen again for which syllable is loudest, and copy that.
+    </p>
+  </div>
+
+  <h2 id="review">Spaced review: the part everyone skips</h2>
+  <figure class="fig">
+    <img
+      src="/blog/learn-new-words-from-daily-word-games/spaced-review.svg"
+      alt="Illustration of spaced review: memory of a word fades but is restored by short reviews on days 1, 3, 7 and 14, while a word solved once and never revisited keeps fading"
+      width="800" height="410" loading="lazy" decoding="async"
+    />
+    <figcaption>Each short review resets the word, and it fades more slowly every time. (Illustration, not measured data.)</figcaption>
+  </figure>
+  <p>
+    A word you meet once fades fast. Short reviews, spread out, slow that fade a little more each
+    time.
+  </p>
+  <p>
+    Use a simple schedule: review each word on day 1, day 3, day 7 and day 14 after you harvest it.
+    Each review takes seconds. Hear it, say what it means, spell it.
+  </p>
+  <p>
+    Date every word in your list and the schedule runs itself. Each morning, review the words from
+    yesterday, three days ago, a week ago and two weeks ago. After day 14, move the word to a "known"
+    list, and bring it back only if it trips you up in a puzzle.
+  </p>
+
+  <h3 id="review-load">What the review load looks like</h3>
+  <p>
+    At three new words a day, the reviews build up for two weeks and then level off. Here's the
+    count, worked out from the day 1, 3, 7 and 14 schedule:
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Day</th><th>New words</th><th>Words to review</th><th>Batches due</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Day 1</td><td>3</td><td>0</td><td>None yet</td></tr>
+        <tr><td>Days 2–3</td><td>3</td><td>3</td><td>Yesterday's</td></tr>
+        <tr><td>Days 4–7</td><td>3</td><td>6</td><td>Yesterday's + 3 days ago</td></tr>
+        <tr><td>Days 8–14</td><td>3</td><td>9</td><td>+ a week ago</td></tr>
+        <tr><td>Day 15 on</td><td>3</td><td>12</td><td>+ two weeks ago</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    <strong>The load never goes above 12 words a day.</strong> At about ten seconds each, that's two
+    minutes, which is exactly what the routine sets aside.
+  </p>
+
+  <h2 id="habit">Make it a habit, not a project</h2>
+  <p>
+    A routine only works if it survives a busy week. Three small choices make the difference.
+  </p>
+  <ul>
+    <li>
+      <strong>Attach it to the game.</strong> Don't schedule a separate study time. The moment you
+      finish your daily puzzles, start step 1. The game becomes the reminder.
+    </li>
+    <li>
+      <strong>Keep one list.</strong> Every word, from every game, goes in the same place with its
+      date. Scattered notes are where new words go to die.
+    </li>
+    <li>
+      <strong>Shrink, don't skip.</strong> On a bad day, harvest one word instead of three, or do
+      only the review. A short day keeps the streak; a skipped day starts the slide.
+    </li>
+  </ul>
+
+  <h2 id="language-learners">Tips for language learners</h2>
+  <p>
+    If English isn't your first language, daily word games are a sneaky-good way to learn new words.
+    The vocabulary is real, current and chosen to be fair.
+  </p>
+  <ul>
+    <li><strong>Start with Wordle.</strong> One common word a day is a gentle pace.</li>
+    <li>
+      <strong>Use Connections for idioms and double meanings.</strong> The purple group is a free
+      daily lesson in how English words stretch.
+    </li>
+    <li>
+      <strong>Spend extra time on step 3.</strong> Speech-to-text gives you a neutral listener at
+      any hour, which is exactly what pronunciation practice needs.
+    </li>
+    <li>
+      <strong>Keep step 4 personal.</strong> Sentences about your own life are easier to remember
+      than textbook examples.
+    </li>
+  </ul>
+  <p>
+    Want to turn your new words into games for friends? Our guide to
+    <a href="/blog/make-audio-puzzles-with-ai-voices">audio puzzles with AI voices</a> shows how to
+    make spoken riddles and anagrams by ear.
+  </p>
+
+  <h2 id="mistakes">5 mistakes that stall your vocabulary</h2>
+
+  <h3>1. Harvesting too many words</h3>
+  <p>Five a day feels ambitious on Monday and turns into a chore by Thursday. Three is plenty.</p>
+
+  <h3>2. Only reading definitions</h3>
+  <p>Reading a definition is recognition again. The word sticks when you say it and use it.</p>
+
+  <h3>3. Skipping your own sentence</h3>
+  <p>
+    A definition without a sentence of your own has nothing to hang on. Step 4 is the one to protect
+    when you're short on time.
+  </p>
+
+  <h3>4. Trusting the transcript on homophones</h3>
+  <p>Speech-to-text can't hear the difference between flour and flower. Check the meaning, not the spelling.</p>
+
+  <h3>5. Never reviewing</h3>
+  <p>Without days 1, 3, 7 and 14, a new word rarely survives the week. Two minutes a day fixes that.</p>
+
+  <h2 id="wrap-up">Wrapping up</h2>
+  <p>
+    Solve, then spend ten minutes: harvest three words, hear them, say them, use them, and review
+    them on days 1, 3, 7 and 14. That's the whole routine for learning new words from the games you
+    already love.
+  </p>
+  <p>
+    Start with today's <a href="/spelling-bee-answers-today">Spelling Bee answers</a>, where the
+    definitions are already waiting.
+  </p>
+</PostLayout>

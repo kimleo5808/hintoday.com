@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="The 10-minute routine: harvest 2 minutes, hear it 1, say it 2, use it 3, review 2">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="440" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="439" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">The 10-minute routine</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <g transform="translate(220 262) rotate(-90)">
+      <circle cx="0" cy="0" r="128" fill="none" stroke="#ef6a52" stroke-width="54" stroke-dasharray="155.8 804.2" stroke-dashoffset="0.0"/>
+      <circle cx="0" cy="0" r="128" fill="none" stroke="#f2934a" stroke-width="54" stroke-dasharray="75.4 804.2" stroke-dashoffset="-160.8"/>
+      <circle cx="0" cy="0" r="128" fill="none" stroke="#f2c33c" stroke-width="54" stroke-dasharray="155.8 804.2" stroke-dashoffset="-241.3"/>
+      <circle cx="0" cy="0" r="128" fill="none" stroke="#38b2a0" stroke-width="54" stroke-dasharray="236.3 804.2" stroke-dashoffset="-402.1"/>
+      <circle cx="0" cy="0" r="128" fill="none" stroke="#4f46e5" stroke-width="54" stroke-dasharray="155.8 804.2" stroke-dashoffset="-643.4"/>
+      
+    </g>
+    <text x="220" y="268" text-anchor="middle" font-size="64" font-weight="900" fill="#16181d">10</text>
+    <text x="220" y="296" text-anchor="middle" font-size="19" fill="#626878">minutes a day</text>
+    <circle cx="452" cy="104" r="11" fill="#ef6a52"/>
+    <text x="474" y="112" font-size="23" font-weight="700" fill="#16181d">1. Harvest</text>
+    <text x="760" y="112" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#626878">2 min</text>
+    <text x="474" y="138" font-size="18" fill="#626878">Pick three new words</text>
+    <circle cx="452" cy="168" r="11" fill="#f2934a"/>
+    <text x="474" y="176" font-size="23" font-weight="700" fill="#16181d">2. Hear it</text>
+    <text x="760" y="176" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#626878">1 min</text>
+    <text x="474" y="202" font-size="18" fill="#626878">Listen with text-to-speech</text>
+    <circle cx="452" cy="232" r="11" fill="#f2c33c"/>
+    <text x="474" y="240" font-size="23" font-weight="700" fill="#16181d">3. Say it</text>
+    <text x="760" y="240" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#626878">2 min</text>
+    <text x="474" y="266" font-size="18" fill="#626878">Speak it, check the transcript</text>
+    <circle cx="452" cy="296" r="11" fill="#38b2a0"/>
+    <text x="474" y="304" font-size="23" font-weight="700" fill="#16181d">4. Use it</text>
+    <text x="760" y="304" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#626878">3 min</text>
+    <text x="474" y="330" font-size="18" fill="#626878">Dictate a sentence of your own</text>
+    <circle cx="452" cy="360" r="11" fill="#4f46e5"/>
+    <text x="474" y="368" font-size="23" font-weight="700" fill="#16181d">5. Review</text>
+    <text x="760" y="368" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#626878">2 min</text>
+    <text x="474" y="394" font-size="18" fill="#626878">Quiz yesterday's words</text>
+
+  </g>
+</svg>

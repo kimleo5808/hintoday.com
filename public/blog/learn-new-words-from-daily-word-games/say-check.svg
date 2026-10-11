@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456" width="800" height="456" role="img" aria-label="Say it, check it: say the word in a sentence, read the transcript; if the word is there, move on; if not, listen again with text-to-speech and retry">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="456" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="455" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">Say it, check it</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <rect x="40" y="104" width="230" height="96" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="80" cy="152.0" r="22" fill="#ea6a1a"/>
+    <g transform="translate(80 152.0)"><g transform="translate(-10 -20)"><rect x="4" width="12" height="22" rx="6" fill="#fff"/><path d="M-1 14 a11 11 0 0 0 22 0 M10 25 v6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/></g></g>
+    <text x="114" y="148.0" font-size="21" font-weight="700" fill="#16181d">Say it</text>
+    <text x="114" y="174.0" font-size="16" fill="#626878">in a full sentence</text>
+    <rect x="304" y="104" width="230" height="96" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="344" cy="152.0" r="22" fill="#f2934a"/>
+    <g transform="translate(344 152.0)"><g transform="translate(-11 -14)"><rect width="22" height="28" rx="3" fill="#fff"/><path d="M5 8 h12 M5 14 h12 M5 20 h8" stroke="#ea6a1a" stroke-width="2.4" stroke-linecap="round"/></g></g>
+    <text x="378" y="148.0" font-size="21" font-weight="700" fill="#16181d">Read it back</text>
+    <text x="378" y="174.0" font-size="16" fill="#626878">in the transcript</text>
+    <path d="M640 92 L730 152 L640 212 L550 152Z" fill="#16181d"/>
+    <text x="640" y="148" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Your word</text>
+    <text x="640" y="170" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">there?</text>
+    <path d="M272 152 H298" stroke="#9aa0b0" stroke-width="3"/><path d="M294 146 L302 152 L294 158Z" fill="#9aa0b0"/>
+    <path d="M536 152 H546" stroke="#9aa0b0" stroke-width="3"/><path d="M542 146 L550 152 L542 158Z" fill="#9aa0b0"/>
+    <path d="M640 214 V288" stroke="#17c964" stroke-width="3"/><path d="M634 284 L640 292 L646 284Z" fill="#17c964"/>
+    <text x="652" y="258" font-size="17" font-weight="700" fill="#12a150">yes</text>
+    <path d="M732 152 H770 V428 H155 V398" stroke="#ef6a52" stroke-width="3" fill="none"/>
+    <path d="M149 402 L155 394 L161 402Z" fill="#ef6a52"/>
+    <text x="744" y="140" font-size="17" font-weight="700" fill="#ef6a52">no</text>
+    <path d="M155 300 V206" stroke="#9aa0b0" stroke-width="3" stroke-dasharray="6 6"/><path d="M149 210 L155 202 L161 210Z" fill="#9aa0b0"/>
+    <rect x="40" y="300" width="230" height="96" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="80" cy="348.0" r="22" fill="#ef6a52"/>
+    <g transform="translate(80 348.0)"><g><path d="M-11 -5 H-5 L4 -12 V12 L-5 5 H-11Z" fill="#fff"/><path d="M8 -7 A10 10 0 0 1 8 7" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/></g></g>
+    <text x="114" y="344.0" font-size="21" font-weight="700" fill="#16181d">Listen again</text>
+    <text x="114" y="370.0" font-size="16" fill="#626878">with text-to-speech</text>
+    <rect x="525" y="296" width="230" height="96" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="565" cy="344.0" r="22" fill="#17c964"/>
+    <g transform="translate(565 344.0)"><path d="M-9 0 L-3 6 L9 -7" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="599" y="340.0" font-size="21" font-weight="700" fill="#16181d">Clear enough</text>
+    <text x="599" y="366.0" font-size="16" fill="#626878">on to the next one</text>
+
+  </g>
+</svg>

@@ -52,6 +52,17 @@ export const posts: Post[] = [
     tag: 'Puzzle making',
     coverAlt: 'A printed landscape photo next to the same picture playing as a video, linked by a dotted arrow and an AI sparkle',
   },
+  {
+    slug: 'learn-new-words-from-daily-word-games',
+    title: 'How to Learn New Words From Daily Word Games: A 10-Minute Routine',
+    excerpt:
+      'Daily word games hand you new words every morning, and most are gone by lunch. A five-step routine with text-to-speech, speech-to-text and spaced review turns Spelling Bee, Connections, Strands and Wordle answers into words you can actually use.',
+    published: '2026-10-11',
+    updated: '2026-10-11',
+    readMins: 10,
+    tag: 'Word skills',
+    coverAlt: 'Letter tiles spelling lucid above a text-to-speech bubble and a speech-to-text transcript card with a green check mark',
+  },
 ];
 
 export const postHref = (slug: string) => `/blog/${slug}`;
