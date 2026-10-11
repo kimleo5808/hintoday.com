@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 470" width="760" height="470" role="img" aria-label="A ten-second AI video that zooms out from a woven basket to a hot-air balloon over fields, paused three times as hints">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fcbff"/>
+      <stop offset="1" stop-color="#e8f6ff"/>
+    </linearGradient>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ef6a52"/>
+      <stop offset="0.3" stop-color="#f2934a"/>
+      <stop offset="0.62" stop-color="#f2c33c"/>
+      <stop offset="1" stop-color="#17c964"/>
+    </linearGradient>
+    <clipPath id="envelope"><path d="M110 82 C88 80 78 62 80 46 C82 28 96 18 110 18 C124 18 138 28 140 46 C142 62 132 80 110 82Z"/></clipPath>
+    <clipPath id="basket"><rect x="104" y="96" width="12" height="11" rx="1"/></clipPath>
+
+    <!-- the picture: hot-air balloon over fields, 200 x 150 -->
+    <g id="scene">
+      <rect width="200" height="150" fill="url(#sky)"/>
+      <g fill="#fff">
+        <ellipse cx="38" cy="30" rx="18" ry="6"/><ellipse cx="50" cy="26" rx="10" ry="6"/>
+        <ellipse cx="168" cy="44" rx="16" ry="5"/><ellipse cx="160" cy="40" rx="8" ry="5"/>
+      </g>
+      <path d="M0 118 Q50 104 100 114 T200 110 L200 150 L0 150Z" fill="#7cc36b"/>
+      <path d="M0 132 Q60 118 120 128 T200 124 L200 150 L0 150Z" fill="#5aa457"/>
+      <path d="M20 150 L60 121 M70 150 L96 124 M130 150 L118 127 M180 150 L150 125" stroke="#4a8f48" stroke-width="2"/>
+      <path d="M0 142 Q60 132 120 140 T200 136 L200 150 L0 150Z" fill="#e8c35a"/>
+      <!-- envelope -->
+      <g clip-path="url(#envelope)">
+        <rect x="76" y="14" width="68" height="72" fill="#ef6a52"/>
+        <rect x="90" y="14" width="12" height="72" fill="#f2c33c"/>
+        <rect x="118" y="14" width="12" height="72" fill="#3aa5f3"/>
+        <rect x="76" y="14" width="68" height="72" fill="#fff" fill-opacity="0.08"/>
+      </g>
+      <path d="M100 82 L105 96 M120 82 L115 96 M110 82 L110 96" stroke="#6b4a2b" stroke-width="0.9"/>
+      <!-- woven basket -->
+      <rect x="104" y="96" width="12" height="11" rx="1" fill="#a86a33"/>
+      <g clip-path="url(#basket)" stroke="#7a4a1f" stroke-width="0.55">
+        <path d="M104 98 H116 M104 100.2 H116 M104 102.4 H116 M104 104.6 H116"/>
+        <path d="M106 96 V107 M108.4 96 V107 M110.8 96 V107 M113.2 96 V107" stroke="#c88a4d" stroke-dasharray="1.1 1.1"/>
+      </g>
+      <rect x="103.4" y="95.4" width="13.2" height="1.6" rx="0.8" fill="#6b4a2b"/>
+    </g>
+  </defs>
+
+  <rect width="760" height="470" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="759" height="469" rx="23.5" fill="none" stroke="#e6e8ef"/>
+
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="30" y="56" font-size="24" font-weight="700" fill="#16181d">One prompt, one slow zoom-out, three built-in hints</text>
+
+    <!-- film strip -->
+    <rect x="20" y="82" width="720" height="210" rx="14" fill="#0f2348"/>
+    <g fill="#f4f6fb" fill-opacity="0.85">
+      <rect x="36" y="92" width="14" height="10" rx="2"/><rect x="72" y="92" width="14" height="10" rx="2"/><rect x="108" y="92" width="14" height="10" rx="2"/><rect x="144" y="92" width="14" height="10" rx="2"/><rect x="180" y="92" width="14" height="10" rx="2"/><rect x="216" y="92" width="14" height="10" rx="2"/><rect x="252" y="92" width="14" height="10" rx="2"/><rect x="288" y="92" width="14" height="10" rx="2"/><rect x="324" y="92" width="14" height="10" rx="2"/><rect x="360" y="92" width="14" height="10" rx="2"/><rect x="396" y="92" width="14" height="10" rx="2"/><rect x="432" y="92" width="14" height="10" rx="2"/><rect x="468" y="92" width="14" height="10" rx="2"/><rect x="504" y="92" width="14" height="10" rx="2"/><rect x="540" y="92" width="14" height="10" rx="2"/><rect x="576" y="92" width="14" height="10" rx="2"/><rect x="612" y="92" width="14" height="10" rx="2"/><rect x="648" y="92" width="14" height="10" rx="2"/><rect x="684" y="92" width="14" height="10" rx="2"/><rect x="720" y="92" width="14" height="10" rx="2"/>
+      <rect x="36" y="272" width="14" height="10" rx="2"/><rect x="72" y="272" width="14" height="10" rx="2"/><rect x="108" y="272" width="14" height="10" rx="2"/><rect x="144" y="272" width="14" height="10" rx="2"/><rect x="180" y="272" width="14" height="10" rx="2"/><rect x="216" y="272" width="14" height="10" rx="2"/><rect x="252" y="272" width="14" height="10" rx="2"/><rect x="288" y="272" width="14" height="10" rx="2"/><rect x="324" y="272" width="14" height="10" rx="2"/><rect x="360" y="272" width="14" height="10" rx="2"/><rect x="396" y="272" width="14" height="10" rx="2"/><rect x="432" y="272" width="14" height="10" rx="2"/><rect x="468" y="272" width="14" height="10" rx="2"/><rect x="504" y="272" width="14" height="10" rx="2"/><rect x="540" y="272" width="14" height="10" rx="2"/><rect x="576" y="272" width="14" height="10" rx="2"/><rect x="612" y="272" width="14" height="10" rx="2"/><rect x="648" y="272" width="14" height="10" rx="2"/><rect x="684" y="272" width="14" height="10" rx="2"/><rect x="720" y="272" width="14" height="10" rx="2"/>
+    </g>
+
+    <!-- frames: 160 x 120 each -->
+    <svg x="36" y="127" width="160" height="120" viewBox="104 96 12 9" preserveAspectRatio="xMidYMid slice"><use xlink:href="#scene" href="#scene"/></svg>
+    <svg x="212" y="127" width="160" height="120" viewBox="90 74 40 30" preserveAspectRatio="xMidYMid slice"><use xlink:href="#scene" href="#scene"/></svg>
+    <svg x="388" y="127" width="160" height="120" viewBox="66 14 88 66" preserveAspectRatio="xMidYMid slice"><use xlink:href="#scene" href="#scene"/></svg>
+    <svg x="564" y="127" width="160" height="120" viewBox="0 0 200 150"><use xlink:href="#scene" href="#scene"/></svg>
+
+    <g font-size="16" font-weight="700" fill="#fff">
+      <rect x="44" y="135" width="54" height="26" rx="13" fill="#0f2348" fill-opacity="0.8"/><text x="71" y="153" text-anchor="middle">0:00</text>
+      <rect x="220" y="135" width="54" height="26" rx="13" fill="#0f2348" fill-opacity="0.8"/><text x="247" y="153" text-anchor="middle">0:03</text>
+      <rect x="396" y="135" width="54" height="26" rx="13" fill="#0f2348" fill-opacity="0.8"/><text x="423" y="153" text-anchor="middle">0:06</text>
+      <rect x="572" y="135" width="54" height="26" rx="13" fill="#0f2348" fill-opacity="0.8"/><text x="599" y="153" text-anchor="middle">0:10</text>
+    </g>
+
+    <!-- timeline -->
+    <rect x="116" y="334" width="528" height="8" rx="4" fill="url(#spectrum)"/>
+    <g stroke="#f4f6fb" stroke-width="4">
+      <circle cx="116" cy="338" r="13" fill="#ef6a52"/>
+      <circle cx="292" cy="338" r="13" fill="#f2934a"/>
+      <circle cx="468" cy="338" r="13" fill="#f2c33c"/>
+      <circle cx="644" cy="338" r="13" fill="#17c964"/>
+    </g>
+    <g fill="#fff">
+      <rect x="110" y="332" width="4" height="12" rx="1"/><rect x="118" y="332" width="4" height="12" rx="1"/>
+      <rect x="286" y="332" width="4" height="12" rx="1"/><rect x="294" y="332" width="4" height="12" rx="1"/>
+      <rect x="462" y="332" width="4" height="12" rx="1"/><rect x="470" y="332" width="4" height="12" rx="1"/>
+      <path d="M639 331 L651 338 L639 345Z"/>
+    </g>
+    <g font-size="22" font-weight="700" fill="#16181d" text-anchor="middle">
+      <text x="116" y="386">Pause</text><text x="292" y="386">Pause</text><text x="468" y="386">Pause</text><text x="644" y="386">Play out</text>
+    </g>
+    <g font-size="19" fill="#626878" text-anchor="middle">
+      <text x="116" y="414">hint 1</text><text x="292" y="414">hint 2</text><text x="468" y="414">hint 3</text><text x="644" y="414">the answer</text>
+    </g>
+  </g>
+</svg>

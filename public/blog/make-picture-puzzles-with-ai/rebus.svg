@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Picture rebus example: a bee plus a leaf sounds like belief">
+  <defs>
+    <clipPath id="body"><ellipse cx="6" cy="0" rx="62" ry="42"/></clipPath>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/>
+      <stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/>
+      <stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f9a58"/>
+      <stop offset="1" stop-color="#5cc27e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="419" rx="23.5" fill="none" stroke="#e6e8ef"/>
+
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="62" font-size="26" font-weight="700" fill="#16181d">Say the pictures out loud</text>
+    <rect x="40" y="78" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+
+    <!-- bee -->
+    <g transform="translate(150 200)">
+      <ellipse cx="-4" cy="-52" rx="26" ry="38" transform="rotate(-22 -4 -52)" fill="#e3f2ff" stroke="#93c3ee" stroke-width="3"/>
+      <ellipse cx="30" cy="-50" rx="24" ry="34" transform="rotate(18 30 -50)" fill="#e3f2ff" stroke="#93c3ee" stroke-width="3"/>
+      <path d="M62 -7 L90 0 L62 7Z" fill="#2b2b33"/>
+      <ellipse cx="6" cy="0" rx="62" ry="42" fill="#f7c83a"/>
+      <g clip-path="url(#body)" fill="#2b2b33">
+        <rect x="-16" y="-50" width="16" height="100"/>
+        <rect x="16" y="-50" width="16" height="100"/>
+        <rect x="48" y="-50" width="14" height="100"/>
+      </g>
+      <circle cx="-62" cy="-4" r="27" fill="#2b2b33"/>
+      <circle cx="-72" cy="-11" r="8" fill="#fff"/>
+      <circle cx="-74" cy="-11" r="4" fill="#2b2b33"/>
+      <path d="M-58 -30 C-56 -50 -46 -58 -36 -60 M-70 -28 C-76 -48 -86 -56 -96 -56" stroke="#2b2b33" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <circle cx="-36" cy="-60" r="5" fill="#2b2b33"/>
+      <circle cx="-96" cy="-56" r="5" fill="#2b2b33"/>
+    </g>
+    <text x="150" y="320" text-anchor="middle" font-size="28" font-weight="500" fill="#626878">“bee”</text>
+
+    <!-- plus -->
+    <g fill="#9aa0b0">
+      <rect x="262" y="194" width="40" height="10" rx="5"/>
+      <rect x="277" y="179" width="10" height="40" rx="5"/>
+    </g>
+
+    <!-- leaf -->
+    <g transform="translate(410 206)">
+      <path d="M-74 44 C-66 -38 14 -76 78 -60 C74 8 12 66 -74 44Z" fill="url(#leaf)"/>
+      <path d="M-66 38 C-24 10 22 -22 70 -54" stroke="#1f7a44" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M-30 14 L-36 -12 M-4 -4 L-6 -32 M24 -24 L22 -48 M-30 14 L-6 26 M-4 -4 L22 6 M24 -24 L46 -16" stroke="#1f7a44" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M-70 40 L-92 62" stroke="#1f7a44" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <text x="410" y="320" text-anchor="middle" font-size="28" font-weight="500" fill="#626878">“leaf”</text>
+
+    <!-- equals -->
+    <g fill="#9aa0b0">
+      <rect x="518" y="186" width="40" height="10" rx="5"/>
+      <rect x="518" y="204" width="40" height="10" rx="5"/>
+    </g>
+
+    <!-- answer -->
+    <g transform="translate(590 142)">
+      <rect width="170" height="116" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+      <text x="85" y="70" text-anchor="middle" font-size="40" font-weight="900" fill="#16181d" letter-spacing="-0.5">belief</text>
+      <rect x="45" y="86" width="80" height="5" rx="2.5" fill="url(#spectrum)"/>
+    </g>
+    <text x="675" y="320" text-anchor="middle" font-size="28" font-weight="500" fill="#626878">be · lief</text>
+
+    <text x="40" y="384" font-size="21" fill="#626878">Pick answers whose syllables are things you can draw.</text>
+  </g>
+</svg>

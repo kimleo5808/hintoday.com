@@ -1,0 +1,443 @@
+---
+import PostLayout from '../../layouts/PostLayout.astro';
+
+const slug = 'make-picture-puzzles-with-ai';
+const metaTitle = 'How to Make Picture Puzzles With AI (7 Formats + Prompts)';
+const description =
+  'Turn AI images and video into rebus, zoom-in, guess-the-place and spot-the-difference puzzles: 7 formats, copy-ready prompts and a fair hint ladder.';
+const keywords =
+  'make picture puzzles with ai, ai picture puzzle, picture puzzle maker, ai rebus puzzle, guess the picture game, ai video puzzle';
+const dek =
+  'Seven picture puzzle formats you can build with an AI image and video generator, a prompt template for each, and the four-rung reveal ladder that keeps them fair.';
+
+const toc = [
+  { id: 'what-is', label: 'What is an AI picture puzzle?' },
+  { id: 'what-you-need', label: 'What you need' },
+  { id: 'formats', label: '7 picture puzzle formats' },
+  { id: 'reveal-ladder', label: 'The reveal ladder' },
+  { id: 'prompts', label: 'Prompts that hide the answer' },
+  { id: 'workflow', label: 'Our workflow, start to finish' },
+  { id: 'mistakes', label: '5 mistakes to avoid' },
+  { id: 'where-to-use', label: 'Where to use them' },
+];
+
+const faq = [
+  {
+    q: 'What is the easiest picture puzzle to make with AI?',
+    a: 'The extreme zoom-in. You need one prompt for a macro texture shot, one for the full object, and a single crop. Everyday objects work best: an orange, a pineapple, a tennis ball, a toothbrush. Most people can make and test their first one in a single sitting.',
+  },
+  {
+    q: 'How do I stop an AI image from giving away the answer?',
+    a: 'Add "no text, no letters, no labels, no logos" to every prompt, because image generators often write words into pictures. Then check the image at full size for signs, labels and book spines. Finally, start your reveal ladder on the least distinctive part of the picture, not the most famous one.',
+  },
+  {
+    q: 'Can I make a video puzzle with AI?',
+    a: 'Yes. The simplest is a slow zoom-out: prompt a continuous camera pull-back from a close-up detail to a wide shot, then pause the clip three times as hints. A ten-second clip gives you natural pause points at roughly three, six and nine seconds, and playing it out reveals the answer.',
+  },
+  {
+    q: 'How many hints should a picture puzzle have?',
+    a: 'Three or four. That is enough steps to feel fair without dragging. A good ladder goes tight crop, wider crop, blurred full picture, then the full picture with one text clue. The daily puzzles we cover on HinToday use the same three-to-four step pattern for their hints.',
+  },
+  {
+    q: 'Can I share AI-generated puzzle images publicly?',
+    a: "For friends, classrooms and personal use, usually yes, but read your generator's terms, especially for commercial use. Leave real people, brand logos and copyrighted characters out of your prompts. Those are the cases most likely to cause problems, and they rarely make better puzzles anyway.",
+  },
+];
+---
+
+<PostLayout {slug} {metaTitle} {description} {keywords} {dek} {toc} {faq}>
+  <p>
+    Every day we write spoiler-safe hints for 11 daily puzzles here at HinToday. The visual ones,
+    like Worldle's country silhouettes and Flagle's flags, work for one reason: the picture gives you
+    just enough to start guessing, and never the whole answer at once.
+  </p>
+  <p>
+    Making your own picture puzzle used to mean hunting for a stock photo that happened to fit. AI
+    image and video generators flipped that. You describe the scene, and the picture is built around
+    your answer instead of the other way round.
+  </p>
+  <p>
+    This guide walks through seven picture puzzle formats you can make with AI, gives you a prompt
+    template for each, and shows the reveal ladder we use to keep a puzzle fair.
+  </p>
+
+  <div class="learn">
+    <p class="learn-h">What you'll learn</p>
+    <ul>
+      <li>What an AI picture puzzle is, and why it beats a stock photo</li>
+      <li>Seven formats, from picture rebus to slow zoom-out video</li>
+      <li>Copy-ready prompt templates you can adapt in seconds</li>
+      <li>The four-rung reveal ladder for fair, tunable difficulty</li>
+      <li>The mistakes that make AI puzzles unfair, and how to catch them</li>
+    </ul>
+  </div>
+
+  <h2 id="what-is">What is an AI picture puzzle?</h2>
+  <p class="define">
+    <strong>An AI picture puzzle is a guessing game whose image is generated from a text prompt.</strong>
+    You choose the answer first, then write a prompt that hides it in plain sight: as a rebus, a
+    cropped detail, a scene or a short video clip.
+  </p>
+  <p>
+    That order is the whole trick. With a stock photo, you start with a picture and hope a good
+    puzzle is hiding inside it. With AI, you start with the answer and build only the picture you need.
+  </p>
+  <p>
+    It also hands you control of the clues. You decide what sits in frame, what stays out, and how
+    much each crop gives away. That control is what separates a fun picture puzzle from a frustrating one.
+  </p>
+
+  <h2 id="what-you-need">What you need before you start</h2>
+  <p>The kit is short:</p>
+  <ul>
+    <li>
+      <strong>An answer list.</strong> Ten answers make a good first batch. Concrete nouns are
+      easiest: objects, animals, foods and places.
+    </li>
+    <li>
+      <strong>An AI image and video generator.</strong> Any good one will do.
+      <a href="https://anyscene.app/">AnyScene</a> is a handy pick because it makes both still
+      images and short video clips in one place, and two of the seven formats below need video.
+    </li>
+    <li>
+      <strong>A basic photo editor.</strong> The one built into your phone can crop and blur, which
+      covers everything the reveal ladder needs.
+    </li>
+    <li>
+      <strong>One test player.</strong> Someone who hasn't seen the answer. You'll see why below.
+    </li>
+  </ul>
+
+  <h2 id="formats">7 picture puzzle formats you can make with AI</h2>
+  <p>
+    They're ordered roughly from quickest to most involved. Each one comes with a prompt template:
+    swap the <strong>highlighted</strong> parts for your own answer.
+  </p>
+
+  <h3 id="rebus">1. Picture rebus</h3>
+  <ul class="chips" aria-label="Format details"><li>Image</li><li>Easy to make</li><li>Word puzzle</li></ul>
+  <p>
+    A rebus spells a word or phrase with pictures that sound like its parts. A bee plus a leaf reads
+    as "belief". A key plus a board is "keyboard". A star plus a fish is "starfish".
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/make-picture-puzzles-with-ai/rebus.svg"
+      alt="Picture rebus example: a bee plus a leaf equals the word belief"
+      width="800" height="420" loading="lazy" decoding="async"
+    />
+    <figcaption>A classic rebus: say the pictures out loud and the answer appears.</figcaption>
+  </figure>
+  <p>
+    AI is good at this because each part is a simple, iconic object. The hard part is choosing the
+    answer. You need a word whose syllables are drawable nouns.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Prompt template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Flat vector illustration of a single <mark>[object]</mark> on a plain white background, centered, bold outlines, soft colors, no text, no letters</pre>
+  </div>
+  <p>Generate each part separately, then line them up with a plus sign between them.</p>
+  <div class="callout tip">
+    <span class="callout-ico" aria-hidden="true">!</span>
+    <p>
+      <strong>Pro tip:</strong> keep every part in one style. If the bee is a cartoon and the leaf is
+      a photo, players start reading the style instead of the picture.
+    </p>
+  </div>
+
+  <h3 id="zoom-in">2. Extreme zoom-in ("What is it?")</h3>
+  <ul class="chips" aria-label="Format details"><li>Image</li><li>Quickest</li><li>All ages</li></ul>
+  <p>
+    Show a texture so close that the object disappears: the skin of an orange, the fuzz of a tennis
+    ball, the bristles of a toothbrush.
+  </p>
+  <p>
+    It's the fastest picture puzzle to make. One prompt, one image, and the crop does the rest.
+    Generate the whole object separately so the reveal picture is ready to go.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Prompt template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Extreme macro photograph of the surface of a <mark>[object]</mark>, texture filling the entire frame, shallow depth of field, no background visible, no text</pre>
+  </div>
+
+  <h3 id="guess-the-place">3. Guess the place</h3>
+  <ul class="chips" aria-label="Format details"><li>Image</li><li>Medium</li><li>Geography</li></ul>
+  <p>
+    This is the Worldle and Globle idea moved into a photo: a scene that hints at a country through
+    its landscape, buildings and light, with no landmark that gives it away. If you play the daily
+    versions, our <a href="/worldle-answer-today">Worldle answer page</a> and
+    <a href="/globle-answer-today">Globle hints</a> show how shape and distance clues narrow the
+    field step by step.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Prompt template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Wide photograph of a quiet residential street in <mark>[region]</mark>, typical local architecture and plants, <mark>[season]</mark> light, no signs, no text, no flags, no famous landmarks</pre>
+  </div>
+  <div class="callout note">
+    <span class="callout-ico" aria-hidden="true">i</span>
+    <p>
+      <strong>Note:</strong> AI blends regions. It may put the wrong trees or roof styles in a scene.
+      Check the details against a real reference photo before you share, or your clues will point
+      people the wrong way.
+    </p>
+  </div>
+
+  <h3 id="spot-the-difference">4. Spot the difference</h3>
+  <ul class="chips" aria-label="Format details"><li>Image + edit</li><li>Medium</li><li>Kids love it</li></ul>
+  <p>Generate one busy scene. Then make a copy and change five small things.</p>
+  <p>
+    Don't generate the two pictures separately. Two runs of the same prompt never match closely
+    enough, and players will find fifty differences instead of five.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Prompt template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Busy cartoon illustration of a <mark>[place: kitchen / market stall / beach]</mark>, lots of small objects, clean outlines, even lighting, no text</pre>
+  </div>
+  <p>
+    For the edits, use your editor's clone or erase tools, or an AI edit if your generator offers
+    one. Recolor an object, remove one, flip a small item. Note each change as you go: that list is
+    your answer key.
+  </p>
+
+  <h3 id="odd-one-out">5. Odd one out</h3>
+  <ul class="chips" aria-label="Format details"><li>Image × 4</li><li>Medium</li><li>Wordplay</li></ul>
+  <p>
+    Show four pictures. Three share a hidden link and one doesn't. It's the Connections idea in
+    picture form, and our <a href="/connections-answer-today">Connections hints</a> page shows how
+    the official game layers its traps.
+  </p>
+  <p>
+    Example: a piano, a map, a padlock and a drum. The piano, the map and the padlock all have keys.
+    The drum doesn't.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Prompt template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Photograph of a single <mark>[object]</mark> on a plain light-grey background, soft studio lighting, centered, no text</pre>
+  </div>
+  <p>
+    Use the same prompt for all four so nothing changes but the object. If three are photos and one
+    is a drawing, the style gives the answer away.
+  </p>
+
+  <h3 id="zoom-out-video">6. Slow zoom-out video</h3>
+  <ul class="chips" aria-label="Format details"><li>Video</li><li>Medium</li><li>Great on a TV</li></ul>
+  <p>
+    The video version of the zoom-in. The clip opens on a tiny detail and pulls back until the whole
+    scene is clear. Framed, the daily movie game, runs on the same idea with film stills: six
+    guesses, and a new frame after every miss.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/make-picture-puzzles-with-ai/video-zoom-out.svg"
+      alt="A ten-second video strip zooming out from a woven basket to a hot-air balloon over fields, with pause points marked as hints one to three"
+      width="760" height="470" loading="lazy" decoding="async"
+    />
+    <figcaption>Pause the clip three times and you have three hints. Let it play out for the answer.</figcaption>
+  </figure>
+  <p>
+    You pause the clip at three points, and each pause is a hint. Playing it out is the reveal. One
+    clip gives you the whole ladder.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Prompt template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Slow continuous camera pull-back, starting on an extreme close-up of <mark>[detail]</mark> and ending on a wide shot of <mark>[full scene]</mark>, smooth motion, no cuts, no text, 10 seconds</pre>
+  </div>
+  <p>
+    Video models don't always honor the opening frame. Generate a few takes and keep the one whose
+    first second gives the least away.
+  </p>
+
+  <h3 id="idiom-scenes">7. Idiom scenes</h3>
+  <ul class="chips" aria-label="Format details"><li>Image or video</li><li>Harder</li><li>Language learners</li></ul>
+  <p>
+    Show a common phrase literally and ask for the phrase. A cat stepping out of a paper shopping bag:
+    "let the cat out of the bag". An elephant sitting on a living-room sofa: "the elephant in the room".
+  </p>
+  <p>
+    Video makes this format sing. A short clip of someone knocking a jar of beans across a dinner
+    table plays like a game of charades.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Prompt template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Short cinematic clip of <mark>[literal action]</mark>, realistic, natural light, everyday setting, no text, no captions</pre>
+  </div>
+  <p>
+    Pick idioms your players actually use. A phrase they've never heard isn't a puzzle. It's trivia.
+  </p>
+
+  <h2 id="reveal-ladder">The reveal ladder: how to make any picture puzzle fair</h2>
+  <p>
+    On HinToday, every daily puzzle gets hints that run from vague to specific, with the answer
+    behind a final tap. The same structure works for a picture puzzle. We call it the reveal ladder.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/make-picture-puzzles-with-ai/reveal-ladder.svg"
+      alt="The reveal ladder: a lighthouse picture shown as a tight crop of red and white stripes, a wider crop of the lantern, the full picture blurred, and the full picture with a clue"
+      width="800" height="840" loading="lazy" decoding="async"
+    />
+    <figcaption>Four rungs, one picture. Each rung should cut the list of possible answers sharply.</figcaption>
+  </figure>
+  <ol>
+    <li><strong>Tight crop.</strong> About a tenth of the image. Lots of answers should still fit.</li>
+    <li><strong>Wider crop.</strong> Enough to see shape or context. A handful of answers fit.</li>
+    <li><strong>Full picture, blurred.</strong> The layout shows, the detail doesn't. Two or three fit.</li>
+    <li><strong>Full picture plus one text clue.</strong> Only one answer fits.</li>
+  </ol>
+  <p>
+    Two rules keep it honest. <strong>Rung one should stump almost everyone. Rung four should leave
+    almost nobody stuck.</strong> If your tester solves it on rung one, crop tighter. If they're still
+    lost on rung four, the picture or the clue is the problem, not the player.
+  </p>
+
+  <h3 id="difficulty">Tuning the difficulty</h3>
+  <p>Three dials do most of the work: how familiar the answer is, how small the first crop is, and how direct the clue is.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Level</th><th>Answer</th><th>First crop</th><th>Final clue</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Easy</td><td>Everyday object</td><td>About a quarter of the frame</td><td>Names a use ("you drink from it")</td></tr>
+        <tr><td>Medium</td><td>Specific object or place</td><td>About a tenth</td><td>Names a category ("found on the coast")</td></tr>
+        <tr><td>Hard</td><td>Idea, idiom or region</td><td>A sliver, under a twentieth</td><td>Wordplay ("sounds like…")</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="prompts">How to write prompts that hide the answer</h2>
+  <p>The prompt names the answer. The picture shouldn't shout it. Five habits help.</p>
+
+  <h3>Ban text, every time</h3>
+  <p>
+    Add "no text, no letters, no labels, no logos" to every prompt. Image generators love writing
+    words into pictures, and the word they pick is often your answer.
+  </p>
+
+  <h3>Lock one style per set</h3>
+  <p>
+    Choose a style phrase, such as "flat vector illustration, soft pastel palette", and reuse it
+    across the whole set. Shifts in style turn into accidental clues.
+  </p>
+
+  <h3>Describe the frame, not just the thing</h3>
+  <p>
+    Phrases like "filling the frame", "seen from below" and "partly hidden behind a curtain" control
+    how much the first look gives away. Framing is your difficulty dial at the prompt stage.
+  </p>
+
+  <h3>Generate four, keep one</h3>
+  <p>Make several versions and keep the fairest one, not the prettiest.</p>
+
+  <h3>Check the details</h3>
+  <p>Zoom in before you share. Look for extra fingers, melted lettering, and flags or maps that are almost right.</p>
+
+  <p>Put together, every prompt follows the same shape:</p>
+  <div class="prompt">
+    <p class="prompt-h">Master template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre><mark>[Style]</mark> of <mark>[answer]</mark>, <mark>[framing]</mark>, <mark>[setting]</mark>, <mark>[lighting]</mark>, no text, no letters, no logos</pre>
+  </div>
+  <p>
+    For the lighthouse in the reveal ladder above, that becomes: "Flat vector illustration of a
+    lighthouse, seen from below so the tower fills the frame, rocky coast at dusk, soft warm light,
+    no text, no letters, no logos."
+  </p>
+
+  <h2 id="workflow">Our workflow, start to finish</h2>
+  <figure class="fig narrow">
+    <img
+      src="/blog/make-picture-puzzles-with-ai/workflow.svg"
+      alt="Five steps: pick the answer, write the prompt, generate the image or clip, build the reveal ladder, test then share"
+      width="680" height="640" loading="lazy" decoding="async"
+    />
+    <figcaption>The same five steps work for every format in this guide.</figcaption>
+  </figure>
+  <ol>
+    <li>
+      <strong>Pick the answer.</strong> Write it down before anything else, so the picture serves the
+      puzzle and not the other way round.
+    </li>
+    <li><strong>Write the prompt</strong> using the master template above.</li>
+    <li>
+      <strong>Generate.</strong> Paste the prompt into an
+      <a href="https://anyscene.app/">AI image and video generator like AnyScene</a>, or describe a
+      short clip for the two video formats. Make three or four takes.
+    </li>
+    <li><strong>Build the ladder.</strong> Export a tight crop, a wider crop and a blurred copy.</li>
+    <li><strong>Test on one person,</strong> fix what confused them, then share it with everyone.</li>
+  </ol>
+  <div class="tool-card">
+    <span class="tool-ico" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2c.8 4.6 2.4 6.2 7 7-4.6.8-6.2 2.4-7 7-.8-4.6-2.4-6.2-7-7 4.6-.8 6.2-2.4 7-7Z" fill="#ffe08a"/><path d="M19 15c.4 2.2 1.2 3 3.4 3.4-2.2.4-3 1.2-3.4 3.4-.4-2.2-1.2-3-3.4-3.4 2.2-.4 3-1.2 3.4-3.4Z" fill="#fff"/></svg>
+    </span>
+    <p>
+      <strong>Try it tonight:</strong> copy the zoom-in template above, swap in "pineapple", and
+      generate it. Crop the result to a tenth of the frame and send it to the friend who always
+      solves the Wordle first.
+    </p>
+  </div>
+
+  <h2 id="mistakes">5 mistakes that make AI picture puzzles unfair</h2>
+
+  <h3>1. The answer is written in the picture</h3>
+  <p>
+    Generators sneak words onto signs, labels and book spines. Zoom in on every one before sharing,
+    even if your prompt said "no text".
+  </p>
+
+  <h3>2. The AI got a fact wrong</h3>
+  <p>
+    Flags are the classic case. A generator can draw a flag that's almost right: wrong star count,
+    stripes in the wrong order. Anyone who plays <a href="/flagle-answer-today">Flagle</a> knows how
+    small the gap between two real flags can be, so check against an official reference.
+  </p>
+
+  <h3>3. Glitches become red herrings</h3>
+  <p>
+    A six-fingered hand or a melted clock face sends players down the wrong path. They'll assume
+    every odd detail is a clue. Regenerate rather than explain.
+  </p>
+
+  <h3>4. The landmark is too famous</h3>
+  <p>
+    One glimpse of the Eiffel Tower ends a guess-the-place round. Use ordinary streets, markets and
+    countryside, where the clues are in the details.
+  </p>
+
+  <h3>5. Rung one is a giveaway</h3>
+  <p>
+    If your tightest crop shows the most distinctive part, start somewhere else. For the lighthouse,
+    the stripes are a better opener than the lantern.
+  </p>
+
+  <h2 id="where-to-use">Where to use your picture puzzles</h2>
+  <ul>
+    <li>
+      <strong>Group chats.</strong> Post one each morning and the answer each evening, the same rhythm
+      as the daily games.
+    </li>
+    <li>
+      <strong>Classrooms.</strong> A rebus or an odd-one-out makes a five-minute warm-up. Idiom
+      scenes are gold for language learners.
+    </li>
+    <li>
+      <strong>Quiz and game nights.</strong> Slow zoom-out clips make a strong picture round on a big
+      screen.
+    </li>
+    <li>
+      <strong>Your own daily puzzle.</strong> If your group warms to it, plan answers a month ahead.
+      That's how the <a href="/">daily games we cover</a> stay consistent from one day to the next.
+    </li>
+  </ul>
+
+  <h2 id="wrap-up">Wrapping up</h2>
+  <p>
+    Start with the answer, hide it on purpose, and reveal it one rung at a time. That's the whole
+    method, and it works the same whether you're drawing a rebus or cutting a ten-second clip.
+  </p>
+  <p>
+    Pick one format tonight. The zoom-in is the quickest win. And when you'd rather solve than build,
+    today's <a href="/wordle-answer-today">Wordle hints</a> and
+    <a href="/strands-answers-today">Strands answers</a> are waiting, spoilers safely behind a tap.
+  </p>
+</PostLayout>

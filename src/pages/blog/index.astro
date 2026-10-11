@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { postsNewestFirst, postHref, coverSvg, formatPostDate } from '../../lib/blog';
+
+const title = 'HinToday Blog — Puzzle Guides, Tips & How-Tos';
+const description =
+  'Guides from the HinToday team: how daily puzzles work, how to solve them faster, and how to make your own picture and word puzzles.';
+const list = postsNewestFirst();
+const site = 'https://hintoday.com';
+
+const blogLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: 'HinToday Blog',
+  url: `${site}/blog`,
+  description,
+  blogPost: list.map((p) => ({
+    '@type': 'BlogPosting',
+    headline: p.title,
+    url: `${site}${postHref(p.slug)}`,
+    datePublished: p.published,
+  })),
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/blog` },
+  ],
+};
+---
+
+<BaseLayout {title} {description} canonicalPath="/blog" keywords="puzzle blog, daily puzzle tips, how to make puzzles, word game guides">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(blogLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span class="here">Blog</span></nav>
+
+  <header class="blog-head">
+    <p class="eyebrow">HinToday Blog</p>
+    <h1>Puzzle guides &amp; how-tos</h1>
+    <p class="blog-sub">
+      The longer reads behind the daily hints: how puzzles are built, how to solve them faster, and
+      how to make your own.
+    </p>
+  </header>
+
+  <ul class="post-list">
+    {list.map((p, i) => (
+      <li>
+        <a class:list={['post-card', { lead: i === 0 }]} href={postHref(p.slug)}>
+          <img src={coverSvg(p.slug)} alt={p.coverAlt} width="1200" height="630" loading={i === 0 ? 'eager' : 'lazy'} />
+          <div class="post-card-copy">
+            <p class="post-card-tag">{p.tag}</p>
+            <h2>{p.title}</h2>
+            <p class="post-card-ex">{p.excerpt}</p>
+            <p class="post-card-meta">
+              <time datetime={p.published}>{formatPostDate(p.published)}</time> · {p.readMins} min read
+            </p>
+          </div>
+        </a>
+      </li>
+    ))}
+  </ul>
+</BaseLayout>
+
+<style>
+  .blog-head { margin: 1.6rem 0 2rem; max-width: var(--read); }
+  .blog-sub { color: var(--muted); font-size: 1.1rem; line-height: 1.6; margin: 0; }
+
+  .post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .post-card {
+    display: flex; flex-direction: column; height: 100%;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow-sm); overflow: hidden; color: var(--fg);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .post-card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .post-card img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; }
+  .post-card-copy { padding: 1.1rem 1.25rem 1.25rem; display: flex; flex-direction: column; flex: 1; }
+  .post-card-tag { margin: 0 0 0.4rem; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--brand); }
+  .post-card h2 { font-size: 1.22rem; line-height: 1.3; margin: 0 0 0.5rem; }
+  .post-card-ex { margin: 0 0 0.9rem; color: var(--muted); font-size: 0.95rem; line-height: 1.6; }
+  .post-card-meta { margin: auto 0 0; font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
+
+  /* newest post spans the row as a feature card on wide screens */
+  @media (min-width: 860px) {
+    .post-list > li:first-child { grid-column: 1 / -1; }
+    .post-card.lead { flex-direction: row; align-items: stretch; }
+    .post-card.lead img { width: 56%; flex: 0 0 56%; aspect-ratio: auto; object-fit: cover; }
+    .post-card.lead .post-card-copy { padding: 1.8rem 2rem; justify-content: center; }
+    .post-card.lead h2 { font-size: 1.6rem; }
+  }
+</style>
