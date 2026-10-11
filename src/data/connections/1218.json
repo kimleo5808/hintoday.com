@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1218,
+  "nytId": 1312,
+  "date": "2026-10-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PUT TO USE",
+      "words": [
+        "HARNESS",
+        "APPLY",
+        "WIELD",
+        "UTILIZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MONTHLY BILLS",
+      "words": [
+        "PHONE",
+        "CABLE",
+        "ELECTRICITY",
+        "INTERNET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS YOU MIGHT FIND IN A GLOVE COMPARTMENT",
+      "words": [
+        "MAP",
+        "GLOVES",
+        "ICE SCRAPER",
+        "REGISTRATION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN GAMBITS",
+      "words": [
+        "PERUSE",
+        "PATRICK",
+        "EMPLOY",
+        "SYNTACTIC"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-11T10:29:45.774Z"
+}

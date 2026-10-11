@@ -1,0 +1,88 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1745,
+  "date": "2026-10-11",
+  "answer": "Laos",
+  "answerIso2": "la",
+  "flag": "🇱🇦",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "L",
+    "capital": "Vientiane"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Vientiane",
+    "population": 7061507,
+    "area": 236800,
+    "languages": [
+      "Lao"
+    ],
+    "currencies": [
+      "Lao kip"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭"
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭"
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "vn",
+      "flag": "🇻🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Brunei",
+      "iso2": "bn",
+      "flag": "🇧🇳"
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾"
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭"
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬"
+    },
+    {
+      "name": "Timor-Leste",
+      "iso2": "tl",
+      "flag": "🇹🇱"
+    }
+  ],
+  "updatedAt": "2026-10-11T10:29:24.510Z"
+}
