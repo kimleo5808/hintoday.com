@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="A spoken word, pineapple, shown as a waveform and then reversed into the backwards clip players hear">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c6cf5"/><stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="waveR" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c6cf5"/><stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <g id="word">
+      <rect x="0.0" y="-4.5" width="9" height="9.0" rx="4.5" fill="url(#waveR)"/>
+      <rect x="17.0" y="-10.3" width="9" height="20.6" rx="4.5" fill="url(#waveR)"/>
+      <rect x="34.0" y="-22.0" width="9" height="44.0" rx="4.5" fill="url(#waveR)"/>
+      <rect x="51.0" y="-30.2" width="9" height="60.5" rx="4.5" fill="url(#waveR)"/>
+      <rect x="68.0" y="-33.0" width="9" height="66.0" rx="4.5" fill="url(#waveR)"/>
+      <rect x="85.0" y="-28.9" width="9" height="57.8" rx="4.5" fill="url(#waveR)"/>
+      <rect x="102.0" y="-20.6" width="9" height="41.2" rx="4.5" fill="url(#waveR)"/>
+      <rect x="119.0" y="-12.4" width="9" height="24.8" rx="4.5" fill="url(#waveR)"/>
+      <rect x="136.0" y="-6.9" width="9" height="13.8" rx="4.5" fill="url(#waveR)"/>
+      <rect x="153.0" y="-4.8" width="9" height="9.6" rx="4.5" fill="url(#waveR)"/>
+      <rect x="170.0" y="-8.9" width="9" height="17.9" rx="4.5" fill="url(#waveR)"/>
+      <rect x="187.0" y="-15.1" width="9" height="30.2" rx="4.5" fill="url(#waveR)"/>
+      <rect x="204.0" y="-17.9" width="9" height="35.8" rx="4.5" fill="url(#waveR)"/>
+      <rect x="221.0" y="-13.8" width="9" height="27.5" rx="4.5" fill="url(#waveR)"/>
+      <rect x="238.0" y="-8.2" width="9" height="16.5" rx="4.5" fill="url(#waveR)"/>
+      <rect x="255.0" y="-4.8" width="9" height="9.6" rx="4.5" fill="url(#waveR)"/>
+      <rect x="272.0" y="-6.2" width="9" height="12.4" rx="4.5" fill="url(#waveR)"/>
+      <rect x="289.0" y="-10.3" width="9" height="20.6" rx="4.5" fill="url(#waveR)"/>
+      <rect x="306.0" y="-12.4" width="9" height="24.8" rx="4.5" fill="url(#waveR)"/>
+      <rect x="323.0" y="-9.6" width="9" height="19.2" rx="4.5" fill="url(#waveR)"/>
+      <rect x="340.0" y="-5.5" width="9" height="11.0" rx="4.5" fill="url(#waveR)"/>
+      <rect x="357.0" y="-4.5" width="9" height="9.0" rx="4.5" fill="url(#waveR)"/>
+      <rect x="374.0" y="-4.5" width="9" height="9.0" rx="4.5" fill="url(#waveR)"/>
+      <rect x="391.0" y="-4.5" width="9" height="9.0" rx="4.5" fill="url(#waveR)"/>
+    </g>
+  </defs>
+  <rect width="800" height="480" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="479" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="62" font-size="26" font-weight="700" fill="#16181d">Flip it: the backwards-audio puzzle</text>
+    <rect x="40" y="78" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+
+    <rect x="40" y="104" width="720" height="118" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <text x="64" y="134" font-size="16" font-weight="700" fill="#7c6cf5" letter-spacing="1.5">1 · GENERATE</text>
+    <use href="#word" x="64" y="180"/>
+    <text x="560" y="174" font-size="32" font-weight="800" fill="#16181d">“pineapple”</text>
+    <text x="560" y="202" font-size="18" fill="#626878">played forwards</text>
+
+    <rect x="250" y="240" width="300" height="40" rx="20" fill="#16181d"/>
+    <path d="M276 252 A10 10 0 1 1 272 268" stroke="#ffe08a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M266 262 L272 270 L279 263" stroke="#ffe08a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="414" y="266" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Reverse in any audio editor</text>
+
+    <rect x="40" y="298" width="720" height="118" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <text x="64" y="328" font-size="16" font-weight="700" fill="#ef6a52" letter-spacing="1.5">2 · SHARE</text>
+    <g transform="translate(464 374) scale(-1 1)"><use href="#word"/></g>
+    <text x="560" y="368" font-size="32" font-weight="800" fill="#16181d">???</text>
+    <text x="560" y="396" font-size="18" fill="#626878">what players hear</text>
+
+    <text x="40" y="452" font-size="20" fill="#626878">Players replay it, say it backwards themselves, and hear the word appear.</text>
+  </g>
+</svg>

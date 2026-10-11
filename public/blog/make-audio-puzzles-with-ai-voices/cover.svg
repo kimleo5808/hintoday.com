@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Make audio puzzles with AI voices: a speech bubble holding a voice waveform, a question mark and an audio player">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c6cf5"/><stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0" r="0.9">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="752" y1="0" x2="1067" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.3" stop-color="#38b2a0"/>
+      <stop offset="0.6" stop-color="#f2c33c"/><stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.3" fill="#fff" fill-opacity="0.16"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1e1462" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#fff">
+    <text x="72" y="118" font-size="22" font-weight="700" letter-spacing="3.5" fill-opacity="0.9">HINTODAY BLOG · PUZZLE MAKING</text>
+    <rect x="72" y="138" width="64" height="5" rx="2.5" fill="url(#spectrum)"/>
+    <text x="72" y="222" font-size="66" font-weight="900" letter-spacing="-1.5">Make Audio</text>
+    <text x="72" y="296" font-size="66" font-weight="900" letter-spacing="-1.5">Puzzles With</text>
+    <text x="72" y="370" font-size="66" font-weight="900" letter-spacing="-1.5" fill="#ffe08a">AI Voices</text>
+    <text x="72" y="432" font-size="26" font-weight="500" fill-opacity="0.92">7 listening games · script templates</text>
+    <text x="72" y="468" font-size="26" font-weight="500" fill-opacity="0.92">and a fair listening ladder</text>
+  </g>
+  <g transform="translate(72 512)" font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="300" height="54" rx="27" fill="#fff"/>
+    <text x="150" y="35" text-anchor="middle" font-size="21" font-weight="700" fill="#4338ca">Text-to-speech + Voice</text>
+  </g>
+
+  <!-- speech bubble with a voice waveform -->
+  <g filter="url(#shadow)">
+    <path d="M760 170 H1060 A40 40 0 0 1 1100 210 V380 A40 40 0 0 1 1060 420 H820 L770 466 L778 420 H760 A40 40 0 0 1 720 380 V210 A40 40 0 0 1 760 170Z" fill="#fff"/>
+  </g>
+  <rect x="752" y="280" width="9" height="30" rx="4.5" fill="url(#wave)"/>
+  <rect x="769" y="269" width="9" height="52" rx="4.5" fill="url(#wave)"/>
+  <rect x="786" y="255" width="9" height="80" rx="4.5" fill="url(#wave)"/>
+  <rect x="803" y="272" width="9" height="46" rx="4.5" fill="url(#wave)"/>
+  <rect x="820" y="240" width="9" height="110" rx="4.5" fill="url(#wave)"/>
+  <rect x="837" y="260" width="9" height="70" rx="4.5" fill="url(#wave)"/>
+  <rect x="854" y="225" width="9" height="140" rx="4.5" fill="url(#wave)"/>
+  <rect x="871" y="247" width="9" height="96" rx="4.5" fill="url(#wave)"/>
+  <rect x="888" y="265" width="9" height="60" rx="4.5" fill="url(#wave)"/>
+  <rect x="905" y="220" width="9" height="150" rx="4.5" fill="url(#wave)"/>
+  <rect x="922" y="251" width="9" height="88" rx="4.5" fill="url(#wave)"/>
+  <rect x="939" y="233" width="9" height="124" rx="4.5" fill="url(#wave)"/>
+  <rect x="956" y="268" width="9" height="54" rx="4.5" fill="url(#wave)"/>
+  <rect x="973" y="245" width="9" height="100" rx="4.5" fill="url(#wave)"/>
+  <rect x="990" y="259" width="9" height="72" rx="4.5" fill="url(#wave)"/>
+  <rect x="1007" y="273" width="9" height="44" rx="4.5" fill="url(#wave)"/>
+  <rect x="1024" y="253" width="9" height="84" rx="4.5" fill="url(#wave)"/>
+  <rect x="1041" y="277" width="9" height="36" rx="4.5" fill="url(#wave)"/>
+  <rect x="1058" y="283" width="9" height="24" rx="4.5" fill="url(#wave)"/>
+
+  <!-- question badge -->
+  <circle cx="1096" cy="186" r="42" fill="#1e1462" fill-opacity="0.22"/>
+  <circle cx="1096" cy="176" r="40" fill="#ffe08a"/>
+  <text x="1096" y="199" text-anchor="middle" font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="#4338ca">?</text>
+
+  <!-- audio player -->
+  <g transform="translate(800 482)" filter="url(#shadow)">
+    <rect width="300" height="60" rx="30" fill="#1e1b4b"/>
+    <circle cx="30" cy="30" r="20" fill="#fff"/>
+    <path d="M24 19 L40 30 L24 41Z" fill="#4338ca"/>
+    <rect x="62" y="27" width="214" height="7" rx="3.5" fill="#fff" fill-opacity="0.22"/>
+    <rect x="62" y="27" width="96" height="7" rx="3.5" fill="url(#spectrum)"/>
+    <circle cx="158" cy="30.5" r="8" fill="#fff"/>
+  </g>
+
+  <!-- AI sparkle -->
+  <g transform="translate(682 150)">
+    <path d="M0 -42 C6 -12 12 -6 42 0 C12 6 6 12 0 42 C-6 12 -12 6 -42 0 C-12 -6 -6 -12 0 -42Z" fill="#ffe08a"/>
+    <path d="M58 30 C61 42 64 45 76 48 C64 51 61 54 58 66 C55 54 52 51 40 48 C52 45 55 42 58 30Z" fill="#fff"/>
+  </g>
+</svg>

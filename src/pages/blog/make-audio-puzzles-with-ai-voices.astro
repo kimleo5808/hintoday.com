@@ -1,0 +1,468 @@
+---
+import PostLayout from '../../layouts/PostLayout.astro';
+
+const slug = 'make-audio-puzzles-with-ai-voices';
+const metaTitle = 'How to Make Audio Puzzles With AI Voice (7 Listening Games)';
+const description =
+  'Make spoken riddles, sound-alike puzzles, backwards words and guess-who games with AI text-to-speech, voice cloning and a voice changer. Templates inside.';
+const keywords =
+  'audio puzzles, how to make audio puzzles, ai voice puzzles, audio riddles, listening games, text to speech puzzles, sound puzzles';
+const dek =
+  'Seven listening games you can build with text-to-speech, voice cloning and a voice changer, a script template for each, and the listening ladder that keeps them fair.';
+
+const toc = [
+  { id: 'what-is', label: 'What is an audio puzzle?' },
+  { id: 'why-ai', label: 'Why AI voices make it easy' },
+  { id: 'what-you-need', label: 'What you need' },
+  { id: 'formats', label: '7 audio puzzle formats' },
+  { id: 'listening-ladder', label: 'The listening ladder' },
+  { id: 'scripts', label: 'Writing scripts for the ear' },
+  { id: 'voice-cloning', label: 'Voice cloning, done right' },
+  { id: 'workflow', label: 'Our workflow, start to finish' },
+  { id: 'mistakes', label: '5 mistakes to avoid' },
+  { id: 'where-to-use', label: 'Where to use them' },
+];
+
+const faq = [
+  {
+    q: 'What is the easiest audio puzzle to make?',
+    a: 'A spoken riddle. Write a two-line riddle, add pauses with ellipses, and generate it with text-to-speech. There is no editing, no second voice and no audio trickery. Most people can script, generate and test their first one in a few minutes.',
+  },
+  {
+    q: 'Can I make audio puzzles without recording my own voice?',
+    a: 'Yes. Text-to-speech turns a typed script into a finished clip, so you never need a microphone. You only record yourself for two formats: guess-who games, where real voices are the point, and audio mysteries, if you choose to clone your own voice for the narration.',
+  },
+  {
+    q: "Is it OK to clone someone else's voice for a puzzle?",
+    a: 'Only with their clear permission. Cloning your own voice is fine. Cloning a friend, a celebrity or a public figure without consent is not, even as a joke. Rules on voice and likeness vary by country, so when in doubt, use a stock text-to-speech voice instead.',
+  },
+  {
+    q: 'How do I make an AI voice speak slower?',
+    a: 'Most text-to-speech tools have a speed or rate setting, so drop it a notch for puzzle clips. Punctuation helps too: ellipses and full stops add pauses. If the clip is already exported, a free audio editor such as Audacity can slow it down without changing the pitch.',
+  },
+  {
+    q: 'How long should an audio puzzle clip be?',
+    a: 'Under 20 seconds for the first play. Longer clips make listeners replay just to remember the setup, which turns a puzzle into a memory test. Audio mysteries are the exception: up to about a minute works, as long as the clue sits clearly in the narration.',
+  },
+];
+---
+
+<PostLayout {slug} {metaTitle} {description} {keywords} {dek} {toc} {faq}>
+  <p>
+    Almost every puzzle we cover at HinToday is something you look at: a letter grid, a map, a flag.
+    Close your eyes, though, and a different kind of puzzle opens up. One that works in the car, on a
+    walk, or for a friend who'd rather not squint at a screen.
+  </p>
+  <p>
+    Audio puzzles used to be a chore to make. You needed a quiet room, a decent microphone and the
+    patience for twenty takes. AI voices remove most of that. You type a script, pick a voice, and
+    the clip is ready to share.
+  </p>
+  <p>
+    This guide covers seven audio puzzle formats, a script template for each, and the listening
+    ladder that keeps them fair. It's the companion to our guide on
+    <a href="/blog/make-picture-puzzles-with-ai">making picture puzzles with AI</a>.
+  </p>
+
+  <div class="learn">
+    <p class="learn-h">What you'll learn</p>
+    <ul>
+      <li>What makes an audio puzzle different from a visual one</li>
+      <li>Seven listening games, from spoken riddles to guess-who voice swaps</li>
+      <li>Script templates written for text-to-speech</li>
+      <li>The four-step listening ladder for fair difficulty</li>
+      <li>How to use voice cloning without crossing a line</li>
+    </ul>
+  </div>
+
+  <h2 id="what-is">What is an audio puzzle?</h2>
+  <p class="define">
+    <strong>An audio puzzle is a guessing game you solve by listening.</strong> The clue is a sound
+    clip instead of a picture or a grid: a spoken riddle, a phrase that sounds like something else, a
+    word played backwards, or a voice you have to recognize.
+  </p>
+  <p>
+    The ear is easier to fool than the eye. When you read "ice cream", the spelling settles it. When
+    you hear it, "I scream" is just as likely. Audio puzzles live in that gap.
+  </p>
+  <p>
+    They also take the screen away. That makes them a natural fit for long drives, for kids who can't
+    read yet, and for players with low vision.
+  </p>
+
+  <h2 id="why-ai">Why AI voices make audio puzzles easy</h2>
+  <ul>
+    <li>
+      <strong>No recording setup.</strong> Text-to-speech turns a typed script into a clean clip,
+      with no room echo or fridge hum.
+    </li>
+    <li>
+      <strong>Endless retakes.</strong> Change one word and regenerate. Nobody has to re-record the
+      whole line.
+    </li>
+    <li>
+      <strong>A consistent narrator.</strong> Every clip in a set sounds like the same voice, so the
+      voice itself never becomes an accidental clue.
+    </li>
+    <li>
+      <strong>Voices you don't have.</strong> A deep announcer for quiz night, a calm reader for a
+      bedtime riddle, a bright voice for the kids' round.
+    </li>
+  </ul>
+
+  <h2 id="what-you-need">What you need before you start</h2>
+  <ul>
+    <li>
+      <strong>An answer list.</strong> Ten answers make a good first batch. Short, common words make
+      the easiest audio puzzles.
+    </li>
+    <li>
+      <strong>An AI voice generator.</strong> The formats below lean on three tools: text-to-speech
+      for scripts, voice cloning for narrating in your own voice, and a voice changer for disguising
+      real recordings. <a href="https://anyvoice.io/">AnyVoice</a> covers all three in one place,
+      so it's the tool we reference throughout.
+    </li>
+    <li>
+      <strong>A free audio editor.</strong> Audacity is free and open source. Its Reverse and Change
+      Tempo effects cover everything the listening ladder needs.
+    </li>
+    <li>
+      <strong>Headphones and one test listener.</strong> Someone who hasn't seen the script.
+    </li>
+  </ul>
+
+  <h2 id="formats">7 audio puzzle formats you can make with AI</h2>
+  <p>
+    Each format comes with a script template. Swap the <strong>highlighted</strong> parts, paste it
+    into your text-to-speech tool, and listen back before you share.
+  </p>
+
+  <h3 id="spoken-riddles">1. Spoken riddles</h3>
+  <ul class="chips" aria-label="Format details"><li>Text-to-speech</li><li>Easiest</li><li>All ages</li></ul>
+  <p>
+    The classic. "What has keys but can't open a single lock?" A piano. Read aloud, a riddle gets a
+    rhythm it never has on the page.
+  </p>
+  <p>
+    The trick is pacing. Give the listener a beat after the setup and a longer one before the
+    question.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Script template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Here's today's riddle... <mark>[setup line]</mark>. ... <mark>[second line]</mark>. ... What am I?</pre>
+  </div>
+  <div class="callout tip">
+    <span class="callout-ico" aria-hidden="true">!</span>
+    <p>
+      <strong>Pro tip:</strong> ellipses and full stops are your pause buttons. Text-to-speech voices
+      slow down at punctuation, so place it on purpose.
+    </p>
+  </div>
+
+  <h3 id="sounds-alike">2. Sounds-alike puzzles</h3>
+  <ul class="chips" aria-label="Format details"><li>Text-to-speech</li><li>Easy</li><li>Wordplay</li></ul>
+  <p>
+    Some phrases are twins by ear. "I scream" and "ice cream". "An ice-cold hour" and "a nice cold
+    hour". "The stuff he knows" and "the stuffy nose".
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/make-audio-puzzles-with-ai-voices/homophone.svg"
+      alt="Two spoken phrases, I scream and ice cream, shown with identical voice waveforms"
+      width="800" height="440" loading="lazy" decoding="async"
+    />
+    <figcaption>On the page they're different. Out loud, the waveform is the same.</figcaption>
+  </figure>
+  <p>
+    Play the clip and ask for the other meaning. It's the audio cousin of the
+    <a href="/blog/make-picture-puzzles-with-ai#rebus">picture rebus</a>: the answer hides in how a
+    thing sounds, not how it's spelled.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Script template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Listen closely... <mark>[sentence using the sound-alike phrase]</mark>. ... Now, what was I really talking about?</pre>
+  </div>
+  <div class="callout note">
+    <span class="callout-ico" aria-hidden="true">i</span>
+    <p>
+      <strong>Note:</strong> pick a voice with plain, even delivery. A dramatic voice leans on one
+      reading and gives the game away.
+    </p>
+  </div>
+
+  <h3 id="backwards-words">3. Backwards words</h3>
+  <ul class="chips" aria-label="Format details"><li>TTS + audio editor</li><li>Medium</li><li>Party favorite</li></ul>
+  <p>
+    Generate a single word, reverse the clip, and share the backwards version. Players replay it, try
+    saying it backwards themselves, and hear the real word surface.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/make-audio-puzzles-with-ai-voices/reverse-audio.svg"
+      alt="The word pineapple shown as a voice waveform, then flipped into the reversed clip that players hear"
+      width="800" height="480" loading="lazy" decoding="async"
+    />
+    <figcaption>One word, one Reverse effect, one very confused group chat.</figcaption>
+  </figure>
+  <ol>
+    <li>Generate the word on its own, with no lead-in, so the reversed clip starts clean.</li>
+    <li>Open it in your audio editor, select everything and apply Reverse.</li>
+    <li>Share the backwards clip. Save the forward clip for the reveal.</li>
+  </ol>
+  <p>
+    Three-syllable words with crisp consonants work best: pineapple, telephone, octopus. Short, soft
+    words turn to mush.
+  </p>
+
+  <h3 id="guess-the-language">4. Guess the language</h3>
+  <ul class="chips" aria-label="Format details"><li>Text-to-speech</li><li>Medium</li><li>Geography</li></ul>
+  <p>
+    One sentence, read in a language players have to name. It's Worldle for your ears, and fans of
+    the daily <a href="/worldle-answer-today">Worldle</a> and <a href="/globle-answer-today">Globle</a>
+    games take to it fast.
+  </p>
+  <p>
+    If your text-to-speech tool reads several languages, write one simple sentence, translate it,
+    and generate a clip for each.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Script template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Good morning. The weather is lovely today, and the market opens at nine. → <mark>[the same sentence, translated into the target language]</mark></pre>
+  </div>
+  <p>
+    Check every translation with a native speaker or a reliable translator first. A clumsy sentence
+    can make one language sound like its neighbor.
+  </p>
+
+  <h3 id="anagrams-by-ear">5. Anagrams by ear</h3>
+  <ul class="chips" aria-label="Format details"><li>Text-to-speech</li><li>Harder</li><li>Word games</li></ul>
+  <p>
+    The voice reads out scrambled letters, one at a time, and players unscramble them in their head.
+    It's <a href="/spelling-bee-answers-today">Spelling Bee</a> and
+    <a href="/wordle-answer-today">Wordle</a> energy with no letters on screen to stare at.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Script template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Unscramble these letters... <mark>[L]</mark>. <mark>[E]</mark>. <mark>[T]</mark>. <mark>[N]</mark>. <mark>[A]</mark>. <mark>[P]</mark>. ... That's <mark>[six]</mark> letters in all.</pre>
+  </div>
+  <p>
+    Put a full stop after every letter. Without it, voices can run letters together, and "B, E"
+    starts to sound like "bee". (The example above spells PLANET.)
+  </p>
+
+  <h3 id="guess-who">6. Guess who said it</h3>
+  <ul class="chips" aria-label="Format details"><li>Voice changer</li><li>Easy</li><li>Friends &amp; family</li></ul>
+  <p>
+    Everyone in the group answers the same question in one sentence, recorded in their own voice.
+    Run every clip through a voice changer so they all sound like the same stranger, then play them
+    back.
+  </p>
+  <p>
+    Players guess who's behind each answer from word choice, rhythm and the little habits a voice
+    changer can't hide.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Question template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Answer in one sentence: <mark>[question, e.g. What would you order at a diner at 2 a.m.?]</mark></pre>
+  </div>
+  <p>Everyone records themselves and agrees to play. That's the whole point, and it keeps the game friendly.</p>
+
+  <h3 id="audio-mysteries">7. Audio mysteries</h3>
+  <ul class="chips" aria-label="Format details"><li>Voice cloning + TTS</li><li>Harder</li><li>Story lovers</li></ul>
+  <p>
+    A one-minute story with a single clue hidden in the narration. "The gardener said he'd been
+    outside all evening, yet his boots were spotless after the rain." Players listen, then name the
+    clue.
+  </p>
+  <p>
+    Voice cloning shines here. Clone your own voice once, and you can narrate a whole weekly series
+    in your voice without recording every episode. Use stock text-to-speech voices for the other
+    characters.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Script template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre><mark>[Narrator, your cloned voice]</mark>: It was <mark>[time]</mark> at <mark>[place]</mark> when <mark>[event]</mark>. ... <mark>[Character voice]</mark>: "<mark>[line with the hidden clue]</mark>." ... <mark>[Narrator]</mark>: Who's not telling the truth, and how do you know?</pre>
+  </div>
+
+  <h2 id="listening-ladder">The listening ladder: hints for the ear</h2>
+  <p>
+    Every daily puzzle on HinToday hides its answer behind hints that run from vague to specific.
+    Audio puzzles need the same ladder, built from replays instead of crops.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/make-audio-puzzles-with-ai-voices/listening-ladder.svg"
+      alt="The listening ladder: play the clip once, play it slower, loop the key word, then add a spoken clue"
+      width="800" height="740" loading="lazy" decoding="async"
+    />
+    <figcaption>Four plays, one clip. Each step should sharply cut the list of possible answers.</figcaption>
+  </figure>
+  <ol>
+    <li><strong>Play once, at normal speed.</strong> Most listeners shouldn't get it yet.</li>
+    <li>
+      <strong>Play it slower.</strong> Lower the speaking rate and regenerate, or slow the clip with
+      your editor's tempo effect.
+    </li>
+    <li>
+      <strong>Loop the key word.</strong> Cut out the word or phrase that carries the puzzle and play
+      it on its own.
+    </li>
+    <li>
+      <strong>Add a spoken clue.</strong> One short line that narrows it to a single answer: "It
+      melts in the sun."
+    </li>
+  </ol>
+  <p>
+    The rules match our picture-puzzle ladder. <strong>Step one should stump almost everyone. Step
+    four should leave almost nobody stuck.</strong> The original Heardle, the 2022 song-guessing
+    game, ran on the same idea: one second of a song, then a little more after every miss.
+  </p>
+
+  <h2 id="scripts">Writing scripts for the ear</h2>
+  <p>Text written for reading often trips a voice up. Five fixes cover most of it.</p>
+
+  <h3>Spell out numbers and symbols</h3>
+  <p>
+    Write "nine thirty", not "9:30", and "percent", not "%". You decide exactly what gets said,
+    instead of leaving it to the voice.
+  </p>
+
+  <h3>Respell names the way they sound</h3>
+  <p>
+    If a name comes out wrong, respell it phonetically in the script: "Shiv-awn" for Siobhan. Nobody
+    sees the script. They only hear the result.
+  </p>
+
+  <h3>Watch words with two pronunciations</h3>
+  <p>
+    Read, lead, live, wind and bow each have two. Unless that ambiguity is the puzzle, rewrite the
+    sentence so only one reading fits.
+  </p>
+
+  <h3>Keep clips under 20 seconds</h3>
+  <p>
+    If listeners need a replay just to remember the setup, the clip is too long. Get to the clue in
+    the first few seconds.
+  </p>
+
+  <h3>Listen on a phone speaker</h3>
+  <p>
+    Most people will hear your puzzle through a phone. Make sure the key word survives a tiny speaker
+    before you share.
+  </p>
+
+  <p>Put together, most scripts follow one shape:</p>
+  <div class="prompt">
+    <p class="prompt-h">Master template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre><mark>[Intro line]</mark>... <mark>[clue line one]</mark>. ... <mark>[clue line two]</mark>. ... <mark>[the question]</mark>?</pre>
+  </div>
+
+  <h2 id="voice-cloning">Voice cloning, done right</h2>
+  <p>
+    Voice cloning is the most powerful tool in this kit, and the one that needs a rule. Ours is
+    simple.
+  </p>
+  <div class="callout note">
+    <span class="callout-ico" aria-hidden="true">i</span>
+    <p>
+      <strong>Only clone a voice that's yours, or one whose owner has said yes.</strong> No friends as
+      a prank, no celebrities, no politicians.
+    </p>
+  </div>
+  <p>
+    Inside that rule, cloning is a gift for puzzle makers. You can narrate a weekly audio mystery in
+    your own voice, fix a fluffed line without re-recording, and keep a whole series sounding like
+    you.
+  </p>
+  <p>
+    When you post clips publicly, say the voice is AI-generated. It costs one line and keeps your
+    listeners' trust.
+  </p>
+
+  <h2 id="workflow">Our workflow, start to finish</h2>
+  <figure class="fig narrow">
+    <img
+      src="/blog/make-audio-puzzles-with-ai-voices/workflow.svg"
+      alt="Five steps: pick the answer, write for the ear, generate the voice, build the listening ladder, test with eyes closed"
+      width="680" height="640" loading="lazy" decoding="async"
+    />
+    <figcaption>The same five steps work for all seven formats.</figcaption>
+  </figure>
+  <ol>
+    <li><strong>Pick the answer first,</strong> so the script serves the puzzle.</li>
+    <li><strong>Write for the ear,</strong> using the five fixes above.</li>
+    <li>
+      <strong>Generate the voice.</strong> Paste the script into an
+      <a href="https://anyvoice.io/">AI text-to-speech tool like AnyVoice</a>, narrate with your
+      cloned voice, or run real recordings through the voice changer.
+    </li>
+    <li><strong>Build the ladder:</strong> normal clip, slow clip, key-word loop, clue line.</li>
+    <li><strong>Test with eyes closed.</strong> One listener, no screen, no script.</li>
+  </ol>
+  <div class="tool-card">
+    <span class="tool-ico" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="9" y="2" width="6" height="11" rx="3" fill="#ffe08a"/><path d="M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17v4M8.5 21h7" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+    </span>
+    <p>
+      <strong>Try it tonight:</strong> paste "Here's today's riddle... What has keys but can't open a
+      single lock?" into a text-to-speech tool, generate it, and drop the clip in your group chat.
+      Hold the answer until everyone has guessed.
+    </p>
+  </div>
+
+  <h2 id="mistakes">5 mistakes that make audio puzzles unfair</h2>
+
+  <h3>1. The voice mispronounces the answer</h3>
+  <p>
+    If the AI says the key word wrong, the puzzle breaks. Listen to every clip all the way through,
+    and respell anything that comes out wrong.
+  </p>
+
+  <h3>2. It's too fast</h3>
+  <p>A natural reading pace is often too quick for a puzzle. Slow the voice a notch for the first play.</p>
+
+  <h3>3. The delivery gives it away</h3>
+  <p>
+    A dramatic pause or heavy stress just before the key word tells listeners where to look. Keep the
+    delivery even and let the words do the work.
+  </p>
+
+  <h3>4. The clip is too long</h3>
+  <p>Trim the intro. Every second before the clue is a second the listener spends forgetting the setup.</p>
+
+  <h3>5. Someone's voice was used without asking</h3>
+  <p>The one mistake you can't fix in an editor. See the rule above.</p>
+
+  <h2 id="where-to-use">Where to use your audio puzzles</h2>
+  <ul>
+    <li><strong>Road trips.</strong> A riddle every ten miles beats "are we there yet?"</li>
+    <li>
+      <strong>Classrooms.</strong> Sounds-alike puzzles show that spelling and sound don't always
+      match, which makes them great listening practice for language learners.
+    </li>
+    <li>
+      <strong>Podcasts and streams.</strong> A 30-second puzzle segment, with the answer at the end
+      of the episode.
+    </li>
+    <li>
+      <strong>Low-vision friends.</strong> Or anyone who wants a puzzle without a screen.
+    </li>
+    <li>
+      <strong>Group chats.</strong> Post the voice note in the morning and the answer at night, the
+      same rhythm as the <a href="/">daily games we cover</a>.
+    </li>
+  </ul>
+
+  <h2 id="wrap-up">Wrapping up</h2>
+  <p>
+    Write for the ear, keep the delivery even, and reveal the answer one replay at a time. Start your
+    first audio puzzle with a spoken riddle: it takes a few minutes from script to clip.
+  </p>
+  <p>
+    If you'd rather see your clues than hear them, our guide to
+    <a href="/blog/make-picture-puzzles-with-ai">making picture puzzles with AI</a> covers the visual
+    side. And when it's time to solve instead of build, today's
+    <a href="/connections-answer-today">Connections hints</a> and
+    <a href="/contexto-answer-today">Contexto answer</a> are a tap away.
+  </p>
+</PostLayout>

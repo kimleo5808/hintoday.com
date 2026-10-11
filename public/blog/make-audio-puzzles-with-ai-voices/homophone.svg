@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="Two spoken phrases, I scream and ice cream, with identical voice waveforms">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c6cf5"/><stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="waveH" x1="0" y1="0" x2="353" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c6cf5"/><stop offset="1" stop-color="#38b2a0"/>
+    </linearGradient>
+    <g id="phrase">
+      <rect x="0.0" y="-4.0" width="8" height="8.0" rx="4.0" fill="url(#waveH)"/>
+      <rect x="15.0" y="-6.3" width="8" height="12.6" rx="4.0" fill="url(#waveH)"/>
+      <rect x="30.0" y="-11.7" width="8" height="23.4" rx="4.0" fill="url(#waveH)"/>
+      <rect x="45.0" y="-18.0" width="8" height="36.0" rx="4.0" fill="url(#waveH)"/>
+      <rect x="60.0" y="-23.4" width="8" height="46.8" rx="4.0" fill="url(#waveH)"/>
+      <rect x="75.0" y="-20.7" width="8" height="41.4" rx="4.0" fill="url(#waveH)"/>
+      <rect x="90.0" y="-13.5" width="8" height="27.0" rx="4.0" fill="url(#waveH)"/>
+      <rect x="105.0" y="-7.2" width="8" height="14.4" rx="4.0" fill="url(#waveH)"/>
+      <rect x="120.0" y="-4.5" width="8" height="9.0" rx="4.0" fill="url(#waveH)"/>
+      <rect x="135.0" y="-8.1" width="8" height="16.2" rx="4.0" fill="url(#waveH)"/>
+      <rect x="150.0" y="-15.3" width="8" height="30.6" rx="4.0" fill="url(#waveH)"/>
+      <rect x="165.0" y="-26.1" width="8" height="52.2" rx="4.0" fill="url(#waveH)"/>
+      <rect x="180.0" y="-32.4" width="8" height="64.8" rx="4.0" fill="url(#waveH)"/>
+      <rect x="195.0" y="-36.0" width="8" height="72.0" rx="4.0" fill="url(#waveH)"/>
+      <rect x="210.0" y="-29.7" width="8" height="59.4" rx="4.0" fill="url(#waveH)"/>
+      <rect x="225.0" y="-22.5" width="8" height="45.0" rx="4.0" fill="url(#waveH)"/>
+      <rect x="240.0" y="-27.9" width="8" height="55.8" rx="4.0" fill="url(#waveH)"/>
+      <rect x="255.0" y="-31.5" width="8" height="63.0" rx="4.0" fill="url(#waveH)"/>
+      <rect x="270.0" y="-24.3" width="8" height="48.6" rx="4.0" fill="url(#waveH)"/>
+      <rect x="285.0" y="-16.2" width="8" height="32.4" rx="4.0" fill="url(#waveH)"/>
+      <rect x="300.0" y="-9.9" width="8" height="19.8" rx="4.0" fill="url(#waveH)"/>
+      <rect x="315.0" y="-5.4" width="8" height="10.8" rx="4.0" fill="url(#waveH)"/>
+      <rect x="330.0" y="-4.0" width="8" height="8.0" rx="4.0" fill="url(#waveH)"/>
+      <rect x="345.0" y="-4.0" width="8" height="8.0" rx="4.0" fill="url(#waveH)"/>
+    </g>
+  </defs>
+  <rect width="800" height="440" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="439" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="62" font-size="26" font-weight="700" fill="#16181d">Same sound, different answer</text>
+    <rect x="40" y="78" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <rect x="40" y="104" width="720" height="104" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="92" cy="156" r="26" fill="url(#badge)"/>
+    <g transform="translate(92 156)"><path d="M-12 -6 H-5 L5 -14 V14 L-5 6 H-12Z" fill="#fff"/><path d="M10 -8 A11 11 0 0 1 10 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    <use href="#phrase" x="140" y="156"/>
+    <text x="530" y="168" font-size="34" font-weight="800" fill="#16181d">“I scream”</text>
+    <line x1="400" y1="208" x2="400" y2="270" stroke="#c9cede" stroke-width="3" stroke-dasharray="4 5"/>
+    <rect x="290" y="222" width="220" height="34" rx="17" fill="#16181d"/>
+    <text x="400" y="245" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">sounds the same</text>
+    <rect x="40" y="270" width="720" height="104" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="92" cy="322" r="26" fill="url(#badge)"/>
+    <g transform="translate(92 322)"><path d="M-12 -6 H-5 L5 -14 V14 L-5 6 H-12Z" fill="#fff"/><path d="M10 -8 A11 11 0 0 1 10 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+    <use href="#phrase" x="140" y="322"/>
+    <text x="530" y="334" font-size="34" font-weight="800" fill="#16181d">“ice cream”</text>
+    <text x="40" y="414" font-size="20" fill="#626878">Ears can’t see spelling, so the listener has to find the meaning you hid.</text>
+  </g>
+</svg>

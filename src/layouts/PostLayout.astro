@@ -4,7 +4,7 @@
 // JSON-LD. Post metadata comes from src/lib/blog.ts so the index and the post
 // can never disagree on title, date or cover.
 import BaseLayout from './BaseLayout.astro';
-import { getPost, coverSvg, coverPng, formatPostDate } from '../lib/blog';
+import { getPost, coverSvg, coverPng, formatPostDate, postsNewestFirst, postHref } from '../lib/blog';
 
 export interface Props {
   slug: string;
@@ -60,6 +60,8 @@ const breadcrumbLd = {
   ],
 };
 const tocAll = faq.length ? [...toc, { id: 'faq', label: 'FAQ' }] : toc;
+// Sibling posts, so every post links laterally to the rest of the blog.
+const related = postsNewestFirst().filter((p) => p.slug !== slug).slice(0, 3);
 ---
 
 <BaseLayout
@@ -122,6 +124,23 @@ const tocAll = faq.length ? [...toc, { id: 'faq', label: 'FAQ' }] : toc;
               </details>
             ))}
           </div>
+        </section>
+      )}
+
+      {related.length > 0 && (
+        <section class="related" aria-labelledby="related-h">
+          <h2 id="related-h">Keep reading</h2>
+          <ul>
+            {related.map((p) => (
+              <li>
+                <a href={postHref(p.slug)}>
+                  <img src={coverSvg(p.slug)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
+                  <span class="related-tag">{p.tag}</span>
+                  <span class="related-title">{p.title}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 
@@ -355,6 +374,21 @@ const tocAll = faq.length ? [...toc, { id: 'faq', label: 'FAQ' }] : toc;
   .faq-item[open] summary::after { content: '－'; }
   .faq-item summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: var(--radius-sm); }
   .faq-body { padding: 0 1rem 1rem; color: var(--muted); line-height: 1.7; }
+
+  .related h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin: 2.9rem 0 0.9rem; }
+  .related ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .related a {
+    display: flex; flex-direction: column; height: 100%; color: var(--fg);
+    border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--card);
+    overflow: hidden; box-shadow: var(--shadow-sm); transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .related a:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .related img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; }
+  .related-tag {
+    padding: 0.8rem 1rem 0; font-size: 0.68rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.09em; color: var(--brand);
+  }
+  .related-title { padding: 0.3rem 1rem 1rem; font-weight: 700; line-height: 1.35; }
 
   .author-box {
     display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start;

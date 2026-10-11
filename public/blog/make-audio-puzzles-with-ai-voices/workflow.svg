@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 640" width="680" height="640" role="img" aria-label="Five steps: pick the answer, write for the ear, generate the voice, build the listening ladder, test with eyes closed">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c6cf5"/><stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ef6a52"/><stop offset="0.35" stop-color="#f2934a"/>
+      <stop offset="0.65" stop-color="#f2c33c"/><stop offset="1" stop-color="#17c964"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="640" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="679" height="639" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="61" y="80" width="6" height="480" rx="3" fill="url(#rail)"/>
+    <g transform="translate(30 30)">
+      <rect x="62" width="558" height="100" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+      <circle cx="34" cy="50" r="28" fill="url(#badge)" stroke="#f4f6fb" stroke-width="5"/>
+      <text x="34" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">1</text>
+      <text x="92" y="44" font-size="26" font-weight="700" fill="#16181d">Pick the answer</text>
+      <text x="92" y="76" font-size="20" fill="#626878">Decide what listeners should guess, first.</text>
+      <g transform="translate(560 50)"><circle r="26" fill="none" stroke="#ef6a52" stroke-width="5"/><circle r="15" fill="none" stroke="#ef6a52" stroke-width="5"/><circle r="5" fill="#ef6a52"/></g>
+    </g>
+    <g transform="translate(30 150)">
+      <rect x="62" width="558" height="100" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+      <circle cx="34" cy="50" r="28" fill="url(#badge)" stroke="#f4f6fb" stroke-width="5"/>
+      <text x="34" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">2</text>
+      <text x="92" y="44" font-size="26" font-weight="700" fill="#16181d">Write for the ear</text>
+      <text x="92" y="76" font-size="20" fill="#626878">Short lines, clear pauses, plain words.</text>
+      <g transform="translate(530 24)"><rect width="58" height="52" rx="8" fill="#fff4e6" stroke="#f2934a" stroke-width="3"/><rect x="10" y="12" width="38" height="5" rx="2.5" fill="#f2934a"/><rect x="10" y="24" width="30" height="5" rx="2.5" fill="#f2934a"/><rect x="10" y="36" width="22" height="5" rx="2.5" fill="#f2934a"/></g>
+    </g>
+    <g transform="translate(30 270)">
+      <rect x="62" width="558" height="100" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+      <circle cx="34" cy="50" r="28" fill="url(#badge)" stroke="#f4f6fb" stroke-width="5"/>
+      <text x="34" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">3</text>
+      <text x="92" y="44" font-size="26" font-weight="700" fill="#16181d">Generate the voice</text>
+      <text x="92" y="76" font-size="20" fill="#626878">Text-to-speech, your cloned voice or a changer.</text>
+      <g transform="translate(536 18)"><rect x="12" width="24" height="38" rx="12" fill="#7c6cf5"/><path d="M4 26 A20 20 0 0 0 44 26" stroke="#7c6cf5" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M24 46 V58 M14 60 H34" stroke="#7c6cf5" stroke-width="4" stroke-linecap="round"/><path d="M52 12 A14 14 0 0 1 52 34 M60 6 A24 24 0 0 1 60 40" stroke="#f2c33c" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+    </g>
+    <g transform="translate(30 390)">
+      <rect x="62" width="558" height="100" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+      <circle cx="34" cy="50" r="28" fill="url(#badge)" stroke="#f4f6fb" stroke-width="5"/>
+      <text x="34" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">4</text>
+      <text x="92" y="44" font-size="26" font-weight="700" fill="#16181d">Build the listening ladder</text>
+      <text x="92" y="76" font-size="20" fill="#626878">Normal, slower, key word, then a clue.</text>
+      <g transform="translate(532 26)" fill="#38b2a0"><rect y="36" width="12" height="12" rx="2"/><rect x="16" y="24" width="12" height="24" rx="2"/><rect x="32" y="12" width="12" height="36" rx="2"/><rect x="48" width="12" height="48" rx="2"/></g>
+    </g>
+    <g transform="translate(30 510)">
+      <rect x="62" width="558" height="100" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+      <circle cx="34" cy="50" r="28" fill="url(#badge)" stroke="#f4f6fb" stroke-width="5"/>
+      <text x="34" y="59" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">5</text>
+      <text x="92" y="44" font-size="26" font-weight="700" fill="#16181d">Test with eyes closed</text>
+      <text x="92" y="76" font-size="20" fill="#626878">One listener first, then share the clip.</text>
+      <g transform="translate(530 20)"><path d="M6 36 V30 A25 25 0 0 1 56 30 V36" stroke="#17c964" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="0" y="32" width="16" height="26" rx="6" fill="#17c964"/><rect x="46" y="32" width="16" height="26" rx="6" fill="#17c964"/></g>
+    </g>
+
+  </g>
+</svg>

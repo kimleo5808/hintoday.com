@@ -30,6 +30,17 @@ export const posts: Post[] = [
     coverAlt:
       'A sunset landscape picture cut into a three-by-three grid with one tile lifted out, beside a video frame and an AI sparkle',
   },
+  {
+    slug: 'make-audio-puzzles-with-ai-voices',
+    title: 'How to Make Audio Puzzles With AI Voices: 7 Listening Games',
+    excerpt:
+      'Spoken riddles, sound-alike phrases, backwards words and guess-who voice swaps: seven listening games you can build with text-to-speech, voice cloning and a voice changer, plus the listening ladder that keeps them fair.',
+    published: '2026-10-11',
+    updated: '2026-10-11',
+    readMins: 10,
+    tag: 'Puzzle making',
+    coverAlt: 'A speech bubble holding a colourful voice waveform, with a question-mark badge and an audio player below',
+  },
 ];
 
 export const postHref = (slug: string) => `/blog/${slug}`;
@@ -42,7 +53,12 @@ export function getPost(slug: string): Post {
   return post;
 }
 
-export const postsNewestFirst = () => [...posts].sort((a, b) => b.published.localeCompare(a.published));
+/** Newest first; posts published the same day fall back to registry order, last added first. */
+export const postsNewestFirst = () =>
+  posts
+    .map((p, i) => ({ p, i }))
+    .sort((a, b) => b.p.published.localeCompare(a.p.published) || b.i - a.i)
+    .map(({ p }) => p);
 
 export function formatPostDate(iso: string): string {
   return new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', {
