@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 740" width="800" height="740" role="img" aria-label="The replay ladder for a domino clip: watch once, watch at half speed, freeze the key frame, then add a clue">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="740" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="739" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g transform="translate(30 30)">
+      <circle cx="18" cy="18" r="18" fill="url(#badge)"/>
+      <text x="18" y="25" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">1</text>
+      <text x="48" y="26" font-size="24" font-weight="700" fill="#16181d">Watch once</text>
+      <g transform="translate(0 50)">
+      <rect width="360" height="200" rx="16" fill="#1e2a4a"/>
+      <line x1="18" y1="132" x2="342" y2="132" stroke="#5a6488" stroke-width="2"/>
+      <g transform="rotate(62 46 132)"><rect x="36" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="41" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="41" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(44 74 132)"><rect x="64" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="69" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="69" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(22 102 132)"><rect x="92" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="97" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="97" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 130 132)"><rect x="120" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="125" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="125" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 158 132)"><rect x="148" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="153" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="153" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 186 132)"><rect x="176" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="181" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="181" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 242 132)"><rect x="232" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="237" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="237" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 270 132)"><rect x="260" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="265" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="265" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 298 132)"><rect x="288" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="293" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="293" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <path d="M40 66 q14 -14 30 -6 M58 74 q12 -12 26 -4" stroke="#f2c33c" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <rect x="262" y="12" width="84" height="28" rx="14" fill="#fff" fill-opacity="0.14"/>
+      <text x="304" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1×</text>
+      <circle cx="36" cy="169" r="16" fill="#fff"/>
+      <path d="M31 161 L44 169 L31 177Z" fill="#0f766e"/>
+      <rect x="64" y="166" width="270" height="6" rx="3" fill="#fff" fill-opacity="0.2"/>
+      <rect x="64" y="166" width="270" height="6" rx="3" fill="url(#spectrum)"/>
+      </g>
+      <rect y="268" width="360" height="10" rx="5" fill="#e6e8ef"/>
+      <rect y="268" width="36" height="10" rx="5" fill="#ef6a52"/>
+      <text y="306" font-size="20" fill="#626878">Almost nobody calls it yet</text>
+    </g>
+    <g transform="translate(410 30)">
+      <circle cx="18" cy="18" r="18" fill="url(#badge)"/>
+      <text x="18" y="25" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text>
+      <text x="48" y="26" font-size="24" font-weight="700" fill="#16181d">Watch at half speed</text>
+      <g transform="translate(0 50)">
+      <rect width="360" height="200" rx="16" fill="#1e2a4a"/>
+      <line x1="18" y1="132" x2="342" y2="132" stroke="#5a6488" stroke-width="2"/>
+      <g transform="rotate(34 46 132)"><rect x="36" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="41" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="41" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(10 74 132)"><rect x="64" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="69" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="69" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 102 132)"><rect x="92" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="97" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="97" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 130 132)"><rect x="120" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="125" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="125" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 158 132)"><rect x="148" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="153" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="153" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 186 132)"><rect x="176" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="181" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="181" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 242 132)"><rect x="232" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="237" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="237" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 270 132)"><rect x="260" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="265" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="265" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 298 132)"><rect x="288" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="293" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="293" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <path d="M44 70 q12 -10 24 -4" stroke="#f2c33c" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <rect x="262" y="12" width="84" height="28" rx="14" fill="#fff" fill-opacity="0.14"/>
+      <text x="304" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">0.5×</text>
+      <circle cx="36" cy="169" r="16" fill="#fff"/>
+      <path d="M31 161 L44 169 L31 177Z" fill="#0f766e"/>
+      <rect x="64" y="166" width="270" height="6" rx="3" fill="#fff" fill-opacity="0.2"/>
+      <rect x="64" y="166" width="150" height="6" rx="3" fill="url(#spectrum)"/>
+      </g>
+      <rect y="268" width="360" height="10" rx="5" fill="#e6e8ef"/>
+      <rect y="268" width="126" height="10" rx="5" fill="#f2934a"/>
+      <text y="306" font-size="20" fill="#626878">A few spot something</text>
+    </g>
+    <g transform="translate(30 400)">
+      <circle cx="18" cy="18" r="18" fill="url(#badge)"/>
+      <text x="18" y="25" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">3</text>
+      <text x="48" y="26" font-size="24" font-weight="700" fill="#16181d">Freeze the key frame</text>
+      <g transform="translate(0 50)">
+      <rect width="360" height="200" rx="16" fill="#1e2a4a"/>
+      <line x1="18" y1="132" x2="342" y2="132" stroke="#5a6488" stroke-width="2"/>
+      <g transform="rotate(34 46 132)"><rect x="36" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="41" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="41" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(10 74 132)"><rect x="64" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="69" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="69" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 102 132)"><rect x="92" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="97" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="97" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 130 132)"><rect x="120" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="125" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="125" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 158 132)"><rect x="148" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="153" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="153" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 186 132)"><rect x="176" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="181" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="181" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 242 132)"><rect x="232" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="237" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="237" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 270 132)"><rect x="260" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="265" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="265" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 298 132)"><rect x="288" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="293" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="293" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <rect x="190" y="70" width="38" height="72" rx="10" fill="none" stroke="#ffe08a" stroke-width="3"/>
+      <rect x="262" y="12" width="84" height="28" rx="14" fill="#fff" fill-opacity="0.14"/>
+      <text x="304" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">paused</text>
+      <circle cx="36" cy="169" r="16" fill="#fff"/>
+      <rect x="30" y="161" width="4" height="16" rx="1" fill="#0f766e"/><rect x="38" y="161" width="4" height="16" rx="1" fill="#0f766e"/>
+      <rect x="64" y="166" width="270" height="6" rx="3" fill="#fff" fill-opacity="0.2"/>
+      <rect x="64" y="166" width="110" height="6" rx="3" fill="url(#spectrum)"/>
+      </g>
+      <rect y="268" width="360" height="10" rx="5" fill="#e6e8ef"/>
+      <rect y="268" width="252" height="10" rx="5" fill="#f2c33c"/>
+      <text y="306" font-size="20" fill="#626878">Most people get it</text>
+    </g>
+    <g transform="translate(410 400)">
+      <circle cx="18" cy="18" r="18" fill="url(#badge)"/>
+      <text x="18" y="25" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">4</text>
+      <text x="48" y="26" font-size="24" font-weight="700" fill="#16181d">Add a clue</text>
+      <g transform="translate(0 50)">
+      <rect width="360" height="200" rx="16" fill="#1e2a4a"/>
+      <line x1="18" y1="132" x2="342" y2="132" stroke="#5a6488" stroke-width="2"/>
+      <g transform="rotate(34 46 132)"><rect x="36" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="41" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="41" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(10 74 132)"><rect x="64" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="69" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="69" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 102 132)"><rect x="92" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="97" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="97" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 130 132)"><rect x="120" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="125" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="125" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 158 132)"><rect x="148" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="153" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="153" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 186 132)"><rect x="176" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="181" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="181" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 242 132)"><rect x="232" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="237" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="237" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 270 132)"><rect x="260" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="265" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="265" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <g transform="rotate(0 298 132)"><rect x="288" y="84" width="10" height="48" rx="2" fill="#f4f6fb"/><circle cx="293" cy="96" r="1.8" fill="#1e2a4a"/><circle cx="293" cy="118" r="1.8" fill="#1e2a4a"/></g>
+      <rect x="190" y="70" width="38" height="72" rx="10" fill="none" stroke="#ffe08a" stroke-width="3"/>
+      <rect x="262" y="12" width="84" height="28" rx="14" fill="#fff" fill-opacity="0.14"/>
+      <text x="304" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">clue</text>
+      <rect x="16" y="150" width="328" height="36" rx="18" fill="#ffe08a"/>
+      <text x="180" y="174" text-anchor="middle" font-size="17" font-weight="700" fill="#16181d">Clue: look for the gap</text>
+      </g>
+      <rect y="268" width="360" height="10" rx="5" fill="#e6e8ef"/>
+      <rect y="268" width="360" height="10" rx="5" fill="#17c964"/>
+      <text y="306" font-size="20" fill="#626878">Everyone gets it</text>
+    </g>
+
+  </g>
+</svg>

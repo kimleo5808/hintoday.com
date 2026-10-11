@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 404" width="800" height="404" role="img" aria-label="A photo of a red bicycle generated as a slow push-in to the front wheel, then reversed so the clip opens on the spokes">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <g id="bike">
+      <rect width="200" height="150" fill="#f2c94c"/>
+      <path d="M0 30 H200 M0 60 H200 M0 90 H200 M40 0 V30 M120 0 V30 M80 30 V60 M160 30 V60 M40 60 V90 M120 60 V90" stroke="#e0b23a" stroke-width="1.2"/>
+      <rect x="18" y="18" width="52" height="44" fill="#9fd3ff" stroke="#fff" stroke-width="3"/>
+      <rect y="110" width="200" height="40" fill="#c9c3b8"/>
+      <g stroke="#8a8f9c" stroke-width="0.8">
+        <path d="M80 88 V136 M56 112 H104 M63 95 L97 129 M63 129 L97 95"/>
+        <path d="M140 88 V136 M116 112 H164 M123 95 L157 129 M123 129 L157 95"/>
+      </g>
+      <circle cx="80" cy="112" r="24" fill="none" stroke="#2b2b33" stroke-width="3.5"/>
+      <circle cx="140" cy="112" r="24" fill="none" stroke="#2b2b33" stroke-width="3.5"/>
+      <circle cx="80" cy="112" r="3" fill="#2b2b33"/>
+      <circle cx="140" cy="112" r="3" fill="#2b2b33"/>
+      <path d="M80 112 L104 112 L128 86 L98 86 Z M104 112 L96 80 M128 86 L140 112 M128 86 L132 74" stroke="#e0483e" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="88" y="76" width="16" height="5" rx="2.5" fill="#2b2b33"/>
+      <path d="M126 74 H142" stroke="#2b2b33" stroke-width="3" stroke-linecap="round"/>
+      <path d="M136 70 h14 l-2 10 h-10z" fill="#8a5a2b"/>
+      <circle cx="139" cy="68" r="3.2" fill="#ef6a8a"/><circle cx="145" cy="67" r="3.2" fill="#ffffff"/><circle cx="148" cy="70" r="2.8" fill="#ef6a8a"/>
+    </g>
+  </defs>
+  <rect width="800" height="404" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="403" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">Generate a push-in, then flip it</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+
+    <line x1="40" y1="104" x2="752" y2="104" stroke="#14b8a6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M744 96 L760 104 L744 112Z" fill="#14b8a6"/>
+    <rect x="196" y="88" width="408" height="32" rx="16" fill="#0f766e"/>
+    <text x="400" y="110" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1 · Generate a slow push-in from your photo</text>
+
+    <svg x="40" y="126" width="220" height="165" viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice"><use xlink:href="#bike" href="#bike"/></svg>
+    <rect x="40.5" y="126.5" width="219" height="164" rx="3" fill="none" stroke="#d7dbe8"/>
+    <rect x="48" y="134" width="54" height="26" rx="13" fill="#0f2348" fill-opacity="0.82"/>
+    <text x="75" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0:00</text>
+    <svg x="290" y="126" width="220" height="165" viewBox="96 66 80 60" preserveAspectRatio="xMidYMid slice"><use xlink:href="#bike" href="#bike"/></svg>
+    <rect x="290.5" y="126.5" width="219" height="164" rx="3" fill="none" stroke="#d7dbe8"/>
+    <rect x="298" y="134" width="54" height="26" rx="13" fill="#0f2348" fill-opacity="0.82"/>
+    <text x="325" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0:03</text>
+    <svg x="540" y="126" width="220" height="165" viewBox="128 103 24 18" preserveAspectRatio="xMidYMid slice"><use xlink:href="#bike" href="#bike"/></svg>
+    <rect x="540.5" y="126.5" width="219" height="164" rx="3" fill="none" stroke="#d7dbe8"/>
+    <rect x="548" y="134" width="54" height="26" rx="13" fill="#0f2348" fill-opacity="0.82"/>
+    <text x="575" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0:06</text>
+
+    <line x1="48" y1="320" x2="760" y2="320" stroke="#ef6a52" stroke-width="4" stroke-linecap="round"/>
+    <path d="M56 312 L40 320 L56 328Z" fill="#ef6a52"/>
+    <rect x="176" y="304" width="448" height="32" rx="16" fill="#16181d"/>
+    <text x="400" y="326" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2 · Reverse it: the puzzle now opens on the detail</text>
+
+    <text x="40" y="376" font-size="19" fill="#626878">The full frame at the end is your real photo, because the push-in started from it.</text>
+  </g>
+</svg>

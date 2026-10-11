@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Turn photos into video puzzles with AI: a printed photo becoming a moving video frame">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d9488"/><stop offset="1" stop-color="#115e59"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0" r="0.9">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a8"/><stop offset="1" stop-color="#ffb3a0"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.3" fill="#fff" fill-opacity="0.15"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#062f2c" flood-opacity="0.4"/>
+    </filter>
+    <!-- the photo: 200 x 150 -->
+    <g id="scene">
+      <rect width="200" height="150" fill="url(#sky)"/>
+      <circle cx="146" cy="50" r="20" fill="#fff4d6"/>
+      <path d="M0 104 Q40 72 92 96 T200 88 L200 150 L0 150Z" fill="#6aa86b"/>
+      <path d="M0 126 Q60 104 120 118 T200 112 L200 150 L0 150Z" fill="#3f7a5c"/>
+      <rect x="40" y="70" width="6" height="34" fill="#6b4a2b"/>
+      <circle cx="43" cy="62" r="18" fill="#2f6b4a"/>
+      <rect x="116" y="84" width="30" height="22" fill="#fff"/>
+      <path d="M112 86 L131 70 L150 86Z" fill="#d9413a"/>
+      <rect x="127" y="94" width="8" height="12" fill="#6b4a2b"/>
+    </g>
+    <clipPath id="pClip"><rect width="200" height="150"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#fff">
+    <text x="72" y="118" font-size="22" font-weight="700" letter-spacing="3.5" fill-opacity="0.9">HINTODAY BLOG · PUZZLE MAKING</text>
+    <rect x="72" y="138" width="64" height="5" rx="2.5" fill="url(#spectrum)"/>
+    <text x="72" y="222" font-size="64" font-weight="900" letter-spacing="-1.5">Turn Photos Into</text>
+    <text x="72" y="296" font-size="64" font-weight="900" letter-spacing="-1.5" fill="#ffe08a">Video Puzzles</text>
+    <text x="72" y="370" font-size="64" font-weight="900" letter-spacing="-1.5">With AI</text>
+    <text x="72" y="432" font-size="26" font-weight="500" fill-opacity="0.92">7 motion games · a prompt formula</text>
+    <text x="72" y="468" font-size="26" font-weight="500" fill-opacity="0.92">and a fair replay ladder</text>
+  </g>
+  <g transform="translate(72 512)" font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="236" height="54" rx="27" fill="#fff"/>
+    <text x="118" y="35" text-anchor="middle" font-size="21" font-weight="700" fill="#0f766e">Image → Video</text>
+  </g>
+
+  <!-- printed photo -->
+  <g transform="translate(680 168) rotate(-7 125 135)" filter="url(#shadow)">
+    <rect width="250" height="270" rx="10" fill="#fff"/>
+    <svg x="20" y="20" width="210" height="157.5" viewBox="0 0 200 150"><use xlink:href="#scene" href="#scene"/></svg>
+    <rect x="20" y="198" width="120" height="10" rx="5" fill="#e6e8ef"/>
+    <rect x="20" y="218" width="80" height="10" rx="5" fill="#e6e8ef"/>
+  </g>
+
+  <!-- the same photo, now a video -->
+  <g transform="translate(870 250) rotate(4 140 105)" filter="url(#shadow)">
+    <rect width="280" height="214" rx="18" fill="#0f2348"/>
+    <svg x="12" y="12" width="256" height="160" viewBox="0 3 200 125" preserveAspectRatio="xMidYMid slice"><use xlink:href="#scene" href="#scene"/>
+      <g stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-opacity="0.9">
+        <path d="M18 56 q6 -6 12 0 M26 46 q5 -5 10 0"/>
+        <path d="M70 44 q4 -4 8 0 q4 -4 8 0"/>
+        <path d="M100 36 q4 -4 8 0 q4 -4 8 0"/>
+        <path d="M26 74 q8 -6 16 0" stroke-opacity="0.7"/>
+      </g>
+    </svg>
+    <circle cx="140" cy="92" r="26" fill="#fff" fill-opacity="0.92"/>
+    <path d="M131 78 L156 92 L131 106Z" fill="#0f766e"/>
+    <rect x="16" y="188" width="248" height="8" rx="4" fill="#fff" fill-opacity="0.22"/>
+    <rect x="16" y="188" width="110" height="8" rx="4" fill="url(#spectrum)"/>
+  </g>
+
+  <!-- arrow + sparkle -->
+  <path d="M800 150 C860 96 960 100 1010 180" stroke="#ffe08a" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <path d="M994 168 L1012 186 L1020 160" stroke="#ffe08a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(905 96)">
+    <path d="M0 -36 C5 -10 10 -5 36 0 C10 5 5 10 0 36 C-5 10 -10 5 -36 0 C-10 -5 -5 -10 0 -36Z" fill="#ffe08a"/>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 510" width="800" height="510" role="img" aria-label="A living-room photo turned into a looping clip where only the cat’s tail moves; everything else is frozen">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="510" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="509" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">Find the one thing that moves</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <g transform="translate(40 80)">
+      <clipPath id="roomClip"><rect width="720" height="400" rx="18"/></clipPath>
+      <g clip-path="url(#roomClip)">
+        <rect width="720" height="400" fill="#f6efe4"/>
+        <rect y="300" width="720" height="100" fill="#d9b99a"/>
+        <rect y="296" width="720" height="6" fill="#c49a74"/>
+        <!-- window -->
+        <rect x="70" y="40" width="160" height="160" fill="#bfe3ff" stroke="#8a6d4d" stroke-width="6"/>
+        <path d="M150 40 V200 M70 120 H230" stroke="#8a6d4d" stroke-width="4"/>
+        <path d="M58 30 H90 C84 100 92 170 80 214 H58Z" fill="#ef8a6a"/>
+        <path d="M242 30 H210 C216 100 208 170 220 214 H242Z" fill="#ef8a6a"/>
+        <rect x="50" y="24" width="200" height="8" rx="4" fill="#8a6d4d"/>
+        <!-- clock -->
+        <circle cx="330" cy="80" r="30" fill="#fff" stroke="#3b3b44" stroke-width="4"/>
+        <path d="M330 80 V60 M330 80 L344 88" stroke="#3b3b44" stroke-width="4" stroke-linecap="round"/>
+        <!-- plant -->
+        <ellipse cx="128" cy="250" rx="12" ry="34" fill="#3f9a5c" transform="rotate(-25 128 250)"/>
+        <ellipse cx="152" cy="246" rx="12" ry="38" fill="#4fae6a" transform="rotate(18 152 246)"/>
+        <ellipse cx="140" cy="240" rx="11" ry="40" fill="#2f8a4f"/>
+        <path d="M116 276 H164 L156 318 H124Z" fill="#c8664c"/>
+        <!-- lamp -->
+        <path d="M600 92 H660 L672 140 H588Z" fill="#f2c33c"/>
+        <rect x="627" y="140" width="6" height="160" fill="#3b3b44"/>
+        <ellipse cx="630" cy="302" rx="30" ry="7" fill="#3b3b44"/>
+        <!-- sofa -->
+        <rect x="300" y="196" width="260" height="66" rx="18" fill="#5b7fd6"/>
+        <rect x="286" y="246" width="288" height="44" rx="14" fill="#4a6cc4"/>
+        <rect x="272" y="222" width="34" height="76" rx="14" fill="#5b7fd6"/>
+        <rect x="554" y="222" width="34" height="76" rx="14" fill="#5b7fd6"/>
+        <rect x="296" y="290" width="8" height="12" fill="#3b3b44"/>
+        <rect x="556" y="290" width="8" height="12" fill="#3b3b44"/>
+        <!-- cat -->
+        <ellipse cx="450" cy="232" rx="42" ry="22" fill="#3b3b44"/>
+        <circle cx="494" cy="218" r="17" fill="#3b3b44"/>
+        <path d="M482 206 L486 188 L496 202Z M498 202 L508 188 L510 208Z" fill="#3b3b44"/>
+        <circle cx="499" cy="216" r="2.6" fill="#f2c33c"/>
+        <path d="M410 236 C384 244 372 222 386 204" stroke="#3b3b44" stroke-width="8" fill="none" stroke-linecap="round"/>
+        <!-- rug -->
+        <ellipse cx="430" cy="350" rx="190" ry="24" fill="#c86b5a" fill-opacity="0.55"/>
+      </g>
+      <!-- the one moving detail -->
+      <circle cx="390" cy="222" r="38" fill="none" stroke="#f2c33c" stroke-width="4" stroke-dasharray="8 7"/>
+      <path d="M352 196 q-10 12 -2 26 M346 186 q-16 18 -4 42" stroke="#f2934a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <line x1="356" y1="252" x2="318" y2="330" stroke="#16181d" stroke-width="2.5"/>
+      <rect x="168" y="326" width="200" height="38" rx="19" fill="#16181d"/>
+      <text x="268" y="351" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">the only thing moving</text>
+      <rect x="584" y="16" width="120" height="34" rx="17" fill="#16181d" fill-opacity="0.85"/>
+      <path d="M602 25 L616 33 L602 41Z" fill="#fff"/>
+      <text x="660" y="39" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">0:04 loop</text>
+    </g>
+  </g>
+</svg>

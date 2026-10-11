@@ -1,0 +1,437 @@
+---
+import PostLayout from '../../layouts/PostLayout.astro';
+
+const slug = 'turn-photos-into-video-puzzles-with-ai';
+const metaTitle = 'How to Turn Photos Into Video Puzzles With AI (7 Ideas)';
+const description =
+  'Turn your own photos into video puzzles with AI image-to-video: spot the motion, what happens next, reverse zooms and more. Prompt formula included.';
+const keywords =
+  'video puzzles, photo to video puzzle, image to video puzzle ideas, motion puzzles, ai image to video, spot the difference video';
+const dek =
+  'Seven puzzle games you can build by turning a still photo into a short AI video, the four-part motion prompt formula, and the replay ladder that keeps them fair.';
+
+const toc = [
+  { id: 'what-is', label: 'What is a motion puzzle?' },
+  { id: 'why-photo', label: 'Why start from a photo' },
+  { id: 'what-you-need', label: 'What you need' },
+  { id: 'formats', label: '7 video puzzle formats' },
+  { id: 'formula', label: 'The motion prompt formula' },
+  { id: 'replay-ladder', label: 'The replay ladder' },
+  { id: 'workflow', label: 'Our workflow, start to finish' },
+  { id: 'mistakes', label: '5 mistakes to avoid' },
+  { id: 'where-to-use', label: 'Where to use them' },
+];
+
+const faq = [
+  {
+    q: 'What is the easiest video puzzle to make from a photo?',
+    a: "Spot the moving detail. Upload a busy photo, ask for one small thing to move in a seamless loop with everything else completely frozen, and share the clip with one question: what's moving? There's no editing, so most people can make and test their first one in a few minutes.",
+  },
+  {
+    q: "What's the difference between image-to-video and text-to-video?",
+    a: 'Text-to-video invents a whole scene from a written prompt. Image-to-video starts from a picture you upload and adds motion to it. For puzzles built on real details, such as your own photos, image-to-video is the better fit, because the scene stays the one you chose.',
+  },
+  {
+    q: 'How do I stop the AI from animating everything?',
+    a: "Name the one thing that should move, then add \"locked-off camera, everything else completely frozen\" to the prompt. Generate a few takes and keep the stillest one. If stray motion survives, trim the clip to the seconds where only your detail moves.",
+  },
+  {
+    q: 'Can I make a video puzzle from an old family photo?',
+    a: 'Yes, and guess-the-year games are a family favorite. Keep the motion small, such as hair in a breeze or a passing car, and ask your relatives before you animate people in the photo. Large movements on old faces can look unsettling rather than charming.',
+  },
+  {
+    q: 'How long should a video puzzle be?',
+    a: 'Three to six seconds covers most formats. Spot-the-motion clips work best as short seamless loops, and prediction puzzles need just enough runway to set up the moment. Longer clips leave more room for AI glitches and lose viewers in a busy group chat.',
+  },
+];
+---
+
+<PostLayout {slug} {metaTitle} {description} {keywords} {dek} {toc} {faq}>
+  <p>
+    Our first two guides covered puzzles you
+    <a href="/blog/make-picture-puzzles-with-ai">look at</a> and puzzles you
+    <a href="/blog/make-audio-puzzles-with-ai-voices">listen to</a>. This one sits in between: a
+    photo that moves.
+  </p>
+  <p>
+    Image-to-video AI takes a single still picture and turns it into a short clip. For a puzzle
+    maker, that's a quiet superpower. The picture stays exactly yours, with your framing and your
+    details, and you decide what moves.
+  </p>
+  <p>
+    That's where the clue lives. In a motion puzzle, the answer hides in what moves, how it moves,
+    or what happens next. Below are seven video puzzle formats, a prompt formula that keeps the
+    motion under control, and the replay ladder we use to keep things fair.
+  </p>
+
+  <div class="learn">
+    <p class="learn-h">What you'll learn</p>
+    <ul>
+      <li>What a motion puzzle is, and why a photo beats a blank prompt</li>
+      <li>Seven video puzzle games, from spot-the-motion to guess-the-year</li>
+      <li>A four-part motion prompt formula you can reuse on any photo</li>
+      <li>The replay ladder for fair, tunable difficulty</li>
+      <li>The AI glitches that ruin a clip, and how to catch them</li>
+    </ul>
+  </div>
+
+  <h2 id="what-is">What is a motion puzzle?</h2>
+  <p class="define">
+    <strong>A motion puzzle is a short video puzzle whose clue is movement.</strong> The scene is a
+    real photo brought to life by AI, and players have to notice what moves, predict what happens
+    next, or work out what they're looking at as the camera travels.
+  </p>
+  <p>
+    The idea has roots. A cinemagraph, a still photo where one small element moves in a loop, has
+    been stopping people mid-scroll for more than a decade. Image-to-video tools make one in minutes
+    instead of an afternoon of masking.
+  </p>
+  <p>
+    The puzzle part is a simple twist: you choose the movement so that it carries an answer.
+  </p>
+
+  <h2 id="why-photo">Why start a video puzzle from a photo, not a text prompt</h2>
+  <p>
+    Text-to-video invents the whole scene. Image-to-video starts from a picture you choose. For
+    puzzles, that difference matters.
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th></th><th>Text-to-video</th><th>Image-to-video</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Who picks the picture</td><td>The AI</td><td>You</td></tr>
+        <tr><td>Real places and objects</td><td>Invented</td><td>Your actual photo</td></tr>
+        <tr><td>Same scene across clips</td><td>Hard</td><td>Easy: reuse the photo</td></tr>
+        <tr><td>Best for</td><td>Imagined scenes</td><td>Puzzles built on real details</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    If a puzzle depends on a specific detail, like the gap in a row of dominoes or the color of a
+    front door, you want that detail fixed before the AI touches anything. For puzzles that need an
+    invented scene, the text-to-video formats in our
+    <a href="/blog/make-picture-puzzles-with-ai#zoom-out-video">picture puzzle guide</a> are the
+    better fit.
+  </p>
+
+  <h2 id="what-you-need">What you need before you start</h2>
+  <ul>
+    <li>
+      <strong>Photos you own.</strong> Your camera roll is the best puzzle library you have. Busy,
+      sharp, well-lit scenes with lots of small details work best.
+    </li>
+    <li>
+      <strong>An image-to-video generator.</strong> <a href="https://imgveo.com/">ImgVeo</a> does
+      exactly this job: upload a picture and it turns it into a short video. For most formats
+      below, that's the whole production step.
+    </li>
+    <li>
+      <strong>A free video editor.</strong> Most free editors, CapCut and Shotcut among them, can
+      trim a clip, change its speed and reverse it.
+    </li>
+    <li><strong>One tester.</strong> Someone who hasn't seen the original photo.</li>
+  </ul>
+
+  <h2 id="formats">7 video puzzle formats you can make from a photo</h2>
+  <p>
+    Each format comes with a motion prompt. Upload your photo first, then paste the prompt and swap
+    the <strong>highlighted</strong> parts.
+  </p>
+
+  <h3 id="moving-detail">1. Spot the moving detail</h3>
+  <ul class="chips" aria-label="Format details"><li>Easiest</li><li>Busy photos</li><li>All ages</li></ul>
+  <p>
+    Pick a busy photo. Animate exactly one small thing, such as a cat's tail, a curtain or a candle
+    flame, and freeze the rest. Players watch the loop and point to what moves.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/turn-photos-into-video-puzzles-with-ai/moving-detail.svg"
+      alt="A living-room scene turned into a looping clip where only the cat's tail moves and everything else stays frozen"
+      width="800" height="510" loading="lazy" decoding="async"
+    />
+    <figcaption>One moving detail in a frozen room: the whole puzzle fits in a four-second loop.</figcaption>
+  </figure>
+  <p>
+    It's spot the difference, played in time instead of side by side. The smaller the moving thing,
+    the harder the puzzle.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Motion prompt <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Only the <mark>[small detail]</mark> moves: <mark>[gentle motion]</mark>, seamless loop. Locked-off camera. Everything else in the photo stays completely frozen.</pre>
+  </div>
+  <div class="callout tip">
+    <span class="callout-ico" aria-hidden="true">!</span>
+    <p>
+      <strong>Pro tip:</strong> write "everything else stays completely frozen" every time.
+      Image-to-video models like to add a little life everywhere, from drifting clouds to a breeze
+      in the leaves, and every extra movement is a false answer.
+    </p>
+  </div>
+
+  <h3 id="what-happens-next">2. What happens next?</h3>
+  <ul class="chips" aria-label="Format details"><li>Medium</li><li>Prediction</li><li>Great for groups</li></ul>
+  <p>
+    Choose a photo of the moment just before something happens: a ball in mid-air, a cat crouched to
+    jump, the first domino in a line. Animate the setup, stop the clip before the outcome, and ask
+    players to call it.
+  </p>
+  <p>
+    Reveal the answer with a second clip that plays the moment through, or with the photo you took a
+    second later.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Motion prompt <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>The <mark>[subject]</mark> begins to <mark>[action]</mark>, slow and realistic, camera locked off. Stop before <mark>[the outcome]</mark>.</pre>
+  </div>
+  <div class="callout note">
+    <span class="callout-ico" aria-hidden="true">i</span>
+    <p>
+      <strong>Note:</strong> AI motion doesn't always obey physics. If a falling object floats or
+      changes direction, regenerate. A prediction puzzle only works when the motion is believable.
+    </p>
+  </div>
+
+  <h3 id="watch-and-recall">3. Watch and recall</h3>
+  <ul class="chips" aria-label="Format details"><li>Easy</li><li>Memory</li><li>Kids love it</li></ul>
+  <p>
+    Play a five-second clip once. Then ask questions. How many birds flew past? What color was the
+    umbrella? Which window opened?
+  </p>
+  <p>
+    Pick a street or park photo with several small things that could move, and animate three or
+    four of them.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Motion prompt <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Gentle street life: <mark>[two birds fly across the sky]</mark>, <mark>[an umbrella sways]</mark>, <mark>[a window opens]</mark>. Steady camera, about 5 seconds.</pre>
+  </div>
+  <p>
+    Write your questions before you generate, then check every answer against the final clip. The AI
+    may add a third bird you never asked for.
+  </p>
+
+  <h3 id="guess-the-place">4. Guess the place</h3>
+  <ul class="chips" aria-label="Format details"><li>Medium</li><li>Geography</li><li>Travel photos</li></ul>
+  <p>
+    Your travel photos, lightly animated. Motion adds clues a still can't: which side of the road the
+    traffic drives on, how the flags move, whether the tide is going out. Fans of the daily
+    <a href="/worldle-answer-today">Worldle</a> and <a href="/globle-answer-today">Globle</a>
+    puzzles will feel right at home.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Motion prompt <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Subtle, realistic motion: <mark>[traffic moves along the road]</mark>, <mark>[a flag waves]</mark>, <mark>[people walk past]</mark>. Camera locked off, no new objects, no text.</pre>
+  </div>
+  <p>
+    Image-to-video can invent things, signs included. Ask for "no new objects, no text", then check
+    every frame. An invented shop sign in the wrong language sends players to the wrong country.
+  </p>
+
+  <h3 id="reverse-zoom">5. The reverse zoom</h3>
+  <ul class="chips" aria-label="Format details"><li>Medium</li><li>Video editor</li><li>The big reveal</li></ul>
+  <p>
+    This is the most satisfying video puzzle to watch, and it runs on a trick. Ask for a slow push-in
+    from your full photo to one small detail. Then reverse the clip. Now it opens on a mystery
+    close-up and pulls back to reveal your real photo.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/turn-photos-into-video-puzzles-with-ai/reverse-zoom.svg"
+      alt="A photo of a red bicycle generated as a slow push-in to the front wheel, then reversed so the clip opens on the spokes and pulls back to the full photo"
+      width="800" height="404" loading="lazy" decoding="async"
+    />
+    <figcaption>Generate in, play out. The final frame of the puzzle is the photo you started with.</figcaption>
+  </figure>
+  <p>
+    Why not just ask for a zoom-out? Because a zoom-out would begin on a close-up the AI has to
+    invent. A reversed push-in starts from your real photo, so the reveal frame is always true.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Motion prompt <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Slow, smooth camera push-in from the full photo to a close-up of <mark>[small detail]</mark>. No cuts. Nothing else in the scene moves.</pre>
+  </div>
+  <p>Then open the clip in your editor, apply Reverse, and export.</p>
+
+  <h3 id="odd-motion-out">6. Odd motion out</h3>
+  <ul class="chips" aria-label="Format details"><li>Harder</li><li>Four clips</li><li>Categories</li></ul>
+  <p>
+    Animate four photos. Three share a kind of motion and one doesn't. A ceiling fan, a bike wheel
+    and a vinyl record all spin; a playground swing swings. It's
+    <a href="/connections-answer-today">Connections</a> logic, sorted by movement.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Motion prompt <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>The <mark>[object]</mark> <mark>[spins / swings / bounces / drips]</mark> steadily at a realistic speed. Locked-off camera, everything else frozen.</pre>
+  </div>
+  <p>
+    Keep all four clips the same length and framing, so nothing but the motion gives this video
+    puzzle away.
+  </p>
+
+  <h3 id="guess-the-year">7. Guess the year</h3>
+  <ul class="chips" aria-label="Format details"><li>Medium</li><li>Old photos</li><li>Family favorite</li></ul>
+  <p>
+    Dig out an old family photo and give it a little motion: hair in a breeze, a car rolling past,
+    smoke from a chimney. Players guess the decade from the clothes, the cars and the colors. If
+    you've played TimeGuessr, you'll recognize the game.
+  </p>
+  <div class="prompt">
+    <p class="prompt-h">Motion prompt <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>Gentle, realistic motion: <mark>[hair moves in a light breeze]</mark>, <mark>[the car rolls slowly forward]</mark>. Keep faces natural and unchanged. Camera locked off.</pre>
+  </div>
+  <p>
+    Ask the family before you animate relatives, and keep the motion small. Big movements on old
+    faces can tip from charming to uncanny fast.
+  </p>
+
+  <h2 id="formula">The motion prompt formula</h2>
+  <p>Every prompt above follows the same four parts. Get them right and the AI stays on script.</p>
+  <figure class="fig">
+    <img
+      src="/blog/turn-photos-into-video-puzzles-with-ai/motion-formula.svg"
+      alt="The motion prompt formula: what moves, how it moves, the camera, and what stays still, assembled into one prompt about a candle flame"
+      width="800" height="540" loading="lazy" decoding="async"
+    />
+    <figcaption>Four parts, one prompt. The fourth part is the one most people skip.</figcaption>
+  </figure>
+  <ol>
+    <li>
+      <strong>What moves.</strong> Name one thing, and be specific: "the candle flame", not "the
+      candle".
+    </li>
+    <li>
+      <strong>How it moves.</strong> Speed and style: "flickers gently", "rolls slowly", "in a
+      seamless loop".
+    </li>
+    <li>
+      <strong>Camera.</strong> "Locked off" for spot-the-motion puzzles, "slow push-in" for reveals.
+      One camera move per clip.
+    </li>
+    <li>
+      <strong>What stays still.</strong> The part people forget, and the one that matters most.
+      "Everything else completely frozen" stops the AI from animating your answer key.
+    </li>
+  </ol>
+
+  <h2 id="replay-ladder">The replay ladder: hints for a moving picture</h2>
+  <p>
+    Every daily puzzle on HinToday hides its answer behind hints that run from vague to specific.
+    Video puzzles get the same treatment, built from replays.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/turn-photos-into-video-puzzles-with-ai/replay-ladder.svg"
+      alt="The replay ladder for a domino clip: watch once, watch at half speed, freeze the key frame showing a gap, then add a clue"
+      width="800" height="740" loading="lazy" decoding="async"
+    />
+    <figcaption>Will every domino fall? Each replay gives viewers a little more to go on.</figcaption>
+  </figure>
+  <ol>
+    <li><strong>Watch once, at full speed.</strong> Almost nobody should call it yet.</li>
+    <li><strong>Watch at half speed.</strong> Slow motion turns a blur into a clue.</li>
+    <li>
+      <strong>Freeze the key frame.</strong> Pause on the moment that matters, or share a screenshot
+      of it.
+    </li>
+    <li><strong>Add a clue.</strong> One line of text that leaves a single answer: "Look for the gap."</li>
+  </ol>
+  <p>
+    The rules match our picture and audio ladders. <strong>Step one should stump almost everyone.
+    Step four should leave almost nobody stuck.</strong>
+  </p>
+
+  <h2 id="workflow">Our workflow, start to finish</h2>
+  <ol>
+    <li>
+      <strong>Pick the answer first.</strong> Decide what players should notice, predict or name.
+    </li>
+    <li>
+      <strong>Choose the photo.</strong> Busy, sharp and well lit. The answer has to be in the
+      picture before any motion is added.
+    </li>
+    <li><strong>Write the motion prompt</strong> with the four-part formula.</li>
+    <li>
+      <strong>Generate.</strong> Upload the photo to an
+      <a href="https://imgveo.com/">image-to-video generator like ImgVeo</a>, paste the prompt and
+      make three or four takes.
+    </li>
+    <li>
+      <strong>Trim, test and share.</strong> Cut to the shortest clip that works, run it past one
+      tester, then post it.
+    </li>
+  </ol>
+  <div class="tool-card">
+    <span class="tool-ico" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="15" height="14" rx="3" fill="#ffe08a"/><path d="M17 10l5-3v10l-5-3z" fill="#fff"/></svg>
+    </span>
+    <p>
+      <strong>Try it tonight:</strong> take a photo of your living room, ask for "only the curtain
+      moves, everything else completely frozen", and send the loop to your group chat with one
+      question: what's moving?
+    </p>
+  </div>
+
+  <h2 id="mistakes">5 mistakes that make video puzzles unfair</h2>
+
+  <h3>1. Everything moves</h3>
+  <p>
+    If the clouds drift, the leaves sway and the cat breathes, there's no single answer. Freeze
+    everything you didn't ask for.
+  </p>
+
+  <h3>2. The AI changed your photo</h3>
+  <p>
+    Image-to-video can morph faces, add objects or warp text. Compare the first and last frames with
+    your original, and regenerate if anything important changed.
+  </p>
+
+  <h3>3. The motion breaks physics</h3>
+  <p>A ball that hovers or water that climbs uphill turns a prediction puzzle into a coin toss.</p>
+
+  <h3>4. The clip runs too long</h3>
+  <p>
+    Most motion puzzles need three to six seconds. Longer clips leave more room for glitches and
+    lose the group chat's attention.
+  </p>
+
+  <h3>5. The photo wasn't yours to animate</h3>
+  <p>
+    Use photos you took or have permission to use, and ask before you animate people, especially in
+    old family photos.
+  </p>
+
+  <h2 id="where-to-use">Where to use your video puzzles</h2>
+  <ul>
+    <li>
+      <strong>Group chats.</strong> One loop in the morning and the answer at night, the same rhythm
+      as the <a href="/">daily games we cover</a>.
+    </li>
+    <li>
+      <strong>Classrooms.</strong> Watch-and-recall clips build observation skills, and what happens
+      next sparks a good physics chat.
+    </li>
+    <li><strong>Family gatherings.</strong> Guess the year with the old photo albums.</li>
+    <li>
+      <strong>Social posts.</strong> A looping spot-the-motion clip makes people stop scrolling and
+      look twice.
+    </li>
+    <li><strong>Trip recaps.</strong> Turn a holiday album into a round of guess-the-place video puzzles.</li>
+  </ul>
+
+  <h2 id="wrap-up">Wrapping up</h2>
+  <p>
+    Start from your own photo, decide exactly what moves, and freeze everything else. That's the
+    whole method. Spot the moving detail is the quickest first video puzzle to make.
+  </p>
+  <p>
+    This guide rounds out our make-your-own-puzzles series:
+    <a href="/blog/make-picture-puzzles-with-ai">picture puzzles</a> for the eyes,
+    <a href="/blog/make-audio-puzzles-with-ai-voices">audio puzzles</a> for the ears, and motion
+    puzzles for both. When you'd rather solve than build, today's
+    <a href="/flagle-answer-today">Flagle answer</a> and
+    <a href="/tradle-answer-today">Tradle answer</a> are a tap away.
+  </p>
+</PostLayout>

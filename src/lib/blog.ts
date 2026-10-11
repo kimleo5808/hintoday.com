@@ -41,6 +41,17 @@ export const posts: Post[] = [
     tag: 'Puzzle making',
     coverAlt: 'A speech bubble holding a colourful voice waveform, with a question-mark badge and an audio player below',
   },
+  {
+    slug: 'turn-photos-into-video-puzzles-with-ai',
+    title: 'How to Turn Photos Into Video Puzzles With AI: 7 Motion Games',
+    excerpt:
+      'Spot the one thing that moves, call what happens next, or watch a reversed zoom reveal the whole photo: seven video puzzles you can make from your own pictures with AI image-to-video, plus the prompt formula that keeps the motion in check.',
+    published: '2026-10-11',
+    updated: '2026-10-11',
+    readMins: 10,
+    tag: 'Puzzle making',
+    coverAlt: 'A printed landscape photo next to the same picture playing as a video, linked by a dotted arrow and an AI sparkle',
+  },
 ];
 
 export const postHref = (slug: string) => `/blog/${slug}`;
