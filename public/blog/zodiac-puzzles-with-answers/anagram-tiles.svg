@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" width="800" height="410" role="img" aria-label="Four scrambled words, RAISE, SPICES, BRAIL and OLE, each pointing to blank tiles for the zodiac sign it spells">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="410" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="409" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">Unscramble the signs</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <rect x="40" y="98" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="62" y="129" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">R</text>
+    <rect x="90" y="98" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="112" y="129" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">A</text>
+    <rect x="140" y="98" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="162" y="129" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">I</text>
+    <rect x="190" y="98" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="212" y="129" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">S</text>
+    <rect x="240" y="98" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="262" y="129" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">E</text>
+    <path d="M360 120 H404" stroke="#7c6cf5" stroke-width="3.5" stroke-linecap="round"/><path d="M398 112 L410 120 L398 128" stroke="#7c6cf5" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="430" y="98" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="480" y="98" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="530" y="98" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="580" y="98" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="630" y="98" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="40" y="164" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="62" y="195" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">S</text>
+    <rect x="90" y="164" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="112" y="195" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">P</text>
+    <rect x="140" y="164" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="162" y="195" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">I</text>
+    <rect x="190" y="164" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="212" y="195" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">C</text>
+    <rect x="240" y="164" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="262" y="195" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">E</text>
+    <rect x="290" y="164" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="312" y="195" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">S</text>
+    <path d="M360 186 H404" stroke="#7c6cf5" stroke-width="3.5" stroke-linecap="round"/><path d="M398 178 L410 186 L398 194" stroke="#7c6cf5" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="430" y="164" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="480" y="164" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="530" y="164" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="580" y="164" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="630" y="164" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="680" y="164" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="40" y="230" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="62" y="261" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">B</text>
+    <rect x="90" y="230" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="112" y="261" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">R</text>
+    <rect x="140" y="230" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="162" y="261" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">A</text>
+    <rect x="190" y="230" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="212" y="261" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">I</text>
+    <rect x="240" y="230" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="262" y="261" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">L</text>
+    <path d="M360 252 H404" stroke="#7c6cf5" stroke-width="3.5" stroke-linecap="round"/><path d="M398 244 L410 252 L398 260" stroke="#7c6cf5" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="430" y="230" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="480" y="230" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="530" y="230" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="580" y="230" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="630" y="230" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="40" y="296" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="62" y="327" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">O</text>
+    <rect x="90" y="296" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="112" y="327" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">L</text>
+    <rect x="140" y="296" width="44" height="44" rx="9" fill="#fff" stroke="#d7dbe8" stroke-width="2"/><text x="162" y="327" text-anchor="middle" font-size="24" font-weight="800" fill="#16181d">E</text>
+    <path d="M360 318 H404" stroke="#7c6cf5" stroke-width="3.5" stroke-linecap="round"/><path d="M398 310 L410 318 L398 326" stroke="#7c6cf5" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="430" y="296" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="480" y="296" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="530" y="296" width="44" height="44" rx="9" fill="#ece9ff" stroke="#7c6cf5" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="40" y="380" font-size="19" fill="#626878">Each everyday word uses exactly the letters of one zodiac sign.</text>
+  </g>
+</svg>

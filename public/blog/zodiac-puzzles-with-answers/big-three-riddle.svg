@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="A simplified birth chart with the Sun in Libra, the Moon in Gemini and Sagittarius rising, turned into a riddle card asking what the big three is">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="500" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="499" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">From birth chart to riddle</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <path d="M202.1 100.0 A150 150 0 0 1 273.2 119.1 L257.6 147.0 A118 118 0 0 0 201.6 132.0Z" fill="#fde3dc" stroke="#ef6a52" stroke-width="1.2"/>
+    <text x="234.7" y="125.6" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">ARI</text>
+    <path d="M276.8 121.2 A150 150 0 0 1 328.8 173.2 L301.4 189.6 A118 118 0 0 0 260.4 148.6Z" fill="#ddefdd" stroke="#4f9a5c" stroke-width="1.2"/>
+    <text x="294.8" y="160.2" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">TAU</text>
+    <path d="M330.9 176.8 A150 150 0 0 1 350.0 247.9 L318.0 248.4 A118 118 0 0 0 303.0 192.4Z" fill="#fdf0c8" stroke="#e0a91c" stroke-width="1.2"/>
+    <text x="329.4" y="220.3" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">GEM</text>
+    <path d="M350.0 252.1 A150 150 0 0 1 330.9 323.2 L303.0 307.6 A118 118 0 0 0 318.0 251.6Z" fill="#dcecfd" stroke="#2f8fe0" stroke-width="1.2"/>
+    <text x="329.4" y="289.7" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">CAN</text>
+    <path d="M328.8 326.8 A150 150 0 0 1 276.8 378.8 L260.4 351.4 A118 118 0 0 0 301.4 310.4Z" fill="#fde3dc" stroke="#ef6a52" stroke-width="1.2"/>
+    <text x="294.8" y="349.8" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">LEO</text>
+    <path d="M273.2 380.9 A150 150 0 0 1 202.1 400.0 L201.6 368.0 A118 118 0 0 0 257.6 353.0Z" fill="#ddefdd" stroke="#4f9a5c" stroke-width="1.2"/>
+    <text x="234.7" y="384.4" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">VIR</text>
+    <path d="M197.9 400.0 A150 150 0 0 1 126.8 380.9 L142.4 353.0 A118 118 0 0 0 198.4 368.0Z" fill="#fdf0c8" stroke="#e0a91c" stroke-width="1.2"/>
+    <text x="165.3" y="384.4" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">LIB</text>
+    <path d="M123.2 378.8 A150 150 0 0 1 71.2 326.8 L98.6 310.4 A118 118 0 0 0 139.6 351.4Z" fill="#dcecfd" stroke="#2f8fe0" stroke-width="1.2"/>
+    <text x="105.2" y="349.8" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">SCO</text>
+    <path d="M69.1 323.2 A150 150 0 0 1 50.0 252.1 L82.0 251.6 A118 118 0 0 0 97.0 307.6Z" fill="#fde3dc" stroke="#ef6a52" stroke-width="1.2"/>
+    <text x="70.6" y="289.7" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">SAG</text>
+    <path d="M50.0 247.9 A150 150 0 0 1 69.1 176.8 L97.0 192.4 A118 118 0 0 0 82.0 248.4Z" fill="#ddefdd" stroke="#4f9a5c" stroke-width="1.2"/>
+    <text x="70.6" y="220.3" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">CAP</text>
+    <path d="M71.2 173.2 A150 150 0 0 1 123.2 121.2 L139.6 148.6 A118 118 0 0 0 98.6 189.6Z" fill="#fdf0c8" stroke="#e0a91c" stroke-width="1.2"/>
+    <text x="105.2" y="160.2" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">AQU</text>
+    <path d="M126.8 119.1 A150 150 0 0 1 197.9 100.0 L198.4 132.0 A118 118 0 0 0 142.4 147.0Z" fill="#dcecfd" stroke="#2f8fe0" stroke-width="1.2"/>
+    <text x="165.3" y="125.6" text-anchor="middle" font-size="12" font-weight="800" fill="#4b5263">PIS</text>
+    <circle cx="200" cy="250" r="116" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <line x1="200.0" y1="210.0" x2="200.0" y2="134.0" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="220.0" y1="215.4" x2="258.0" y2="149.5" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="234.6" y1="230.0" x2="300.5" y2="192.0" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="240.0" y1="250.0" x2="316.0" y2="250.0" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="234.6" y1="270.0" x2="300.5" y2="308.0" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="220.0" y1="284.6" x2="258.0" y2="350.5" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="200.0" y1="290.0" x2="200.0" y2="366.0" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="180.0" y1="284.6" x2="142.0" y2="350.5" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="165.4" y1="270.0" x2="99.5" y2="308.0" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="160.0" y1="250.0" x2="84.0" y2="250.0" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="165.4" y1="230.0" x2="99.5" y2="192.0" stroke="#eef0f5" stroke-width="1.5"/>
+    <line x1="180.0" y1="215.4" x2="142.0" y2="149.5" stroke="#eef0f5" stroke-width="1.5"/>
+    <circle cx="178.3" cy="331.1" r="15" fill="#f2c33c"/><circle cx="178.3" cy="331.1" r="4" fill="#16181d"/>
+    <path d="M275.1 214.3 A15 15 0 1 0 275.1 242.3 A11 11 0 1 1 275.1 214.3Z" fill="#7c6cf5"/>
+    <path d="M200.0 250.0 L91.8 279.0" stroke="#ef6a52" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="118.9" cy="271.7" r="13" fill="#ef6a52"/><text x="118.9" y="276.7" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">AC</text>
+    <circle cx="200" cy="250" r="5" fill="#16181d"/>
+    <g font-size="16" font-weight="700" fill="#16181d">
+      <circle cx="60" cy="440" r="8" fill="#f2c33c"/><text x="76" y="446">Sun · Libra</text>
+      <circle cx="196" cy="440" r="8" fill="#7c6cf5"/><text x="212" y="446">Moon · Gemini</text>
+      <circle cx="60" cy="470" r="8" fill="#ef6a52"/><text x="76" y="476">Rising · Sagittarius</text>
+    </g>
+    <path d="M376 250 H412" stroke="#9aa0b0" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M406 242 L418 250 L406 258" stroke="#9aa0b0" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="432" y="110" width="330" height="290" rx="20" fill="#1b1442"/>
+    <text x="458" y="148" font-size="14" font-weight="700" letter-spacing="1.5" fill="#b9b2ff">THE RIDDLE</text>
+    <g font-size="21" fill="#fff">
+      <text x="458" y="190">My Sun sits on the scales,</text>
+      <text x="458" y="222">my Moon walks with the twins,</text>
+      <text x="458" y="254">and the archer was rising</text>
+      <text x="458" y="286">when I was born.</text>
+    </g>
+    <text x="458" y="336" font-size="22" font-weight="800" fill="#ffe08a">What’s my big three?</text>
+    <text x="458" y="372" font-size="15" fill="#b9b2ff">Answer: Libra · Gemini · Sagittarius</text>
+
+  </g>
+</svg>

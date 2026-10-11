@@ -1,0 +1,429 @@
+---
+import PostLayout from '../../layouts/PostLayout.astro';
+
+const slug = 'zodiac-puzzles-with-answers';
+const metaTitle = 'Zodiac Puzzles: 7 Star-Sign Brain Teasers (With Answers)';
+const description =
+  'Test your star-sign know-how with 7 zodiac puzzles: anagrams, riddles, an element sort and the 13th constellation. Hints first, answers after.';
+const keywords =
+  'zodiac puzzles, zodiac riddles, astrology puzzles, star sign quiz, zodiac brain teasers, zodiac anagrams, 13th zodiac sign';
+const dek =
+  'Seven star-sign brain teasers, from easy anagrams to the constellation the zodiac left out. Every puzzle has a hint first and the answer after.';
+
+const toc = [
+  { id: 'how-to-play', label: 'How to play' },
+  { id: 'puzzles', label: 'The 7 zodiac puzzles' },
+  { id: 'score', label: 'How did you score?' },
+  { id: 'cheat-sheet', label: 'Zodiac cheat sheet' },
+  { id: 'signs-vs-stars', label: "Why signs don't match the stars" },
+  { id: 'write-your-own', label: 'Write your own zodiac puzzles' },
+  { id: 'birth-chart-riddle', label: 'Make a birth-chart riddle' },
+];
+
+const faq = [
+  {
+    q: 'What are the four zodiac elements?',
+    a: 'Fire (Aries, Leo, Sagittarius), earth (Taurus, Virgo, Capricorn), air (Gemini, Libra, Aquarius) and water (Cancer, Scorpio, Pisces). Starting from Aries, they repeat in that order all the way around the wheel, so every fourth sign shares an element.',
+  },
+  {
+    q: "Which zodiac sign isn't an animal or a person?",
+    a: 'Libra, whose symbol is a set of scales. It is the only sign represented by an object. The other eleven are animals, people or mythical creatures, such as the sea-goat of Capricorn and the centaur archer of Sagittarius.',
+  },
+  {
+    q: 'What is the 13th zodiac sign?',
+    a: "Ophiuchus, the serpent bearer. It's a constellation the Sun passes in front of between Scorpius and Sagittarius, roughly from late November to mid-December. It isn't part of the traditional zodiac, which splits the Sun's path into twelve equal 30-degree signs.",
+  },
+  {
+    q: "What's the difference between a sun sign and a birth chart?",
+    a: 'Your sun sign is one placement: the sign the Sun was in on your birthday. A birth chart maps the Sun, Moon, planets and rising sign for your exact time and place of birth, which is why two people with the same sun sign can have very different charts.',
+  },
+  {
+    q: 'Why do I need my birth time for a birth chart?',
+    a: 'Your rising sign and the houses in your chart depend on the exact time and place you were born, because a new sign rises over the eastern horizon roughly every two hours. Without a birth time, a chart can still show your Sun and most planets, but not your rising sign.',
+  },
+];
+---
+
+<PostLayout {slug} {metaTitle} {description} {keywords} {dek} {toc} {faq}>
+  <p>
+    Twelve signs, four elements, three modalities, a crab, a sea-goat and one constellation nobody
+    talks about. Whether you read your horoscope every morning or just like the symbols, the zodiac
+    is one of the best puzzle boxes ever built.
+  </p>
+  <p>
+    Below are seven zodiac puzzles, from easy anagrams to a bit of sky trivia that trips up most
+    people. Each one has a hint first and the answer after, the same spoiler-safe way we handle the
+    daily games here at HinToday.
+  </p>
+  <p>
+    At the end there's a zodiac cheat sheet and a quick way to turn your own birth chart into a
+    riddle for friends.
+  </p>
+
+  <div class="learn">
+    <p class="learn-h">What's inside</p>
+    <ul>
+      <li>Seven zodiac puzzles, easiest first, each with a hint and an answer</li>
+      <li>A one-glance cheat sheet: dates, symbols, elements and modalities</li>
+      <li>The 13th constellation, and why the signs no longer match the stars</li>
+      <li>How to turn a birth chart into a riddle for your group chat</li>
+    </ul>
+  </div>
+
+  <h2 id="how-to-play">How to play</h2>
+  <p>
+    Read each puzzle and give it a real try. Open the hint only when you're stuck, and the answer
+    only when you're done guessing.
+  </p>
+  <p>
+    Keep score if you like: <strong>3 points for a puzzle solved without the hint, 1 point with
+    it.</strong> The top score is 21.
+  </p>
+
+  <h2 id="puzzles">The 7 zodiac puzzles</h2>
+
+  <h3 id="puzzle-1">Puzzle 1: Zodiac anagrams</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Easy</li><li>Wordplay</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">
+      Each everyday word below uses exactly the letters of one zodiac sign. Unscramble all four:
+      <strong>RAISE · SPICES · BRAIL · OLE</strong>
+    </p>
+    <figure class="fig">
+      <img
+        src="/blog/zodiac-puzzles-with-answers/anagram-tiles.svg"
+        alt="Four scrambled words, RAISE, SPICES, BRAIL and OLE, each pointing to blank tiles for the zodiac sign it spells"
+        width="800" height="410" loading="lazy" decoding="async"
+      />
+    </figure>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Two of the answers are fire signs, one is an air sign and one is a water sign.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>RAISE = Aries, SPICES = Pisces, BRAIL = Libra, OLE = Leo.</strong> A brail is a
+          rope sailors use to gather in a sail.
+        </p>
+      </div>
+    </details>
+  </div>
+  <p>
+    Enjoyed that? <a href="/spelling-bee-answers-today">Spelling Bee</a> is anagram practice every
+    single day.
+  </p>
+
+  <h3 id="puzzle-2">Puzzle 2: Zodiac riddles</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Easy</li><li>Symbols</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">Name the sign behind each riddle.</p>
+    <ol>
+      <li>I carry water, but I'm not a water sign.</li>
+      <li>I'm half goat and half fish.</li>
+      <li>I'm an archer, and half of me is horse.</li>
+      <li>I'm the only sign that isn't a living creature.</li>
+    </ol>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Two of the four answers fall in winter, in the Northern Hemisphere.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>1. Aquarius</strong>, the water bearer, which is an air sign.
+          <strong>2. Capricorn</strong>, the sea-goat. <strong>3. Sagittarius</strong>, the centaur
+          archer. <strong>4. Libra</strong>, the scales.
+        </p>
+      </div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-3">Puzzle 3: The element sort</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Medium</li><li>Connections-style</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">
+      Sort these twelve signs into four groups of three. Each group shares a hidden link.
+      <strong>Scorpio, Gemini, Leo, Capricorn, Pisces, Libra, Taurus, Aries, Aquarius, Cancer,
+      Sagittarius, Virgo.</strong>
+    </p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Think of the four classical elements.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>Fire:</strong> Aries, Leo, Sagittarius. <strong>Earth:</strong> Taurus, Virgo,
+          Capricorn. <strong>Air:</strong> Gemini, Libra, Aquarius. <strong>Water:</strong> Cancer,
+          Scorpio, Pisces.
+        </p>
+        <p>The elements repeat around the wheel in the same order: fire, earth, air, water, then fire again.</p>
+      </div>
+    </details>
+  </div>
+  <p>
+    If you play <a href="/connections-answer-today">Connections</a>, that one should feel familiar:
+    sixteen words become four groups there, twelve signs here.
+  </p>
+
+  <h3 id="puzzle-4">Puzzle 4: Odd one out</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Medium</li><li>Logic</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">
+      Which is the odd one out? <strong>Taurus, Leo, Gemini, Scorpio, Aquarius.</strong>
+    </p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Look at where each sign falls within its season.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>Gemini.</strong> The other four are the fixed signs, which sit in the middle of
+          each season in the Northern Hemisphere. Gemini is a mutable sign, at the very end of spring.
+        </p>
+      </div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-5">Puzzle 5: What comes next?</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Medium</li><li>Sequence</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">Complete the sequence: <strong>Aries, Gemini, Leo, Libra, ___</strong></p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Count the signs you skip between each pair.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>Sagittarius.</strong> The sequence takes every other sign: the 1st, 3rd, 5th, 7th
+          and then the 9th.
+        </p>
+        <p>
+          Bonus: those odd-numbered signs are exactly the fire and air signs, which alternate around
+          the wheel with earth and water.
+        </p>
+      </div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-6">Puzzle 6: The birthday puzzle</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Medium</li><li>Deduction</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">
+      Three friends were born on <strong>March 25, July 30 and December 1</strong>. Their star
+      signs are all different, yet they share something. What is it?
+    </p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Work out each friend's sign first, then look at the cheat sheet below.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>They're all fire signs.</strong> March 25 is Aries, July 30 is Leo and December 1 is
+          Sagittarius.
+        </p>
+      </div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-7">Puzzle 7: The missing constellation</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Hard</li><li>Sky trivia</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">
+      Over a year, the Sun's path across the sky passes in front of 13 constellations, yet the zodiac
+      has only 12 signs. <strong>Which constellation was left out?</strong>
+    </p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>It sits between Scorpius and Sagittarius, and it's named after a man holding a snake.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>Ophiuchus, the serpent bearer.</strong> The Sun passes in front of it from roughly
+          late November to mid-December. The traditional zodiac splits the Sun's path into twelve
+          equal 30-degree signs, so Ophiuchus never got a slot.
+        </p>
+        <figure class="fig">
+          <img
+            src="/blog/zodiac-puzzles-with-answers/ophiuchus.svg"
+            alt="Stylised star map of Scorpius, Ophiuchus and Sagittarius along the Sun's yearly path, with the Sun in Ophiuchus from about November 29 to December 17"
+            width="800" height="404" loading="lazy" decoding="async"
+          />
+        </figure>
+      </div>
+    </details>
+  </div>
+
+  <h2 id="score">How did you score?</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Score</th><th>Your title</th><th>What it means</th></tr></thead>
+      <tbody>
+        <tr><td>18–21</td><td>Zodiac master</td><td>You could write these puzzles yourself.</td></tr>
+        <tr><td>12–17</td><td>Rising star</td><td>Solid. The cheat sheet will close the gaps.</td></tr>
+        <tr><td>6–11</td><td>Moon phase</td><td>You know the signs; the patterns are next.</td></tr>
+        <tr><td>0–5</td><td>Retrograde day</td><td>Everyone has one. Try again tomorrow.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="cheat-sheet">Zodiac cheat sheet</h2>
+  <p>Everything the puzzles above lean on, in one wheel and one table.</p>
+  <figure class="fig">
+    <img
+      src="/blog/zodiac-puzzles-with-answers/element-wheel.svg"
+      alt="Zodiac wheel of the twelve signs with approximate dates, coloured by element: fire, earth, air and water repeating in order from Aries"
+      width="800" height="800" loading="lazy" decoding="async"
+    />
+    <figcaption>The four elements repeat in order around the wheel, starting with fire at Aries.</figcaption>
+  </figure>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Sign</th><th>Approx. dates</th><th>Symbol</th><th>Element</th><th>Modality</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Aries</td><td>Mar 21 – Apr 19</td><td>Ram</td><td>Fire</td><td>Cardinal</td></tr>
+        <tr><td>Taurus</td><td>Apr 20 – May 20</td><td>Bull</td><td>Earth</td><td>Fixed</td></tr>
+        <tr><td>Gemini</td><td>May 21 – Jun 20</td><td>Twins</td><td>Air</td><td>Mutable</td></tr>
+        <tr><td>Cancer</td><td>Jun 21 – Jul 22</td><td>Crab</td><td>Water</td><td>Cardinal</td></tr>
+        <tr><td>Leo</td><td>Jul 23 – Aug 22</td><td>Lion</td><td>Fire</td><td>Fixed</td></tr>
+        <tr><td>Virgo</td><td>Aug 23 – Sep 22</td><td>Maiden</td><td>Earth</td><td>Mutable</td></tr>
+        <tr><td>Libra</td><td>Sep 23 – Oct 22</td><td>Scales</td><td>Air</td><td>Cardinal</td></tr>
+        <tr><td>Scorpio</td><td>Oct 23 – Nov 21</td><td>Scorpion</td><td>Water</td><td>Fixed</td></tr>
+        <tr><td>Sagittarius</td><td>Nov 22 – Dec 21</td><td>Archer (centaur)</td><td>Fire</td><td>Mutable</td></tr>
+        <tr><td>Capricorn</td><td>Dec 22 – Jan 19</td><td>Sea-goat</td><td>Earth</td><td>Cardinal</td></tr>
+        <tr><td>Aquarius</td><td>Jan 20 – Feb 18</td><td>Water bearer</td><td>Air</td><td>Fixed</td></tr>
+        <tr><td>Pisces</td><td>Feb 19 – Mar 20</td><td>Two fish</td><td>Water</td><td>Mutable</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The dates shift by a day in some years, depending on exactly when the Sun crosses into each sign.
+    The modalities follow the seasons: <strong>cardinal signs open a season, fixed signs hold its
+    middle, and mutable signs close it.</strong>
+  </p>
+
+  <h2 id="signs-vs-stars">Why the signs don't match the stars</h2>
+  <p>
+    The zodiac signs were pinned to the sky more than 2,000 years ago. Since then, the Earth's axis
+    has slowly wobbled, an effect called precession. The drift is about one degree every 72 years,
+    and over two millennia it adds up to almost a full sign against the calendar.
+  </p>
+  <p>
+    Western astrology uses the tropical zodiac, which is tied to the seasons rather than the stars,
+    so your sign stays put. Sidereal astrology, used in the Vedic tradition, follows the
+    constellations instead. That's why the two systems can give the same birthday different signs.
+  </p>
+
+  <h2 id="write-your-own">Write your own zodiac puzzles</h2>
+  <p>
+    The seven zodiac puzzles above use a handful of patterns you can reuse for a party, a classroom
+    or a group chat. Five work every time.
+  </p>
+
+  <h3>Anagram hunts</h3>
+  <p>
+    Only a few sign names anagram neatly (Aries, Leo, Libra and Pisces), so widen the net to
+    planets and elements. MARS hides ARMS and RAMS, which is a nice nod to Aries. EARTH hides HEART.
+  </p>
+
+  <h3>Symbol riddles</h3>
+  <p>
+    Describe a sign's symbol without naming it, then add one twist. The best twist is a fact that
+    sounds wrong: Aquarius carries water but is an air sign.
+  </p>
+
+  <h3>Group sorts</h3>
+  <p>
+    Elements give four groups of three. For a harder zodiac puzzle, sort by modality instead: three
+    groups of four, with cardinal, fixed and mutable signs scattered around the wheel.
+  </p>
+
+  <h3>Birthday deductions</h3>
+  <p>
+    Pick birthdays well inside a sign's range. Avoid the cusp days, roughly the 19th to the 23rd of
+    each month, because the Sun's crossing date shifts from year to year and an honest solver could
+    argue either way.
+  </p>
+
+  <h3>Sky trivia</h3>
+  <p>
+    Ophiuchus, precession and the tropical-versus-sidereal split all make great final rounds,
+    because they reward people who know the sky as well as the signs.
+  </p>
+  <div class="callout tip">
+    <span class="callout-ico" aria-hidden="true">!</span>
+    <p>
+      <strong>Pro tip:</strong> give every zodiac puzzle a hint that narrows the field without naming
+      the answer, such as the element or the season, and test it on one friend before you share it.
+    </p>
+  </div>
+
+  <h2 id="birth-chart-riddle">Make your own birth-chart riddle</h2>
+  <p>
+    Every birth chart is a ready-made puzzle. It records where the Sun, the Moon and the planets were
+    at the moment you were born, plus your rising sign: the sign coming up over the eastern horizon
+    right then.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/zodiac-puzzles-with-answers/big-three-riddle.svg"
+      alt="A simplified birth chart with the Sun in Libra, the Moon in Gemini and Sagittarius rising, turned into a riddle card asking what the big three is"
+      width="800" height="500" loading="lazy" decoding="async"
+    />
+    <figcaption>Three placements, three symbols, one riddle.</figcaption>
+  </figure>
+  <ol>
+    <li>
+      <strong>Get your chart.</strong> Enter your birth date, time and place into
+      <a href="https://astrochart.co/">AstroChart</a> to calculate your birth chart. The exact time
+      matters, because your rising sign changes roughly every two hours.
+    </li>
+    <li><strong>Pick your big three:</strong> your Sun, Moon and rising signs.</li>
+    <li>
+      <strong>Swap each sign for its symbol:</strong> "the scales" for Libra, "the twins" for Gemini,
+      "the archer" for Sagittarius.
+    </li>
+    <li>
+      <strong>Add a bonus clue.</strong> The
+      <a href="https://astrochart.co/">AI birth chart reading on AstroChart</a> describes each
+      placement in plain language. Borrow a phrase from it as an extra hint for friends who get
+      stuck.
+    </li>
+  </ol>
+  <div class="prompt">
+    <p class="prompt-h">Riddle template <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>My Sun <mark>[sits on / runs with / swims with]</mark> the <mark>[symbol]</mark>, my Moon <mark>[verb]</mark> the <mark>[symbol]</mark>, and the <mark>[symbol]</mark> was rising when I was born. What's my big three?</pre>
+  </div>
+  <p>
+    Post it in the group chat and let everyone work out your big three. Then swap, so each friend
+    makes one. If you want to illustrate the riddle, our guide to
+    <a href="/blog/make-picture-puzzles-with-ai">making picture puzzles with AI</a> shows how to turn
+    each symbol into a picture rebus.
+  </p>
+
+  <h2 id="wrap-up">Wrapping up</h2>
+  <p>
+    The zodiac packs a lot of puzzle into twelve signs: anagrams, patterns, a hidden thirteenth
+    constellation and a birth chart that doubles as a riddle. Bookmark the cheat sheet, and try the
+    puzzles again in a month to see what stuck.
+  </p>
+  <p>
+    When you're ready for today's games, the <a href="/connections-answer-today">Connections
+    hints</a> and <a href="/spelling-bee-answers-today">Spelling Bee answers</a> are waiting, spoilers
+    safely behind a tap.
+  </p>
+</PostLayout>

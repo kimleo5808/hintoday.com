@@ -349,6 +349,43 @@ const related = postsNewestFirst().filter((p) => p.slug !== slug).slice(0, 3);
   .post-body :global(tr:last-child td) { border-bottom: 0; }
   .post-body :global(td:first-child) { font-weight: 700; white-space: nowrap; }
 
+  /* puzzle cards with spoiler-safe hint / answer reveals (native <details>, no JS) */
+  .post-body :global(.puzzle) {
+    margin: 1rem 0 1.7rem; padding: 1.1rem 1.25rem 1.05rem;
+    border: 1px solid var(--line); border-radius: var(--radius); background: var(--card);
+    box-shadow: var(--shadow-sm);
+  }
+  .post-body :global(.puzzle-q) { margin: 0 0 0.85rem; font-size: 1.05rem; line-height: 1.65; }
+  .post-body :global(.puzzle-q strong) { letter-spacing: 0.02em; }
+  .post-body :global(.puzzle ol),
+  .post-body :global(.puzzle ul:not(.chips)) { margin-bottom: 0.9rem; }
+  .post-body :global(.reveal) { margin-top: 0.55rem; }
+  .post-body :global(.reveal summary) {
+    display: inline-flex; align-items: center; gap: 0.45rem; cursor: pointer; list-style: none;
+    font-weight: 700; font-size: 0.9rem; padding: 0.42rem 0.95rem; border-radius: var(--radius-pill);
+    border: 1px solid var(--line); background: var(--bg-soft); color: var(--fg);
+  }
+  .post-body :global(.reveal summary::-webkit-details-marker) { display: none; }
+  .post-body :global(.reveal summary::after) { content: '＋'; font-weight: 700; opacity: 0.7; }
+  .post-body :global(.reveal[open] summary::after) { content: '－'; }
+  .post-body :global(.reveal summary:focus-visible) { outline: 2px solid var(--brand); outline-offset: 2px; }
+  .post-body :global(.reveal.hint summary) {
+    color: var(--close); background: color-mix(in srgb, var(--close) 9%, var(--card));
+    border-color: color-mix(in srgb, var(--close) 38%, var(--line));
+  }
+  .post-body :global(.reveal.answer summary) {
+    color: var(--reveal); background: var(--reveal-soft);
+    border-color: color-mix(in srgb, var(--reveal) 38%, var(--line));
+  }
+  .post-body :global(.reveal-body) {
+    margin-top: 0.6rem; padding: 0.85rem 1rem; border-radius: var(--radius-sm);
+    background: var(--bg-soft); line-height: 1.7;
+  }
+  .post-body :global(.reveal.answer .reveal-body) { background: var(--reveal-soft); }
+  .post-body :global(.reveal-body p) { margin: 0 0 0.6rem; }
+  .post-body :global(.reveal-body > :last-child) { margin-bottom: 0; }
+  .post-body :global(.reveal-body .fig) { margin: 0.9rem 0 0.4rem; }
+
   /* tool card (outbound recommendation) */
   .post-body :global(.tool-card) {
     display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: center;

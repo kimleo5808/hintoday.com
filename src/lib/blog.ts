@@ -63,6 +63,17 @@ export const posts: Post[] = [
     tag: 'Word skills',
     coverAlt: 'Letter tiles spelling lucid above a text-to-speech bubble and a speech-to-text transcript card with a green check mark',
   },
+  {
+    slug: 'zodiac-puzzles-with-answers',
+    title: 'Zodiac Puzzles: 7 Star-Sign Brain Teasers, With Answers',
+    excerpt:
+      'Anagrams, riddles, an element sort, a sequence and the constellation the zodiac forgot: seven star-sign puzzles with hints first and answers after, plus a cheat sheet and a way to turn your own birth chart into a riddle.',
+    published: '2026-10-11',
+    updated: '2026-10-11',
+    readMins: 9,
+    tag: 'Brain teasers',
+    coverAlt: 'A twelve-sign zodiac wheel coloured by element, with a yellow question mark at its centre on a starry night sky',
+  },
 ];
 
 export const postHref = (slug: string) => `/blog/${slug}`;
