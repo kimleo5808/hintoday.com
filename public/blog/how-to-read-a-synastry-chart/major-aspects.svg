@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" width="800" height="610" role="img" aria-label="The five major aspects drawn on circles: conjunction 0 degrees, sextile 60, square 90, trine 120 and opposition 180, with how many signs apart each usually is">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c0418f"/><stop offset="1" stop-color="#7a1f5c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="610" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="609" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">The five major aspects</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <rect x="40" y="96" width="230" height="232" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="155" cy="178" r="58" fill="none" stroke="#e6e8ef" stroke-width="3"/>
+    <circle cx="148.0" cy="120.0" r="11" fill="#ff7ab6"/><circle cx="162.0" cy="120.0" r="11" fill="#a0306f" fill-opacity="0.9"/>
+    <text x="155" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#16181d">Conjunction</text>
+    <text x="155" y="302" text-anchor="middle" font-size="17" font-weight="700" fill="#e0a91c">0° · same sign</text>
+    <rect x="285" y="96" width="230" height="232" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="400" cy="178" r="58" fill="none" stroke="#e6e8ef" stroke-width="3"/>
+    <line x1="400" y1="178" x2="371.0" y2="127.8" stroke="#38b2a0" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="400" y1="178" x2="429.0" y2="127.8" stroke="#38b2a0" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M389.0 158.9 A22 22 0 0 1 411.0 158.9" stroke="#38b2a0" stroke-width="3" fill="none"/>
+    <circle cx="400" cy="178" r="4.5" fill="#16181d"/>
+    <circle cx="371.0" cy="127.8" r="11" fill="#ff7ab6"/><circle cx="429.0" cy="127.8" r="11" fill="#a0306f"/>
+    <text x="400" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#16181d">Sextile</text>
+    <text x="400" y="302" text-anchor="middle" font-size="17" font-weight="700" fill="#38b2a0">60° · 2 signs apart</text>
+    <rect x="530" y="96" width="230" height="232" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="645" cy="178" r="58" fill="none" stroke="#e6e8ef" stroke-width="3"/>
+    <line x1="645" y1="178" x2="604.0" y2="137.0" stroke="#ef6a52" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="645" y1="178" x2="686.0" y2="137.0" stroke="#ef6a52" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M629.4 162.4 A22 22 0 0 1 660.6 162.4" stroke="#ef6a52" stroke-width="3" fill="none"/>
+    <circle cx="645" cy="178" r="4.5" fill="#16181d"/>
+    <circle cx="604.0" cy="137.0" r="11" fill="#ff7ab6"/><circle cx="686.0" cy="137.0" r="11" fill="#a0306f"/>
+    <text x="645" y="276" text-anchor="middle" font-size="22" font-weight="800" fill="#16181d">Square</text>
+    <text x="645" y="302" text-anchor="middle" font-size="17" font-weight="700" fill="#ef6a52">90° · 3 signs apart</text>
+    <rect x="162" y="346" width="230" height="232" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="277" cy="428" r="58" fill="none" stroke="#e6e8ef" stroke-width="3"/>
+    <line x1="277" y1="428" x2="226.8" y2="399.0" stroke="#17c964" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="277" y1="428" x2="327.2" y2="399.0" stroke="#17c964" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M257.9 417.0 A22 22 0 0 1 296.1 417.0" stroke="#17c964" stroke-width="3" fill="none"/>
+    <circle cx="277" cy="428" r="4.5" fill="#16181d"/>
+    <circle cx="226.8" cy="399.0" r="11" fill="#ff7ab6"/><circle cx="327.2" cy="399.0" r="11" fill="#a0306f"/>
+    <text x="277" y="526" text-anchor="middle" font-size="22" font-weight="800" fill="#16181d">Trine</text>
+    <text x="277" y="552" text-anchor="middle" font-size="17" font-weight="700" fill="#17c964">120° · 4 signs apart</text>
+    <rect x="407" y="346" width="230" height="232" rx="18" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <circle cx="522" cy="428" r="58" fill="none" stroke="#e6e8ef" stroke-width="3"/>
+    <line x1="522" y1="428" x2="464.0" y2="428.0" stroke="#3aa5f3" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="522" y1="428" x2="580.0" y2="428.0" stroke="#3aa5f3" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M500.0 428.0 A22 22 0 0 1 544.0 428.0" stroke="#3aa5f3" stroke-width="3" fill="none"/>
+    <circle cx="522" cy="428" r="4.5" fill="#16181d"/>
+    <circle cx="464.0" cy="428.0" r="11" fill="#ff7ab6"/><circle cx="580.0" cy="428.0" r="11" fill="#a0306f"/>
+    <text x="522" y="526" text-anchor="middle" font-size="22" font-weight="800" fill="#16181d">Opposition</text>
+    <text x="522" y="552" text-anchor="middle" font-size="17" font-weight="700" fill="#3aa5f3">180° · 6 signs apart</text>
+
+  </g>
+</svg>

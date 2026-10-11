@@ -74,6 +74,17 @@ export const posts: Post[] = [
     tag: 'Brain teasers',
     coverAlt: 'A twelve-sign zodiac wheel coloured by element, with a yellow question mark at its centre on a starry night sky',
   },
+  {
+    slug: 'how-to-read-a-synastry-chart',
+    title: 'How to Read a Synastry Chart: A Step-by-Step Guide With Practice Puzzles',
+    excerpt:
+      'A synastry chart is really a geometry puzzle: turn two sets of signs into degrees, measure the angles between planets and name the aspects. Five steps, one classic trap, and six practice puzzles with answers.',
+    published: '2026-10-11',
+    updated: '2026-10-11',
+    readMins: 10,
+    tag: 'Brain teasers',
+    coverAlt: "A double zodiac wheel with two people's planets, linked across the centre by coloured aspect lines",
+  },
 ];
 
 export const postHref = (slug: string) => `/blog/${slug}`;

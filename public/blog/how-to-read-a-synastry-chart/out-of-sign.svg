@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" aria-label="A planet at 28 degrees Pisces and another at 1 degree Gemini: three signs apart, which looks like a square, but only 63 degrees apart, which is a sextile">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c0418f"/><stop offset="1" stop-color="#7a1f5c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="340" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="339" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">The out-of-sign trap</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <rect x="60.0" y="150" width="170.0" height="70" fill="#dcecfd"/>
+    <text x="145.0" y="192" text-anchor="middle" font-size="20" font-weight="800" fill="#16181d">Pisces</text>
+    <rect x="230.0" y="150" width="170.0" height="70" fill="#fde3dc"/>
+    <text x="315.0" y="192" text-anchor="middle" font-size="20" font-weight="800" fill="#16181d">Aries</text>
+    <rect x="400.0" y="150" width="170.0" height="70" fill="#ddefdd"/>
+    <text x="485.0" y="192" text-anchor="middle" font-size="20" font-weight="800" fill="#16181d">Taurus</text>
+    <rect x="570.0" y="150" width="170.0" height="70" fill="#fdf0c8"/>
+    <text x="655.0" y="192" text-anchor="middle" font-size="20" font-weight="800" fill="#16181d">Gemini</text>
+    <rect x="60" y="150" width="680" height="70" fill="none" stroke="#c9cede" stroke-width="2"/>
+    <path d="M218.7 140 V100 H575.7 V140" stroke="#38b2a0" stroke-width="4" fill="none"/>
+    <rect x="285.2" y="84" width="224" height="32" rx="16" fill="#38b2a0"/>
+    <text x="397.2" y="106" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">63° apart: a sextile</text>
+    <circle cx="218.7" cy="185" r="13" fill="#ff7ab6" stroke="#fff" stroke-width="3"/>
+    <circle cx="575.7" cy="185" r="13" fill="#a0306f" stroke="#fff" stroke-width="3"/>
+    <text x="218.7" y="246" text-anchor="middle" font-size="15" font-weight="700" fill="#16181d">28° Pisces</text>
+    <text x="575.7" y="246" text-anchor="middle" font-size="15" font-weight="700" fill="#16181d">1° Gemini</text>
+    <path d="M218.7 262 V280 H575.7 V262" stroke="#ef6a52" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+    <text x="397.2" y="306" text-anchor="middle" font-size="17" font-weight="700" fill="#ef6a52">Counting signs says 3 apart, a square. The degrees disagree.</text>
+
+  </g>
+</svg>

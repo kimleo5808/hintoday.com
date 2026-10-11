@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 790" width="800" height="790" role="img" aria-label="Zodiac wheel showing the starting degree of each sign, from Aries at 0 to Pisces at 330, with the formula sign start plus degrees, for example 18 degrees Taurus equals 48 degrees">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c0418f"/><stop offset="1" stop-color="#7a1f5c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="790" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="789" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">Step 1: turn every sign into degrees</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <path d="M403.5 90.0 A330 330 0 0 1 562.0 132.5 L483.5 271.9 A170 170 0 0 0 401.8 250.0Z" fill="#fbf1f7"/>
+    <text x="466.0" y="171.7" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Aries</text>
+    <text x="466.0" y="195.7" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 0°</text>
+    <line x1="400.0" y1="90.0" x2="400.0" y2="76.0" stroke="#a0306f" stroke-width="3"/>
+    <path d="M568.0 136.0 A330 330 0 0 1 684.0 252.0 L546.3 333.5 A170 170 0 0 0 486.5 273.7Z" fill="#f6e3ef"/>
+    <text x="580.3" y="237.7" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Taurus</text>
+    <text x="580.3" y="261.7" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 30°</text>
+    <line x1="565.0" y1="134.2" x2="572.0" y2="122.1" stroke="#a0306f" stroke-width="3"/>
+    <path d="M687.5 258.0 A330 330 0 0 1 730.0 416.5 L570.0 418.2 A170 170 0 0 0 548.1 336.5Z" fill="#fbf1f7"/>
+    <text x="646.3" y="352.0" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Gemini</text>
+    <text x="646.3" y="376.0" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 60°</text>
+    <line x1="685.8" y1="255.0" x2="697.9" y2="248.0" stroke="#a0306f" stroke-width="3"/>
+    <path d="M730.0 423.5 A330 330 0 0 1 687.5 582.0 L548.1 503.5 A170 170 0 0 0 570.0 421.8Z" fill="#f6e3ef"/>
+    <text x="646.3" y="484.0" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Cancer</text>
+    <text x="646.3" y="508.0" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 90°</text>
+    <line x1="730.0" y1="420.0" x2="744.0" y2="420.0" stroke="#a0306f" stroke-width="3"/>
+    <path d="M684.0 588.0 A330 330 0 0 1 568.0 704.0 L486.5 566.3 A170 170 0 0 0 546.3 506.5Z" fill="#fbf1f7"/>
+    <text x="580.3" y="598.3" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Leo</text>
+    <text x="580.3" y="622.3" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 120°</text>
+    <line x1="685.8" y1="585.0" x2="697.9" y2="592.0" stroke="#a0306f" stroke-width="3"/>
+    <path d="M562.0 707.5 A330 330 0 0 1 403.5 750.0 L401.8 590.0 A170 170 0 0 0 483.5 568.1Z" fill="#f6e3ef"/>
+    <text x="466.0" y="664.3" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Virgo</text>
+    <text x="466.0" y="688.3" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 150°</text>
+    <line x1="565.0" y1="705.8" x2="572.0" y2="717.9" stroke="#a0306f" stroke-width="3"/>
+    <path d="M396.5 750.0 A330 330 0 0 1 238.0 707.5 L316.5 568.1 A170 170 0 0 0 398.2 590.0Z" fill="#fbf1f7"/>
+    <text x="334.0" y="664.3" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Libra</text>
+    <text x="334.0" y="688.3" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 180°</text>
+    <line x1="400.0" y1="750.0" x2="400.0" y2="764.0" stroke="#a0306f" stroke-width="3"/>
+    <path d="M232.0 704.0 A330 330 0 0 1 116.0 588.0 L253.7 506.5 A170 170 0 0 0 313.5 566.3Z" fill="#f6e3ef"/>
+    <text x="219.7" y="598.3" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Scorpio</text>
+    <text x="219.7" y="622.3" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 210°</text>
+    <line x1="235.0" y1="705.8" x2="228.0" y2="717.9" stroke="#a0306f" stroke-width="3"/>
+    <path d="M112.5 582.0 A330 330 0 0 1 70.0 423.5 L230.0 421.8 A170 170 0 0 0 251.9 503.5Z" fill="#fbf1f7"/>
+    <text x="153.7" y="484.0" text-anchor="middle" font-size="19" font-weight="800" fill="#16181d">Sagittarius</text>
+    <text x="153.7" y="508.0" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 240°</text>
+    <line x1="114.2" y1="585.0" x2="102.1" y2="592.0" stroke="#a0306f" stroke-width="3"/>
+    <path d="M70.0 416.5 A330 330 0 0 1 112.5 258.0 L251.9 336.5 A170 170 0 0 0 230.0 418.2Z" fill="#f6e3ef"/>
+    <text x="153.7" y="352.0" text-anchor="middle" font-size="19" font-weight="800" fill="#16181d">Capricorn</text>
+    <text x="153.7" y="376.0" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 270°</text>
+    <line x1="70.0" y1="420.0" x2="56.0" y2="420.0" stroke="#a0306f" stroke-width="3"/>
+    <path d="M116.0 252.0 A330 330 0 0 1 232.0 136.0 L313.5 273.7 A170 170 0 0 0 253.7 333.5Z" fill="#fbf1f7"/>
+    <text x="219.7" y="237.7" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Aquarius</text>
+    <text x="219.7" y="261.7" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 300°</text>
+    <line x1="114.2" y1="255.0" x2="102.1" y2="248.0" stroke="#a0306f" stroke-width="3"/>
+    <path d="M238.0 132.5 A330 330 0 0 1 396.5 90.0 L398.2 250.0 A170 170 0 0 0 316.5 271.9Z" fill="#f6e3ef"/>
+    <text x="334.0" y="171.7" text-anchor="middle" font-size="21" font-weight="800" fill="#16181d">Pisces</text>
+    <text x="334.0" y="195.7" text-anchor="middle" font-size="16" font-weight="700" fill="#a0306f">starts at 330°</text>
+    <line x1="235.0" y1="134.2" x2="228.0" y2="122.1" stroke="#a0306f" stroke-width="3"/>
+    <circle cx="400" cy="420" r="162" fill="#fff"/>
+    <text x="400" y="358" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1.5" fill="#9aa0b0">THE FORMULA</text>
+    <text x="400" y="398" text-anchor="middle" font-size="22" font-weight="800" fill="#16181d">sign start + degrees</text>
+    <rect x="272" y="422" width="256" height="2" fill="#eef0f5"/>
+    <text x="400" y="460" text-anchor="middle" font-size="18" fill="#626878">18° Taurus</text>
+    <text x="400" y="492" text-anchor="middle" font-size="24" font-weight="800" fill="#a0306f">30 + 18 = 48°</text>
+
+  </g>
+</svg>

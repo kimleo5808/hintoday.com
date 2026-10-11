@@ -1,0 +1,381 @@
+---
+import PostLayout from '../../layouts/PostLayout.astro';
+
+const slug = 'how-to-read-a-synastry-chart';
+const metaTitle = 'How to Read a Synastry Chart (With 6 Practice Puzzles)';
+const description =
+  'Read a synastry chart like a logic puzzle: turn signs into degrees, measure the angles and spot the aspects. Six practice puzzles, answers included.';
+const keywords =
+  'how to read a synastry chart, synastry chart, synastry aspects, synastry chart calculator, synastry orbs, compatibility chart';
+const dek =
+  'Two birth charts, one geometry puzzle. Turn signs into degrees, measure the angles between planets, name the aspects, then test yourself on six practice puzzles.';
+
+const toc = [
+  { id: 'what-is', label: 'What is a synastry chart?' },
+  { id: 'what-you-need', label: 'What you need' },
+  { id: 'step-1', label: 'Step 1: Signs to degrees' },
+  { id: 'step-2', label: 'Step 2: Measure the angle' },
+  { id: 'step-3', label: 'Step 3: Match the aspect' },
+  { id: 'step-4', label: 'Step 4: The sign-count shortcut' },
+  { id: 'step-5', label: 'Step 5: Check the key pairs' },
+  { id: 'practice', label: '6 practice puzzles' },
+  { id: 'mistakes', label: '5 mistakes to avoid' },
+];
+
+const faq = [
+  {
+    q: 'What is a synastry chart?',
+    a: "A synastry chart compares two people's birth charts by placing one person's planets around the other's. Astrologers then measure the angles between the two sets of planets, called aspects, and read them as the relationship's points of ease and friction.",
+  },
+  {
+    q: 'What are the most important aspects in synastry?',
+    a: 'Readers usually start with the five major aspects, conjunction, sextile, square, trine and opposition, between the Sun, Moon, Venus and Mars. In traditional readings, Sun–Moon and Venus–Mars contacts get the most attention, followed by Moon–Moon and Mercury–Mercury.',
+  },
+  {
+    q: 'What orb should I use in synastry?',
+    a: 'Conventions vary. Many astrologers allow up to about 8° for conjunctions, squares, trines and oppositions in synastry, and around 6° for sextiles. Tighter orbs give fewer, stronger aspects. Whatever you choose, use the same orbs for every pair so the comparison stays fair.',
+  },
+  {
+    q: 'Do I need exact birth times for synastry?',
+    a: 'For most planet-to-planet aspects, birth dates are enough. The Moon is the exception: it moves about 13° a day, so its position can shift by several degrees, or even change sign, within one day. Rising signs and house overlays need exact birth times and places for both people.',
+  },
+  {
+    q: 'How do I calculate the angle between two planets?',
+    a: 'Convert each position to degrees, with Aries starting at 0° and each sign adding 30°. Subtract the smaller number from the larger one, and if the result is over 180°, subtract it from 360°. Then compare the result with 0°, 60°, 90°, 120° and 180°.',
+  },
+];
+---
+
+<PostLayout {slug} {metaTitle} {description} {keywords} {dek} {toc} {faq}>
+  <p>
+    Open a synastry chart for the first time and it looks like a tangle: two rings of symbols and a
+    web of colored lines across the middle. It's less mysterious than it looks.
+  </p>
+  <p>
+    Whatever you make of astrology, reading a synastry chart is a tidy little geometry puzzle. Every
+    line in that web is just an angle between two planets, and you can work each one out with
+    subtraction.
+  </p>
+  <p>
+    This guide walks through the method in five steps, shows the one trap that catches most
+    beginners, and ends with six practice puzzles, each with a hint and the answer behind a tap.
+  </p>
+
+  <div class="learn">
+    <p class="learn-h">What you'll learn</p>
+    <ul>
+      <li>What a synastry chart shows, and what you need to make one</li>
+      <li>How to turn any sign position into a single number of degrees</li>
+      <li>How to measure the angle between two planets and name the aspect</li>
+      <li>The sign-count shortcut, and the out-of-sign trap that breaks it</li>
+      <li>Six practice puzzles to test yourself, answers included</li>
+    </ul>
+  </div>
+
+  <h2 id="what-is">What is a synastry chart?</h2>
+  <p class="define">
+    <strong>A synastry chart compares two people's birth charts.</strong> One person's planets are
+    placed around the other's, and the angles between the two sets, called aspects, are what
+    astrologers read as the relationship's points of ease and friction.
+  </p>
+  <p>
+    You'll usually see it drawn as a double wheel: one person's planets on the inner ring, the
+    other's on the outer ring. The lines in the middle connect pairs of planets that form an aspect.
+  </p>
+  <p>
+    Synastry can also look at house overlays, where one person's planets land in the other's houses.
+    That part needs exact birth times, so this guide sticks to aspects, which you can read with
+    nothing more than signs and degrees.
+  </p>
+
+  <h2 id="what-you-need">What you need</h2>
+  <ul>
+    <li>
+      <strong>Both people's birth details.</strong> Date, time and place of birth. The time matters
+      most for the Moon, which moves about 13° a day.
+    </li>
+    <li>
+      <strong>A synastry chart.</strong> Enter both sets of birth details into
+      <a href="https://synastrychart.org/">SynastryChart</a> to calculate the synastry chart. You'll
+      get each planet's sign and degree, which is all the steps below need.
+    </li>
+    <li><strong>Pen and paper,</strong> or a notes app, for the subtraction.</li>
+  </ul>
+
+  <h2 id="step-1">Step 1: Turn every sign into degrees</h2>
+  <p>
+    The zodiac is a 360° circle split into twelve signs of 30° each, starting from Aries at 0°. Any
+    position, like "18° Taurus", becomes a single number: the sign's starting degree plus the degrees
+    within the sign.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/how-to-read-a-synastry-chart/signs-to-degrees.svg"
+      alt="Zodiac wheel showing the starting degree of each sign, from Aries at 0 to Pisces at 330, with the example 18 degrees Taurus equals 48 degrees"
+      width="800" height="790" loading="lazy" decoding="async"
+    />
+    <figcaption>Each sign starts 30° after the one before it. 18° Taurus is 30 + 18 = 48°.</figcaption>
+  </figure>
+  <p>
+    Memorize four anchors and the rest fall into place: <strong>Aries 0°, Cancer 90°, Libra 180°,
+    Capricorn 270°.</strong>
+  </p>
+
+  <h2 id="step-2">Step 2: Measure the angle</h2>
+  <p>
+    Take the two numbers and subtract the smaller from the larger. If the answer is more than 180°,
+    subtract it from 360°, because you always want the shorter way around the circle.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/how-to-read-a-synastry-chart/measure-angle.svg"
+      alt="Venus at 42 degrees and Mars at 134 degrees on a wheel, 92 degrees apart, which is a square with a 2 degree orb"
+      width="800" height="460" loading="lazy" decoding="async"
+    />
+    <figcaption>Venus at 12° Taurus and Mars at 14° Leo are 92° apart: a square, 2° from exact.</figcaption>
+  </figure>
+  <div class="prompt">
+    <p class="prompt-h">The formula <button class="copy-btn" type="button" hidden>Copy</button></p>
+    <pre>angle = |position A − position B|
+if angle &gt; 180: angle = 360 − angle</pre>
+  </div>
+
+  <h2 id="step-3">Step 3: Match the aspect</h2>
+  <p>
+    Compare the angle with the five major aspects. The gap between your angle and the exact aspect is
+    called the orb. A smaller orb means a tighter, stronger aspect.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/how-to-read-a-synastry-chart/major-aspects.svg"
+      alt="The five major aspects drawn on circles: conjunction 0 degrees, sextile 60, square 90, trine 120 and opposition 180, with how many signs apart each usually is"
+      width="800" height="610" loading="lazy" decoding="async"
+    />
+    <figcaption>Five angles cover almost everything you'll read in a synastry chart.</figcaption>
+  </figure>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Aspect</th><th>Angle</th><th>Common orb</th><th>Traditional reading</th></tr></thead>
+      <tbody>
+        <tr><td>Conjunction</td><td>0°</td><td>up to ~8°</td><td>Merging; intensifies both planets</td></tr>
+        <tr><td>Sextile</td><td>60°</td><td>up to ~6°</td><td>Easy, friendly support</td></tr>
+        <tr><td>Square</td><td>90°</td><td>up to ~8°</td><td>Friction that pushes for growth</td></tr>
+        <tr><td>Trine</td><td>120°</td><td>up to ~8°</td><td>Natural flow and ease</td></tr>
+        <tr><td>Opposition</td><td>180°</td><td>up to ~8°</td><td>Attraction and tension, a balancing act</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Orb conventions vary between astrologers, so pick one set and use it for every pair. The practice
+    puzzles below use a simple 6° for everything.
+  </p>
+
+  <h2 id="step-4">Step 4: Use the sign-count shortcut, and know its trap</h2>
+  <p>
+    Once you've done a few by hand, you'll notice a pattern. Count how many signs apart two planets
+    are: <strong>0 is a conjunction, 2 a sextile, 3 a square, 4 a trine and 6 an
+    opposition.</strong> Planets in signs of the same element are usually in trine; signs of the same
+    modality usually square or oppose each other.
+  </p>
+  <p>
+    The shortcut is fast, and it's right most of the time. But it breaks when planets sit near the
+    edges of their signs.
+  </p>
+  <figure class="fig">
+    <img
+      src="/blog/how-to-read-a-synastry-chart/out-of-sign.svg"
+      alt="A planet at 28 degrees Pisces and another at 1 degree Gemini: three signs apart, which looks like a square, but only 63 degrees apart, which is a sextile"
+      width="800" height="340" loading="lazy" decoding="async"
+    />
+    <figcaption>Counting signs says square. The degrees say sextile. Trust the degrees.</figcaption>
+  </figure>
+  <p>
+    Astrologers call this an out-of-sign aspect. 28° Pisces and 1° Gemini are three signs apart,
+    which looks like a square, but they're only 63° apart: a sextile with a 3° orb. When either
+    planet is in the first or last few degrees of its sign, do the subtraction.
+  </p>
+
+  <h2 id="step-5">Step 5: Check the key pairs first</h2>
+  <p>
+    Two charts with ten planets each give you a hundred possible pairs. Traditional synastry readings
+    start with a handful:
+  </p>
+  <ul>
+    <li><strong>Sun–Moon:</strong> read as the core of compatibility, identity meeting emotion.</li>
+    <li><strong>Venus–Mars:</strong> read as attraction and chemistry.</li>
+    <li><strong>Moon–Moon:</strong> read as emotional rhythm and day-to-day comfort.</li>
+    <li><strong>Mercury–Mercury:</strong> read as how easily the two of you talk things through.</li>
+  </ul>
+  <p>
+    Check these pairs in both directions, A's Sun to B's Moon and B's Sun to A's Moon, before you go
+    hunting through the rest of the grid.
+  </p>
+
+  <h2 id="practice">6 practice puzzles</h2>
+  <p>
+    Time to test yourself. Use the steps above and a 6° orb. Each puzzle has a hint and an answer;
+    open them only when you need to. When you've finished, run two real birth charts through a
+    <a href="https://synastrychart.org/">synastry chart calculator like SynastryChart</a> and find
+    the aspects by hand before you look at the lines.
+  </p>
+
+  <h3 id="puzzle-1">Puzzle 1: The shortcut</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Easy</li><li>Sign count</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">One person's Sun is in <strong>Leo</strong>; the other's Moon is in <strong>Sagittarius</strong>. Using the sign count only, what aspect do they form?</p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Count forward from Leo: Virgo, Libra, Scorpio…</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body"><p><strong>A trine.</strong> Leo to Sagittarius is four signs, and both are fire signs.</p></div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-2">Puzzle 2: Degree math</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Easy</li><li>Subtraction</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">Venus at <strong>8° Gemini</strong>, Mars at <strong>10° Libra</strong>. What's the angle, and which aspect is it?</p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Gemini starts at 60°, Libra at 180°.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body"><p><strong>122°, a trine with a 2° orb.</strong> 60 + 8 = 68 and 180 + 10 = 190, so 190 − 68 = 122.</p></div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-3">Puzzle 3: The wrap-around</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Medium</li><li>360° rule</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">Moon at <strong>20° Pisces</strong>, Sun at <strong>18° Taurus</strong>. What aspect do they make?</p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>The raw subtraction comes out over 180°. Go the short way round.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>A sextile, 58° apart with a 2° orb.</strong> Pisces 20° is 350 and Taurus 18° is 48.
+          350 − 48 = 302, which is over 180, so 360 − 302 = 58.
+        </p>
+      </div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-4">Puzzle 4: The trap</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Medium</li><li>Out-of-sign</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">
+      One Mercury is at <strong>29° Aries</strong>, the other at <strong>2° Leo</strong>. The sign
+      count says one thing. What do the degrees say?
+    </p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Aries to Leo is four signs, which suggests a trine. Now do the subtraction.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>A square, 93° apart with a 3° orb.</strong> 29° Aries is 29 and 2° Leo is 122, so
+          122 − 29 = 93. The sign count said trine; it's an out-of-sign square.
+        </p>
+      </div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-5">Puzzle 5: Trick question</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Medium</li><li>Orbs</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">Moon at <strong>5° Cancer</strong>, Venus at <strong>20° Leo</strong>. Which major aspect do they form?</p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body"><p>Work out the angle, then check how far it is from each of the five.</p></div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>None.</strong> 95° and 140° are 45° apart, which is 15° from a sextile and nowhere
+          near the others. (45° is a minor aspect called a semi-square, which most beginners skip.)
+        </p>
+      </div>
+    </details>
+  </div>
+
+  <h3 id="puzzle-6">Puzzle 6: The full grid</h3>
+  <ul class="chips" aria-label="Puzzle details"><li>Hard</li><li>Nine pairs</li></ul>
+  <div class="puzzle">
+    <p class="puzzle-q">
+      Person A has the Sun at <strong>15° Aries</strong>, the Moon at <strong>8° Cancer</strong> and
+      Venus at <strong>22° Taurus</strong>. Person B has the Sun at <strong>13° Leo</strong>, the Moon
+      at <strong>10° Capricorn</strong> and Mars at <strong>20° Scorpio</strong>. With a 6° orb, there
+      are exactly four aspects between them. Find all four.
+    </p>
+    <details class="reveal hint">
+      <summary>Hint</summary>
+      <div class="reveal-body">
+        <p>
+          In degrees, A is Sun 15, Moon 98, Venus 52, and B is Sun 133, Moon 280, Mars 230. Two of the
+          four aspects are oppositions.
+        </p>
+      </div>
+    </details>
+    <details class="reveal answer">
+      <summary>Answer</summary>
+      <div class="reveal-body">
+        <p>
+          <strong>A's Sun trine B's Sun</strong> (118°, 2° orb). <strong>A's Sun square B's
+          Moon</strong> (95°, 5° orb). <strong>A's Moon opposite B's Moon</strong> (178°, 2° orb).
+          <strong>A's Venus opposite B's Mars</strong> (178°, 2° orb).
+        </p>
+        <p>The other five pairs miss every major aspect by more than 6°.</p>
+      </div>
+    </details>
+  </div>
+
+  <h2 id="mistakes">5 mistakes beginners make</h2>
+
+  <h3>1. Forgetting the wrap-around</h3>
+  <p>An angle over 180° is the long way round. Subtract it from 360° every time.</p>
+
+  <h3>2. Trusting the sign count near sign edges</h3>
+  <p>
+    Planets in the first or last few degrees of a sign are where out-of-sign aspects hide. Do the
+    subtraction instead.
+  </p>
+
+  <h3>3. Using huge orbs</h3>
+  <p>
+    Stretch the orbs far enough and nearly every pair becomes an aspect. Keep them modest and
+    consistent, and the strongest contacts stand out.
+  </p>
+
+  <h3>4. Guessing the birth time</h3>
+  <p>
+    The Moon moves about 13° a day, so a wrong birth time can move it into a different aspect, or a
+    different sign. If a time is unknown, treat the Moon's aspects as approximate.
+  </p>
+
+  <h3>5. Reading one aspect on its own</h3>
+  <p>
+    A single square doesn't sum up a relationship. Synastry readers look at the whole pattern: which
+    pairs connect, how tightly, and how the easy and difficult contacts balance out.
+  </p>
+
+  <h2 id="wrap-up">Wrapping up</h2>
+  <p>
+    Signs to degrees, subtract, take the short way round, match the aspect, and double-check anything
+    near a sign edge. That's how to read a synastry chart without memorizing a single chart diagram.
+  </p>
+  <p>
+    If you enjoyed the puzzles, try our <a href="/blog/zodiac-puzzles-with-answers">zodiac
+    puzzles</a> next: seven star-sign brain teasers with the same hint-then-answer format. And for
+    something completely different, today's <a href="/contexto-answer-today">Contexto answer</a> is
+    a puzzle about distance too, just measured in meaning instead of degrees.
+  </p>
+</PostLayout>

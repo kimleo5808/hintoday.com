@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-label="Venus at 42 degrees and Mars at 134 degrees on a wheel, 92 degrees apart, which is a square with a 2 degree orb">
+  <defs>
+    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17c964"/><stop offset="0.26" stop-color="#38b2a0"/>
+      <stop offset="0.58" stop-color="#f2c33c"/><stop offset="0.8" stop-color="#f2934a"/>
+      <stop offset="1" stop-color="#ef6a52"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c0418f"/><stop offset="1" stop-color="#7a1f5c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="800" height="460" rx="24" fill="#f4f6fb"/>
+  <rect x="0.5" y="0.5" width="799" height="459" rx="23.5" fill="none" stroke="#e6e8ef"/>
+  <g font-family="Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="56" font-size="26" font-weight="700" fill="#16181d">Steps 2 and 3: measure the angle, match the aspect</text>
+    <rect x="40" y="70" width="48" height="4" rx="2" fill="url(#spectrum)"/>
+    <circle cx="220" cy="270" r="160" fill="#fff" stroke="#e6e8ef" stroke-width="2"/>
+    <line x1="220.0" y1="122.0" x2="220.0" y2="110.0" stroke="#c9cede" stroke-width="2"/>
+    <text x="254.7" y="145.6" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">ARI</text>
+    <line x1="294.0" y1="141.8" x2="300.0" y2="131.4" stroke="#c9cede" stroke-width="2"/>
+    <text x="314.8" y="180.2" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">TAU</text>
+    <line x1="348.2" y1="196.0" x2="358.6" y2="190.0" stroke="#c9cede" stroke-width="2"/>
+    <text x="349.4" y="240.3" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">GEM</text>
+    <line x1="368.0" y1="270.0" x2="380.0" y2="270.0" stroke="#c9cede" stroke-width="2"/>
+    <text x="349.4" y="309.7" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">CAN</text>
+    <line x1="348.2" y1="344.0" x2="358.6" y2="350.0" stroke="#c9cede" stroke-width="2"/>
+    <text x="314.8" y="369.8" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">LEO</text>
+    <line x1="294.0" y1="398.2" x2="300.0" y2="408.6" stroke="#c9cede" stroke-width="2"/>
+    <text x="254.7" y="404.4" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">VIR</text>
+    <line x1="220.0" y1="418.0" x2="220.0" y2="430.0" stroke="#c9cede" stroke-width="2"/>
+    <text x="185.3" y="404.4" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">LIB</text>
+    <line x1="146.0" y1="398.2" x2="140.0" y2="408.6" stroke="#c9cede" stroke-width="2"/>
+    <text x="125.2" y="369.8" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">SCO</text>
+    <line x1="91.8" y1="344.0" x2="81.4" y2="350.0" stroke="#c9cede" stroke-width="2"/>
+    <text x="90.6" y="309.7" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">SAG</text>
+    <line x1="72.0" y1="270.0" x2="60.0" y2="270.0" stroke="#c9cede" stroke-width="2"/>
+    <text x="90.6" y="240.3" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">CAP</text>
+    <line x1="91.8" y1="196.0" x2="81.4" y2="190.0" stroke="#c9cede" stroke-width="2"/>
+    <text x="125.2" y="180.2" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">AQU</text>
+    <line x1="146.0" y1="141.8" x2="140.0" y2="131.4" stroke="#c9cede" stroke-width="2"/>
+    <text x="185.3" y="145.6" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa0b0">PIS</text>
+    <path d="M284.2 198.7 A96 96 0 0 1 289.1 336.7" stroke="#ef6a52" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <line x1="220" y1="270" x2="284.2" y2="198.7" stroke="#ff7ab6" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <circle cx="284.2" cy="198.7" r="13" fill="#ff7ab6"/>
+    <line x1="220" y1="270" x2="289.1" y2="336.7" stroke="#a0306f" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <circle cx="289.1" cy="336.7" r="13" fill="#a0306f"/>
+    <text x="292.0" y="275.5" text-anchor="middle" font-size="24" font-weight="900" fill="#ef6a52">92°</text>
+    <circle cx="220" cy="270" r="5" fill="#16181d"/>
+    <text x="264.2" y="203.7" text-anchor="end" font-size="16" font-weight="700" fill="#16181d">Venus</text>
+    <text x="269.1" y="342.7" text-anchor="end" font-size="16" font-weight="700" fill="#16181d">Mars</text>
+    <circle cx="452" cy="128" r="16" fill="url(#badge)"/>
+    <text x="452" y="134" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">1</text>
+    <text x="480" y="126" font-size="17" fill="#626878">Venus at 12° Taurus</text>
+    <text x="480" y="150" font-size="21" font-weight="800" fill="#16181d">30 + 12 = 42°</text>
+    <circle cx="452" cy="192" r="16" fill="url(#badge)"/>
+    <text x="452" y="198" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">2</text>
+    <text x="480" y="190" font-size="17" fill="#626878">Mars at 14° Leo</text>
+    <text x="480" y="214" font-size="21" font-weight="800" fill="#16181d">120 + 14 = 134°</text>
+    <circle cx="452" cy="256" r="16" fill="url(#badge)"/>
+    <text x="452" y="262" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">3</text>
+    <text x="480" y="254" font-size="17" fill="#626878">Subtract</text>
+    <text x="480" y="278" font-size="21" font-weight="800" fill="#16181d">134 − 42 = 92°</text>
+    <circle cx="452" cy="320" r="16" fill="url(#badge)"/>
+    <text x="452" y="326" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">4</text>
+    <text x="480" y="318" font-size="17" fill="#626878">Over 180°?</text>
+    <text x="480" y="342" font-size="21" font-weight="800" fill="#16181d">No, so keep 92°</text>
+    <circle cx="452" cy="384" r="16" fill="url(#badge)"/>
+    <text x="452" y="390" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">5</text>
+    <text x="480" y="382" font-size="17" fill="#626878">Nearest aspect</text>
+    <text x="480" y="406" font-size="21" font-weight="800" fill="#16181d">90°: a square, 2° orb</text>
+
+  </g>
+</svg>
