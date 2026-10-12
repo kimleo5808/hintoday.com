@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1746,
+  "date": "2026-10-12",
+  "answer": "Angola",
+  "answerIso2": "ao",
+  "flag": "🇦🇴",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "A",
+    "capital": "Luanda"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Luanda",
+    "population": 30809762,
+    "area": 1246700,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      "Angolan kwanza"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲"
+    },
+    {
+      "name": "Namibia",
+      "iso2": "na",
+      "flag": "🇳🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "gq",
+      "flag": "🇬🇶"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "st",
+      "flag": "🇸🇹"
+    }
+  ],
+  "updatedAt": "2026-10-12T11:31:58.344Z"
+}

@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1943,
+  "date": "2026-10-14",
+  "answer": "psych",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 0,
+    "hasRepeat": false
+  },
+  "updatedAt": "2026-10-12T11:32:19.672Z"
+}

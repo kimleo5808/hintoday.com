@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1219,
+  "nytId": 1317,
+  "date": "2026-10-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STATUS",
+      "words": [
+        "STATE",
+        "SHAPE",
+        "CONDITION",
+        "SITUATION"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TOLERATE",
+      "words": [
+        "HANDLE",
+        "WEATHER",
+        "BEAR",
+        "STAND"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORD SHORTENINGS, OFTEN",
+      "words": [
+        "ABBREVIATION",
+        "NICKNAME",
+        "CONTRACTION",
+        "ELISION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS MADE USING U.S. POSTAL ABBREVIATIONS",
+      "words": [
+        "CALAMARI",
+        "MANDARIN",
+        "ALKYLAMIDE",
+        "MELAMINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-12T11:32:19.833Z"
+}
