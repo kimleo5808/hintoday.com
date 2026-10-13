@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1220,
+  "nytId": 1321,
+  "date": "2026-10-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DISCERNMENT",
+      "words": [
+        "EYE",
+        "SENSE",
+        "TASTE",
+        "FLAIR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FASTEN",
+      "words": [
+        "LASH",
+        "TIE",
+        "HITCH",
+        "TETHER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPORTS CHAMPIONSHIP PRIZES",
+      "words": [
+        "JACKET",
+        "BELT",
+        "RING",
+        "CUP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LOOSE ___",
+      "words": [
+        "LIPS",
+        "CHANGE",
+        "CANNON",
+        "ENDS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-10-13T11:20:31.266Z"
+}

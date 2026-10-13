@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1747,
+  "date": "2026-10-13",
+  "answer": "Oman",
+  "answerIso2": "om",
+  "flag": "🇴🇲",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "O",
+    "capital": "Muscat"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Muscat",
+    "population": 4829483,
+    "area": 309500,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Omani rial"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦"
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Yemen",
+      "iso2": "ye",
+      "flag": "🇾🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    }
+  ],
+  "updatedAt": "2026-10-13T11:20:10.509Z"
+}
