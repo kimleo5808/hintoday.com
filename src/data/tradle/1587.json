@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1587,
+  "date": "2026-10-16",
+  "answer": "Northern Mariana Islands",
+  "answerIso2": "mp",
+  "flag": "🇲🇵",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "firstLetter": "N",
+    "capital": "Saipan",
+    "topExport": "Scrap Iron"
+  },
+  "exports": [
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 25.9
+    },
+    {
+      "name": "Scrap Aluminium",
+      "section": 15,
+      "share": 20.8
+    },
+    {
+      "name": "Compasses",
+      "section": 18,
+      "share": 11.8
+    },
+    {
+      "name": "Trunks and Cases",
+      "section": 8,
+      "share": 6.6
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 5.1
+    },
+    {
+      "name": "Concentrated Milk",
+      "section": 1,
+      "share": 4.5
+    },
+    {
+      "name": "Electrical Transformers",
+      "section": 16,
+      "share": 2.8
+    },
+    {
+      "name": "Animal Food",
+      "section": 4,
+      "share": 2.8
+    },
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 2.8
+    },
+    {
+      "name": "Video and Card Games",
+      "section": 20,
+      "share": 2.2
+    }
+  ],
+  "othersShare": 14.7,
+  "tradePartners": [
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 52
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 13
+    },
+    {
+      "name": "Hong Kong",
+      "iso2": "hk",
+      "flag": "🇭🇰",
+      "share": 6.7
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭",
+      "share": 4.5
+    },
+    {
+      "name": "Chinese Taipei",
+      "iso2": "tw",
+      "flag": "🇹🇼",
+      "share": 3.8
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 3.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-14T09:11:47.340Z"
+}

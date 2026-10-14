@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1221,
+  "nytId": 1330,
+  "date": "2026-10-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HINT",
+      "words": [
+        "SUGGESTION",
+        "FLICKER",
+        "TRACE",
+        "WHIFF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "TENNIS SHOTS",
+      "words": [
+        "SERVE",
+        "SMASH",
+        "SLICE",
+        "VOLLEY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUPERHEROES, WITH \"THE\"",
+      "words": [
+        "THING",
+        "FLASH",
+        "HULK",
+        "PUNISHER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH \"FEE, FI, FO, FUM\"",
+      "words": [
+        "FEED",
+        "FIERY",
+        "FOMENT",
+        "FUMBLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-14T09:12:08.988Z"
+}
