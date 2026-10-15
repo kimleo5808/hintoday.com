@@ -1,0 +1,67 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1749,
+  "date": "2026-10-15",
+  "answer": "Ukraine",
+  "answerIso2": "ua",
+  "flag": "🇺🇦",
+  "hints": {
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "firstLetter": "U",
+    "capital": "Kyiv"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "capital": "Kyiv",
+    "population": 44622516,
+    "area": 603500,
+    "languages": [
+      "Ukrainian"
+    ],
+    "currencies": [
+      "Ukrainian hryvnia"
+    ],
+    "neighbourCount": 7
+  },
+  "neighbours": [
+    {
+      "name": "Belarus",
+      "iso2": "by",
+      "flag": "🇧🇾"
+    },
+    {
+      "name": "Hungary",
+      "iso2": "hu",
+      "flag": "🇭🇺"
+    },
+    {
+      "name": "Moldova",
+      "iso2": "md",
+      "flag": "🇲🇩"
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱"
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "sk",
+      "flag": "🇸🇰"
+    }
+  ],
+  "nearby": [],
+  "updatedAt": "2026-10-15T08:44:37.834Z"
+}

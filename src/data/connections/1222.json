@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1222,
+  "nytId": 1326,
+  "date": "2026-10-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WAYS TO PRESERVE FOOD",
+      "words": [
+        "SMOKE",
+        "DRY",
+        "PICKLE",
+        "CURE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS YOU CAN SCORE IN SPORTS",
+      "words": [
+        "BASKET",
+        "RUN",
+        "GOAL",
+        "TOUCHDOWN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LOWEST PART",
+      "words": [
+        "FOOT",
+        "BASE",
+        "FOUNDATION",
+        "BOTTOM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LOW LANDFORMS WITH A LETTER CHANGED",
+      "words": [
+        "VOLLEY",
+        "CANNON",
+        "FORGE",
+        "RACINE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-15T08:44:59.259Z"
+}

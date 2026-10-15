@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1588,
+  "date": "2026-10-17",
+  "answer": "Egypt",
+  "answerIso2": "eg",
+  "flag": "🇪🇬",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "E",
+    "capital": "Cairo",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 15.6
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 6.1
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 3
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 2.8
+    },
+    {
+      "name": "Citrus",
+      "section": 2,
+      "share": 2.5
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 2.2
+    },
+    {
+      "name": "Hot-Rolled Iron",
+      "section": 15,
+      "share": 1.9
+    },
+    {
+      "name": "Cement",
+      "section": 5,
+      "share": 1.9
+    },
+    {
+      "name": "Copper Wire",
+      "section": 15,
+      "share": 1.7
+    },
+    {
+      "name": "Video Displays",
+      "section": 16,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 60.7,
+  "tradePartners": [
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦",
+      "share": 14.3
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 8.5
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "share": 6
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 5.2
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 4.7
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾",
+      "share": 3.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-15T08:44:37.309Z"
+}
