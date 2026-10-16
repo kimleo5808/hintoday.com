@@ -1,0 +1,64 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1750,
+  "date": "2026-10-16",
+  "answer": "Botswana",
+  "answerIso2": "bw",
+  "flag": "🇧🇼",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "B",
+    "capital": "Gaborone"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Gaborone",
+    "population": 2254126,
+    "area": 582000,
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "currencies": [
+      "Botswana pula"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Namibia",
+      "iso2": "na",
+      "flag": "🇳🇦"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲"
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "zw",
+      "flag": "🇿🇼"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Lesotho",
+      "iso2": "ls",
+      "flag": "🇱🇸"
+    },
+    {
+      "name": "Eswatini",
+      "iso2": "sz",
+      "flag": "🇸🇿"
+    }
+  ],
+  "updatedAt": "2026-10-16T08:40:15.103Z"
+}

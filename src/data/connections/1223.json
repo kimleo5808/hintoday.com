@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1223,
+  "nytId": 1325,
+  "date": "2026-10-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SURFACE IMPERFECTIONS",
+      "words": [
+        "CHIP",
+        "MARK",
+        "NICK",
+        "SCRATCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LANDLOCKED COUNTRIES",
+      "words": [
+        "HUNGARY",
+        "CHAD",
+        "LAOS",
+        "PARAGUAY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "EUROPEAN COUNTRIES MINUS A LETTER",
+      "words": [
+        "HUNGRY",
+        "CYRUS",
+        "SPAN",
+        "BULGARI"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH WORDS FOR \"STYLISH\"",
+      "words": [
+        "HIPPO",
+        "CHICKEN",
+        "COOLIDGE",
+        "SMARTIES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-16T08:40:36.336Z"
+}
