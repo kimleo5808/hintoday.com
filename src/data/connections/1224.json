@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1224,
+  "nytId": 1329,
+  "date": "2026-10-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DIGITAL NOTIFICATIONS",
+      "words": [
+        "PING",
+        "ALERT",
+        "CHIME",
+        "DING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PHOTO",
+      "words": [
+        "SNAP",
+        "STILL",
+        "SHOT",
+        "PRINT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF CRABS",
+      "words": [
+        "KING",
+        "SNOW",
+        "FIDDLER",
+        "HERMIT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LA ___",
+      "words": [
+        "BREA",
+        "PAZ",
+        "BOHÈME",
+        "SCALA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-10-17T08:11:31.722Z"
+}
