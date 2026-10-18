@@ -1,0 +1,53 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1752,
+  "date": "2026-10-18",
+  "answer": "Palau",
+  "answerIso2": "pw",
+  "flag": "🇵🇼",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "firstLetter": "P",
+    "capital": "Ngerulmud"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "Ngerulmud",
+    "population": 17907,
+    "area": 459,
+    "languages": [
+      "English",
+      "Palauan"
+    ],
+    "currencies": [
+      "United States dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Micronesia",
+      "iso2": "fm",
+      "flag": "🇫🇲"
+    },
+    {
+      "name": "Kiribati",
+      "iso2": "ki",
+      "flag": "🇰🇮"
+    },
+    {
+      "name": "Marshall Islands",
+      "iso2": "mh",
+      "flag": "🇲🇭"
+    },
+    {
+      "name": "Nauru",
+      "iso2": "nr",
+      "flag": "🇳🇷"
+    }
+  ],
+  "updatedAt": "2026-10-18T08:27:51.678Z"
+}

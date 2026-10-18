@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1949,
+  "date": "2026-10-20",
+  "answer": "wrest",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of ___; a wrench or twist; distortion.",
+    "nudge": "A key to tune a stringed instrument.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The act of wresting; a wrench or twist; distortion.",
+    "example": "He wrested the remote control from my grasp and changed the channel.",
+    "phonetic": "/ɹɛst/"
+  },
+  "updatedAt": "2026-10-18T08:27:52.894Z"
+}

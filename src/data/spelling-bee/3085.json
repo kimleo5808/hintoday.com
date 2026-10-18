@@ -1,0 +1,564 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3085,
+  "date": "2026-10-18",
+  "displayWeekday": "Sunday",
+  "nytId": 14759,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "d",
+    "e",
+    "j",
+    "n",
+    "o",
+    "t"
+  ],
+  "validLetters": [
+    "i",
+    "d",
+    "e",
+    "j",
+    "n",
+    "o",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "denied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To disallow or reject.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dentin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The hard, dense calcareous material that makes up the bulk of a tooth",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dentition",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The set of natural teeth of an individual",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "detention",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of detaining or the state of being detained.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "died",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stop living; to become dead; to undergo death.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "diet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The food and beverage a person or animal consumes.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dieted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To regulate the food of (someone); to put on a diet.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Dinnertime",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dined",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To eat; to eat dinner or supper.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dinette",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small space within a dwelling, usually alongside a kitchen, used for informal dining; a dining alcove or nook.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dino",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Dinosaur.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A blow, stroke, especially dealt in a fight.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diode",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ditto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "djinn",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "djinni",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eddied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "edit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "edited",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "edition",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "enjoin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "enjoined",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "idiot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "indeed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "indent",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "indented",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "indie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "innie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "intend",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "intended",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually followed by the particle \"to\") To hope; to wish (something, or something to be accomplished); be intent upon",
+      "partOfSpeech": "verb",
+      "definitionBase": "intend"
+    },
+    {
+      "word": "intent",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A purpose; something that is intended.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "intention",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The goal or purpose behind a specific action or set of actions.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "intentioned",
+      "points": 11,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The goal or purpose behind a specific action or set of actions.",
+      "partOfSpeech": "noun",
+      "definitionBase": "intention"
+    },
+    {
+      "word": "into",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To or towards the inside of.",
+      "partOfSpeech": "preposition",
+      "definitionBase": null
+    },
+    {
+      "word": "intone",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "intoned",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iodide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A binary compound of iodine and another element or radical.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "iodine",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "jinn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(Muslim demonology) A genie and descendant of the jann, normally invisible to the human eye, but who may also appear…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "jinni",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(Muslim demonology) A genie and descendant of the jann, normally invisible to the human eye, but who may also appear…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "join",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An intersection of piping or wiring; an interconnect.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "joined",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "joint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "jointed",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nineteen",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nite",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "notion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "onion",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tide",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The periodic change of the sea level, particularly when caused by the gravitational influence of the sun and the moon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tided",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The periodic change of the sea level, particularly when caused by the gravitational influence of the sun and the moon.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tide"
+    },
+    {
+      "word": "tidied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make tidy; to neaten.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tied",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To twist (a string, rope, or the like) around itself securely.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A spike or point on an implement or tool, especially a prong of a fork or a tooth of a comb.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tined",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A spike or point on an implement or tool, especially a prong of a fork or a tooth of a comb.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tine"
+    },
+    {
+      "word": "tinned",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To place into a tin in order to preserve.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A slight coloring.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tinted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To shade, to color.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "toonie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 59,
+  "totalPoints": 300,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-10-18T08:28:21.183Z"
+}

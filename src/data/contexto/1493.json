@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1493,
+  "date": "2026-10-20",
+  "answer": "ability",
+  "lemma": "ability",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Suitableness.",
+    "letters": 7,
+    "firstLetter": "A",
+    "nudge": "The quality or state of being able; capacity to do or of doing something; having the necessary power."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "aptitude",
+    "cleverness",
+    "dexterity",
+    "talent"
+  ],
+  "updatedAt": "2026-10-18T08:27:50.478Z"
+}

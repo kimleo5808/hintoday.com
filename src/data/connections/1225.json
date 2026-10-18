@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1225,
+  "nytId": 1333,
+  "date": "2026-10-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PLACES TO STORE CLOTHES",
+      "words": [
+        "CHEST",
+        "BUREAU",
+        "TRUNK",
+        "WARDROBE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT COME IN STICKS",
+      "words": [
+        "BUTTER",
+        "DEODORANT",
+        "DYNAMITE",
+        "INCENSE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMOUS PERFUMES",
+      "words": [
+        "ANGEL",
+        "COCO",
+        "OBSESSION",
+        "OPIUM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH THINGS THAT CLOUD THE AIR",
+      "words": [
+        "HAZEL",
+        "MISTER",
+        "FOGERTY",
+        "VAPORETTO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-18T08:27:53.069Z"
+}
