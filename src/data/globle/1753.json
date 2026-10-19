@@ -1,0 +1,128 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1753,
+  "date": "2026-10-19",
+  "answer": "China",
+  "answerIso2": "cn",
+  "flag": "🇨🇳",
+  "hints": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "firstLetter": "C",
+    "capital": "Beijing"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Beijing",
+    "population": 1392730000,
+    "area": 9706961,
+    "languages": [
+      "Chinese"
+    ],
+    "currencies": [
+      "Chinese yuan"
+    ],
+    "neighbourCount": 16
+  },
+  "neighbours": [
+    {
+      "name": "Afghanistan",
+      "iso2": "af",
+      "flag": "🇦🇫"
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "bt",
+      "flag": "🇧🇹"
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "Hong Kong",
+      "iso2": "hk",
+      "flag": "🇭🇰"
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳"
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "kz",
+      "flag": "🇰🇿"
+    },
+    {
+      "name": "Nepal",
+      "iso2": "np",
+      "flag": "🇳🇵"
+    },
+    {
+      "name": "North Korea",
+      "iso2": "kp",
+      "flag": "🇰🇵"
+    },
+    {
+      "name": "Kyrgyzstan",
+      "iso2": "kg",
+      "flag": "🇰🇬"
+    },
+    {
+      "name": "Laos",
+      "iso2": "la",
+      "flag": "🇱🇦"
+    },
+    {
+      "name": "Macau",
+      "iso2": "mo",
+      "flag": "🇲🇴"
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "mn",
+      "flag": "🇲🇳"
+    },
+    {
+      "name": "Pakistan",
+      "iso2": "pk",
+      "flag": "🇵🇰"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "tj",
+      "flag": "🇹🇯"
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "vn",
+      "flag": "🇻🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵"
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷"
+    },
+    {
+      "name": "Taiwan",
+      "iso2": "tw",
+      "flag": "🇹🇼"
+    }
+  ],
+  "updatedAt": "2026-10-19T09:29:16.862Z"
+}

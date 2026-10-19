@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1494,
+  "date": "2026-10-21",
+  "answer": "flash",
+  "lemma": "flash",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A device that produces a short ___ of light to help illuminate a scene, mostly for night-time or indoors photography.",
+    "letters": 5,
+    "firstLetter": "F",
+    "nudge": "A sudden, short, temporary burst of light."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "gleam",
+    "glint",
+    "molding flash",
+    "moulding flash"
+  ],
+  "updatedAt": "2026-10-19T09:29:14.669Z"
+}

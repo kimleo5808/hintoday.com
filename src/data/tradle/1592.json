@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1592,
+  "date": "2026-10-21",
+  "answer": "Denmark",
+  "answerIso2": "dk",
+  "flag": "🇩🇰",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "D",
+    "capital": "Copenhagen",
+    "topExport": "Packaged Medicaments"
+  },
+  "exports": [
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 12.3
+    },
+    {
+      "name": "Vaccines, blood, antisera, toxins and cultures",
+      "section": 6,
+      "share": 3.4
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.6
+    },
+    {
+      "name": "Pig Meat",
+      "section": 1,
+      "share": 2.5
+    },
+    {
+      "name": "Cheese",
+      "section": 1,
+      "share": 2.1
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 1.7
+    },
+    {
+      "name": "Enzymes",
+      "section": 6,
+      "share": 1.6
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 1.5
+    },
+    {
+      "name": "Pigs",
+      "section": 1,
+      "share": 1.5
+    },
+    {
+      "name": "Hormones",
+      "section": 6,
+      "share": 1.2
+    }
+  ],
+  "othersShare": 69.6,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 13.2
+    },
+    {
+      "name": "Sweden",
+      "iso2": "se",
+      "flag": "🇸🇪",
+      "share": 9.9
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 8.2
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 5.9
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 5.3
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-19T09:29:15.980Z"
+}

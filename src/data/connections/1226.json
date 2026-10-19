@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1226,
+  "nytId": 1327,
+  "date": "2026-10-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SEETHE",
+      "words": [
+        "RAVE",
+        "STEAM",
+        "FUME",
+        "BOIL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ALL TALK",
+      "words": [
+        "HOT AIR",
+        "WIND",
+        "GAS",
+        "BLATHER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "\"MC\" THINGS AT MCDONALD'S",
+      "words": [
+        "MUFFIN",
+        "FLURRY",
+        "RIB",
+        "NUGGETS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN BIRDS",
+      "words": [
+        "MOHAWK",
+        "BALLOON",
+        "ALIBIS",
+        "ESCROW"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-19T09:31:23.960Z"
+}

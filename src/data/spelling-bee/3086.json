@@ -1,0 +1,312 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3086,
+  "date": "2026-10-19",
+  "displayWeekday": "Monday",
+  "nytId": 17557,
+  "editor": "Sam Ezersky",
+  "centerLetter": "h",
+  "outerLetters": [
+    "e",
+    "g",
+    "i",
+    "l",
+    "n",
+    "w"
+  ],
+  "validLetters": [
+    "h",
+    "e",
+    "g",
+    "i",
+    "l",
+    "n",
+    "w"
+  ],
+  "answers": [
+    {
+      "word": "ghee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "heel",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The rear part of the foot, where it joins the leg.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "heeling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The rear part of the foot, where it joins the leg.",
+      "partOfSpeech": "noun",
+      "definitionBase": "heel"
+    },
+    {
+      "word": "heinie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hell",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "henge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hewing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hewn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "high",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A high point or position, literally or figuratively; an elevated place; a superior region; a height; the sky; heaven.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An elevated location smaller than a mountain.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hilling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An elevated location smaller than a mountain.",
+      "partOfSpeech": "noun",
+      "definitionBase": "hill"
+    },
+    {
+      "word": "hinge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A jointed or flexible device that allows the pivoting of a door etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hinging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A jointed or flexible device that allows the pivoting of a door etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": "hinge"
+    },
+    {
+      "word": "neigh",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neighing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nigh",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "weigh",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To determine the weight of an object.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "weighing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To determine the weight of an object.",
+      "partOfSpeech": "verb",
+      "definitionBase": "weigh"
+    },
+    {
+      "word": "whee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An expression of pleasure or enjoyment, mostly from rapid physical motion.",
+      "partOfSpeech": "interjection",
+      "definitionBase": null
+    },
+    {
+      "word": "wheel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A circular device capable of rotating on its axis, facilitating movement or transportation or performing labour in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "wheelie",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "wheeling",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A circular device capable of rotating on its axis, facilitating movement or transportation or performing labour in…",
+      "partOfSpeech": "noun",
+      "definitionBase": "wheel"
+    },
+    {
+      "word": "when",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The time at which something happens.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "whew",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "while",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An uncertain duration of time, a period of time.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "whiling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "whine",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "whinge",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "whingeing",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "whinging",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "whining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 31,
+  "totalPoints": 153,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-10-19T09:33:29.140Z"
+}
