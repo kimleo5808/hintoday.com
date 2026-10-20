@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1951,
+  "date": "2026-10-22",
+  "answer": "reset",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "updatedAt": "2026-10-20T09:02:39.258Z"
+}

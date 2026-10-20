@@ -1,0 +1,195 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3087,
+  "date": "2026-10-20",
+  "displayWeekday": "Tuesday",
+  "nytId": 24073,
+  "editor": "Sam Ezersky",
+  "centerLetter": "h",
+  "outerLetters": [
+    "c",
+    "i",
+    "k",
+    "m",
+    "n",
+    "u"
+  ],
+  "validLetters": [
+    "h",
+    "c",
+    "i",
+    "k",
+    "m",
+    "n",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "chic",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Good form; style.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "chichi",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chick",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The bottom of a face, (specifically) the typically jutting jawline below the mouth.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "chuck",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Meat from the shoulder of a cow or other animal.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "chum",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chunk",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cinch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hick",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hunch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hunk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large or dense piece of something.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "inch",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "kimchi",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "much",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "munch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "munchkin",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nunchuck",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nunchuk",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 18,
+  "totalPoints": 79,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-10-20T09:02:46.902Z"
+}

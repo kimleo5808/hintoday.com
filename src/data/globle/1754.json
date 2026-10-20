@@ -1,0 +1,95 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1754,
+  "date": "2026-10-20",
+  "answer": "Iraq",
+  "answerIso2": "iq",
+  "flag": "🇮🇶",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "I",
+    "capital": "Baghdad"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Baghdad",
+    "population": 38433600,
+    "area": 438317,
+    "languages": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "currencies": [
+      "Iraqi dinar"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    },
+    {
+      "name": "Jordan",
+      "iso2": "jo",
+      "flag": "🇯🇴"
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "kw",
+      "flag": "🇰🇼"
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦"
+    },
+    {
+      "name": "Syria",
+      "iso2": "sy",
+      "flag": "🇸🇾"
+    },
+    {
+      "name": "Türkiye",
+      "iso2": "tr",
+      "flag": "🇹🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    }
+  ],
+  "updatedAt": "2026-10-20T09:02:37.738Z"
+}

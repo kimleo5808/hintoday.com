@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1227,
+  "nytId": 1328,
+  "date": "2026-10-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FINISH",
+      "words": [
+        "WRAP",
+        "CLOSE",
+        "STOP",
+        "END"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LACKEY",
+      "words": [
+        "POODLE",
+        "MINION",
+        "PUPPET",
+        "STOOGE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MUSTACHES",
+      "words": [
+        "CHEVRON",
+        "PENCIL",
+        "WALRUS",
+        "HORSESHOE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF DISNEY CHARACTERS",
+      "words": [
+        "DOCK",
+        "BELL",
+        "MINI",
+        "ARIAL"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-10-20T09:02:39.444Z"
+}
