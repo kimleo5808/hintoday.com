@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1496,
+  "date": "2026-10-23",
+  "answer": "goal",
+  "lemma": "goal",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A result that one is attempting to achieve.",
+    "letters": 4,
+    "firstLetter": "G",
+    "nudge": "In many sports, an area into which the players attempt to put an object."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "ambition",
+    "aspiration",
+    "objective",
+    "purpose"
+  ],
+  "updatedAt": "2026-10-21T09:01:54.126Z"
+}

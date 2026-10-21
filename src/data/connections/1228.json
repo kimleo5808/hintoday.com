@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1228,
+  "nytId": 1335,
+  "date": "2026-10-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CLASSIC CHILDREN'S GAMES",
+      "words": [
+        "LEAPFROG",
+        "HOT POTATO",
+        "DUCK DUCK GOOSE",
+        "MUSICAL CHAIRS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IMPORTANT PERSON",
+      "words": [
+        "ALPHA DOG",
+        "BIG CHEESE",
+        "TOP BANANA",
+        "HEAVYWEIGHT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FAMOUS PAINTINGS",
+      "words": [
+        "SUNFLOWERS",
+        "AMERICAN GOTHIC",
+        "CAMPBELL'S SOUP CAN",
+        "THE SCREAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DOUBLE MISNOMERS (NEITHER WORD IS AN ACCURATE DESCRIPTION)",
+      "words": [
+        "ENGLISH HORN",
+        "SWEETBREAD",
+        "MANTIS SHRIMP",
+        "GRAPE-NUTS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-21T09:01:56.997Z"
+}

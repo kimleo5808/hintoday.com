@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1594,
+  "date": "2026-10-23",
+  "answer": "Belize",
+  "answerIso2": "bz",
+  "flag": "🇧🇿",
+  "hints": {
+    "continent": "Americas",
+    "region": "Central America",
+    "firstLetter": "B",
+    "capital": "Belmopan",
+    "topExport": "Raw Sugar"
+  },
+  "exports": [
+    {
+      "name": "Raw Sugar",
+      "section": 4,
+      "share": 23.9
+    },
+    {
+      "name": "Bananas",
+      "section": 2,
+      "share": 13.3
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 13
+    },
+    {
+      "name": "Molasses",
+      "section": 4,
+      "share": 6.4
+    },
+    {
+      "name": "Fruit Juice",
+      "section": 4,
+      "share": 4.7
+    },
+    {
+      "name": "Rolled Tobacco",
+      "section": 4,
+      "share": 3.5
+    },
+    {
+      "name": "Crustaceans",
+      "section": 1,
+      "share": 3.5
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.9
+    },
+    {
+      "name": "Bran",
+      "section": 4,
+      "share": 1.7
+    },
+    {
+      "name": "Molluscs",
+      "section": 1,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 25.5,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 26.1
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 16.9
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 9.4
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "iso2": "ci",
+      "flag": "🇨🇮",
+      "share": 5.7
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "tt",
+      "flag": "🇹🇹",
+      "share": 4.4
+    },
+    {
+      "name": "Honduras",
+      "iso2": "hn",
+      "flag": "🇭🇳",
+      "share": 3.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-21T09:01:55.014Z"
+}
