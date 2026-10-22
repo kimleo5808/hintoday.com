@@ -1,0 +1,89 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1756,
+  "date": "2026-10-22",
+  "answer": "Uganda",
+  "answerIso2": "ug",
+  "flag": "🇺🇬",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "U",
+    "capital": "Kampala"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Kampala",
+    "population": 42723139,
+    "area": 241550,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      "Ugandan shilling"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    },
+    {
+      "name": "Rwanda",
+      "iso2": "rw",
+      "flag": "🇷🇼"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "tz",
+      "flag": "🇹🇿"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "mg",
+      "flag": "🇲🇬"
+    }
+  ],
+  "updatedAt": "2026-10-22T09:04:06.494Z"
+}

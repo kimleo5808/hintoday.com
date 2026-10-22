@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1229,
+  "nytId": 1336,
+  "date": "2026-10-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS TO BE GRASPED",
+      "words": [
+        "GRIP",
+        "HANDLE",
+        "KNOB",
+        "HILT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF SCULPTURES",
+      "words": [
+        "MOBILE",
+        "RELIEF",
+        "BUST",
+        "STATUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AMERICAN FOOTBALL POSITIONS",
+      "words": [
+        "SAFETY",
+        "END",
+        "TACKLE",
+        "GUARD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF BEDDING",
+      "words": [
+        "COMFORT",
+        "BLANK",
+        "PILL",
+        "SHE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-22T09:04:08.231Z"
+}

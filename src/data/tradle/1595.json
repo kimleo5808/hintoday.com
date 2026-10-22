@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1595,
+  "date": "2026-10-24",
+  "answer": "South Sudan",
+  "answerIso2": "ss",
+  "flag": "🇸🇸",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "S",
+    "capital": "Juba",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 78.3
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 13.8
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 4.3
+    },
+    {
+      "name": "Dried/Salted/Smoked/Brined Fish",
+      "section": 1,
+      "share": 0.8
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 0.5
+    },
+    {
+      "name": "Insect Resins",
+      "section": 2,
+      "share": 0.5
+    },
+    {
+      "name": "Wood Charcoal",
+      "section": 9,
+      "share": 0.4
+    },
+    {
+      "name": "Plastic Building Materials",
+      "section": 7,
+      "share": 0.2
+    },
+    {
+      "name": "Cereal Flours",
+      "section": 2,
+      "share": 0.1
+    },
+    {
+      "name": "Sawn Wood",
+      "section": 9,
+      "share": 0.1
+    }
+  ],
+  "othersShare": 1,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 59.2
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 31.1
+    },
+    {
+      "name": "Uganda",
+      "iso2": "ug",
+      "flag": "🇺🇬",
+      "share": 6.8
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 1.8
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 0.3
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 0.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-22T09:04:06.039Z"
+}
