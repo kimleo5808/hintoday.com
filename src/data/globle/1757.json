@@ -1,0 +1,62 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1757,
+  "date": "2026-10-23",
+  "answer": "Dominica",
+  "answerIso2": "dm",
+  "flag": "🇩🇲",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "D",
+    "capital": "Roseau"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Roseau",
+    "population": 71625,
+    "area": 751,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Eastern Caribbean dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "do",
+      "flag": "🇩🇴"
+    },
+    {
+      "name": "Grenada",
+      "iso2": "gd",
+      "flag": "🇬🇩"
+    }
+  ],
+  "updatedAt": "2026-10-23T08:58:58.309Z"
+}

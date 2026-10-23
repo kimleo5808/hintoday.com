@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1954,
+  "date": "2026-10-25",
+  "answer": "dress",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "updatedAt": "2026-10-23T08:58:59.919Z"
+}

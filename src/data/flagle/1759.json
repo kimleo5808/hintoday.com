@@ -1,0 +1,84 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1759,
+  "date": "2026-10-25",
+  "answer": "Tokelau",
+  "answerIso2": "tk",
+  "flag": "🇹🇰",
+  "flagSvg": "/flags/tk.svg",
+  "colours": [
+    {
+      "hex": "#00247d",
+      "name": "Navy"
+    },
+    {
+      "hex": "#fed100",
+      "name": "Gold"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Navy, Gold and White",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "T",
+    "capital": "Fakaofo"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Fakaofo",
+    "population": 1411,
+    "area": 12,
+    "languages": [
+      "English",
+      "Samoan",
+      "Tokelauan"
+    ],
+    "currencies": [
+      "New Zealand dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "American Samoa",
+      "iso2": "as",
+      "flag": "🇦🇸"
+    },
+    {
+      "name": "Cook Islands",
+      "iso2": "ck",
+      "flag": "🇨🇰"
+    },
+    {
+      "name": "Niue",
+      "iso2": "nu",
+      "flag": "🇳🇺"
+    },
+    {
+      "name": "Pitcairn Islands",
+      "iso2": "pn",
+      "flag": "🇵🇳"
+    },
+    {
+      "name": "French Polynesia",
+      "iso2": "pf",
+      "flag": "🇵🇫"
+    },
+    {
+      "name": "Tonga",
+      "iso2": "to",
+      "flag": "🇹🇴"
+    }
+  ],
+  "outline": {
+    "path": "M78.5,79L78.3,79.8L77.9,80.4L77.2,80.3L76.8,79.7L76.7,79.3L76.6,79.3L76.4,78.9L76.2,76.9L75.9,75.8L76.2,75.4L76.3,75L76.7,74.6L77.2,74.3L77.7,74.5L78,75L78.3,76.3L78.3,77L78.4,77.4L78.5,79ZM2,4.1L1.4,4.1L0.9,3.5L0.1,1.5L0,0.8L0.4,0L1,0L1.4,0.3L2,1.6L2.2,3.3L2,4.1ZM153.5,99.6L153,100L152.4,99.7L151.6,96.9L151.7,96L152.3,95.7L153,95.9L153.4,96.4L153.9,97.8L153.5,99.6Z",
+    "viewBox": "0 0 153.9 100"
+  },
+  "updatedAt": "2026-10-23T08:58:59.379Z"
+}

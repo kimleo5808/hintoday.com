@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1596,
+  "date": "2026-10-25",
+  "answer": "Nicaragua",
+  "answerIso2": "ni",
+  "flag": "🇳🇮",
+  "hints": {
+    "continent": "Americas",
+    "region": "Central America",
+    "firstLetter": "N",
+    "capital": "Managua",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 17
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 11.6
+    },
+    {
+      "name": "Knit T-shirts",
+      "section": 11,
+      "share": 11.4
+    },
+    {
+      "name": "Coffee",
+      "section": 2,
+      "share": 6.6
+    },
+    {
+      "name": "Rolled Tobacco",
+      "section": 4,
+      "share": 5.3
+    },
+    {
+      "name": "Bovine Meat",
+      "section": 1,
+      "share": 5.1
+    },
+    {
+      "name": "Knit Sweaters",
+      "section": 11,
+      "share": 4.3
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 4.1
+    },
+    {
+      "name": "Frozen Bovine Meat",
+      "section": 1,
+      "share": 3.6
+    },
+    {
+      "name": "Raw Sugar",
+      "section": 4,
+      "share": 2.7
+    }
+  ],
+  "othersShare": 28.3,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 46.8
+    },
+    {
+      "name": "Mexico",
+      "iso2": "mx",
+      "flag": "🇲🇽",
+      "share": 11.6
+    },
+    {
+      "name": "Canada",
+      "iso2": "ca",
+      "flag": "🇨🇦",
+      "share": 6.5
+    },
+    {
+      "name": "El Salvador",
+      "iso2": "sv",
+      "flag": "🇸🇻",
+      "share": 5.6
+    },
+    {
+      "name": "Senegal",
+      "iso2": "sn",
+      "flag": "🇸🇳",
+      "share": 4.4
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 3.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-23T08:58:57.915Z"
+}

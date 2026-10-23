@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1230,
+  "nytId": 1339,
+  "date": "2026-10-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FORTHRIGHT",
+      "words": [
+        "DIRECT",
+        "VOCAL",
+        "OPEN",
+        "FRANK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS YOU INSTALL ON A COMPUTER",
+      "words": [
+        "EXTENSION",
+        "DRIVER",
+        "UPDATE",
+        "PLUGIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "QUANTITIES IN A FORMULA FOR POWER",
+      "words": [
+        "POWER",
+        "DISTANCE",
+        "TIME",
+        "FORCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ TAP",
+      "words": [
+        "LOVE",
+        "SPINAL",
+        "PHONE",
+        "DOUBLE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-10-23T08:59:00.112Z"
+}
