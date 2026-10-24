@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1231,
+  "nytId": 1338,
+  "date": "2026-10-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF STRIPS",
+      "words": [
+        "COMIC",
+        "BACON",
+        "FILM",
+        "MÖBIUS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS ON STICKS",
+      "words": [
+        "SPARKLER",
+        "POPSICLE",
+        "HOBBY HORSE",
+        "PINWHEEL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ONLINE AD FORMATS",
+      "words": [
+        "POP-UP",
+        "BANNER",
+        "INTERSTITIAL",
+        "OVERLAY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ BAR",
+      "words": [
+        "SALAD",
+        "CANDY",
+        "SPACE",
+        "SPORTS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-10-24T08:32:58.026Z"
+}

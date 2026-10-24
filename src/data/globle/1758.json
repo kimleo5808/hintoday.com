@@ -1,0 +1,69 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1758,
+  "date": "2026-10-24",
+  "answer": "Morocco",
+  "answerIso2": "ma",
+  "flag": "🇲🇦",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "M",
+    "capital": "Rabat"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Rabat",
+    "population": 36029138,
+    "area": 446550,
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "currencies": [
+      "Moroccan dirham"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Algeria",
+      "iso2": "dz",
+      "flag": "🇩🇿"
+    },
+    {
+      "name": "Western Sahara",
+      "iso2": "eh",
+      "flag": "🇪🇭"
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬"
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "sd",
+      "flag": "🇸🇩"
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "tn",
+      "flag": "🇹🇳"
+    }
+  ],
+  "updatedAt": "2026-10-24T08:32:55.983Z"
+}
