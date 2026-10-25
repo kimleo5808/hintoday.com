@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1232,
+  "nytId": 1343,
+  "date": "2026-10-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STEAL",
+      "words": [
+        "POCKET",
+        "PALM",
+        "SWIPE",
+        "BOOST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PASTA SHAPES",
+      "words": [
+        "WAGON WHEEL",
+        "ELBOW",
+        "SHELL",
+        "BOW TIE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FICTIONAL TOMS",
+      "words": [
+        "THUMB",
+        "SWIFT",
+        "SAWYER",
+        "RIPLEY"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT CAN BE SNAPPED",
+      "words": [
+        "GLOW STICK",
+        "FOOTBALL",
+        "FINGERS",
+        "RUBBER BAND"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-25T08:51:50.336Z"
+}

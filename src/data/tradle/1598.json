@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1598,
+  "date": "2026-10-27",
+  "answer": "Moldova",
+  "answerIso2": "md",
+  "flag": "🇲🇩",
+  "hints": {
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "firstLetter": "M",
+    "capital": "Chișinău",
+    "topExport": "Insulated Wire"
+  },
+  "exports": [
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 12.9
+    },
+    {
+      "name": "Sunflower Seeds",
+      "section": 2,
+      "share": 7.4
+    },
+    {
+      "name": "Wheat",
+      "section": 2,
+      "share": 5.9
+    },
+    {
+      "name": "Wine",
+      "section": 4,
+      "share": 3.6
+    },
+    {
+      "name": "Hot-Rolled Iron Bars",
+      "section": 15,
+      "share": 3.2
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 3.2
+    },
+    {
+      "name": "Seed Oils",
+      "section": 3,
+      "share": 3
+    },
+    {
+      "name": "Non-Knit Women's Coats",
+      "section": 11,
+      "share": 2.4
+    },
+    {
+      "name": "Fruit Juice",
+      "section": 4,
+      "share": 2.3
+    },
+    {
+      "name": "Seats",
+      "section": 20,
+      "share": 2.1
+    }
+  ],
+  "othersShare": 54,
+  "tradePartners": [
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴",
+      "share": 29.3
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "ua",
+      "flag": "🇺🇦",
+      "share": 7.9
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 5.9
+    },
+    {
+      "name": "Czechia",
+      "iso2": "cz",
+      "flag": "🇨🇿",
+      "share": 5.6
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 4.8
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 4.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-25T08:51:48.417Z"
+}

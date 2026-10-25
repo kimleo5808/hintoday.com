@@ -1,0 +1,74 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1759,
+  "date": "2026-10-25",
+  "answer": "Lebanon",
+  "answerIso2": "lb",
+  "flag": "🇱🇧",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "L",
+    "capital": "Beirut"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Beirut",
+    "population": 6848925,
+    "area": 10452,
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currencies": [
+      "Lebanese pound"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    },
+    {
+      "name": "Syria",
+      "iso2": "sy",
+      "flag": "🇸🇾"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    }
+  ],
+  "updatedAt": "2026-10-25T08:51:48.882Z"
+}
