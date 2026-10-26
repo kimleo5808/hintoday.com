@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1233,
+  "nytId": 1331,
+  "date": "2026-10-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RESPONSES TO \"HOW ARE YOU?\"",
+      "words": [
+        "CHILLING",
+        "MANAGING",
+        "SAME OLD",
+        "NOT BAD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF MATS",
+      "words": [
+        "WELCOME",
+        "YOGA",
+        "PRAYER",
+        "WRESTLING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "AKC DOG BREED GROUPS",
+      "words": [
+        "TOY",
+        "SPORTING",
+        "HOUND",
+        "HERDING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HORROR MOVIES WITH LAST LETTER CHANGED",
+      "words": [
+        "HALLOWEEK",
+        "JAWN",
+        "PSYCHS",
+        "HOSTED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-26T09:33:12.647Z"
+}

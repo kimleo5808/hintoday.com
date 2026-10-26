@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1501,
+  "date": "2026-10-28",
+  "answer": "fox",
+  "lemma": "fox",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A red ___, small carnivore (Vulpes vulpes), related to dogs and wolves, with red or silver fur and a bushy tail.",
+    "letters": 3,
+    "firstLetter": "F",
+    "nudge": "Any of numerous species of small wild canids resembling the red ___. In the taxonomy they form the tribe Vulpini within the family Canidae, consisting of nine genera (see the Wikipedia article on the ___)."
+  },
+  "stats": {
+    "letters": 3,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "tod"
+  ],
+  "updatedAt": "2026-10-26T09:33:09.318Z"
+}

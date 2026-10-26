@@ -1,0 +1,420 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3093,
+  "date": "2026-10-26",
+  "displayWeekday": "Monday",
+  "nytId": 21324,
+  "editor": "Sam Ezersky",
+  "centerLetter": "l",
+  "outerLetters": [
+    "g",
+    "h",
+    "i",
+    "n",
+    "t",
+    "y"
+  ],
+  "validLetters": [
+    "l",
+    "g",
+    "h",
+    "i",
+    "n",
+    "t",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "giggling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To laugh gently or in a high-pitched voice; to laugh in a silly or giddy way.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "giggly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Prone to giggling.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "gill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(animal anatomy) a breathing organ of fish and other aquatic animals",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gilling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To remove the gills from a fish as part of gutting and cleaning it",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cover with a thin layer of gold; to cover with gold leaf.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "glint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A short flash of light.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "glinting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To flash or gleam briefly.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "highlight",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An area or a spot in a drawing, painting, or photograph that is strongly illuminated.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "highlighting",
+      "points": 12,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make prominent; emphasize.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "highly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In a high or esteemed manner.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "hill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hilling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To form into a heap or mound.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "hilly",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of a landscape) Abundant in hills; having many hills.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "hilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The handle of a sword, consisting of grip, guard, and pommel, designed to facilitate use of the blade and afford…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "illy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "light",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Visible electromagnetic radiation. The human eye can typically detect radiation (light) in the wavelength range of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lighting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To start (a fire).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lightly",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In a light manner.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "lightning",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flash of light produced by short-duration, high-voltage discharge of electricity within a cloud, between clouds…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Animated, brisk motion; spirited rhythm; sprightliness.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lilting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To do something rhythmically, with animation and quickness, usually of music.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lily",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lining",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "linty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lying",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "niggling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "niggly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nightlight",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nightly",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ninthly",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "thinly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tightly",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tiling",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A regularly-shaped slab of clay or other material, affixed to cover or decorate a surface, as in a roof-tile, glazed…",
+      "partOfSpeech": "noun",
+      "definitionBase": "tile"
+    },
+    {
+      "word": "till",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tilling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Until; to, up to; as late as (a given time).",
+      "partOfSpeech": "preposition",
+      "definitionBase": "till"
+    },
+    {
+      "word": "tilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tilth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tilting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To slope or incline (something); to slant.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tingling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To feel a prickling or mildly stinging sensation.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tingly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Producing or feeling tingles.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "tinily",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "titling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To assign a title to; to entitle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 43,
+  "totalPoints": 245,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-10-26T09:33:25.749Z"
+}
