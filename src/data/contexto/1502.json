@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1502,
+  "date": "2026-10-29",
+  "answer": "barn",
+  "lemma": "barn",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A building, often found on a farm, used for storage or keeping animals such as cattle.",
+    "letters": 4,
+    "firstLetter": "B",
+    "nudge": "A unit of surface area equal to 10−28 square metres."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "bairn"
+  ],
+  "updatedAt": "2026-10-27T09:30:11.079Z"
+}

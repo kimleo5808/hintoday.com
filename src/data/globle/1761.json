@@ -1,0 +1,93 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1761,
+  "date": "2026-10-27",
+  "answer": "Guinea",
+  "answerIso2": "gn",
+  "flag": "🇬🇳",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "G",
+    "capital": "Conakry"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Conakry",
+    "population": 12414318,
+    "area": 245857,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "Guinean franc"
+    ],
+    "neighbourCount": 6
+  },
+  "neighbours": [
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    },
+    {
+      "name": "Liberia",
+      "iso2": "lr",
+      "flag": "🇱🇷"
+    },
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱"
+    },
+    {
+      "name": "Senegal",
+      "iso2": "sn",
+      "flag": "🇸🇳"
+    },
+    {
+      "name": "Sierra Leone",
+      "iso2": "sl",
+      "flag": "🇸🇱"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Mauritania",
+      "iso2": "mr",
+      "flag": "🇲🇷"
+    }
+  ],
+  "updatedAt": "2026-10-27T09:30:12.514Z"
+}

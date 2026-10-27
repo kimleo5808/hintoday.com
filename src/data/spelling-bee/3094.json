@@ -1,0 +1,294 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3094,
+  "date": "2026-10-27",
+  "displayWeekday": "Tuesday",
+  "nytId": 19496,
+  "editor": "Sam Ezersky",
+  "centerLetter": "a",
+  "outerLetters": [
+    "e",
+    "h",
+    "n",
+    "o",
+    "p",
+    "y"
+  ],
+  "validLetters": [
+    "a",
+    "e",
+    "h",
+    "n",
+    "o",
+    "p",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "aeon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(preferred spelling, with æon) A spirit being emanating from the Godhead.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ahoy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An utterance of this interjection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "annoy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A feeling of discomfort or vexation caused by what one dislikes.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "anon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Straight away; at once.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "anyhoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Anyhow",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "anyone",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any person; anybody.",
+      "partOfSpeech": "pronoun",
+      "definitionBase": null
+    },
+    {
+      "word": "apnea",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The cessation of breathing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "happen",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To occur or take place.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "happy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A happy event, thing, person, etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "heap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A crowd; a throng; a multitude or great number of people.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "henna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shrub, Lawsonia inermis, having fragrant reddish flowers",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hyena",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of the medium-sized to large feliform carnivores of the subfamily Hyaeninae (genera Hyaena and Crocuta), native…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "naan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of round, flat bread baked in a tandoor popular in South and Central Asian cuisine.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nana",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A banana",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nanny",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A child's nurse.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nape",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The back part of the neck.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "neap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The tongue or pole of a cart or other vehicle drawn by two animals.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "paean",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A chant or song, especially a hymn of thanksgiving for deliverance or victory, to Apollo or sometimes another god or…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pane",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An individual sheet of glass in a window, door, etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "papa",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Dad, daddy, father; a familiar or old-fashioned term of address to one’s father.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "papaya",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tropical American evergreen tree, Carica papaya, having large, yellow, edible fruit",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pappy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "payee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "payphone",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peahen",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poppa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yahoo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yappy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yeah",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 29,
+  "totalPoints": 116,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-10-27T09:30:18.711Z"
+}

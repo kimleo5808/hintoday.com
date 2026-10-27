@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1600,
+  "date": "2026-10-29",
+  "answer": "Tonga",
+  "answerIso2": "to",
+  "flag": "🇹🇴",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "T",
+    "capital": "Nuku'alofa",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 41.3
+    },
+    {
+      "name": "Other Processed Fruits and Nuts",
+      "section": 4,
+      "share": 9.3
+    },
+    {
+      "name": "Cassava",
+      "section": 2,
+      "share": 8.2
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 2.6
+    },
+    {
+      "name": "Documents of title (bonds etc) and unused stamps",
+      "section": 10,
+      "share": 2.5
+    },
+    {
+      "name": "Perfume Plants",
+      "section": 2,
+      "share": 2.2
+    },
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 2.2
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 2.1
+    },
+    {
+      "name": "Rubber Apparel",
+      "section": 7,
+      "share": 1.8
+    },
+    {
+      "name": "Rough Wood",
+      "section": 9,
+      "share": 1.4
+    }
+  ],
+  "othersShare": 26.4,
+  "tradePartners": [
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲",
+      "share": 36.5
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "nz",
+      "flag": "🇳🇿",
+      "share": 15.1
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 12.2
+    },
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺",
+      "share": 9.8
+    },
+    {
+      "name": "Fiji",
+      "iso2": "fj",
+      "flag": "🇫🇯",
+      "share": 5.8
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾",
+      "share": 4.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-10-27T09:30:12.020Z"
+}
