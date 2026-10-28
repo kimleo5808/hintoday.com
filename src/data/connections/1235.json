@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1235,
+  "nytId": 1337,
+  "date": "2026-10-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ROMANTIC LIKING",
+      "words": [
+        "ATTRACTION",
+        "CRUSH",
+        "INTEREST",
+        "FEELINGS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COMPONENTS OF AN EMAIL",
+      "words": [
+        "SUBJECT",
+        "ATTACHMENT",
+        "BODY",
+        "SIGNATURE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "NASA MARS ROVERS",
+      "words": [
+        "CURIOSITY",
+        "SPIRIT",
+        "OPPORTUNITY",
+        "PERSEVERANCE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF PATHS",
+      "words": [
+        "ROUT",
+        "COARSE",
+        "WEIGH",
+        "RODE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-10-28T10:14:28.271Z"
+}

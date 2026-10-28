@@ -1,0 +1,672 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3095,
+  "date": "2026-10-28",
+  "displayWeekday": "Wednesday",
+  "nytId": 10715,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "b",
+    "d",
+    "e",
+    "g",
+    "l",
+    "o"
+  ],
+  "validLetters": [
+    "i",
+    "b",
+    "d",
+    "e",
+    "g",
+    "l",
+    "o"
+  ],
+  "answers": [
+    {
+      "word": "beige",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A slightly yellowish gray colour, as that of unbleached wool.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "belie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To lie around; encompass.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "belied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To tell lies about.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bellied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Having a large or prominent belly.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "bible",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An exemplar of the Bible.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bide",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bear; to endure; to tolerate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bided",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bear; to endure; to tolerate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "biggie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something large in size in comparison to similar things.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bile",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bitter brownish-yellow or greenish-yellow secretion produced by the liver, stored in the gall bladder, and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bilge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The rounded portion of a ship's hull, forming a transition between the bottom and the sides.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various bladed or pointed hand weapons, originally designating an Anglo-Saxon sword, and later a weapon of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "billed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To dig, chop, etc., with a bill.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bloodied",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Covered or stained with blood",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "bodied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(in combination) Having a specified form of body.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "boil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A localized accumulation of pus in the skin, resulting from infection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boiled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of liquids) To heat to the point where it begins to turn into a gas.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "boogie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A piece of solid or semisolid mucus in or removed from the nostril cavity.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boogied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To dance a boogie.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deli",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shop that sells cooked or prepared food ready for serving.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diddle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In percussion, two consecutive notes played by the same hand (either RR or LL), similar to the drag, except that by…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diddled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cheat; to swindle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "died",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stop living; to become dead; to undergo death.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dildo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diode",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "doggie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dogie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dollied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "doobie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eddied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "edible",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "elide",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "elided",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eligible",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gelid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "geoid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gibe",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gibed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gigged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "giggle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "giggled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A high-pitched, silly laugh.",
+      "partOfSpeech": "noun",
+      "definitionBase": "giggle"
+    },
+    {
+      "word": "gigolo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gild",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gilded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gilled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "glib",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "glide",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "glided",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "goodie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "idle",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "idled",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "idol",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "igloo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "illegible",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iodide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "legible",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "libel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "libeled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To defame someone, especially in a manner that meets the legal definition of libel.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "libelee",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "libido",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The fraction of incident light or radiation reflected by a surface or body, commonly expressed as a percentage.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lidded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lied",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An art song, sung in German and accompanied on the piano.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "liege",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A free and independent person; specifically, a lord paramount; a sovereign.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lobbied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To attempt to influence (a public official or decision-maker) in favor of a specific opinion or cause.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "oblige",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To constrain someone by force or by social, moral or legal means.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "obliged",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "To constrain someone by force or by social, moral or legal means.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "oiled",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To lubricate with oil.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "oldie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something or someone old.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "olio",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rich, thick, Spanish stew consisting of meat and vegetables.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ollie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An aerial maneuver in which one catches air by leaping off the ground with the skateboard and into the air.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 71,
+  "totalPoints": 355,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-10-28T10:14:56.805Z"
+}

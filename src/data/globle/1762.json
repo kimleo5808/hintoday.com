@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1762,
+  "date": "2026-10-28",
+  "answer": "Venezuela",
+  "answerIso2": "ve",
+  "flag": "🇻🇪",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "V",
+    "capital": "Caracas"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Caracas",
+    "population": 28870195,
+    "area": 916445,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      "Venezuelan bolívar soberano"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "py",
+      "flag": "🇵🇾"
+    }
+  ],
+  "updatedAt": "2026-10-28T10:14:26.617Z"
+}

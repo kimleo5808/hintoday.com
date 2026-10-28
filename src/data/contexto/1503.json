@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1503,
+  "date": "2026-10-30",
+  "answer": "hole",
+  "lemma": "hole",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A hollow place or cavity; an excavation; a pit; an opening in or through a solid body, a fabric, etc.; a perforation; a rent; a fissure.",
+    "letters": 4,
+    "firstLetter": "H",
+    "nudge": "(heading) In games."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "scu",
+    "shu",
+    "ad-seg",
+    "administrative segregation"
+  ],
+  "updatedAt": "2026-10-28T10:14:25.268Z"
+}

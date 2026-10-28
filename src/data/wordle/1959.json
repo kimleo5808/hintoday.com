@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1959,
+  "date": "2026-10-30",
+  "answer": "slide",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An item of play equipment that children can climb up and then ___ down again.",
+    "nudge": "A surface of ice, snow, butter, etc. on which someone can ___ for amusement or as a practical joke.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An item of play equipment that children can climb up and then slide down again.",
+    "example": "The long, red slide was great fun for the kids.",
+    "phonetic": "/slaɪd/"
+  },
+  "relatedWords": [
+    "chute",
+    "runner"
+  ],
+  "updatedAt": "2026-10-28T10:14:28.148Z"
+}
