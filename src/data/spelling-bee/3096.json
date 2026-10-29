@@ -1,0 +1,510 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3096,
+  "date": "2026-10-29",
+  "displayWeekday": "Thursday",
+  "nytId": 20731,
+  "editor": "Sam Ezersky",
+  "centerLetter": "r",
+  "outerLetters": [
+    "a",
+    "d",
+    "g",
+    "n",
+    "o",
+    "p"
+  ],
+  "validLetters": [
+    "r",
+    "a",
+    "d",
+    "g",
+    "n",
+    "o",
+    "p"
+  ],
+  "answers": [
+    {
+      "word": "adorn",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Adornment",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "agar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A gelatinous material obtained from red algae, especially Gracilaria species, used as a bacterial culture medium, in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "agora",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A place for gathering.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "angora",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An angora cat.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "apron",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An article of clothing worn over the front of the torso and/or legs for protection from spills; also historically…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ardor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Great warmth of feeling; fervor; passion.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "argon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The chemical element (symbol Ar) with an atomic number of 18. The third most abundant gas in the Earth's atmosphere…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "darn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Euphemism of damn.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "donor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who makes a donation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "door",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A portal of entry into a building, room, or vehicle, consisting of a rigid plane movable on a hinge. Doors are…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dorado",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Coryphaena hippurus, the mahi-mahi or dolphin, a species of fish with a dorsal fin that runs the length of the body…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "drag",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Resistance of the air (or some other fluid) to something moving through it.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dragon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A legendary serpentine or reptilian creature.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dragoon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A horse soldier; a cavalryman, who uses a horse for mobility, but fights dismounted.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "droop",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "drop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gorgon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gorp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grad",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gran",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grand",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grandad",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "granddad",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grandpa",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grandpapa",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grandpop",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grappa",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "groan",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grog",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "odor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "orang",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "organ",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paradrop",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paragon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pardon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(with \"the\") Those who have little or no possessions or money, taken as a group.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "porn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "porno",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "prod",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "prong",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "prop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "propaganda",
+      "points": 17,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A concerted set of messages aimed at influencing the opinions or behavior of large numbers of people.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "radar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A method of detecting distant objects and determining their position, velocity, or other characteristics by analysis…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "radon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "raga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rand",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rando",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "road",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rondo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rood",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 53,
+  "totalPoints": 227,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-10-29T10:38:18.874Z"
+}

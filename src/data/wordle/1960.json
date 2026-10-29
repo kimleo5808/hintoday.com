@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1960,
+  "date": "2026-10-31",
+  "answer": "yahoo",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A rough, coarse, loud or uncouth person; yokel; lout.",
+    "nudge": "A humanoid cryptid said to exist in parts of eastern Australia, and also reported in the Bahamas.",
+    "letters": 5,
+    "firstLetter": "Y",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A rough, coarse, loud or uncouth person; yokel; lout.",
+    "example": "1985, Michael Raynal, Yahoos in the Bahamas, Cryptozoology, volume 4:",
+    "phonetic": "/ˈjɑːhuː/"
+  },
+  "relatedWords": [
+    "lout",
+    "yokel"
+  ],
+  "updatedAt": "2026-10-29T10:37:59.290Z"
+}

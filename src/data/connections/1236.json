@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1236,
+  "nytId": 1340,
+  "date": "2026-10-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS YOU PUT COINS INTO",
+      "words": [
+        "PARKING METER",
+        "PIGGY BANK",
+        "WISHING WELL",
+        "PAYPHONE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASSOCIATED WITH PENGUINS",
+      "words": [
+        "TUXEDO",
+        "EMPEROR",
+        "ANTARCTICA",
+        "WADDLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENDS OF FAMOUS FONTS",
+      "words": [
+        "ROMAN",
+        "TYPEWRITER",
+        "GOTHIC",
+        "SANS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT FEATURE THREE COLORS",
+      "words": [
+        "TRAFFIC LIGHT",
+        "CANDY CORN",
+        "NEAPOLITAN",
+        "CALICO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-10-29T10:37:59.430Z"
+}

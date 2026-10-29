@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1504,
+  "date": "2026-10-31",
+  "answer": "limit",
+  "lemma": "limit",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A restriction; a bound beyond which one may not go.",
+    "letters": 5,
+    "firstLetter": "L",
+    "nudge": "A value to which a sequence converges. Equivalently, the common value of the upper ___ and the lower ___ of a sequence: if the upper and lower ___ are different, then the sequence has no ___ (i.e., does not converge)."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "bound",
+    "boundary",
+    "limitation",
+    "restriction"
+  ],
+  "updatedAt": "2026-10-29T10:37:55.651Z"
+}
