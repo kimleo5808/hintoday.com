@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1239,
+  "nytId": 1342,
+  "date": "2026-11-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF TEETH",
+      "words": [
+        "CANINE",
+        "INCISOR",
+        "BICUSPID",
+        "MOLAR"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF LOVE",
+      "words": [
+        "SELF",
+        "PUPPY",
+        "BROTHERLY",
+        "UNREQUITED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENTHUSIAST",
+      "words": [
+        "HEAD",
+        "LOVER",
+        "HOUND",
+        "FIEND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SYNONYMS FOR \"SOAKED\" WITH FIRST LETTER CHANGED",
+      "words": [
+        "TRIPPING",
+        "DOGGY",
+        "MATURATED",
+        "TRENCHED"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-01T10:56:45.608Z"
+}

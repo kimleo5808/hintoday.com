@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1963,
+  "date": "2026-11-03",
+  "answer": "pouch",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small bag usually closed with a drawstring.",
+    "nudge": "A pocket in which a marsupial carries its young.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A small bag usually closed with a drawstring.",
+    "example": "The beggar pouched the coin.",
+    "phonetic": "/paʊt͡ʃ/"
+  },
+  "relatedWords": [
+    "marsupium"
+  ],
+  "updatedAt": "2026-11-01T10:56:45.477Z"
+}

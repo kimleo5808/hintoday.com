@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1962,
+  "date": "2026-11-02",
+  "answer": "scoot",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A sideways shuffling or sliding motion.",
+    "nudge": "To walk fast; to go quickly; to run away hastily.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A dollar.",
+    "example": "They scooted over to the window."
+  },
+  "updatedAt": "2026-11-01T10:56:45.296Z"
+}

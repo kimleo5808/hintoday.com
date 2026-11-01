@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1605,
+  "date": "2026-11-03",
+  "answer": "Bermuda",
+  "answerIso2": "bm",
+  "flag": "🇧🇲",
+  "hints": {
+    "continent": "Americas",
+    "region": "North America",
+    "firstLetter": "B",
+    "capital": "Hamilton",
+    "topExport": "Passenger and Cargo Ships"
+  },
+  "exports": [
+    {
+      "name": "Passenger and Cargo Ships",
+      "section": 17,
+      "share": 73.5
+    },
+    {
+      "name": "Aircraft parts (gliders, balloons, and powered aircraft)",
+      "section": 17,
+      "share": 11.2
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 2.8
+    },
+    {
+      "name": "Railway Cargo Containers",
+      "section": 17,
+      "share": 2.2
+    },
+    {
+      "name": "Hard Liquor",
+      "section": 4,
+      "share": 1.3
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 1.2
+    },
+    {
+      "name": "Computers",
+      "section": 16,
+      "share": 0.6
+    },
+    {
+      "name": "Stone Processing Machines",
+      "section": 16,
+      "share": 0.6
+    },
+    {
+      "name": "Recreational Boats",
+      "section": 17,
+      "share": 0.5
+    },
+    {
+      "name": "Thermostats",
+      "section": 18,
+      "share": 0.4
+    }
+  ],
+  "othersShare": 5.7,
+  "tradePartners": [
+    {
+      "name": "Cyprus",
+      "iso2": "cy",
+      "flag": "🇨🇾",
+      "share": 73.5
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 16
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 1.8
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 1.7
+    },
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴",
+      "share": 1.6
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 1.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-01T10:56:43.565Z"
+}

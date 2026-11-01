@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1507,
+  "date": "2026-11-03",
+  "answer": "beast",
+  "lemma": "beast",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any animal other than a human; usually only applied to land vertebrates, especially large or dangerous four-footed ones.",
+    "letters": 5,
+    "firstLetter": "B",
+    "nudge": "(more specific) A domestic animal, especially a bovine farm animal."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-01T10:56:42.479Z"
+}

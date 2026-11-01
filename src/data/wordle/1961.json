@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1961,
+  "date": "2026-11-01",
+  "answer": "viper",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A venomous snake in the family Viperidae.",
+    "nudge": "A dangerous, treacherous, or malignant person.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A venomous snake in the family Viperidae.",
+    "phonetic": "/ˈvaɪpɚ/"
+  },
+  "relatedWords": [
+    "adder"
+  ],
+  "updatedAt": "2026-11-01T10:56:45.477Z"
+}

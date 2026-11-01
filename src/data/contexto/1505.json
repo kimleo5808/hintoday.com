@@ -1,0 +1,18 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1505,
+  "date": "2026-11-01",
+  "answer": "aircraft",
+  "lemma": "aircraft",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A vehicle capable of atmospheric flight due to interaction with the air, such as buoyancy or lift",
+    "letters": 8,
+    "firstLetter": "A"
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-01T10:56:42.480Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1506,
+  "date": "2026-11-02",
+  "answer": "appearance",
+  "lemma": "appearance",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of appearing or coming into sight; the act of becoming visible to the eye.",
+    "letters": 10,
+    "firstLetter": "A",
+    "nudge": "A thing seen; a phenomenon; an apparition."
+  },
+  "stats": {
+    "letters": 10,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "apparition",
+    "phenomenon",
+    "presence",
+    "spectacle"
+  ],
+  "updatedAt": "2026-11-01T10:56:42.388Z"
+}

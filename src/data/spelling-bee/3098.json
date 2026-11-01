@@ -1,0 +1,564 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3098,
+  "date": "2026-10-31",
+  "displayWeekday": "Saturday",
+  "nytId": 16684,
+  "editor": "Sam Ezersky",
+  "centerLetter": "a",
+  "outerLetters": [
+    "g",
+    "h",
+    "i",
+    "n",
+    "t",
+    "u"
+  ],
+  "validLetters": [
+    "a",
+    "g",
+    "h",
+    "i",
+    "n",
+    "t",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "again",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "aging",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "agita",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "agitating",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "angina",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An inflammatory infection of the throat, particularly quinsy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "anti",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "attain",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To gain (an object or desired result).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "attaining",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To gain (an object or desired result).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "attuning",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "aught",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Anything whatsoever, any part.",
+      "partOfSpeech": "pronoun",
+      "definitionBase": null
+    },
+    {
+      "word": "aunt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gaga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Mentally senile.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "gagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To experience the vomiting reflex.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of gaining; acquisition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gaining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To acquire possession of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gait",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Manner of walking or stepping; bearing or carriage while moving.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go; walk; proceed.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ganging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go; walk; proceed.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gating",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To keep something inside by means of a closed gate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gauging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To measure or determine with a gauge; to measure the capacity of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gaunt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Lean, angular and bony",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "giant",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gnat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hanging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hath",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hatha",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hating",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "haunt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "haunting",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iguana",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "initiating",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "naan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small horse; a pony.",
+      "partOfSpeech": "noun",
+      "definitionBase": "nag"
+    },
+    {
+      "word": "nana",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "natant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "naught",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Nothingness.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To label (something).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tahini",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taiga",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A subarctic zone of evergreen coniferous forests situated south of the tundras and north of the steppes in the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A contamination, decay or putrefaction, especially in food",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tainting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To contaminate or corrupt (something) with an external agent, either physically or morally.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A refreshingly sharp aroma or flavor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tannin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Tannic acid or any of its derivatives.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tanning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To change to a tan colour due to exposure to the sun.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tatting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make (something by) tatting.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "taught",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To show (someone) the way; to guide, conduct; to point, indicate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "taunt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A scornful or mocking remark; a jeer or mockery",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taunting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make fun of (someone); to goad (a person) into responding, often in an aggressive manner.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "taut",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make taut; to tauten, to tighten.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "than",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "At that time; then.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "that",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something being indicated that is there; one of those.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "titan",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tuna",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unhang",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unhanging",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "untag",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "untagging",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "untaught",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 59,
+  "totalPoints": 303,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-01T10:57:16.008Z"
+}

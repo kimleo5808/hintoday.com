@@ -1,0 +1,63 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1766,
+  "date": "2026-11-01",
+  "answer": "Slovakia",
+  "answerIso2": "sk",
+  "flag": "🇸🇰",
+  "hints": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "firstLetter": "S",
+    "capital": "Bratislava"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "capital": "Bratislava",
+    "population": 5446771,
+    "area": 49037,
+    "languages": [
+      "Slovak"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Austria",
+      "iso2": "at",
+      "flag": "🇦🇹"
+    },
+    {
+      "name": "Czechia",
+      "iso2": "cz",
+      "flag": "🇨🇿"
+    },
+    {
+      "name": "Hungary",
+      "iso2": "hu",
+      "flag": "🇭🇺"
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱"
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "ua",
+      "flag": "🇺🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Slovenia",
+      "iso2": "si",
+      "flag": "🇸🇮"
+    }
+  ],
+  "updatedAt": "2026-11-01T10:56:43.984Z"
+}

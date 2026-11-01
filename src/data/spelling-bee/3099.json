@@ -1,0 +1,276 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3099,
+  "date": "2026-11-01",
+  "displayWeekday": "Sunday",
+  "nytId": 13293,
+  "editor": "Sam Ezersky",
+  "centerLetter": "e",
+  "outerLetters": [
+    "f",
+    "g",
+    "i",
+    "o",
+    "p",
+    "t"
+  ],
+  "validLetters": [
+    "e",
+    "f",
+    "g",
+    "i",
+    "o",
+    "p",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "effete",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "epee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sharp-pointed dueling sword with a bell-shaped guard, used (with the end blunted) in sport fencing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "feet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fete",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A festival open to the public, the proceeds from which are often given to charity.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fief",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An estate held by a person on condition of providing military service to a superior.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fife",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small shrill pipe, resembling the piccolo flute, used chiefly to accompany the drum in military music",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "footie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(especially in plural) pyjamas or a similar covering that covers the feet",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ogee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A double curve in the shape of an elongated S; an object of that shape",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "peep",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A quiet sound, particularly one from a baby bird.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "petit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually in the plural) A little schoolboy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "petite",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(especially of a woman) fairly short and of slim build.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "pettifog",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To quibble over trivial matters; nitpick.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pipe",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Meanings relating to a wind instrument.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pipet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small tube, often with an enlargement or bulb in the middle, and usually graduated, used for transferring or…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pipette",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small tube, often with an enlargement or bulb in the middle, and usually graduated, used for transferring or…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "poet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pope",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poppet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "potpie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teepee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teff",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tepee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tippet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tiptoe",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toffee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tope",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tote",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 27,
+  "totalPoints": 104,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-01T10:56:53.040Z"
+}

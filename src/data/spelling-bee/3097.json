@@ -1,0 +1,627 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3097,
+  "date": "2026-10-30",
+  "displayWeekday": "Friday",
+  "nytId": 19072,
+  "editor": "Sam Ezersky",
+  "centerLetter": "c",
+  "outerLetters": [
+    "a",
+    "e",
+    "l",
+    "n",
+    "o",
+    "v"
+  ],
+  "validLetters": [
+    "c",
+    "a",
+    "e",
+    "l",
+    "n",
+    "o",
+    "v"
+  ],
+  "answers": [
+    {
+      "word": "acne",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "alcove",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cacao",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "call",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "calla",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A marsh plant native to cooler areas throughout the northern hemisphere, Calla palustris, having pale green flowers…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "callaloo",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various tropical plants grown in the Americas, especially of the genus Xanthosoma, cultivated for their…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "calve",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To give birth to a calf",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "canal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An artificial waterway or artificially improved river used for travel, shipping, or irrigation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cancan",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A high-kicking chorus line dance originating in France.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cancel",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cancellation (US); (nonstandard in some kinds of English).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cane",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A plant with simple stems, like bamboo or sugar cane, or the stem thereof",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any member of the genus Canna of tropical plants with large leaves and often showy flowers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cannon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A complete assembly, consisting of an artillery tube and a breech mechanism, firing mechanism or base cap, which is…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canoe",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small long and narrow boat, propelled by one or more people (depending on the size of canoe), using single-bladed…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canola",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of a number of cultivars of rapeseed (Brassica napus) and closely related field mustard (Brassica rapa), which…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A generally accepted principle; a rule.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cava",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A Spanish white sparkling wine made using the méthode champenoise.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cave",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large, naturally-occurring cavity formed underground or in the face of a cliff or a hillside.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cell",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A single-room dwelling for a hermit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cello",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large stringed instrument of the violin family with four strings, tuned from lowest to highest C-G-D-A, and played…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A group of people all descended from a common ancestor, in fact or belief.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clave",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To split or sever something with, or as if with, a sharp instrument.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "clean",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Removal of dirt.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cleave",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Flat, smooth surface produced by cleavage, or any similar surface produced by similar techniques, as in glass.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cloaca",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(sometimes figurative) A sewer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clonal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clone",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clove",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cloven",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coal",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coca",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cocoa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cocoon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coevolve",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cola",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "colcannon",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "colleen",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "colon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "colonel",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "concave",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "conceal",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "conclave",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cone",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "convene",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "convo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "covalence",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cove",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coven",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "enclave",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "enlace",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lace",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lance",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "local",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who lives near a given place.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "locale",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The place where something happens.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loco",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A direction in written or printed music to be returning to the proper pitch after having played an octave higher or…",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "nacelle",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A separate streamlined enclosure mounted on an aircraft to house an engine, cargo, or crew.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "neocon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A neoconservative.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nonce",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The one or single occasion; the present reason or purpose (now only in for the nonce).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nonlocal",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ocean",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One of the large bodies of water separating the continents.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "once",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(frequency) One and only one time.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "valance",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A short curtain that usually hangs along the top edge of a window.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "valence",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An extract; a preparation, now especially one effective against a certain number of strains of a pathogen.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "vocal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A vocal sound; specifically, a purely vocal element of speech, unmodified except by resonance; a vowel or a…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "volcano",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A vent or fissure on the surface of a planet (usually in a mountainous form) with a magma chamber attached to the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 66,
+  "totalPoints": 333,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-01T10:57:30.373Z"
+}
