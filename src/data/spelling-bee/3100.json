@@ -1,0 +1,348 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3100,
+  "date": "2026-11-02",
+  "displayWeekday": "Monday",
+  "nytId": 21387,
+  "editor": "Sam Ezersky",
+  "centerLetter": "d",
+  "outerLetters": [
+    "a",
+    "c",
+    "e",
+    "t",
+    "v",
+    "x"
+  ],
+  "validLetters": [
+    "d",
+    "a",
+    "c",
+    "e",
+    "t",
+    "v",
+    "x"
+  ],
+  "answers": [
+    {
+      "word": "accede",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To approach; to arrive, to come forward.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "acceded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To approach; to arrive, to come forward.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "aced",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(US) To pass (a test, interviews etc.) perfectly.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "acted",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To do something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "added",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To join or unite (e.g. one thing to another, or as several particulars) so as to increase the number, augment the…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "axed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tool for felling trees or chopping wood etc. consisting of a heavy head flattened to a blade on one side, and a…",
+      "partOfSpeech": "noun",
+      "definitionBase": "axe"
+    },
+    {
+      "word": "cadet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A student at a military school who is training to be an officer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "caved",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cede",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ceded",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "data",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "date",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dated",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dead",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "decade",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "deed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "deeded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "detect",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "detected",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eaved",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "evade",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "evaded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To get away from by cunning; to avoid by dexterity, subterfuge, address, or ingenuity; to elude; to cleverly escape from",
+      "partOfSpeech": "verb",
+      "definitionBase": "evade"
+    },
+    {
+      "word": "exacted",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "excavated",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To make a hole in (something); to hollow.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "exceed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To be larger, greater than (something).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "exceeded",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To be larger, greater than (something).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tatted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make (something by) tatting.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "taxed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To impose and collect a tax from (a person or company).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "teed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To draw; lead.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "texted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To send a text message to; i.e. to transmit text using the Short Message Service (SMS), or a similar service…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "vacated",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vaxed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vaxxed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vetted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vexed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 35,
+  "totalPoints": 176,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-02T11:55:13.890Z"
+}

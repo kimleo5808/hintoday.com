@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1508,
+  "date": "2026-11-04",
+  "answer": "writer",
+  "lemma": "writer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who writes, or produces literary work.",
+    "letters": 6,
+    "firstLetter": "W",
+    "nudge": "Anything that writes or produces output."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "author",
+    "ship writer",
+    "ship's writer"
+  ],
+  "updatedAt": "2026-11-02T11:54:46.100Z"
+}

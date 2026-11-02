@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1240,
+  "nytId": 1344,
+  "date": "2026-11-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "THINGS TO BRING ON A TREK",
+      "words": [
+        "COMPASS",
+        "HIKING BOOTS",
+        "WATER BOTTLE",
+        "BACKPACK"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ANGER",
+      "words": [
+        "INCENSE",
+        "NETTLE",
+        "WIND UP",
+        "PIQUE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MIST MAKERS",
+      "words": [
+        "FOG MACHINE",
+        "WATERFALL",
+        "DRY ICE",
+        "HUMIDIFIER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS WITH MIRRORS",
+      "words": [
+        "MEDICINE CABINET",
+        "DISCO BALL",
+        "DRESSING ROOM",
+        "KALEIDOSCOPE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-02T11:54:49.393Z"
+}

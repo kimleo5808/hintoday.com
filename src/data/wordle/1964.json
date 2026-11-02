@@ -1,0 +1,15 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1964,
+  "date": "2026-11-04",
+  "answer": "nutty",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "updatedAt": "2026-11-02T11:54:49.231Z"
+}
