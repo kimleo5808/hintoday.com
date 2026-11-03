@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1241,
+  "nytId": 1345,
+  "date": "2026-11-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KEEP GOING",
+      "words": [
+        "CARRY ON",
+        "RESUME",
+        "CONTINUE",
+        "PROCEED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH WHEELS",
+      "words": [
+        "ROLLER BAG",
+        "OFFICE CHAIR",
+        "SHOPPING CART",
+        "STROLLER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS A SERVER BRINGS AT A RESTAURANT",
+      "words": [
+        "CHECK",
+        "FOOD",
+        "MENU",
+        "TAP WATER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN MENU BAR HEADINGS",
+      "words": [
+        "INTERVIEW",
+        "PROFILE",
+        "CREDIT",
+        "WHELP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-03T11:31:09.268Z"
+}

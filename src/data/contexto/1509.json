@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1509,
+  "date": "2026-11-05",
+  "answer": "practice",
+  "lemma": "practice",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Repetition of an activity to improve a skill.",
+    "letters": 8,
+    "firstLetter": "P",
+    "nudge": "An organized event for the purpose of performing such repetition."
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "custom",
+    "habit",
+    "pattern",
+    "routine"
+  ],
+  "updatedAt": "2026-11-03T11:31:04.868Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1607,
+  "date": "2026-11-05",
+  "answer": "Serbia",
+  "answerIso2": "rs",
+  "flag": "🇷🇸",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "S",
+    "capital": "Belgrade",
+    "topExport": "Insulated Wire"
+  },
+  "exports": [
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 6.7
+    },
+    {
+      "name": "Copper Ore",
+      "section": 5,
+      "share": 4.7
+    },
+    {
+      "name": "Refined Copper",
+      "section": 15,
+      "share": 3.8
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 3.1
+    },
+    {
+      "name": "Rubber Tires",
+      "section": 7,
+      "share": 3.1
+    },
+    {
+      "name": "Electric Motors",
+      "section": 16,
+      "share": 2.8
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 2.7
+    },
+    {
+      "name": "Corn",
+      "section": 2,
+      "share": 2
+    },
+    {
+      "name": "Rolled Tobacco",
+      "section": 4,
+      "share": 1.6
+    },
+    {
+      "name": "Seats",
+      "section": 20,
+      "share": 1.5
+    }
+  ],
+  "othersShare": 68,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 14.6
+    },
+    {
+      "name": "Hungary",
+      "iso2": "hu",
+      "flag": "🇭🇺",
+      "share": 6.3
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 6
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "ba",
+      "flag": "🇧🇦",
+      "share": 5.2
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 5
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴",
+      "share": 4.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-03T11:31:06.529Z"
+}

@@ -1,0 +1,474 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3101,
+  "date": "2026-11-03",
+  "displayWeekday": "Tuesday",
+  "nytId": 10512,
+  "editor": "Sam Ezersky",
+  "centerLetter": "c",
+  "outerLetters": [
+    "a",
+    "b",
+    "i",
+    "k",
+    "l",
+    "t"
+  ],
+  "validLetters": [
+    "c",
+    "a",
+    "b",
+    "i",
+    "k",
+    "l",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "abaci",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "aback",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "acacia",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "acai",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "alack",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "attack",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An attempt to cause damage, injury to, or death of opponent or enemy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The space, often unfinished and with sloped walls, directly below the roof in the uppermost part of a house or other…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bacilli",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "back",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The rear of the body, especially the part between the neck and the end of the spine and opposite the chest and belly.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "backbit",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make spiteful slanderous or defamatory statements about someone.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "backlit",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "To illuminate something from behind.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "backtalk",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Verbal impudence or argumentative discourse, given in response.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "biblical",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of or relating to the Bible.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "black",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The colour/color perceived in the absence of light, but also when no light is reflected, but rather absorbed.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blackball",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rejection; a vote against admitting someone.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cabal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "# A putative, secret organization of individuals gathered for a political purpose.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cabala",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cacti",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any member of the family Cactaceae, a family of flowering New World succulent plants suited to a hot, semi-desert…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "call",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A telephone conversation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "calla",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A marsh plant native to cooler areas throughout the northern hemisphere, Calla palustris, having pale green flowers…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "callback",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The return of a situation to a previous position or state.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "catcall",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shout or whistle expressing dislike, especially from a crowd or audience; a jeer, a boo.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cattail",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ciabatta",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cilia",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clack",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "click",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clickbait",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iliac",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "illicit",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "italic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "kick",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "kickback",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "kickball",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lack",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lactic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laic",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laical",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "licit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lick",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lilac",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tacit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tack",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small nail with a flat head.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tact",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tactic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A maneuver, or action calculated to achieve some end.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tactical",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A combinator of proof tactics.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tailback",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "talc",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Originally a large range of transparent or glistening foliated minerals. Examples include mica, selenite and the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tick",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tiny woodland arachnid of the suborder Ixodida.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 49,
+  "totalPoints": 273,
+  "pangramCount": 3,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-03T11:31:32.186Z"
+}
