@@ -1,0 +1,645 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3102,
+  "date": "2026-11-04",
+  "displayWeekday": "Wednesday",
+  "nytId": 13867,
+  "editor": "Sam Ezersky",
+  "centerLetter": "o",
+  "outerLetters": [
+    "a",
+    "h",
+    "p",
+    "r",
+    "t",
+    "y"
+  ],
+  "validLetters": [
+    "o",
+    "a",
+    "h",
+    "p",
+    "r",
+    "t",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "ahoy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "aorta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The great artery which carries the blood from the heart to all parts of the body except the lungs; the main trunk of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arroyo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dry creek or streambed, a gulch which temporarily or seasonally fills and flows (after sufficient rain).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "atop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "On, to, or at the top.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "atrophy",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A reduction in the functionality of an organ caused by disease, injury or lack of use.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hoar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A white or greyish-white colour.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hoary",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "White, whitish, or greyish-white.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "hoop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A circular band of metal used to bind a barrel.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hoorah",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hooray",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A derisive cry or shout.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hoppy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hora",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A circle dance popular in the Balkans, Israel and Yiddish culture worldwide.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "horror",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hortatory",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hotpot",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hypo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oath",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oaty",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "orator",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oratory",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paratroop",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "parrot",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pharaoh",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "photo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pooh",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poppa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poppy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "port",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "portray",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "potato",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "potty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "prop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An object placed against or under another, to support it; anything that supports.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pyro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rapport",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A relationship of mutual trust and respect. A close and harmonious relationship in which the people or groups…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "raptor",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bird of prey.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "roar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A long, loud, deep shout, as of rage or laughter, made with the mouth wide open.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "root",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of a plant, generally underground, that anchors and supports the plant body, absorbs and stores water and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ropy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotary",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotator",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotatory",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taproot",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tarot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tattoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "throat",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "throaty",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tooth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toothy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "torah",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "torpor",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tort",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "torta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "troop",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "trophy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "trot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "troth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "troy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "typo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tyro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yahoo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yoohoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 68,
+  "totalPoints": 286,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-04T11:47:14.375Z"
+}

@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1510,
+  "date": "2026-11-06",
+  "answer": "tiger",
+  "lemma": "tiger",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Panthera tigris, a large predatory mammal of the cat family, indigenous to Asia.",
+    "letters": 5,
+    "firstLetter": "T",
+    "nudge": "A representation of a large mythological cat, used on a coat of arms."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-04T11:46:43.379Z"
+}

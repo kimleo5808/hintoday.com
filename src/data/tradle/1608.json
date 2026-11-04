@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1608,
+  "date": "2026-11-06",
+  "answer": "Laos",
+  "answerIso2": "la",
+  "flag": "🇱🇦",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "L",
+    "capital": "Vientiane",
+    "topExport": "Electricity"
+  },
+  "exports": [
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 22
+    },
+    {
+      "name": "Potassic Fertilizers",
+      "section": 6,
+      "share": 7.7
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 6.8
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 4.5
+    },
+    {
+      "name": "Copper Ore",
+      "section": 5,
+      "share": 4.5
+    },
+    {
+      "name": "Other Uncoated Paper",
+      "section": 10,
+      "share": 4.1
+    },
+    {
+      "name": "Semiconductor Devices",
+      "section": 16,
+      "share": 3.8
+    },
+    {
+      "name": "Cassava",
+      "section": 2,
+      "share": 3.7
+    },
+    {
+      "name": "Rubber",
+      "section": 7,
+      "share": 3.7
+    },
+    {
+      "name": "Dissolving Grades Chemical Woodpulp",
+      "section": 10,
+      "share": 2.7
+    }
+  ],
+  "othersShare": 36.5,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 38.9
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 31.4
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 7.9
+    },
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺",
+      "share": 4
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 2.7
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭",
+      "share": 2.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-04T11:46:44.352Z"
+}
