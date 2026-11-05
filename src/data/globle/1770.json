@@ -1,0 +1,105 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1770,
+  "date": "2026-11-05",
+  "answer": "Zimbabwe",
+  "answerIso2": "zw",
+  "flag": "🇿🇼",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "Z",
+    "capital": "Harare"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Harare",
+    "population": 14439018,
+    "area": 390757,
+    "languages": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Chewa",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "currencies": [
+      "Botswana pula",
+      "Chinese yuan",
+      "Euro",
+      "British pound",
+      "Indian rupee",
+      "Japanese yen",
+      "United States dollar",
+      "South African rand",
+      "Zimbabwean bonds"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Botswana",
+      "iso2": "bw",
+      "flag": "🇧🇼"
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    }
+  ],
+  "updatedAt": "2026-11-05T11:45:10.981Z"
+}

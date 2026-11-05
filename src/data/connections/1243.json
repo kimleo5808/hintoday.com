@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1243,
+  "nytId": 1353,
+  "date": "2026-11-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF HEELS",
+      "words": [
+        "KITTEN",
+        "SPIKE",
+        "WEDGE",
+        "PLATFORM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FLOWERS",
+      "words": [
+        "ROSE",
+        "NARCISSUS",
+        "LOTUS",
+        "ANEMONE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TEARDROP-SHAPED THINGS",
+      "words": [
+        "RAINDROP",
+        "PEAR",
+        "UVULA",
+        "SPEEDBAG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "LIQUORS WITH LAST LETTERS CHANGED",
+      "words": [
+        "WHISKER",
+        "GIG",
+        "RUN",
+        "BRANDO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-05T11:45:13.244Z"
+}

@@ -1,0 +1,411 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3103,
+  "date": "2026-11-05",
+  "displayWeekday": "Thursday",
+  "nytId": 20881,
+  "editor": "Sam Ezersky",
+  "centerLetter": "p",
+  "outerLetters": [
+    "g",
+    "i",
+    "n",
+    "o",
+    "t",
+    "v"
+  ],
+  "validLetters": [
+    "p",
+    "g",
+    "i",
+    "n",
+    "o",
+    "t",
+    "v"
+  ],
+  "answers": [
+    {
+      "word": "goop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually uncountable) A thick, slimy substance; goo.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nipping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To catch and enclose or compress tightly between two surfaces, or points which are brought together or closed; to…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "opining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To have or express an opinion; to state as an opinion; to suppose, consider (that).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "opinion",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A subjective belief, judgment or perspective that a person has formed about a topic, issue, person or thing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "opting",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To choose; select.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "option",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One of a set of choices that can be made.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "optioning",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To purchase an option on something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pigging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of swine) to give birth.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ping",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A high-pitched, short and somewhat sharp sound.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pinging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make a high-pitched, short and somewhat sharp sound.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pining",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pinion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A wing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pinioning",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cut off the pinion of a bird’s wing, or otherwise disable or bind its wings, in order to prevent it from flying.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pinning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To shape metal by striking it, especially with a peen.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pinot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several grape varieties grown in Europe and North America.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pinpoint",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The point of a pin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pinpointing",
+      "points": 11,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To identify or locate precisely or with great accuracy.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pinto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "piping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pipit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pippin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "piton",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pitting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pivot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pivoting",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pogo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pogoing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "point",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pointing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A discrete division of something.",
+      "partOfSpeech": "noun",
+      "definitionBase": "point"
+    },
+    {
+      "word": "pong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pontoon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flat-bottomed boat used as a support for a temporary bridge.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "poop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pooping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "popping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "potion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small portion or dose of a liquid which is medicinal, poisonous, or magical.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "potting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tipi",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tipping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tiptop",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "topping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The highest or uppermost part of something.",
+      "partOfSpeech": "noun",
+      "definitionBase": "top"
+    }
+  ],
+  "totalWords": 42,
+  "totalPoints": 249,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-05T11:45:40.754Z"
+}

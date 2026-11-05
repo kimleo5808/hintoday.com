@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1511,
+  "date": "2026-11-07",
+  "answer": "biscuit",
+  "lemma": "biscuit",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(rare in the US) A small, flat, baked good which is either hard and crisp or else soft but firm: a cookie.",
+    "letters": 7,
+    "firstLetter": "B",
+    "nudge": "A small, usually soft and flaky bread, generally made with baking soda, which is similar in texture to a scone but which is usually not sweet."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "dowel",
+    "finger joint",
+    "glue strip",
+    "spline"
+  ],
+  "updatedAt": "2026-11-05T11:45:09.205Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1609,
+  "date": "2026-11-07",
+  "answer": "Israel",
+  "answerIso2": "il",
+  "flag": "🇮🇱",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "I",
+    "capital": "Jerusalem",
+    "topExport": "Integrated Circuits"
+  },
+  "exports": [
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 18.7
+    },
+    {
+      "name": "Diamonds",
+      "section": 14,
+      "share": 9.2
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 4.6
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 4.1
+    },
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 3.9
+    },
+    {
+      "name": "Other Measuring Instruments",
+      "section": 18,
+      "share": 3.3
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 3.2
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.8
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 1.8
+    },
+    {
+      "name": "Potassic Fertilizers",
+      "section": 6,
+      "share": 1.4
+    }
+  ],
+  "othersShare": 47,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 31.2
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 10.2
+    },
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪",
+      "share": 6.1
+    },
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬",
+      "share": 4.3
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 4.2
+    },
+    {
+      "name": "Hong Kong",
+      "iso2": "hk",
+      "flag": "🇭🇰",
+      "share": 3.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-05T11:45:10.438Z"
+}
