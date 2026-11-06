@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1968,
+  "date": "2026-11-08",
+  "answer": "first",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The person or thing in the ___ position.",
+    "nudge": "The ___ gear of an engine.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The person or thing in the first position.",
+    "example": "He was the first to complete the course.",
+    "phonetic": "/fɪrst/"
+  },
+  "updatedAt": "2026-11-06T11:43:01.841Z"
+}

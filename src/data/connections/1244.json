@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1244,
+  "nytId": 1346,
+  "date": "2026-11-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "COMPOSITION",
+      "words": [
+        "MAKEUP",
+        "FABRIC",
+        "CONSTITUTION",
+        "STRUCTURE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "COPY",
+      "words": [
+        "BACKUP",
+        "EXTRA",
+        "REPLACEMENT",
+        "SPARE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF TRUCKS",
+      "words": [
+        "PICKUP",
+        "FLATBED",
+        "SEMI",
+        "TANKER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN PARTS OF THE EYE",
+      "words": [
+        "HOT ROD",
+        "WOOLENS",
+        "TRAFFIC CONE",
+        "OSIRIS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-06T11:43:01.986Z"
+}

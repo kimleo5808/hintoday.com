@@ -1,0 +1,456 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3104,
+  "date": "2026-11-06",
+  "displayWeekday": "Friday",
+  "nytId": 23169,
+  "editor": "Sam Ezersky",
+  "centerLetter": "l",
+  "outerLetters": [
+    "c",
+    "i",
+    "n",
+    "o",
+    "t",
+    "u"
+  ],
+  "validLetters": [
+    "l",
+    "c",
+    "i",
+    "n",
+    "o",
+    "t",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "clinic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A medical facility, such as a hospital, especially one for the treatment and diagnosis of outpatients.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thrombus, solidified mass of blood.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clout",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Influence or effectiveness, especially political.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something wound in the form of a helix or spiral.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "colic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Severe pains that grip the abdomen or the disease that causes such pains (due to intestinal or bowel-related problems).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "colon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The punctuation mark \":\".",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "colonic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An enema.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "colt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A young male horse.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A moderate or refreshing state of cold; moderate temperature of the air between hot and cold; coolness.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cotillion",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bold dance performed in groups of eight where women lift their skirts to display their ankles.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "council",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A committee that leads or governs (e.g. city council, student council).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A selection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cult",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A group or sect of people with a deviant religious, philosophical or cultural identity, often existing on the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cultic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "illicit",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A banned or unlawful item.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "licit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Not forbidden by formal or informal rules.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "lilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Animated, brisk motion; spirited rhythm; sprightliness.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "linocut",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A type of woodcut in which a block of linoleum is used for the relief surface; the design cut into the block.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fine material made by scraping cotton or linen cloth; used for dressing wounds.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lion",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A big cat, Panthera leo, native to Africa, India and formerly much of Europe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loci",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loco",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "locution",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lotion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lotto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lout",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lulu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nonillion",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "null",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "occult",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "octillion",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oculi",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "olio",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "till",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "uncoil",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "uncool",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unlit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "until",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 47,
+  "totalPoints": 178,
+  "pangramCount": 2,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-06T11:43:14.869Z"
+}

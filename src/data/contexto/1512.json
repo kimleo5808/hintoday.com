@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1512,
+  "date": "2026-11-08",
+  "answer": "ethic",
+  "lemma": "ethic",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A set of principles of right and wrong behaviour guiding, or representative of, a specific culture, society, group, or individual.",
+    "letters": 5,
+    "firstLetter": "E",
+    "nudge": "The morality of an action."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-06T11:42:59.197Z"
+}

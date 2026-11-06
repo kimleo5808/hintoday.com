@@ -1,0 +1,58 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1771,
+  "date": "2026-11-06",
+  "answer": "South Korea",
+  "answerIso2": "kr",
+  "flag": "🇰🇷",
+  "hints": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "firstLetter": "S",
+    "capital": "Seoul"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Seoul",
+    "population": 51606633,
+    "area": 100210,
+    "languages": [
+      "Korean"
+    ],
+    "currencies": [
+      "South Korean won"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "North Korea",
+      "iso2": "kp",
+      "flag": "🇰🇵"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵"
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "mn",
+      "flag": "🇲🇳"
+    },
+    {
+      "name": "Taiwan",
+      "iso2": "tw",
+      "flag": "🇹🇼"
+    }
+  ],
+  "updatedAt": "2026-11-06T11:43:00.241Z"
+}
