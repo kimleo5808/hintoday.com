@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1611,
+  "date": "2026-11-09",
+  "answer": "North Korea",
+  "answerIso2": "kp",
+  "flag": "🇰🇵",
+  "hints": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "firstLetter": "N",
+    "capital": "Pyongyang",
+    "topExport": "Fake Hair"
+  },
+  "exports": [
+    {
+      "name": "Fake Hair",
+      "section": 12,
+      "share": 45.9
+    },
+    {
+      "name": "Tungsten Ore",
+      "section": 5,
+      "share": 7.7
+    },
+    {
+      "name": "Ferroalloys",
+      "section": 15,
+      "share": 5.7
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 5.4
+    },
+    {
+      "name": "Watch Movements",
+      "section": 18,
+      "share": 4
+    },
+    {
+      "name": "Molybdenum Ore",
+      "section": 5,
+      "share": 3.7
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 2.1
+    },
+    {
+      "name": "Carbides",
+      "section": 6,
+      "share": 1.4
+    },
+    {
+      "name": "Cyanides",
+      "section": 6,
+      "share": 1.2
+    },
+    {
+      "name": "Raw Silk",
+      "section": 11,
+      "share": 1
+    }
+  ],
+  "othersShare": 21.9,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 82.3
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 2.4
+    },
+    {
+      "name": "Austria",
+      "iso2": "at",
+      "flag": "🇦🇹",
+      "share": 1.7
+    },
+    {
+      "name": "Togo",
+      "iso2": "tg",
+      "flag": "🇹🇬",
+      "share": 1.6
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "zw",
+      "flag": "🇿🇼",
+      "share": 1
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷",
+      "share": 1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-07T10:49:46.542Z"
+}

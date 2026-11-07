@@ -1,0 +1,70 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1772,
+  "date": "2026-11-07",
+  "answer": "Luxembourg",
+  "answerIso2": "lu",
+  "flag": "🇱🇺",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "firstLetter": "L",
+    "capital": "Luxembourg"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "capital": "Luxembourg",
+    "population": 607950,
+    "area": 2586,
+    "languages": [
+      "German",
+      "French",
+      "Luxembourgish"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪"
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷"
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭"
+    },
+    {
+      "name": "Liechtenstein",
+      "iso2": "li",
+      "flag": "🇱🇮"
+    },
+    {
+      "name": "Monaco",
+      "iso2": "mc",
+      "flag": "🇲🇨"
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱"
+    }
+  ],
+  "updatedAt": "2026-11-07T10:49:46.933Z"
+}

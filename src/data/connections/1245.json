@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1245,
+  "nytId": 1350,
+  "date": "2026-11-07",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PIRATE'S PLUNDER",
+      "words": [
+        "TREASURE",
+        "BOUNTY",
+        "SPOILS",
+        "BOOTY"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF SHIRTS",
+      "words": [
+        "POLO",
+        "RINGER",
+        "HENLEY",
+        "RAGLAN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FIRST WORDS OF U.S. STATE NAMES",
+      "words": [
+        "NEW",
+        "RHODE",
+        "NORTH",
+        "SOUTH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDS OF STORM TYPES",
+      "words": [
+        "EASTER",
+        "CLONE",
+        "SOON",
+        "CANE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-07T10:49:48.676Z"
+}

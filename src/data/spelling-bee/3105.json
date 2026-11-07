@@ -1,0 +1,726 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3105,
+  "date": "2026-11-07",
+  "displayWeekday": "Saturday",
+  "nytId": 27059,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "a",
+    "d",
+    "e",
+    "l",
+    "m",
+    "v"
+  ],
+  "validLetters": [
+    "i",
+    "a",
+    "d",
+    "e",
+    "l",
+    "m",
+    "v"
+  ],
+  "answers": [
+    {
+      "word": "aide",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An assistant.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aided",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To provide support to; to further the progress of; to help; to assist.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ailed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to suffer; to trouble, afflict. (Now chiefly in interrogative or indefinite constructions.)",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "aimed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To point or direct a missile, or a weapon which propels as missile, towards an object or spot with the intent of…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "alive",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Having life; living; not dead",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "allied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Joined as allies.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "amid",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In the middle of; in the center of; surrounded by.",
+      "partOfSpeech": "preposition",
+      "definitionBase": null
+    },
+    {
+      "word": "avail",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Effect in achieving a goal or aim; purpose, use (now usually in negative constructions).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "availed",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To turn to the advantage of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "avid",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Enthusiastic; keen; eager; showing great interest in something or desire to do something",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "dallied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To waste time in trivial activities, or in idleness; to trifle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deli",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shop that sells cooked or prepared food ready for serving.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "devil",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An evil creature.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "deviled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make like a devil; to invest with the character of a devil.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "diadem",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An ornamental headband worn as a badge of royalty.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dial",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A graduated, circular scale over which a needle moves to show a measurement (such as speed).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dialed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To control or select something with a dial, or (figuratively) as if with a dial.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "diddle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In percussion, two consecutive notes played by the same hand (either RR or LL), similar to the drag, except that by…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diddled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cheat; to swindle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "died",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stop living; to become dead; to undergo death.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dilemma",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A circumstance in which a choice must be made between two or more alternatives that seem equally undesirable.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dime",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dimmed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diva",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dive",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dived",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "divide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "divided",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "divvied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eddied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "elide",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "elided",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "email",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "emailed",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "evil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "idea",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ideal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "idle",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "idled",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "imam",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ivied",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laddie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laid",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "levied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lidded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thin skin membrane that covers and moves over an eye.",
+      "partOfSpeech": "noun",
+      "definitionBase": "lid"
+    },
+    {
+      "word": "lied",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lima",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lime",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "limeade",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A citrus drink made from water, sugar, and the juice of limes.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "live",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To be alive; to have life.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lived",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To be alive; to have life.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "livid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Having a dark, bluish appearance.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "maid",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A girl or an unmarried young woman; maiden.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bag or wallet.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mailed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(ditransitive) To send (a letter, parcel, etc.) through the mail.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "maim",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A serious wound",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "maimed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To wound seriously; to cause permanent loss of function of a limb or part of the body.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "media",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The middle layer of the wall of a blood vessel or lymph vessel which is composed of connective and muscular tissue.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "medial",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various things that occur in the middle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "medieval",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "Someone living in the Middle Ages.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "middle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A centre, midpoint.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "midi",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A native or inhabitant of Berlin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mild",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A relatively low-gravity beer, often with a dark colour; mild ale",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mile",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The international mile: a unit of length precisely equal to 1.609344 kilometers established by treaty among…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A grinding apparatus for substances such as grains, seeds, etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "milled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To grind or otherwise process in a mill or other machine.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mime",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A form of acting without words; pantomime.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mimed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To mimic.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "valid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Well grounded or justifiable, pertinent.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "veil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something hung up or spread out to hide or protect the face, or hide an object from view; usually of gauze, crepe…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "veiled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vial",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vied",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vile",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "villa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vivid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 77,
+  "totalPoints": 306,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-07T10:50:16.598Z"
+}

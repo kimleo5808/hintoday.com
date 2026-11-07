@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1969,
+  "date": "2026-11-09",
+  "answer": "loamy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Consisting of loam; partaking of the nature of loam; resembling loam.",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Consisting of loam; partaking of the nature of loam; resembling loam."
+  },
+  "updatedAt": "2026-11-07T10:49:48.527Z"
+}

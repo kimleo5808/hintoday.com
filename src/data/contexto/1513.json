@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1513,
+  "date": "2026-11-09",
+  "answer": "fire",
+  "lemma": "fire",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A (usually self-sustaining) chemical reaction involving the bonding of oxygen with carbon or other fuel, with the production of heat and the presence of flame or smouldering.",
+    "letters": 4,
+    "firstLetter": "F",
+    "nudge": "An instance of this chemical reaction, especially when intentionally created and maintained in a specific location to a useful end (such as a campfire or a hearth ___)."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "blaze",
+    "conflagration",
+    "inferno",
+    "set on fire"
+  ],
+  "updatedAt": "2026-11-07T10:49:45.773Z"
+}
