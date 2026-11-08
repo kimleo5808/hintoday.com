@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1246,
+  "nytId": 1351,
+  "date": "2026-11-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MUSCULAR",
+      "words": [
+        "CUT",
+        "BUILT",
+        "RIPPED",
+        "JACKED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HAIR SALON SERVICES",
+      "words": [
+        "BLOWOUT",
+        "COLOR",
+        "EXTENSIONS",
+        "TRIM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT HELP MAKE SENSE OF A SITUATION",
+      "words": [
+        "CONTEXT",
+        "CLARITY",
+        "INSIGHT",
+        "PERSPECTIVE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "VEGETABLE HOMOPHONES",
+      "words": [
+        "LEAK",
+        "CARAT",
+        "CHARRED",
+        "KORN"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-11-08T10:57:33.554Z"
+}

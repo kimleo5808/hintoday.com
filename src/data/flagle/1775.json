@@ -1,0 +1,89 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1775,
+  "date": "2026-11-10",
+  "answer": "Macau",
+  "answerIso2": "mo",
+  "flag": "🇲🇴",
+  "flagSvg": "/flags/mo.svg",
+  "colours": [
+    {
+      "hex": "#fbd116",
+      "name": "Gold"
+    },
+    {
+      "hex": "#00785e",
+      "name": "Green"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    }
+  ],
+  "colourText": "Gold, Green and White",
+  "hints": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "firstLetter": "M",
+    "capital": null
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": null,
+    "population": null,
+    "area": 30,
+    "languages": [
+      "Portuguese",
+      "Chinese"
+    ],
+    "currencies": [
+      "Macanese pataca"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Hong Kong",
+      "iso2": "hk",
+      "flag": "🇭🇰"
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵"
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷"
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "mn",
+      "flag": "🇲🇳"
+    },
+    {
+      "name": "North Korea",
+      "iso2": "kp",
+      "flag": "🇰🇵"
+    },
+    {
+      "name": "Taiwan",
+      "iso2": "tw",
+      "flag": "🇹🇼"
+    }
+  ],
+  "outline": {
+    "path": "M0.9,62.8L0,39.8L3.3,27.4L14,8.8L41,0L68.1,5.4L73.8,66.4L72.2,87.6L62.3,100L43.5,95.6L0.9,62.8Z",
+    "viewBox": "0 0 73.8 100"
+  },
+  "updatedAt": "2026-11-08T10:57:32.865Z"
+}

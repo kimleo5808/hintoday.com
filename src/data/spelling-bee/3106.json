@@ -1,0 +1,366 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3106,
+  "date": "2026-11-08",
+  "displayWeekday": "Sunday",
+  "nytId": 17109,
+  "editor": "Sam Ezersky",
+  "centerLetter": "p",
+  "outerLetters": [
+    "a",
+    "c",
+    "e",
+    "j",
+    "k",
+    "l"
+  ],
+  "validLetters": [
+    "p",
+    "a",
+    "c",
+    "e",
+    "j",
+    "k",
+    "l"
+  ],
+  "answers": [
+    {
+      "word": "alpaca",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sheep-like animal of the Andes, Vicugna pacos, in the camel family, closely related to the llama, guanaco, and vicuña.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "apace",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Quickly, rapidly, with speed.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "appall",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fill with horror; to dismay.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "appeal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An application for the removal of a cause or suit from an inferior to a superior judge or court for re-examination…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "appellee",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A respondent.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "apple",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A common, round fruit produced by the tree Malus domestica, cultivated in temperate climates.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "applejack",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "An alcoholic drink similar to apple brandy and calvados, made by freeze-distilling (\"jacking\") apple cider.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cape",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A piece or point of land, extending beyond the adjacent coast into a sea or lake; a promontory; a headland.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of striking the palms of the hands, or any two surfaces, together.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "epee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sharp-pointed dueling sword with a bell-shaped guard, used (with the end blunted) in sport fencing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "jape",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A joke or quip.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "jeep",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, blocky, military-style vehicle with four-wheel drive, suited to rough terrain.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kappa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The tenth letter of the Greek alphabet.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "keep",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The main tower of a castle or fortress, located within the castle walls.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kelp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several large brown seaweeds (order Laminariales).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lapel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Each of the two triangular pieces of cloth on the front of a jacket or coat that are folded back below the throat…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "leap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of leaping or jumping.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pace",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Step.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pack",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bundle made up and prepared to be carried; especially, a bundle to be carried on the back, but also a load for an…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "paella",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "palace",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "palapa",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pale",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "palp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "papa",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "papal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peace",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peak",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peal",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peek",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peel",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peep",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "place",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "plea",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 37,
+  "totalPoints": 117,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-08T10:57:42.720Z"
+}

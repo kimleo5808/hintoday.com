@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1970,
+  "date": "2026-11-10",
+  "answer": "truce",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A period of time in which no fighting takes place due to an agreement between the opposed parties",
+    "nudge": "An agreement between opposed parties in which they pledge to cease fighting for a limited time",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A period of time in which no fighting takes place due to an agreement between the opposed parties",
+    "phonetic": "/tɹuːs/"
+  },
+  "relatedWords": [
+    "armistice",
+    "ceasefire"
+  ],
+  "updatedAt": "2026-11-08T10:57:33.326Z"
+}

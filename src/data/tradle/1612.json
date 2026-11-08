@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1612,
+  "date": "2026-11-10",
+  "answer": "Libya",
+  "answerIso2": "ly",
+  "flag": "🇱🇾",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "L",
+    "capital": "Tripoli",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 90.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 2.5
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 2.3
+    },
+    {
+      "name": "Iron Reductions",
+      "section": 15,
+      "share": 0.9
+    },
+    {
+      "name": "Acyclic Hydrocarbons",
+      "section": 6,
+      "share": 0.6
+    },
+    {
+      "name": "Ammonia",
+      "section": 6,
+      "share": 0.6
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 0.5
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 0.4
+    },
+    {
+      "name": "Coal Tar Oil",
+      "section": 5,
+      "share": 0.3
+    },
+    {
+      "name": "Scrap Aluminium",
+      "section": 15,
+      "share": 0.3
+    }
+  ],
+  "othersShare": 1,
+  "tradePartners": [
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 24.6
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 15.1
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 9.1
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷",
+      "share": 8.6
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 8.3
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 7.5
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-08T10:57:31.527Z"
+}

@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1514,
+  "date": "2026-11-10",
+  "answer": "importance",
+  "lemma": "importance",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The quality or condition of being important or worthy of note.",
+    "letters": 10,
+    "firstLetter": "I",
+    "nudge": "Significance or prominence."
+  },
+  "stats": {
+    "letters": 10,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-08T10:57:30.159Z"
+}
