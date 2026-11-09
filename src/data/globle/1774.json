@@ -1,0 +1,63 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1774,
+  "date": "2026-11-09",
+  "answer": "Costa Rica",
+  "answerIso2": "cr",
+  "flag": "🇨🇷",
+  "hints": {
+    "continent": "Americas",
+    "region": "Central America",
+    "firstLetter": "C",
+    "capital": "San José"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Central America",
+    "capital": "San José",
+    "population": 4999441,
+    "area": 51100,
+    "languages": [
+      "Spanish"
+    ],
+    "currencies": [
+      "Costa Rican colón"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Nicaragua",
+      "iso2": "ni",
+      "flag": "🇳🇮"
+    },
+    {
+      "name": "Panama",
+      "iso2": "pa",
+      "flag": "🇵🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Belize",
+      "iso2": "bz",
+      "flag": "🇧🇿"
+    },
+    {
+      "name": "Guatemala",
+      "iso2": "gt",
+      "flag": "🇬🇹"
+    },
+    {
+      "name": "Honduras",
+      "iso2": "hn",
+      "flag": "🇭🇳"
+    },
+    {
+      "name": "El Salvador",
+      "iso2": "sv",
+      "flag": "🇸🇻"
+    }
+  ],
+  "updatedAt": "2026-11-09T12:24:40.641Z"
+}

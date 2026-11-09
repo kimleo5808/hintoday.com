@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1247,
+  "nytId": 1366,
+  "date": "2026-11-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DECEITFUL SCHEME",
+      "words": [
+        "CON JOB",
+        "SHELL GAME",
+        "RIP-OFF",
+        "FLIMFLAM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "JEANS DESCRIPTORS",
+      "words": [
+        "BOOTCUT",
+        "LOW-RISE",
+        "SKINNY",
+        "DISTRESSED"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH SERRATED EDGES",
+      "words": [
+        "STEAK KNIFE",
+        "MINT LEAF",
+        "TAPE DISPENSER",
+        "GRAPEFRUIT SPOON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SEA CREATURES",
+      "words": [
+        "CARD SHARK",
+        "NAVY SEAL",
+        "GAMMA RAY",
+        "FUN SPONGE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-09T12:24:42.522Z"
+}

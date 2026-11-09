@@ -1,0 +1,591 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3107,
+  "date": "2026-11-09",
+  "displayWeekday": "Monday",
+  "nytId": 20111,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "a",
+    "b",
+    "h",
+    "m",
+    "o",
+    "r"
+  ],
+  "validLetters": [
+    "t",
+    "a",
+    "b",
+    "h",
+    "m",
+    "o",
+    "r"
+  ],
+  "answers": [
+    {
+      "word": "abbot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The superior or head of an abbey or monastery.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "abort",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A miscarriage; an untimely birth; an abortion.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aorta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The great artery which carries the blood from the heart to all parts of the body except the lungs; the main trunk of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arhat",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who has attained enlightenment; a Buddhist saint.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "athrob",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "atom",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The smallest possible amount of matter which still retains its identity as a chemical element, now known to consist…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An essential oil extracted from flowers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "baht",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The official currency of Thailand, equal to 100 satang.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bath",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tub or pool which is used for bathing: bathtub.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bathmat",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small mat used next to a bathtub to absorb water and thus prevent slipping.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bathroom",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A room containing a shower and/or bathtub, and (typically but not necessarily) a toilet.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A craft used for transportation of goods, fishing, racing, recreational cruising, or military use on or in the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A heavy shoe that covers part of the leg.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "booth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small stall for the display and sale of goods.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "both",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Each of the two, or of the two kinds.",
+      "partOfSpeech": "pronoun",
+      "definitionBase": null
+    },
+    {
+      "word": "bottom",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The lowest part of anything.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "brat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A child who is regarded as mischievous, unruly, spoiled, or selfish.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "broth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hath",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hatha",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mahatma",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mammoth",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "marmot",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "math",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mortar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moth",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "motor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "motorboat",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "motto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oath",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "orator",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ratatat",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "robot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "root",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotator",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taboo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tabor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small drum.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Colocasia esculenta, raised as a food primarily for its corm, which distantly resembles potato.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tarot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(singular or plural) A card game played in various different variations.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Sharp to the taste; acid; sour.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "tartar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A red compound deposited during wine making; mostly potassium hydrogen tartrate - a source of cream of tartar.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tattoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An image made in the skin with ink and a needle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "that",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something being indicated that is there; one of those.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "throat",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The front part of the neck.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "throb",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A beating, vibration or palpitation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tomato",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A widely cultivated plant, Solanum lycopersicum, having edible fruit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tomb",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small building (or \"vault\") for the remains of the dead, with walls, a roof, and (if it is to be used for more…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "toot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The noise of a horn or whistle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tooth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A hard, calcareous structure present in the mouth of many vertebrate animals, generally used for eating.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "torah",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A traditional Japanese lantern.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tort",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "torta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tram",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "trot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "troth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 62,
+  "totalPoints": 239,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-09T12:25:00.048Z"
+}

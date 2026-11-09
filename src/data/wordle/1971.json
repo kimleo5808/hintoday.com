@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1971,
+  "date": "2026-11-11",
+  "answer": "bless",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To make something holy by religious rite, sanctify.",
+    "nudge": "To make the sign of the cross upon, so as to sanctify.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To make something holy by religious rite, sanctify.",
+    "phonetic": "/blɛs/"
+  },
+  "updatedAt": "2026-11-09T12:24:42.402Z"
+}
