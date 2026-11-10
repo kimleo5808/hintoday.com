@@ -1,0 +1,663 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3108,
+  "date": "2026-11-10",
+  "displayWeekday": "Tuesday",
+  "nytId": 25291,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "d",
+    "e",
+    "f",
+    "l",
+    "o",
+    "p"
+  ],
+  "validLetters": [
+    "i",
+    "d",
+    "e",
+    "f",
+    "l",
+    "o",
+    "p"
+  ],
+  "answers": [
+    {
+      "word": "defied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To challenge (someone) or brave (a hazard or opposition).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "defile",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make unclean, dirty, or impure; soil; befoul.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "defiled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make unclean, dirty, or impure; soil; befoul.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deified",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make a god of (something or someone).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deli",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shop that sells cooked or prepared food ready for serving.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diddle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In percussion, two consecutive notes played by the same hand (either RR or LL), similar to the drag, except that by…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diddled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cheat; to swindle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "died",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stop living; to become dead; to undergo death.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dildo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An artificial phallus (penis) for sexual use.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Anethum graveolens (the type species of the genus Anethum), a herb, the seeds of which are moderately warming…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diode",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An electronic device that allows current to flow in one direction only; used chiefly as a rectifier.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diploid",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cell which is diploid.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dipole",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any object (such as a magnet, polar molecule or antenna) that is oppositely charged at two points (or poles)",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dipped",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To lower into a liquid.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dollied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To hit a dolly.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "eddied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To form an eddy; to move in, or as if in, an eddy; to move in a circle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "edified",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Furnished with buildings.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "elide",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To leave out or omit (something).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "elided",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To leave out or omit (something).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "felid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any member of the cat family (Felidae).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fiddle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various bowed string instruments, often a violin when played in any of various traditional styles, as opposed…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fiddled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fief",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "field",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fielded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fife",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fifed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "file",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "filed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "filled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A Nordic dairy product, similar to yogurt, but using different bacteria which give a different taste and texture.",
+      "partOfSpeech": "noun",
+      "definitionBase": "fil"
+    },
+    {
+      "word": "fillip",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flied",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flip",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flipflop",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flipflopped",
+      "points": 18,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "flipped",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To throw so as to turn over.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "foil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A very thin sheet of metal.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "foiled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cover or wrap with foil.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "folio",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A leaf of a book or manuscript",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "foodie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person with a special interest in or knowledge of food, a gourmet.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "idle",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An idle animation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "idled",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To spend in idleness; to waste; to consume.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "idol",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A graven image or representation of anything that is revered, or believed to convey spiritual power.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "iodide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A binary compound of iodine and another element or radical.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lidded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lied",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An art song, sung in German and accompanied on the piano.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "life",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The state of organisms preceding their death, characterized by biological processes such as metabolism and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lipid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of a group of organic compounds including the fats, oils, waxes, sterols, and triglycerides. Lipids are…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lipo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lipped",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lollipop",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oiled",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oldie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "olio",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ollie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "opioid",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "piddle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "piddled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To eat with small, quick bites.",
+      "partOfSpeech": "verb",
+      "definitionBase": "piddle"
+    },
+    {
+      "word": "pied",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Having two or more colors, especially black and white.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "piffle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pile",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "piled",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(often used with the preposition \"up\") To lay or throw into a pile or heap; to heap up; to collect into a mass; to…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, usually round or cylindrical object designed for easy swallowing, usually containing some sort of medication.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pilled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of a woven fabric surface, to form small matted balls of fiber.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pipe",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Meanings relating to a wind instrument.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "piped",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To play (music) on a pipe instrument, such as a bagpipe or a flute.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "plie",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A smooth and continuous bending of the knees",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "plied",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bend; to fold; to mould; to adapt, to modify; to change (a person's) mind, to cause (a person) to submit.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "polio",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sufferer from poliomyelitis.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 70,
+  "totalPoints": 328,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-10T12:00:19.980Z"
+}

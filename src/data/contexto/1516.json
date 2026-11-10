@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1516,
+  "date": "2026-11-12",
+  "answer": "brook",
+  "lemma": "brook",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To use; enjoy; have the full employment of.",
+    "letters": 5,
+    "firstLetter": "B",
+    "nudge": "To earn; deserve."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "verb"
+  },
+  "relatedWords": [
+    "apply",
+    "employ",
+    "utilize",
+    "beck"
+  ],
+  "updatedAt": "2026-11-10T11:59:51.529Z"
+}

@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1972,
+  "date": "2026-11-12",
+  "answer": "karat",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A unit of fineness or concentration of gold equalling 1/24 part of gold in an alloy.",
+    "letters": 5,
+    "firstLetter": "K",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A unit of fineness or concentration of gold equalling 1/24 part of gold in an alloy.",
+    "phonetic": "/ˈkæɹ.ət/"
+  },
+  "updatedAt": "2026-11-10T11:59:54.622Z"
+}

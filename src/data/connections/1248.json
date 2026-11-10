@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1248,
+  "nytId": 1361,
+  "date": "2026-11-10",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HUBBUB",
+      "words": [
+        "FOOFARAW",
+        "HULLABALOO",
+        "BROUHAHA",
+        "KERFUFFLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LITERARY DEVICES",
+      "words": [
+        "ONOMATOPOEIA",
+        "OXYMORON",
+        "HYPERBOLE",
+        "METONYMY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "OLD-TIMEY OCCUPATIONS",
+      "words": [
+        "APOTHECARY",
+        "HABERDASHER",
+        "SCRIVENER",
+        "WAINWRIGHT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS WITH FIVE OF ONE VOWEL",
+      "words": [
+        "ABRACADABRA",
+        "PROTOZOOLOGY",
+        "BEEKEEPER",
+        "INVISIBILITY"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-10T11:59:54.801Z"
+}
