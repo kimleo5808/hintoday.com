@@ -1,0 +1,65 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1776,
+  "date": "2026-11-11",
+  "answer": "Singapore",
+  "answerIso2": "sg",
+  "flag": "🇸🇬",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "S",
+    "capital": "Singapore"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "capital": "Singapore",
+    "population": 5638676,
+    "area": 710,
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "currencies": [
+      "Singapore dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Brunei",
+      "iso2": "bn",
+      "flag": "🇧🇳"
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "kh",
+      "flag": "🇰🇭"
+    },
+    {
+      "name": "Laos",
+      "iso2": "la",
+      "flag": "🇱🇦"
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "mm",
+      "flag": "🇲🇲"
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾"
+    }
+  ],
+  "updatedAt": "2026-11-11T11:37:22.790Z"
+}

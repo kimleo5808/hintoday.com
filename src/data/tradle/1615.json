@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1615,
+  "date": "2026-11-13",
+  "answer": "Azerbaijan",
+  "answerIso2": "az",
+  "flag": "🇦🇿",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "A",
+    "capital": "Baku",
+    "topExport": "Crude Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 51.8
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 29
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 4.5
+    },
+    {
+      "name": "Military Weapons",
+      "section": 19,
+      "share": 1.2
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 0.8
+    },
+    {
+      "name": "Raw Cotton",
+      "section": 11,
+      "share": 0.7
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 0.7
+    },
+    {
+      "name": "Other Fruits",
+      "section": 2,
+      "share": 0.7
+    },
+    {
+      "name": "Tomatoes",
+      "section": 2,
+      "share": 0.7
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 0.7
+    }
+  ],
+  "othersShare": 9.2,
+  "tradePartners": [
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 32.7
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 17.1
+    },
+    {
+      "name": "Czechia",
+      "iso2": "cz",
+      "flag": "🇨🇿",
+      "share": 5.2
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺",
+      "share": 4.5
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷",
+      "share": 4.5
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷",
+      "share": 3.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-11T11:37:22.347Z"
+}

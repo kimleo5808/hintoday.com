@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1249,
+  "nytId": 1354,
+  "date": "2026-11-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF MEDICINE",
+      "words": [
+        "HERBAL",
+        "FOLK",
+        "TRADITIONAL",
+        "HOLISTIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A GOLF COURSE",
+      "words": [
+        "GREEN",
+        "ROUGH",
+        "SAND TRAP",
+        "TEE BOX"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS FILLED WITH AIR",
+      "words": [
+        "WHOOPIE CUSHION",
+        "BUBBLE",
+        "TIRE",
+        "AIR MATTRESS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN PALINDROMES",
+      "words": [
+        "SHREDDER",
+        "PATOOT",
+        "AFTERNOON",
+        "RHEOSTATS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-11T11:37:24.768Z"
+}

@@ -1,0 +1,222 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3109,
+  "date": "2026-11-11",
+  "displayWeekday": "Wednesday",
+  "nytId": 13592,
+  "editor": "Sam Ezersky",
+  "centerLetter": "v",
+  "outerLetters": [
+    "c",
+    "d",
+    "e",
+    "i",
+    "t",
+    "u"
+  ],
+  "validLetters": [
+    "v",
+    "c",
+    "d",
+    "e",
+    "i",
+    "t",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "civet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A carnivorous catlike animal, Civettictis civetta, that produces a musky secretion. It is two to three feet long…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "civic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of, relating to, or belonging to a city, a citizen, or citizenship; municipal or civil.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "deceive",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To trick or mislead.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deceived",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To trick or mislead.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deductive",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "Of, pertaining to, or based on deduction (process of reasoning).",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "detective",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(law enforcement) A police officer who looks for evidence as part of solving a crime; an investigator.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "device",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any piece of equipment made for a particular purpose, especially a mechanical or electrical one.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dive",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A jump or plunge into water.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dived",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To swim under water.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "divide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thing that divides.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "divided",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To split or separate (something) into two or more parts.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "divvied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To divide into portions.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "duvet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thick, padded quilt used instead of blankets.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "evict",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To expel (one or more people) from their property; to force (one or more people) to move out.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "evicted",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To expel (one or more people) from their property; to force (one or more people) to move out.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "evictee",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ivied",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Overgrown with ivy or another climbing plant.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "vetted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To thoroughly check or investigate particularly with regard to providing formal approval.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "vice",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bad habit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "vied",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fight for superiority; to contend; to compete eagerly so as to gain something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "vivid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A felt-tipped permanent marker.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 21,
+  "totalPoints": 124,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-11T11:37:27.310Z"
+}
