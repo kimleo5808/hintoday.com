@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1616,
+  "date": "2026-11-14",
+  "answer": "Solomon Islands",
+  "answerIso2": "sb",
+  "flag": "🇸🇧",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "firstLetter": "S",
+    "capital": "Honiara",
+    "topExport": "Rough Wood"
+  },
+  "exports": [
+    {
+      "name": "Rough Wood",
+      "section": 9,
+      "share": 42.9
+    },
+    {
+      "name": "Processed Fish",
+      "section": 4,
+      "share": 13
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 12.7
+    },
+    {
+      "name": "Precious Metal Ore",
+      "section": 5,
+      "share": 11.2
+    },
+    {
+      "name": "Nickel Ore",
+      "section": 5,
+      "share": 5.7
+    },
+    {
+      "name": "Palm Oil",
+      "section": 3,
+      "share": 4
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 2
+    },
+    {
+      "name": "Coconut Oil",
+      "section": 3,
+      "share": 1.5
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 1.4
+    },
+    {
+      "name": "Sawn Wood",
+      "section": 9,
+      "share": 1.3
+    }
+  ],
+  "othersShare": 4.3,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 58.5
+    },
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺",
+      "share": 13.6
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 10.7
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 3.2
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 2.6
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾",
+      "share": 2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-12T12:02:11.871Z"
+}

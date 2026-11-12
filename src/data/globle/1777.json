@@ -1,0 +1,64 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1777,
+  "date": "2026-11-12",
+  "answer": "Belarus",
+  "answerIso2": "by",
+  "flag": "🇧🇾",
+  "hints": {
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "firstLetter": "B",
+    "capital": "Minsk"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "capital": "Minsk",
+    "population": 9483499,
+    "area": 207600,
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "currencies": [
+      "Belarusian ruble"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Latvia",
+      "iso2": "lv",
+      "flag": "🇱🇻"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "ua",
+      "flag": "🇺🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Moldova",
+      "iso2": "md",
+      "flag": "🇲🇩"
+    }
+  ],
+  "updatedAt": "2026-11-12T12:02:12.271Z"
+}

@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1518,
+  "date": "2026-11-14",
+  "answer": "carrot",
+  "lemma": "carrot",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, especially the subspecies sativus in the family Apiaceae.",
+    "letters": 6,
+    "firstLetter": "C",
+    "nudge": "A shade of orange similar to the flesh of most ___ (also called ___ orange)."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-12T12:02:11.182Z"
+}

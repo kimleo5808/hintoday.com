@@ -1,0 +1,519 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3110,
+  "date": "2026-11-12",
+  "displayWeekday": "Thursday",
+  "nytId": 11723,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "c",
+    "d",
+    "e",
+    "h",
+    "o",
+    "u"
+  ],
+  "validLetters": [
+    "t",
+    "c",
+    "d",
+    "e",
+    "h",
+    "o",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "chute",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various aquatic birds of the genus Fulica that are mainly black with a prominent frontal shield on the forehead.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cote",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cottage or hut.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "couth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(auxiliary verb, defective) To know how to; to be able to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "cute",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Possessing physical features, behaviors, personality traits or other properties that are mainly attributed to…",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "cutout",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A hole or space produced when something is removed by cutting.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "decoct",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make an infusion.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "decocted",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make an infusion.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deduct",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To take one thing from another; remove from; make smaller by some amount.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deducted",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To take one thing from another; remove from; make smaller by some amount.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "detect",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To discover or find by careful search, examination, or probing",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "detected",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To discover or find by careful search, examination, or probing",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "doeth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(auxiliary) A syntactic marker.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dote",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A darling, a cutie.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "doted",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually with on) To be weakly or foolishly fond of somebody.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "doth",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(auxiliary) A syntactic marker.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dotted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cover with small spots (of some liquid).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "duct",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pipe, tube or canal which carries gas or liquid from one place to another.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ducted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To channel something through a duct (or series of ducts).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "duet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "duetted",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "etch",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "etched",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "etude",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hooted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hutch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "octet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "outdo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "outed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tech",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teeth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teethe",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teethed",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "thee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To address (a person) using the pronoun thee.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "thou",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "thud",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sound of a dull impact.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "thudded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make the sound of a dull impact.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "toed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(chiefly in combination) Having (a specified number or type of) toes.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "toot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The noise of a horn or whistle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tooted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stand out, or be prominent.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tooth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A hard, calcareous structure present in the mouth of many vertebrate animals, generally used for eating.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "toothed",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tote",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toted",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "touch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "touche",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "touched",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tout",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "touted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make a tut tut sound of disapproval.",
+      "partOfSpeech": "verb",
+      "definitionBase": "tut"
+    },
+    {
+      "word": "tutu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 54,
+  "totalPoints": 233,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-12T12:02:36.440Z"
+}

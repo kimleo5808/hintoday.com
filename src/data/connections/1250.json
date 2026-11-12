@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1250,
+  "nytId": 1352,
+  "date": "2026-11-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"GADZOOKS!\"",
+      "words": [
+        "GREAT SCOTT",
+        "JIMINY CRICKET",
+        "GOOD HEAVENS",
+        "HOLY SMOKES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "STARTING WITH VARIATIONS",
+      "words": [
+        "FLUX CAPACITOR",
+        "CHANGE PURSE",
+        "SHIFT DRESS",
+        "SWING SET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENDING IN WAYS TO COOK THINGS",
+      "words": [
+        "YOU'RE TOAST",
+        "COMEDY ROAST",
+        "DOC BROWN",
+        "ARCTIC CHAR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH BEST PICTURE OSCAR WINNERS",
+      "words": [
+        "ROCKY ROAD",
+        "MOONLIGHT SONATA",
+        "MARTY MCFLY",
+        "GLADIATOR SANDALS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-12T12:02:13.408Z"
+}
