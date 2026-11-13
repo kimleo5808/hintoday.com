@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1975,
+  "date": "2026-11-15",
+  "answer": "snark",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Snide remarks.",
+    "nudge": "To express oneself in a snarky fashion.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Snide remarks.",
+    "example": "Cabrera's Valentine's Day monopole detection or some extremely energetic cosmic rays could be examples of snarks.",
+    "phonetic": "/snɑː(ɹ)k/"
+  },
+  "relatedWords": [
+    "sarcasm"
+  ],
+  "updatedAt": "2026-11-13T11:46:29.293Z"
+}

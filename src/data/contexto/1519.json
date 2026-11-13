@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1519,
+  "date": "2026-11-15",
+  "answer": "sound",
+  "lemma": "sound",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Complete, solid, or secure.",
+    "letters": 5,
+    "firstLetter": "S",
+    "nudge": "Having the property of soundness."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "adjective"
+  },
+  "relatedWords": [
+    "echo",
+    "reecho",
+    "resonate"
+  ],
+  "updatedAt": "2026-11-13T11:46:25.631Z"
+}

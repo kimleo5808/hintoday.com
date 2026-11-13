@@ -1,0 +1,348 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3111,
+  "date": "2026-11-13",
+  "displayWeekday": "Friday",
+  "nytId": 23424,
+  "editor": "Sam Ezersky",
+  "centerLetter": "c",
+  "outerLetters": [
+    "a",
+    "h",
+    "n",
+    "o",
+    "p",
+    "y"
+  ],
+  "validLetters": [
+    "c",
+    "a",
+    "h",
+    "n",
+    "o",
+    "p",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "achoo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "achy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Suffering from aches, sore.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "ancho",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A broad, flat, dried poblano pepper, often ground into a powder.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cacao",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tree, Theobroma cacao, whose seed is used to make chocolate.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cacophony",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A mix of discordant sounds; dissonance.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cancan",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A high-kicking chorus line dance originating in France.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any member of the genus Canna of tropical plants with large leaves and often showy flowers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cannon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A complete assembly, consisting of an artillery tube and a breech mechanism, firing mechanism or base cap, which is…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canny",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Careful, prudent, cautious.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "canon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A generally accepted principle; a rule.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canopy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A high cover providing shelter, such as a cloth supported above an object, particularly over a bed.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canyon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A valley, especially a long, narrow, steep valley, cut in rock by a river.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "capo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A movable bar placed across the fingerboard of a guitar used to raise the pitch of all strings.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "capon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cockerel which has been gelded and fattened for the table.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "chancy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Uncertain, risky, hazardous",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "chap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(obsolete outside Britain and Australia) A man, a fellow.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "chop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cut of meat, often containing a section of a rib.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "choppy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of the surface of water) Having many small, rough waves.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "coach",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A wheeled vehicle, generally drawn by horse power.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coca",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of the four cultivated plants which belong to the family Erythroxylaceae, native to western South America.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cocoa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The dried and partially fermented fatty seeds of the cacao tree from which chocolate is made.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cocoon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The silky protective case spun by the larvae of some insects in which they metamorphose, the pupa.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coho",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "conch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "copay",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "copy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cyan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "honcho",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hooch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nacho",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "papacy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poach",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poncho",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pooch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 35,
+  "totalPoints": 160,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-13T11:46:38.577Z"
+}

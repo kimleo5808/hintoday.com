@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1251,
+  "nytId": 1360,
+  "date": "2026-11-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "USE THE INTERNET",
+      "words": [
+        "SCROLL",
+        "SURF",
+        "SEARCH",
+        "BROWSE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MEDIA ATTENTION",
+      "words": [
+        "PRESS",
+        "EXPOSURE",
+        "COVERAGE",
+        "PUBLICITY"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS THAT ARE TOWED",
+      "words": [
+        "BARGE",
+        "WATER SKIER",
+        "TRAILER",
+        "GLIDER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BRAIN ___",
+      "words": [
+        "TEASER",
+        "WAVES",
+        "TRUST",
+        "FREEZE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-11-13T11:46:29.497Z"
+}

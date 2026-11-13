@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1617,
+  "date": "2026-11-15",
+  "answer": "Romania",
+  "answerIso2": "ro",
+  "flag": "🇷🇴",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "R",
+    "capital": "Bucharest",
+    "topExport": "Cars"
+  },
+  "exports": [
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 9.8
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 8
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 3.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 3
+    },
+    {
+      "name": "Electrical Control Boards",
+      "section": 16,
+      "share": 2.9
+    },
+    {
+      "name": "Wheat",
+      "section": 2,
+      "share": 2.4
+    },
+    {
+      "name": "Rubber Tires",
+      "section": 7,
+      "share": 2.3
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 2
+    },
+    {
+      "name": "Electric Heaters",
+      "section": 16,
+      "share": 1.9
+    },
+    {
+      "name": "Seats",
+      "section": 20,
+      "share": 1.8
+    }
+  ],
+  "othersShare": 62.3,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 18.2
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 8.6
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 6.9
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 5
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 3.9
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 3.9
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-13T11:46:27.244Z"
+}
