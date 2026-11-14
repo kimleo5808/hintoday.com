@@ -1,0 +1,80 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1779,
+  "date": "2026-11-14",
+  "answer": "Norway",
+  "answerIso2": "no",
+  "flag": "🇳🇴",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "N",
+    "capital": "Oslo"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Oslo",
+    "population": 5311916,
+    "area": 323802,
+    "languages": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "currencies": [
+      "Norwegian krone"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "Sweden",
+      "iso2": "se",
+      "flag": "🇸🇪"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    },
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪"
+    },
+    {
+      "name": "Iceland",
+      "iso2": "is",
+      "flag": "🇮🇸"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    }
+  ],
+  "updatedAt": "2026-11-14T11:07:35.749Z"
+}

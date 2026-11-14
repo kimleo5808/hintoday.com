@@ -1,0 +1,591 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3112,
+  "date": "2026-11-14",
+  "displayWeekday": "Saturday",
+  "nytId": 20295,
+  "editor": "Sam Ezersky",
+  "centerLetter": "l",
+  "outerLetters": [
+    "a",
+    "g",
+    "i",
+    "n",
+    "t",
+    "z"
+  ],
+  "validLetters": [
+    "l",
+    "a",
+    "g",
+    "i",
+    "n",
+    "t",
+    "z"
+  ],
+  "answers": [
+    {
+      "word": "ailing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to suffer; to trouble, afflict. (Now chiefly in interrogative or indefinite constructions.)",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "alga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of many aquatic photosynthetic organisms, including the seaweeds, whose size ranges from a single cell to giant…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "algal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An alga.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "align",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To form a line; to fall into line.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "aligning",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To form a line; to fall into line.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "alit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "anal",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of the anal scales of a reptile.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "angling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(often in the passive) To place (something) at an angle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "annal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The record of a single event or item.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "atilt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "At an angle from the vertical or horizontal.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "gala",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Pomp, show, or festivity.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "galangal",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several east Asian plants of genera Alpinia and Kaempferia in the ginger family, used as a spice, but…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Bile, especially that of an animal; the greenish, profoundly bitter-tasting fluid found in bile ducts and gall…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gallant",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Brave, valiant.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "galling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bother or trouble.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ganglia",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An encapsulated collection of nerve-cell bodies, located outside the brain and spinal cord.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gangling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Awkwardly tall and thin, ungraceful.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "giggling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To laugh gently or in a high-pitched voice; to laugh in a silly or giddy way.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(animal anatomy) a breathing organ of fish and other aquatic animals",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gilling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To remove the gills from a fish as part of gutting and cleaning it",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cover with a thin layer of gold; to cover with gold leaf.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "glazing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "glia",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "glint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "glinting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "glitz",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "initial",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "initialing",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "initializing",
+      "points": 19,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lanai",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lantana",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lazing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An instance of lazing.",
+      "partOfSpeech": "noun",
+      "definitionBase": "laze"
+    },
+    {
+      "word": "ligating",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bind with a ligature or bandage.",
+      "partOfSpeech": "verb",
+      "definitionBase": "ligate"
+    },
+    {
+      "word": "lilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lilting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To do something rhythmically, with animation and quickness, usually of music.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lining",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To place (objects) into a line (usually used with \"up\"); to form into a line; to align.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fine material made by scraping cotton or linen cloth; used for dressing wounds.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "litigant",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A party suing or being sued in a lawsuit, or otherwise calling upon the judicial process to determine the outcome of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "litigating",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(construed with on) To go to law; to carry on a lawsuit.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "nail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The thin, horny plate at the ends of fingers and toes on humans and some other animals.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nailing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fix (an object) to another object using a nail.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "natal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of or relating to birth.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "niggling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To trifle with; to deceive; to mock.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The caudal appendage of an animal that is attached to its posterior and near the anus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tailgating",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To drive dangerously close behind another vehicle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tailing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To follow and observe surreptitiously.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tali",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The bone of the ankle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(possibly nonstandard) Someone or something that is tall.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tallit",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tangling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To become mixed together or intertwined",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tantalizing",
+      "points": 18,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To tease (someone) by offering something desirable but keeping it out of reach",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tattling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tiling",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "till",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tilling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tilting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tingling",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "titillating",
+      "points": 11,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "titling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 62,
+  "totalPoints": 358,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-14T11:08:02.938Z"
+}

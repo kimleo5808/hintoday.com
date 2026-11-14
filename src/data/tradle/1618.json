@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1618,
+  "date": "2026-11-16",
+  "answer": "Paraguay",
+  "answerIso2": "py",
+  "flag": "🇵🇾",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "P",
+    "capital": "Asunción",
+    "topExport": "Soybeans"
+  },
+  "exports": [
+    {
+      "name": "Soybeans",
+      "section": 2,
+      "share": 28.4
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 10.3
+    },
+    {
+      "name": "Frozen Bovine Meat",
+      "section": 1,
+      "share": 7.7
+    },
+    {
+      "name": "Bovine Meat",
+      "section": 1,
+      "share": 6.9
+    },
+    {
+      "name": "Soybean Meal",
+      "section": 4,
+      "share": 6.4
+    },
+    {
+      "name": "Rice",
+      "section": 2,
+      "share": 3.9
+    },
+    {
+      "name": "Corn",
+      "section": 2,
+      "share": 3.6
+    },
+    {
+      "name": "Soybean Oil",
+      "section": 3,
+      "share": 3.5
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 3.1
+    },
+    {
+      "name": "Other Oily Seeds",
+      "section": 2,
+      "share": 1.8
+    }
+  ],
+  "othersShare": 24.4,
+  "tradePartners": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "share": 30.8
+    },
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷",
+      "share": 29.8
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱",
+      "share": 9.3
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 3.9
+    },
+    {
+      "name": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪",
+      "share": 2.2
+    },
+    {
+      "name": "Chinese Taipei",
+      "iso2": "tw",
+      "flag": "🇹🇼",
+      "share": 2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-14T11:07:35.301Z"
+}

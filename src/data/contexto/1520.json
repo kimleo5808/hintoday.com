@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1520,
+  "date": "2026-11-16",
+  "answer": "hero",
+  "lemma": "hero",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Somebody who possesses great bravery and carries out extraordinary or noble deeds.",
+    "letters": 4,
+    "firstLetter": "H",
+    "nudge": "The protagonist in a work of fiction."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "sub"
+  ],
+  "updatedAt": "2026-11-14T11:07:34.249Z"
+}

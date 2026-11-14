@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1252,
+  "nytId": 1348,
+  "date": "2026-11-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CUTTING-EDGE",
+      "words": [
+        "ADVANCED",
+        "PROGRESSIVE",
+        "MODERN",
+        "FOREMOST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LOCATIONS FOR AN INSTITUTION",
+      "words": [
+        "COMPLEX",
+        "CENTER",
+        "FACILITY",
+        "CAMPUS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STRATEGY BOARD GAMES",
+      "words": [
+        "CHESS",
+        "GO",
+        "OTHELLO",
+        "STRATEGO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BABY GEAR WITH FIRST LETTER CHANGED",
+      "words": [
+        "BATTLE",
+        "MARRIAGE",
+        "MOTTLE",
+        "TRIB"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-14T11:07:37.443Z"
+}
