@@ -1,0 +1,74 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1780,
+  "date": "2026-11-15",
+  "answer": "Guinea-Bissau",
+  "answerIso2": "gw",
+  "flag": "🇬🇼",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "G",
+    "capital": "Bissau"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Bissau",
+    "population": 1874309,
+    "area": 36125,
+    "languages": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "currencies": [
+      "West African CFA franc"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Senegal",
+      "iso2": "sn",
+      "flag": "🇸🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    }
+  ],
+  "updatedAt": "2026-11-15T11:41:43.446Z"
+}

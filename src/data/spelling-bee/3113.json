@@ -1,0 +1,330 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3113,
+  "date": "2026-11-15",
+  "displayWeekday": "Sunday",
+  "nytId": 23691,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "e",
+    "g",
+    "l",
+    "o",
+    "p",
+    "y"
+  ],
+  "validLetters": [
+    "t",
+    "e",
+    "g",
+    "l",
+    "o",
+    "p",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "elote",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eyelet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An object that consists of a rim and small hole or perforation to receive a cord or fastener, as in garments, sails…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gelt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A lunatic.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "logotype",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A symbol or emblem that acts as a trademark or a means of identification of an institution or other entity, usually…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A kind of scoop or ladle, chiefly used to remove the scum from brine-pans in saltworks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lotto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A game of chance similar to bingo",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "otology",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The branch of medicine that deals with the ear, its structure, function and pathology.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pellet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, compressed, hard chunk of matter.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pelt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A blow or stroke from something thrown.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "petty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually in the plural) A little schoolboy, either in grade or size.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "peyote",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, spineless cactus (Lophophora williamsii) found from southwest United States to central Mexico that produces…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "plot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(authorship) The course of a story, comprising a series of incidents which are gradually unfolded, sometimes by…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "poet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who writes poems.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "polyglot",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who has mastered, notably speaks, several languages.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "poppet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(term of endearment) An endearingly sweet or beautiful child.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "potty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go and use the potty: to leave in order to urinate or defecate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "teepee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To toilet paper; to throw toilet paper in rolls over a structure, so the structure becomes draped with it.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "teleology",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The study of the purpose or design of natural occurrences.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teletype",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A teleprinter",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tell",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tepee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toggle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tootle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tope",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "topology",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "topple",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tote",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "type",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "typo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "typology",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 33,
+  "totalPoints": 149,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-15T11:41:53.384Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1521,
+  "date": "2026-11-17",
+  "answer": "surprise",
+  "lemma": "surprise",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something unexpected.",
+    "letters": 8,
+    "firstLetter": "S",
+    "nudge": "The feeling that something unexpected has happened."
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "unexpected",
+    "astonishment",
+    "more than one bargained for",
+    "overtake"
+  ],
+  "updatedAt": "2026-11-15T11:41:42.004Z"
+}

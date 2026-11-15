@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1619,
+  "date": "2026-11-17",
+  "answer": "Brunei",
+  "answerIso2": "bn",
+  "flag": "🇧🇳",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "B",
+    "capital": "Bandar Seri Begawan",
+    "topExport": "Petroleum Gas"
+  },
+  "exports": [
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 28.6
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 28.2
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 18.3
+    },
+    {
+      "name": "Cyclic Hydrocarbons",
+      "section": 6,
+      "share": 15.2
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 3.5
+    },
+    {
+      "name": "Acyclic alcohol derivatives (halogenated, sulphonated, nitrated)",
+      "section": 6,
+      "share": 1.8
+    },
+    {
+      "name": "Passenger and Cargo Ships",
+      "section": 17,
+      "share": 0.6
+    },
+    {
+      "name": "Engine Parts",
+      "section": 16,
+      "share": 0.4
+    },
+    {
+      "name": "Special Purpose Ships",
+      "section": 17,
+      "share": 0.3
+    },
+    {
+      "name": "Aircraft parts (gliders, balloons, and powered aircraft)",
+      "section": 17,
+      "share": 0.3
+    }
+  ],
+  "othersShare": 2.8,
+  "tradePartners": [
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺",
+      "share": 17.9
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 17.7
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 15.9
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 11.5
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 5.6
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾",
+      "share": 5.4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-15T11:41:43.010Z"
+}

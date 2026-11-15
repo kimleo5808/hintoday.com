@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1253,
+  "nytId": 1365,
+  "date": "2026-11-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "UNMATCHED",
+      "words": [
+        "RECORD",
+        "ALL-TIME",
+        "HISTORIC",
+        "UNPRECEDENTED"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WEDDING WEBSITE SECTIONS",
+      "words": [
+        "TRAVEL",
+        "REGISTRY",
+        "DRESS CODE",
+        "RSVP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "___ PLANE",
+      "words": [
+        "JET",
+        "INCLINED",
+        "CARTESIAN",
+        "ASTRAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN VEGETABLES IN THE ALLIUM FAMILY",
+      "words": [
+        "SLEEK",
+        "ARCHIVE",
+        "RAPSCALLION",
+        "OCTONION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-15T11:41:45.164Z"
+}
