@@ -1,0 +1,222 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3114,
+  "date": "2026-11-16",
+  "displayWeekday": "Monday",
+  "nytId": 10584,
+  "editor": "Sam Ezersky",
+  "centerLetter": "c",
+  "outerLetters": [
+    "a",
+    "i",
+    "p",
+    "r",
+    "v",
+    "y"
+  ],
+  "validLetters": [
+    "c",
+    "a",
+    "i",
+    "p",
+    "r",
+    "v",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "acacia",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shrub or tree of the tribe Acacieae.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acai",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several South American palms, of the genus Euterpe, having a dark purple drupe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "capri",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "carp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various freshwater fish of the family Cyprinidae, especially the common carp, Cyprinus carpio.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carpi",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The group of bones that make up the wrist.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carry",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A manner of transporting or lifting something; the grip or position in which something is carried.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cava",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A Spanish white sparkling wine made using the méthode champenoise.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "caviar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Roe of the sturgeon or other large fish, considered a delicacy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "circa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Approximately, about, around (typically in relation to time)",
+      "partOfSpeech": "preposition",
+      "definitionBase": null
+    },
+    {
+      "word": "cirri",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tendril.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "civic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of, relating to, or belonging to a city, a citizen, or citizenship; municipal or civil.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "crap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The husk of grain; chaff.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "crappy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(mildly) Of very poor quality; unpleasant; distasteful.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "papacy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The office of the pope.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pica",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A disorder characterized by craving and appetite for non-edible substances, such as ice, clay, chalk, dirt, or sand.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "piracy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Robbery at sea, a violation of international law; taking a ship away from the control of those who are legally…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "priapic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Phallic.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "pricy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Expensive, dear.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "privacy",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "The state of being secluded from the presence, sight, or knowledge of others.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "racy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Mildly risqué.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "vicar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In the Church of England, the priest of a parish, receiving a salary or stipend but not tithes.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 21,
+  "totalPoints": 97,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-16T12:20:34.052Z"
+}

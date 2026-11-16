@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1254,
+  "nytId": 1363,
+  "date": "2026-11-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SUMMER ___",
+      "words": [
+        "BLOCKBUSTER",
+        "SAUSAGE",
+        "CAMP",
+        "SCHOOL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SPRING ___",
+      "words": [
+        "WATER",
+        "ONION",
+        "CHICKEN",
+        "CLEANING"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WINTER ___",
+      "words": [
+        "WONDERLAND",
+        "MELON",
+        "GARDEN",
+        "GLOVES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FALL ___",
+      "words": [
+        "IN LOVE",
+        "FOLIAGE",
+        "ASLEEP",
+        "GUY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-11-16T12:20:31.470Z"
+}

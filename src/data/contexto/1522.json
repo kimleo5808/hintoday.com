@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1522,
+  "date": "2026-11-18",
+  "answer": "heaven",
+  "lemma": "heaven",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sky, specifically:",
+    "letters": 6,
+    "firstLetter": "H",
+    "nudge": "The abode of God or the gods, traditionally conceived as beyond the sky; especially:"
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "delight",
+    "dream",
+    "paradise",
+    "pearly gates"
+  ],
+  "updatedAt": "2026-11-16T12:20:28.011Z"
+}

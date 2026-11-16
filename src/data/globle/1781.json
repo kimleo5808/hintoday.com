@@ -1,0 +1,98 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1781,
+  "date": "2026-11-16",
+  "answer": "Niger",
+  "answerIso2": "ne",
+  "flag": "🇳🇪",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "N",
+    "capital": "Niamey"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Niamey",
+    "population": 22442948,
+    "area": 1267000,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "West African CFA franc"
+    ],
+    "neighbourCount": 7
+  },
+  "neighbours": [
+    {
+      "name": "Algeria",
+      "iso2": "dz",
+      "flag": "🇩🇿"
+    },
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾"
+    },
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱"
+    },
+    {
+      "name": "Nigeria",
+      "iso2": "ng",
+      "flag": "🇳🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    }
+  ],
+  "updatedAt": "2026-11-16T12:20:29.303Z"
+}

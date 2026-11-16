@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1978,
+  "date": "2026-11-18",
+  "answer": "blurt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An abrupt outburst.",
+    "nudge": "To utter suddenly and unadvisedly; to speak quickly or without thought; to divulge inconsiderately — commonly with out.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An abrupt outburst.",
+    "example": "Please think about your reply and don't just blurt out the first thing that comes to mind.",
+    "phonetic": "/ˈblɜːt/"
+  },
+  "updatedAt": "2026-11-16T12:20:31.330Z"
+}
