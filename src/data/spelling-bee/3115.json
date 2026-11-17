@@ -1,0 +1,456 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3115,
+  "date": "2026-11-17",
+  "displayWeekday": "Tuesday",
+  "nytId": 16569,
+  "editor": "Sam Ezersky",
+  "centerLetter": "o",
+  "outerLetters": [
+    "h",
+    "i",
+    "l",
+    "n",
+    "p",
+    "y"
+  ],
+  "validLetters": [
+    "o",
+    "h",
+    "i",
+    "l",
+    "n",
+    "p",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "hippo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large, semi-aquatic, herbivorous (plant-eating) African mammal (Hippopotamus amphibius)",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "holly",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various shrubs or (mostly) small trees, of the genus Ilex, either evergreen or deciduous, used as decoration…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "holy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thing that is extremely holy; used almost exclusively in Holy of Holies.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hoop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A circular band of metal used to bind a barrel.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hoppy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hypo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Melancholy; a fit of ‘hypochondria’; a morbid depression.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lion",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A big cat, Panthera leo, native to Africa, India and formerly much of Europe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lipo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Liposuction",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of the body (of humans and quadrupeds) at each side of the backbone, between the ribs and hips",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To act lazily or indolently while reclining; to lean; to lie at ease.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lollipop",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An item of confectionery consisting of a piece of candy/sweet attached to a stick.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lollop",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To walk or move with a bouncing or undulating motion and at an unhurried pace.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "loon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An idler, a lout.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loony",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An insane or very foolish person.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A length of thread, line or rope that is doubled over to make an opening.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loopily",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loopy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Having loops.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "nonillion",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "noon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The ninth hour of the day counted from sunrise; around three o'clock in the afternoon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nylon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Originally, the DuPont company trade name for polyamide, a copolymer whose molecules consist of alternating diamine…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "oily",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "olio",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "onion",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oniony",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "only",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "opinion",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "phonily",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "phono",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "phony",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "phyllo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pillion",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pinion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "plop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ploy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "polio",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "polo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "polyp",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "polyphony",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pony",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pooh",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poplin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poppy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pylon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yoohoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 47,
+  "totalPoints": 183,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-17T12:40:39.300Z"
+}

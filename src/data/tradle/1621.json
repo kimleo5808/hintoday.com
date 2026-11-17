@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1621,
+  "date": "2026-11-19",
+  "answer": "Comoros",
+  "answerIso2": "km",
+  "flag": "🇰🇲",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "C",
+    "capital": "Moroni",
+    "topExport": "Cloves"
+  },
+  "exports": [
+    {
+      "name": "Cloves",
+      "section": 2,
+      "share": 43.4
+    },
+    {
+      "name": "Tug Boats",
+      "section": 17,
+      "share": 14.5
+    },
+    {
+      "name": "Essential Oils",
+      "section": 6,
+      "share": 14
+    },
+    {
+      "name": "Scrap Vessels",
+      "section": 17,
+      "share": 11.2
+    },
+    {
+      "name": "Vanilla",
+      "section": 2,
+      "share": 4.7
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 3.4
+    },
+    {
+      "name": "Industrial Fatty Acids, Oils and Alcohols",
+      "section": 6,
+      "share": 1.6
+    },
+    {
+      "name": "Scrap Copper",
+      "section": 15,
+      "share": 1.5
+    },
+    {
+      "name": "Electrical Control Boards",
+      "section": 16,
+      "share": 1
+    },
+    {
+      "name": "Scrap Aluminium",
+      "section": 15,
+      "share": 0.7
+    }
+  ],
+  "othersShare": 4,
+  "tradePartners": [
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 31.9
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷",
+      "share": 14.7
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 10
+    },
+    {
+      "name": "Pakistan",
+      "iso2": "pk",
+      "flag": "🇵🇰",
+      "share": 8
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 4.6
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 4.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-17T12:40:23.793Z"
+}

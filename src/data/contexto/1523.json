@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1523,
+  "date": "2026-11-19",
+  "answer": "desire",
+  "lemma": "desire",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Someone or something wished for.",
+    "letters": 6,
+    "firstLetter": "D",
+    "nudge": "Strong attraction, particularly romantic or sexual."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "wanna",
+    "want-to"
+  ],
+  "updatedAt": "2026-11-17T12:40:22.517Z"
+}

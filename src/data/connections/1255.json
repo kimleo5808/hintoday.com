@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1255,
+  "nytId": 1362,
+  "date": "2026-11-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "CONVENE",
+      "words": [
+        "FLOCK",
+        "COME TOGETHER",
+        "GATHER",
+        "ASSEMBLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS IN \"SING A SONG OF SIXPENCE\"",
+      "words": [
+        "BLACKBIRD",
+        "PIE",
+        "RYE",
+        "SIXPENCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "FILMS WITH \"!\" IN THE TITLE",
+      "words": [
+        "AIRPLANE",
+        "THEM",
+        "HELP",
+        "SHAZAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN BOWLING TERMS",
+      "words": [
+        "KINGPIN",
+        "VALLEY",
+        "PENNY LANE",
+        "MASKED BALL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-17T12:40:26.282Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1979,
+  "date": "2026-11-19",
+  "answer": "clout",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Influence or effectiveness, especially political.",
+    "nudge": "A blow with the hand.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Influence or effectiveness, especially political.",
+    "phonetic": "/klʌʊt/"
+  },
+  "updatedAt": "2026-11-17T12:40:26.116Z"
+}
