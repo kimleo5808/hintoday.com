@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1980,
+  "date": "2026-11-20",
+  "answer": "arose",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To come up from a lower to a higher position.",
+    "nudge": "To come up from one's bed or place of repose; to get up.",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To come up from a lower to a higher position.",
+    "example": "to arise from a kneeling posture",
+    "phonetic": "/əˈɹoʊz/"
+  },
+  "relatedWords": [
+    "rise",
+    "spring",
+    "awaken",
+    "occur"
+  ],
+  "updatedAt": "2026-11-18T12:32:00.960Z"
+}

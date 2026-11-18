@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1622,
+  "date": "2026-11-20",
+  "answer": "São Tomé and Príncipe",
+  "answerIso2": "st",
+  "flag": "🇸🇹",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "S",
+    "capital": "São Tomé",
+    "topExport": "Cocoa Beans"
+  },
+  "exports": [
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 43
+    },
+    {
+      "name": "Palm Oil",
+      "section": 3,
+      "share": 13.8
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 12.9
+    },
+    {
+      "name": "Scrap Vessels",
+      "section": 17,
+      "share": 9.2
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 5.8
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 3.2
+    },
+    {
+      "name": "Video Recording Equipment",
+      "section": 16,
+      "share": 1.3
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 0.7
+    },
+    {
+      "name": "Aircraft parts (gliders, balloons, and powered aircraft)",
+      "section": 17,
+      "share": 0.6
+    },
+    {
+      "name": "High-voltage Protection Equipment",
+      "section": 16,
+      "share": 0.6
+    }
+  ],
+  "othersShare": 8.9,
+  "tradePartners": [
+    {
+      "name": "Pakistan",
+      "iso2": "pk",
+      "flag": "🇵🇰",
+      "share": 20.5
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 17.3
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 14
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 13.5
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 10
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 4.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-18T12:31:58.577Z"
+}

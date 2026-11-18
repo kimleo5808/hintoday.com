@@ -1,0 +1,546 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3116,
+  "date": "2026-11-18",
+  "displayWeekday": "Wednesday",
+  "nytId": 23427,
+  "editor": "Sam Ezersky",
+  "centerLetter": "d",
+  "outerLetters": [
+    "g",
+    "i",
+    "n",
+    "o",
+    "r",
+    "u"
+  ],
+  "validLetters": [
+    "d",
+    "g",
+    "i",
+    "n",
+    "o",
+    "r",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "digging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move hard-packed earth out of the way, especially downward to make a hole with a shovel. Or to drill, or the…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ding",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Very minor damage, a small dent or chip.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dinging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To hit or strike.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dingo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Canis lupus dingo, a wild dog native to Australia.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dining",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To eat; to eat dinner or supper.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dino",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Dinosaur.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dodging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To avoid (something) by moving suddenly out of the way.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dodo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large, flightless bird, †Raphus cucullatus, related to the pigeon, that is now extinct (since the 1600s) and was…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dogging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pursue with the intent to catch.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "doggo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dog.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "doing",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(auxiliary) A syntactic marker.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The currency of Vietnam, 100 xus. Symbol: ₫",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "donning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(clothing) To put on, to dress in.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "donor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who makes a donation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "door",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A portal of entry into a building, room, or vehicle, consisting of a rigid plane movable on a hinge. Doors are…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dour",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Stern, harsh and forbidding.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "droid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A robot, especially one made with some physical resemblance to a human.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "droning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To kill with a missile fired by unmanned aircraft.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "drug",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A substance used to treat an illness, relieve a symptom, or modify a chemical process in the body for a specific…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "drugging",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To administer intoxicating drugs to, generally without the recipient's knowledge or consent.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "druid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One of an order of priests among certain groups of Celts before the adoption of Abrahamic religions.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dugong",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dung",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dunning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dunno",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "during",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gird",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "girding",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "good",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gourd",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grid",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gridiron",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grind",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grinding",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ground",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grounding",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "The surface of the Earth, as opposed to the sky or water or underground.",
+      "partOfSpeech": "noun",
+      "definitionBase": "ground"
+    },
+    {
+      "word": "grudging",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "guiding",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To serve as a guide for someone or something; to lead or direct in a way; to conduct in a course or path.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "indigo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A purplish-blue colour",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "indoor",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Situated in, or designed to be used in, or carried on within, the interior of a building.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "nodding",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To incline the head up and down, as to indicate agreement.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "nudging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To push against gently, especially in order to gain attention or give a signal.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "odor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any smell, whether fragrant or offensive.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ridding",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To free (something) from a hindrance or annoyance.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ridging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "riding",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rigid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rind",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rondo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rood",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "round",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rounding",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "udon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "undid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "undo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "undoing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unground",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 57,
+  "totalPoints": 292,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-18T12:32:25.609Z"
+}

@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1524,
+  "date": "2026-11-20",
+  "answer": "gorilla",
+  "lemma": "gorilla",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The largest of the apes, native to the forests of central Africa, and known for their trait of knuckle-walking.",
+    "letters": 7,
+    "firstLetter": "G",
+    "nudge": "A big and brutish man or a thug; a goon or ruffian."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-18T12:31:57.603Z"
+}

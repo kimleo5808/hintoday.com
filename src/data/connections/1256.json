@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1256,
+  "nytId": 1375,
+  "date": "2026-11-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DESCRIPTORS FOR A LEMON",
+      "words": [
+        "YELLOW",
+        "JUICY",
+        "SOUR",
+        "OVOID"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS BEES PRODUCE",
+      "words": [
+        "HONEY",
+        "COMB",
+        "BUZZ",
+        "VENOM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CITIES IN FRANCE",
+      "words": [
+        "NICE",
+        "DIJON",
+        "TOURS",
+        "CANNES"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ FRY",
+      "words": [
+        "DEEP",
+        "SMALL",
+        "FRENCH",
+        "VOCAL"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-11-18T12:32:01.110Z"
+}
