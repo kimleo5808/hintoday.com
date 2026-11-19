@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1525,
+  "date": "2026-11-21",
+  "answer": "help",
+  "lemma": "help",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Action given to provide assistance; aid.",
+    "letters": 4,
+    "firstLetter": "H",
+    "nudge": "(usually uncountable) Something or someone which provides assistance with a task."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "aid",
+    "assistance",
+    "contribute",
+    "assist"
+  ],
+  "updatedAt": "2026-11-19T12:22:34.922Z"
+}

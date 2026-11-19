@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1981,
+  "date": "2026-11-21",
+  "answer": "stent",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A slender tube inserted into a blood vessel, a ureter or the oesophagus in order to provide support and to prevent disease-induced closure.",
+    "nudge": "To insert a ___ or tube into a blood vessel.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A slender tube inserted into a blood vessel, a ureter or the oesophagus in order to provide support and to prevent disease-induced closure.",
+    "phonetic": "/stɛnt/"
+  },
+  "updatedAt": "2026-11-19T12:22:38.368Z"
+}

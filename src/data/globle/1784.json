@@ -1,0 +1,84 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1784,
+  "date": "2026-11-19",
+  "answer": "Sudan",
+  "answerIso2": "sd",
+  "flag": "🇸🇩",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "firstLetter": "S",
+    "capital": "Khartoum"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "capital": "Khartoum",
+    "population": 41801533,
+    "area": 1886068,
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "currencies": [
+      "Sudanese pound"
+    ],
+    "neighbourCount": 7
+  },
+  "neighbours": [
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    },
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Algeria",
+      "iso2": "dz",
+      "flag": "🇩🇿"
+    },
+    {
+      "name": "Morocco",
+      "iso2": "ma",
+      "flag": "🇲🇦"
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "tn",
+      "flag": "🇹🇳"
+    }
+  ],
+  "updatedAt": "2026-11-19T12:22:36.583Z"
+}

@@ -1,0 +1,402 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3117,
+  "date": "2026-11-19",
+  "displayWeekday": "Thursday",
+  "nytId": 14022,
+  "editor": "Sam Ezersky",
+  "centerLetter": "k",
+  "outerLetters": [
+    "c",
+    "d",
+    "e",
+    "l",
+    "n",
+    "u"
+  ],
+  "validLetters": [
+    "k",
+    "c",
+    "d",
+    "e",
+    "l",
+    "n",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "cluck",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sound made by a hen, especially when brooding, or calling her chicks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clucked",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make such a sound.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "clunk",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dull, metallic sound, especially one made by two bodies coming into contact.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clunked",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "To make such a sound",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "cuke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cucumber.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "deck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any raised flat surface that can be walked on: a balcony; a porch; a raised patio; a flat rooftop.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "decked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To furnish with a deck, as a vessel.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deckle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(paper-making) A frame or edge which limits the pulp and, consequently, the size of the resulting paper.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "deke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A feint, fake, or other move made by the player with the puck to deceive a goaltender or defenceman.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "deked",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To avoid, go around, or dodge an object, person, or conversation topic; often by using trickery.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "duck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To quickly lower the head or body in order to prevent it from being struck by something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ducked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To quickly lower the head or body in order to prevent it from being struck by something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "duke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The male ruler of a duchy (female equivalent: duchess).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "duked",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The male ruler of a duchy (female equivalent: duchess).",
+      "partOfSpeech": "noun",
+      "definitionBase": "duke"
+    },
+    {
+      "word": "dunk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dunked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eked",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Chiefly in the form eke out: to add to, to augment; to increase; to lengthen.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "keel",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Red chalk; ruddle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "keeled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To mark with ruddle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "keen",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make cold, to sharpen.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "keened",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make cold, to sharpen.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "kennel",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A house or shelter for a dog.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kenneled",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To house or board a dog (or less commonly another animal).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "knee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In humans, the joint or the region of the joint in the middle part of the leg between the thigh and the shank.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kneed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To kneel to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "kneel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To rest on one's bent knees, sometimes only one; to move to such a position.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "kneeled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To rest on one's bent knees, sometimes only one; to move to such a position.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "knell",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sound of a bell knelling; a toll (particularly one signalling a death).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "knelled",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To ring a bell slowly, especially for a funeral; to toll.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "knuckle",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of the joints between the phalanges of the fingers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "knuckled",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To apply pressure, or rub or massage with one's knuckles.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "kudu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large, striped, African antelope of the species Tragelaphus imberbis (the lesser kudu) or Tragelaphus strepsiceros…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "leek",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The vegetable Allium ampeloprasum var. porrum, having edible leaves and an onion-like bulb but with a milder flavour…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "luck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something that happens to someone by chance, a chance occurrence, especially a favourable one.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lucked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To succeed by chance.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lunk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fool; an idiot; a lunkhead.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "neck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of the body connecting the head and the trunk found in humans and some animals.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "necked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nuke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nuked",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To use a nuclear weapon on a target.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ukulele",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small four-stringed guitar.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 41,
+  "totalPoints": 182,
+  "pangramCount": 2,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-19T12:22:46.486Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1257,
+  "nytId": 1373,
+  "date": "2026-11-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MAKE A HOLE IN THE GROUND",
+      "words": [
+        "TUNNEL",
+        "BORE",
+        "DIG",
+        "BURROW"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MATERIALS OBTAINED FROM TREES",
+      "words": [
+        "CORK",
+        "SAP",
+        "WOOD",
+        "RESIN"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF AN ELECTRICAL APPLIANCE",
+      "words": [
+        "CORD",
+        "SWITCH",
+        "PLUG",
+        "HOUSING"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "START AND END WITH THE SAME THREE LETTERS",
+      "words": [
+        "UNDERGROUND",
+        "EINSTEIN",
+        "HOTSHOT",
+        "GALANGAL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-19T12:22:38.523Z"
+}
