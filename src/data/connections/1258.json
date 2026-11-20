@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1258,
+  "nytId": 1364,
+  "date": "2026-11-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERSON WHO EXCELS AT SOMETHING",
+      "words": [
+        "BEAST",
+        "WIZARD",
+        "ACE",
+        "MAVEN"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NOTICE",
+      "words": [
+        "SPOT",
+        "CLOCK",
+        "REGISTER",
+        "CATCH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "DESCRIPTORS FOR SMALL ANIMALS",
+      "words": [
+        "TOY",
+        "TEACUP",
+        "POCKET",
+        "MINIATURE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN LINGERIE",
+      "words": [
+        "CANDELABRA",
+        "COWSLIP",
+        "DIPHTHONG",
+        "STUTTGARTER"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-20T12:23:31.410Z"
+}

@@ -1,0 +1,474 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3118,
+  "date": "2026-11-20",
+  "displayWeekday": "Friday",
+  "nytId": 21354,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "a",
+    "c",
+    "d",
+    "f",
+    "i",
+    "r"
+  ],
+  "validLetters": [
+    "t",
+    "a",
+    "c",
+    "d",
+    "f",
+    "i",
+    "r"
+  ],
+  "answers": [
+    {
+      "word": "addict",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who is addicted, especially to a harmful drug",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "adrift",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Floating at random.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "aircraft",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A vehicle capable of atmospheric flight due to interaction with the air, such as buoyancy or lift",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arctic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A warm waterproof overshoe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "artifact",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An object made or shaped by human hand or labor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "atria",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A central room or space in ancient Roman homes, open to the sky in the middle; a similar space in other buildings.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An essential oil extracted from flowers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The space, often unfinished and with sloped walls, directly below the roof in the uppermost part of a house or other…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attract",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pull toward without touching.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "cacti",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any member of the family Cactaceae, a family of flowering New World succulent plants suited to a hot, semi-desert…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carat",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A unit of weight for precious stones and pearls, equivalent to 200 milligrams.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, open, wheeled vehicle, drawn or pushed by a person or animal, more often used for transporting goods than…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cataract",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A waterspout",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "citric",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of, pertaining to, or derived from, the citron or lemon.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "craft",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Strength; power; might; force .",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "critic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who appraises the works of others.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "daft",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Foolish, silly, stupid.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "dart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pointed missile weapon, intended to be thrown by the hand, for example a short lance or javelin",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "data",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(plural: data) A measurement of something on a scale understood by both the recorder (a person or device) and the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diacritic",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A special mark added to a letter to indicate a different pronunciation, stress, tone, or meaning.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dicta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An authoritative statement; a dogmatic saying; a maxim, an apothegm.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "didact",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "didactic",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diffract",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dirt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "draft",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "drat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "drift",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fact",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fiat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "frat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "frittata",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "raft",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "raita",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ratatat",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rift",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tacit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tact",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tactic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tariff",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tartar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tiara",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tiff",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tract",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "traffic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "trait",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "triad",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 49,
+  "totalPoints": 229,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-20T12:23:44.945Z"
+}

@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1526,
+  "date": "2026-11-22",
+  "answer": "center",
+  "lemma": "center",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The point in the interior of a circle that is equidistant from all points on the circumference.",
+    "letters": 6,
+    "firstLetter": "C",
+    "nudge": "The point in the interior of a sphere that is equidistant from all points on the circumference."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "middle",
+    "midst",
+    "center of gravity",
+    "center of mass"
+  ],
+  "updatedAt": "2026-11-20T12:23:27.695Z"
+}

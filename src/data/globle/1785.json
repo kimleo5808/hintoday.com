@@ -1,0 +1,107 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1785,
+  "date": "2026-11-20",
+  "answer": "DR Congo",
+  "answerIso2": "cd",
+  "flag": "🇨🇩",
+  "hints": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "firstLetter": "D",
+    "capital": "Kinshasa"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Middle Africa",
+    "capital": "Kinshasa",
+    "population": null,
+    "area": 2344858,
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Tshiluba",
+      "Swahili"
+    ],
+    "currencies": [
+      "Congolese franc"
+    ],
+    "neighbourCount": 9
+  },
+  "neighbours": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Central African Republic",
+      "iso2": "cf",
+      "flag": "🇨🇫"
+    },
+    {
+      "name": "Congo",
+      "iso2": "cg",
+      "flag": "🇨🇬"
+    },
+    {
+      "name": "Rwanda",
+      "iso2": "rw",
+      "flag": "🇷🇼"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "tz",
+      "flag": "🇹🇿"
+    },
+    {
+      "name": "Uganda",
+      "iso2": "ug",
+      "flag": "🇺🇬"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Cameroon",
+      "iso2": "cm",
+      "flag": "🇨🇲"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "ga",
+      "flag": "🇬🇦"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "gq",
+      "flag": "🇬🇶"
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "iso2": "st",
+      "flag": "🇸🇹"
+    },
+    {
+      "name": "Chad",
+      "iso2": "td",
+      "flag": "🇹🇩"
+    }
+  ],
+  "updatedAt": "2026-11-20T12:23:29.173Z"
+}

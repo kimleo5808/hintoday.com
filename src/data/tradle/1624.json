@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1624,
+  "date": "2026-11-22",
+  "answer": "Taiwan",
+  "answerIso2": "tw",
+  "flag": "🇹🇼",
+  "hints": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "firstLetter": "T",
+    "capital": "Taipei",
+    "topExport": "Integrated Circuits"
+  },
+  "exports": [
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 40.9
+    },
+    {
+      "name": "Computers",
+      "section": 16,
+      "share": 10.4
+    },
+    {
+      "name": "Office Machine Parts",
+      "section": 16,
+      "share": 8.3
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 4.9
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 1.6
+    },
+    {
+      "name": "Blank Audio Media",
+      "section": 16,
+      "share": 1.4
+    },
+    {
+      "name": "Machinery Having Individual Functions",
+      "section": 16,
+      "share": 1.2
+    },
+    {
+      "name": "Semiconductor Devices",
+      "section": 16,
+      "share": 1
+    },
+    {
+      "name": "Iron Fasteners",
+      "section": 15,
+      "share": 0.9
+    },
+    {
+      "name": "Printed Circuit Boards",
+      "section": 16,
+      "share": 0.9
+    }
+  ],
+  "othersShare": 28.5,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 19.5
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 18.3
+    },
+    {
+      "name": "Hong Kong",
+      "iso2": "hk",
+      "flag": "🇭🇰",
+      "share": 12.1
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 10.3
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 5.2
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 4.9
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-20T12:23:28.727Z"
+}

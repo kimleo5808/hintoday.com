@@ -1,0 +1,100 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1787,
+  "date": "2026-11-22",
+  "answer": "Namibia",
+  "answerIso2": "na",
+  "flag": "🇳🇦",
+  "flagSvg": "/flags/na.svg",
+  "colours": [
+    {
+      "hex": "#3662a2",
+      "name": "Blue"
+    },
+    {
+      "hex": "#ffe700",
+      "name": "Gold"
+    },
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#38a100",
+      "name": "Green"
+    },
+    {
+      "hex": "#c70000",
+      "name": "Red"
+    }
+  ],
+  "colourText": "Blue, Gold, White, Green and Red",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "N",
+    "capital": "Windhoek"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Windhoek",
+    "population": 2448255,
+    "area": 825615,
+    "languages": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero",
+      "Khoekhoe",
+      "Kwangali",
+      "Lozi",
+      "Ndonga",
+      "Tswana"
+    ],
+    "currencies": [
+      "Namibian dollar",
+      "South African rand"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Angola",
+      "iso2": "ao",
+      "flag": "🇦🇴"
+    },
+    {
+      "name": "Botswana",
+      "iso2": "bw",
+      "flag": "🇧🇼"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Lesotho",
+      "iso2": "ls",
+      "flag": "🇱🇸"
+    },
+    {
+      "name": "Eswatini",
+      "iso2": "sz",
+      "flag": "🇸🇿"
+    }
+  ],
+  "outline": {
+    "path": "M88.7,5.9L97.2,4.3L98.9,4.6L101.6,5.1L103.8,7L102.9,7.1L101.9,7.3L98.6,9.2L97.7,8.7L97,8.3L93.2,10.9L91.3,12.8L90.8,11.8L89.8,10.3L88.7,8.7L71.1,11.4L71.1,33.6L68.5,42L63.5,49.9L63.5,57.6L63.5,65.9L63.5,86.3L63.5,95.5L61.5,96L59.3,97.9L58,98L57.8,98.9L56.8,100L55.7,99.3L49.6,99.6L48.2,98.9L45.7,98.4L45.1,98L43.9,97.9L43.4,95.6L43.2,94L42.7,93.9L41.9,93.7L41.8,92.8L41.2,92.3L39.6,92.8L38.4,96.2L38.1,95.8L36.2,97.1L33.1,94L30.5,91.6L30.3,90.9L29.2,89.7L29.2,88.9L27.3,85L26.6,83L25.9,80.6L26.2,80.9L26.1,79L25,78.2L24.9,76.5L24.9,75.5L23.9,73.2L24.3,71.6L23.7,69.3L23.9,67L23.6,65.7L22.1,63.4L22.3,62.8L21.1,60L21.1,58.2L21.1,54.9L21.2,53.2L21.3,53.5L21,51.5L20.8,49.4L21.1,50.3L21.6,48.7L21.4,46.6L17.8,40.9L17.3,39.8L16.5,38.2L14.3,34.8L12.7,31.5L11.9,29.6L11.5,27.8L10.5,26.2L9.6,24.3L7.5,20.4L5.4,15.9L3.5,13.8L2.2,11.8L1.1,9.9L0.2,7.3L0.2,3.1L1.3,2.2L3.8,2L8.5,1.3L10,0.2L11.9,0.3L13.5,0.5L14.9,2.2L17.7,3.8L19.2,3.6L32.9,3.6L49.6,3.6L54,6.6L56.3,7.3L57.7,7.1L59.3,7.6L63.1,7.6L64.5,7.8L66.9,7.9L68.4,8.5L71,8.4L73.2,8.3L86.5,6.4Z",
+    "viewBox": "0 0 103.9 100"
+  },
+  "updatedAt": "2026-11-20T12:23:30.376Z"
+}

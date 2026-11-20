@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1982,
+  "date": "2026-11-22",
+  "answer": "upend",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To end up; to set on end.",
+    "nudge": "To tip or turn over.",
+    "letters": 5,
+    "firstLetter": "U",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To end up; to set on end.",
+    "example": "When he upended the bottle of water over his sleeping sister, the lid popped off and surprised them both.",
+    "phonetic": "/ʌpˈɛnd/"
+  },
+  "updatedAt": "2026-11-20T12:23:31.256Z"
+}
