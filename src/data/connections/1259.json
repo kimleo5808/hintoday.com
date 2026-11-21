@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1259,
+  "nytId": 1371,
+  "date": "2026-11-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KINDS OF COOKIES",
+      "words": [
+        "BUTTER",
+        "SUGAR",
+        "BLACK AND WHITE",
+        "GIRL SCOUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS RATED IN A CUSTOMER SURVEY",
+      "words": [
+        "SATISFACTION",
+        "COURTESY",
+        "WAIT TIME",
+        "HELPFULNESS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TAROT CARDS, WITH \"THE\"",
+      "words": [
+        "FOOL",
+        "DEVIL",
+        "EMPRESS",
+        "HIEROPHANT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOLD YOUR ___",
+      "words": [
+        "BREATH",
+        "HORSES",
+        "OWN",
+        "TONGUE"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-11-21T11:57:39.554Z"
+}

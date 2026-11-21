@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1527,
+  "date": "2026-11-23",
+  "answer": "apricot",
+  "lemma": "apricot",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A round sweet and juicy stone fruit, resembling peach or plum in taste, with a yellow-orange flesh, lightly fuzzy skin and a large seed inside.",
+    "letters": 7,
+    "firstLetter": "A",
+    "nudge": "The ___ tree, Prunus armeniaca"
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-21T11:57:36.746Z"
+}

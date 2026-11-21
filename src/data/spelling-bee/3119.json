@@ -1,0 +1,618 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3119,
+  "date": "2026-11-21",
+  "displayWeekday": "Saturday",
+  "nytId": 26633,
+  "editor": "Sam Ezersky",
+  "centerLetter": "o",
+  "outerLetters": [
+    "a",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r"
+  ],
+  "validLetters": [
+    "o",
+    "a",
+    "i",
+    "l",
+    "m",
+    "n",
+    "r"
+  ],
+  "answers": [
+    {
+      "word": "aioli",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of sauce, similar to mayonnaise, made from garlic, egg, lemon juice and olive oil.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "amino",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The amine functional group.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ammo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Ammunition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ammonia",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A gaseous compound of hydrogen and nitrogen, NH3, with a pungent smell and taste.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "amnio",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Amniocentesis",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "amoral",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of acts) Neither moral nor immoral.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "anion",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A negatively charged ion.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "anon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Straight away; at once.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "armor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A protective layer over a body, vehicle, or other object intended to deflect or diffuse damaging forces.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "armorial",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A book etc concerning heraldry, especially a collection of coats of arms.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aroma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A smell; especially a pleasant spicy or fragrant one.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "immoral",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Not moral; inconsistent with rectitude, purity, or good morals; contrary to conscience or the divine law.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "iron",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A common, inexpensive metal, silvery grey when untarnished, that rusts, is attracted by magnets, and is used in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ironman",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An extremely tough and strong athlete, especially one who competes in extreme athletic competitions or in a large…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lanolin",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A greasy yellow substance chemically akin to wax that is secreted from wooly animals, with a variety of uses from…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "limo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An automobile body with seats and permanent top like a coupe, and with the top projecting over the driver and a…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lion",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A big cat, Panthera leo, native to Africa, India and formerly much of Europe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "llano",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A plain or steppe in parts of Latin America.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loam",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of soil; an earthy mixture of sand, silt and clay, with organic matter to which its fertility is chiefly due.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act or instance of lending, an act or instance of granting something for temporary use.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of the body (of humans and quadrupeds) at each side of the backbone, between the ribs and hips",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To act lazily or indolently while reclining; to lean; to lie at ease.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "loom",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mailroom",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mammon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "manor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "manorial",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "maroon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "million",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "minion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "minor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mirror",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "molar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "momma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mono",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "monomania",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "monomial",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "monorail",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moola",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moral",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "morn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Morning.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moron",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stupid person; an idiot; a fool.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "noir",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Film noir.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nominal",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(grammar) A noun or word group that functions as part of a noun phrase.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nonillion",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "noon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The ninth hour of the day counted from sunrise; around three o'clock in the afternoon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nori",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "norm",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "normal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oilman",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "olio",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "onion",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oral",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roam",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "room",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 65,
+  "totalPoints": 261,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-21T11:57:58.242Z"
+}
