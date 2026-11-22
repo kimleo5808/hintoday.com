@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1528,
+  "date": "2026-11-24",
+  "answer": "furniture",
+  "lemma": "furniture",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Large movable item(s), usually in a room, which enhance(s) the room's characteristics, functionally or decoratively.",
+    "letters": 9,
+    "firstLetter": "F",
+    "nudge": "The harness, trappings etc. of a horse, hawk, or other animal."
+  },
+  "stats": {
+    "letters": 9,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-22T12:11:13.762Z"
+}

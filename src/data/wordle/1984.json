@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1984,
+  "date": "2026-11-24",
+  "answer": "sneer",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A facial expression where one slightly raises one corner of the upper lip, generally indicating scorn.",
+    "nudge": "A display of contempt; scorn.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A facial expression where one slightly raises one corner of the upper lip, generally indicating scorn.",
+    "example": "\"Now here's someone who should attend privilege workshops,\" sneered she.",
+    "phonetic": "/snɪə̯/"
+  },
+  "updatedAt": "2026-11-22T12:11:17.324Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1260,
+  "nytId": 1370,
+  "date": "2026-11-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MULTITUDE",
+      "words": [
+        "SEA",
+        "SLEW",
+        "HOST",
+        "MASS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INTERJECTIONS BEFORE A REACTION",
+      "words": [
+        "WHY",
+        "GEE",
+        "SAY",
+        "WELL"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BUBBLE ___",
+      "words": [
+        "TEA",
+        "GUM",
+        "BATH",
+        "WRAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF PRONOUNS",
+      "words": [
+        "EYE",
+        "HEE",
+        "WEE",
+        "EWE"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-11-22T12:11:17.503Z"
+}

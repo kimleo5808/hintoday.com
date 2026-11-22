@@ -1,0 +1,492 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3120,
+  "date": "2026-11-22",
+  "displayWeekday": "Sunday",
+  "nytId": 9300,
+  "editor": "Sam Ezersky",
+  "centerLetter": "h",
+  "outerLetters": [
+    "a",
+    "d",
+    "e",
+    "o",
+    "p",
+    "t"
+  ],
+  "validLetters": [
+    "h",
+    "a",
+    "d",
+    "e",
+    "o",
+    "p",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "ahead",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In or to the front; in advance; onward.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "deadhead",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fan of the rock band The Grateful Dead.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "deadheaded",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To admit to a performance without charge.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "death",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The cessation of life and all associated processes; the end of an organism's existence as an entity independent from…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "depth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The vertical distance below a surface; the degree to which something is deep",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "doeth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(auxiliary) A syntactic marker.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "doth",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(auxiliary) A syntactic marker.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "hate",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An object of hatred.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hated",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To dislike intensely or greatly.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "hath",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To possess, own.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "hatha",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hatted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To place a hat on.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "head",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of the body of an animal or human which contains the brain, mouth and main sense organs.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "headed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of a sheet of paper: having the sender's name, address, etc. pre-printed at the top.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "heap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A crowd; a throng; a multitude or great number of people.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "heaped",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pile in a heap.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "heat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Thermal energy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "heated",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause an increase in temperature of (an object or space); to cause to become hot (often with \"up\").",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "heath",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "heed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "heeded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "heptad",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hood",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hooded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoodoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hooped",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoopoe",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hooted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A derisive cry or shout.",
+      "partOfSpeech": "noun",
+      "definitionBase": "hoot"
+    },
+    {
+      "word": "hope",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hoped",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To want something to happen, with a sense of expectation that it might.",
+      "partOfSpeech": "verb",
+      "definitionBase": "hope"
+    },
+    {
+      "word": "hopped",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To jump a short distance.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "hothead",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who angers easily or goes in search of arguments or fights.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hotheaded",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Pertaining to or characteristic of a hothead or hotheadedness; (of a person) easily excited or angered.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "hotpot",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oath",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A solemn pledge or promise, appealing to a deity, a ruler, or another entity (not necessarily present) to attest to…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "path",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A trail for the use of, or worn by, pedestrians.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "phat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(originally African American Vernacular English) Excellent; cool; very good.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "photo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A photograph.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pooh",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Feces.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pothead",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A person who smokes cannabis frequently, to excess.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teeth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The ability to be enforced, or to be enforced to any useful effect.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teethe",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To grow teeth.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "teethed",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To grow teeth.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "that",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something being indicated that is there; one of those.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "thee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To address (a person) using the pronoun thee.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "theta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The eighth letter of the Modern Greek alphabet, ninth in Old Greek: Θ, θ.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tooth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A hard, calcareous structure present in the mouth of many vertebrate animals, generally used for eating.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "toothed",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 51,
+  "totalPoints": 224,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-22T12:11:32.146Z"
+}
