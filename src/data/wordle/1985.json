@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1985,
+  "date": "2026-11-25",
+  "answer": "spicy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Of, pertaining to, or containing spice.",
+    "nudge": "(of flavors) Provoking a burning sensation due to the presence of chilis or similar hot spices",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Of, pertaining to, or containing spice.",
+    "example": "He prepared a spicy casserole."
+  },
+  "relatedWords": [
+    "hot",
+    "piquant",
+    "spicy-hot"
+  ],
+  "updatedAt": "2026-11-23T13:55:26.174Z"
+}

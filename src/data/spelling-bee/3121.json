@@ -1,0 +1,348 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3121,
+  "date": "2026-11-23",
+  "displayWeekday": "Monday",
+  "nytId": 24456,
+  "editor": "Sam Ezersky",
+  "centerLetter": "r",
+  "outerLetters": [
+    "a",
+    "j",
+    "l",
+    "m",
+    "o",
+    "y"
+  ],
+  "validLetters": [
+    "r",
+    "a",
+    "j",
+    "l",
+    "m",
+    "o",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "ajar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To turn or open slightly; to become ajar or to cause to become ajar; to be or to hang ajar.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "alarm",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A summons to arms, as on the approach of an enemy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "amoral",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of acts) Neither moral nor immoral.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "amorally",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "armor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A protective layer over a body, vehicle, or other object intended to deflect or diffuse damaging forces.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "armory",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Heraldry",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "army",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large, highly organized military force, concerned mainly with ground (rather than air or naval) operations.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aroma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A smell; especially a pleasant spicy or fragrant one.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "array",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Clothing and ornamentation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arroyo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dry creek or streambed, a gulch which temporarily or seasonally fills and flows (after sufficient rain).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lorry",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A motor vehicle for transporting goods, and in some cases people; a truck.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "major",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A military rank between captain and lieutenant colonel.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "majorly",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "Significantly; very, very much",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "mammary",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mamma (milk-secreting organ of a woman or a female animal).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "marjoram",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A herb of the mint family, Origanum majorana, having aromatic leaves.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "marm",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Madam; a polite term of address for a lady.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "marry",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To enter into the conjugal or connubial state; to take a husband or a wife.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mayor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The chief executive of the municipal government of a city, borough, &c., formerly usually appointed as a caretaker…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mayoral",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Relating to a mayor (or the office of the mayor).",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "molar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A back tooth having a broad surface used for grinding one's food.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moral",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "morally",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "moray",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oral",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "orally",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "raja",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rally",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roam",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "room",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roomy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "royal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "royally",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 35,
+  "totalPoints": 162,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-23T13:55:34.717Z"
+}

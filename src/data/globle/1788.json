@@ -1,0 +1,88 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1788,
+  "date": "2026-11-23",
+  "answer": "Senegal",
+  "answerIso2": "sn",
+  "flag": "🇸🇳",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "S",
+    "capital": "Dakar"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Dakar",
+    "population": 15854360,
+    "area": 196722,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "West African CFA franc"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    },
+    {
+      "name": "Mali",
+      "iso2": "ml",
+      "flag": "🇲🇱"
+    },
+    {
+      "name": "Mauritania",
+      "iso2": "mr",
+      "flag": "🇲🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Liberia",
+      "iso2": "lr",
+      "flag": "🇱🇷"
+    }
+  ],
+  "updatedAt": "2026-11-23T13:55:24.589Z"
+}

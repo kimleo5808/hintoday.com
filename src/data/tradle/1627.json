@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1627,
+  "date": "2026-11-25",
+  "answer": "Ethiopia",
+  "answerIso2": "et",
+  "flag": "🇪🇹",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "E",
+    "capital": "Addis Ababa",
+    "topExport": "Coffee"
+  },
+  "exports": [
+    {
+      "name": "Coffee",
+      "section": 2,
+      "share": 45.5
+    },
+    {
+      "name": "Cut Flowers",
+      "section": 2,
+      "share": 8.9
+    },
+    {
+      "name": "Other Oily Seeds",
+      "section": 2,
+      "share": 8.4
+    },
+    {
+      "name": "Dried Legumes",
+      "section": 2,
+      "share": 5.7
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 2.7
+    },
+    {
+      "name": "Soybeans",
+      "section": 2,
+      "share": 2
+    },
+    {
+      "name": "Aircraft parts (gliders, balloons, and powered aircraft)",
+      "section": 17,
+      "share": 1.9
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 1.6
+    },
+    {
+      "name": "Non-Knit Men's Suits",
+      "section": 11,
+      "share": 1.5
+    },
+    {
+      "name": "Knit Babies' Garments",
+      "section": 11,
+      "share": 1.2
+    }
+  ],
+  "othersShare": 20.6,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 12.7
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 12.7
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦",
+      "share": 11.7
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 7.8
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 6.7
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 4
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-23T13:55:24.161Z"
+}

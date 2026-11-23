@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1261,
+  "nytId": 1376,
+  "date": "2026-11-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TINY AMOUNT",
+      "words": [
+        "IOTA",
+        "SHRED",
+        "PARTICLE",
+        "MODICUM"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "INFO ON A NAVIGATION APP",
+      "words": [
+        "DISTANCE",
+        "ETA",
+        "TRAFFIC",
+        "ROUTE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "METAL SUBGENRES",
+      "words": [
+        "DOOM",
+        "BLACK",
+        "NU",
+        "THRASH"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH BABY ANIMALS",
+      "words": [
+        "CHICKPEA",
+        "LAMBDA",
+        "PUPIL",
+        "CUBISM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-23T13:55:26.334Z"
+}

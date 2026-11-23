@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1529,
+  "date": "2026-11-25",
+  "answer": "key",
+  "lemma": "key",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An object designed to open and close a lock.",
+    "letters": 3,
+    "firstLetter": "K",
+    "nudge": "An object designed to fit between two other objects (such as a shaft and a wheel) in a mechanism and maintain their relative orientation."
+  },
+  "stats": {
+    "letters": 3,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "kg",
+    "kilo"
+  ],
+  "updatedAt": "2026-11-23T13:55:23.190Z"
+}
