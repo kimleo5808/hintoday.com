@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1530,
+  "date": "2026-11-26",
+  "answer": "strength",
+  "lemma": "strength",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The quality or degree of being strong.",
+    "letters": 8,
+    "firstLetter": "S",
+    "nudge": "The intensity of a force or power; potency."
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-24T14:27:43.425Z"
+}

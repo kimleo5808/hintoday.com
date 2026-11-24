@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1628,
+  "date": "2026-11-26",
+  "answer": "Christmas Island",
+  "answerIso2": "cx",
+  "flag": "🇨🇽",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "firstLetter": "C",
+    "capital": "Flying Fish Cove",
+    "topExport": "Phosphatic Fertilizers"
+  },
+  "exports": [
+    {
+      "name": "Phosphatic Fertilizers",
+      "section": 6,
+      "share": 38.9
+    },
+    {
+      "name": "Trunks and Cases",
+      "section": 8,
+      "share": 10.7
+    },
+    {
+      "name": "Knitted Hats",
+      "section": 12,
+      "share": 5.7
+    },
+    {
+      "name": "Video and Card Games",
+      "section": 20,
+      "share": 5.5
+    },
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 4.4
+    },
+    {
+      "name": "Leather Footwear",
+      "section": 12,
+      "share": 4.3
+    },
+    {
+      "name": "Air Pumps",
+      "section": 16,
+      "share": 2.6
+    },
+    {
+      "name": "Office Machine Parts",
+      "section": 16,
+      "share": 2
+    },
+    {
+      "name": "Textile Footwear",
+      "section": 12,
+      "share": 1.7
+    },
+    {
+      "name": "Lifting Machinery",
+      "section": 16,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 22.6,
+  "tradePartners": [
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩",
+      "share": 38.9
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 14.6
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "sk",
+      "flag": "🇸🇰",
+      "share": 10.9
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 9.7
+    },
+    {
+      "name": "Philippines",
+      "iso2": "ph",
+      "flag": "🇵🇭",
+      "share": 4.7
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 2.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-24T14:27:44.374Z"
+}

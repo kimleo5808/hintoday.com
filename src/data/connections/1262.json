@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1262,
+  "nytId": 1374,
+  "date": "2026-11-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DROP DRAMATICALLY",
+      "words": [
+        "CRATER",
+        "TANK",
+        "NOSEDIVE",
+        "BOTTOM OUT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH PLEATED FOLDS",
+      "words": [
+        "PAPER FAN",
+        "ACCORDION",
+        "CUPCAKE LINER",
+        "FIREPLACE BELLOWS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH SLIDES",
+      "words": [
+        "PLAYGROUND",
+        "TROMBONE",
+        "MICROSCOPE",
+        "POWERPOINT DECK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT FORM CHAINS",
+      "words": [
+        "BIG BOX STORE",
+        "MOUNTAIN",
+        "LINK",
+        "AMINO ACID"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-24T14:27:46.989Z"
+}

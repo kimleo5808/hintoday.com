@@ -1,0 +1,528 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3122,
+  "date": "2026-11-24",
+  "displayWeekday": "Tuesday",
+  "nytId": 9428,
+  "editor": "Sam Ezersky",
+  "centerLetter": "a",
+  "outerLetters": [
+    "c",
+    "i",
+    "l",
+    "t",
+    "u",
+    "y"
+  ],
+  "validLetters": [
+    "a",
+    "c",
+    "i",
+    "l",
+    "t",
+    "u",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "acacia",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shrub or tree of the tribe Acacieae.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acai",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several South American palms, of the genus Euterpe, having a dark purple drupe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "actual",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An actual, real one; notably:",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "actuality",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "The state of existing; existence.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "actually",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(modal) In act or in fact; really; in truth; positively.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "acuity",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Sharpness or acuteness, as of a needle, wit, etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acyclic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Not cyclic; having an open chain structure.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "alit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "allay",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Alleviation; abatement; check.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ally",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person, group, or state (etc) which is associated with another for a common cause; one united to another by treaty…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "atilt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "At an angle from the vertical or horizontal.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "attic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The space, often unfinished and with sloped walls, directly below the roof in the uppermost part of a house or other…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cacti",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any member of the family Cactaceae, a family of flowering New World succulent plants suited to a hot, semi-desert…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "calculi",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Calculation; computation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "call",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A telephone conversation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "calla",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A marsh plant native to cooler areas throughout the northern hemisphere, Calla palustris, having pale green flowers…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "catalytic",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of or relating to a catalyst; having properties facilitating chemical reaction or change.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "catalytically",
+      "points": 13,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "catcall",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shout or whistle expressing dislike, especially from a crowd or audience; a jeer, a boo.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cattail",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several perennial herbs, of the genus Typha, that have long flat leaves, and grow in marshy places",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cattily",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "catty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "caul",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cilia",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clay",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cyclical",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cyclically",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iliac",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "italic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lactic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lacy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laic",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laical",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laity",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lilac",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "luau",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tacit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tacitly",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tact",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tactic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tactical",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tactically",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tactility",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tactual",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The caudal appendage of an animal that is attached to its posterior and near the anus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "talc",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Originally a large range of transparent or glistening foliated minerals. Examples include mica, selenite and the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tali",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The bone of the ankle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(possibly nonstandard) Someone or something that is tall.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tallit",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tally",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Target sighted.",
+      "partOfSpeech": "interjection",
+      "definitionBase": null
+    },
+    {
+      "word": "tatty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Potato",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taut",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make taut; to tauten, to tighten.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tautly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yuca",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Cassava",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "yucca",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several evergreen plants of the genus Yucca, having long, pointed, and rigid leaves at the top of a woody…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 55,
+  "totalPoints": 280,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-24T14:28:00.112Z"
+}

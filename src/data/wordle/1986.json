@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1986,
+  "date": "2026-11-26",
+  "answer": "tense",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(grammar) Any of the forms of a verb which distinguish when an action or state of being occurs or exists.",
+    "nudge": "(grammar) An inflected form of a verb that indicates ___.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(grammar) Any of the forms of a verb which distinguish when an action or state of being occurs or exists.",
+    "example": "English only has a present tense and a past tense; it has no future tense.",
+    "phonetic": "/tɛns/"
+  },
+  "relatedWords": [
+    "stressed",
+    "unrelaxed"
+  ],
+  "updatedAt": "2026-11-24T14:27:46.807Z"
+}
