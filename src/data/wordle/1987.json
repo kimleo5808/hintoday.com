@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1987,
+  "date": "2026-11-27",
+  "answer": "sheaf",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A quantity of the stalks and ears of wheat, rye, or other grain, bound together; a bundle of grain or straw.",
+    "nudge": "Any collection of things bound together; a bundle.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A quantity of the stalks and ears of wheat, rye, or other grain, bound together; a bundle of grain or straw.",
+    "example": "a sheaf of paper",
+    "phonetic": "/ʃiːf/"
+  },
+  "relatedWords": [
+    "reap"
+  ],
+  "updatedAt": "2026-11-25T13:46:29.922Z"
+}

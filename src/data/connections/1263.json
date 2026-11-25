@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1263,
+  "nytId": 1372,
+  "date": "2026-11-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PARTS OF A FREEWAY",
+      "words": [
+        "SHOULDER",
+        "RAMP",
+        "MEDIAN",
+        "LANE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "U-SHAPED THINGS",
+      "words": [
+        "HALF-PIPE",
+        "NECK PILLOW",
+        "PARABOLA",
+        "HORSESHOE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RUG SPECIFICATIONS",
+      "words": [
+        "PILE",
+        "DIMENSIONS",
+        "WEAVE",
+        "MATERIAL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "DOGS BREEDS MINUS FIRST LETTER",
+      "words": [
+        "EAGLE",
+        "OLLIE",
+        "OODLE",
+        "OBERMAN"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-25T13:46:30.062Z"
+}

@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1531,
+  "date": "2026-11-27",
+  "answer": "cathedral",
+  "lemma": "cathedral",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Relating to the throne or the see of a bishop.",
+    "letters": 9,
+    "firstLetter": "C",
+    "nudge": "A big church building, central place for some area."
+  },
+  "stats": {
+    "letters": 9,
+    "partOfSpeech": "adjective"
+  },
+  "updatedAt": "2026-11-25T13:46:26.700Z"
+}

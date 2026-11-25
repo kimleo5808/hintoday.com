@@ -1,0 +1,177 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3123,
+  "date": "2026-11-25",
+  "displayWeekday": "Wednesday",
+  "nytId": 27645,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "k",
+    "m",
+    "n",
+    "p",
+    "u",
+    "b"
+  ],
+  "validLetters": [
+    "i",
+    "k",
+    "m",
+    "n",
+    "p",
+    "u",
+    "b"
+  ],
+  "answers": [
+    {
+      "word": "bikini",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A brief two-piece bathing suit worn by women, especially one that exposes the midriff and navel.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bumpkin",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A clumsy, unsophisticated person; a yokel.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kink",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A convulsive fit of coughing or laughter; a sonorous indraft of breath; a whoop; a gasp of breath caused by…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mini",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Miniature, tiny, small.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "minim",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A half note, drawn as a semibreve with a stem.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "minimum",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The lowest limit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mink",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(plural mink or minks) Any of various semi-aquatic, carnivorous mammals in the Mustelinae subfamily, similar to…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nimbi",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A circle of light; a halo.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nubbin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stub, especially a stub of undeveloped corn or fruit or nipple.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pimp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Someone who solicits customers for prostitution and acts as manager for a group of prostitutes; a pander.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pink",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The common minnow, Phoxinus phoxinus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pinup",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A photograph, printed in a magazine or other publication, of a sexually attractive person (often nude or…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pippin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A seed",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pumpkin",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A domesticated plant, in species Cucurbita pepo, similar in growth pattern, foliage, flower, and fruit to the squash…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "unkink",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To remove the kinks from.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "unpin",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To unfasten by removing a pin.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 16,
+  "totalPoints": 77,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-25T13:46:31.967Z"
+}
