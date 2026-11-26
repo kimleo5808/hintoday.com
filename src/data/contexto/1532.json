@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1532,
+  "date": "2026-11-28",
+  "answer": "procedure",
+  "lemma": "procedure",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A particular method for performing a task.",
+    "letters": 9,
+    "firstLetter": "P",
+    "nudge": "A series of small tasks or steps taken to accomplish an end."
+  },
+  "stats": {
+    "letters": 9,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "function",
+    "method",
+    "routine",
+    "sub"
+  ],
+  "updatedAt": "2026-11-26T13:26:01.080Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1630,
+  "date": "2026-11-28",
+  "answer": "Malawi",
+  "answerIso2": "mw",
+  "flag": "🇲🇼",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "M",
+    "capital": "Lilongwe",
+    "topExport": "Raw Tobacco"
+  },
+  "exports": [
+    {
+      "name": "Raw Tobacco",
+      "section": 4,
+      "share": 54.8
+    },
+    {
+      "name": "Dried Legumes",
+      "section": 2,
+      "share": 11.3
+    },
+    {
+      "name": "Tea",
+      "section": 2,
+      "share": 6.9
+    },
+    {
+      "name": "Soybean Meal",
+      "section": 4,
+      "share": 4.3
+    },
+    {
+      "name": "Other Nuts",
+      "section": 2,
+      "share": 2
+    },
+    {
+      "name": "Raw Sugar",
+      "section": 4,
+      "share": 1.6
+    },
+    {
+      "name": "Ground Nuts",
+      "section": 2,
+      "share": 1.5
+    },
+    {
+      "name": "Poultry Meat",
+      "section": 1,
+      "share": 1.4
+    },
+    {
+      "name": "Special purpose motor vehicles",
+      "section": 17,
+      "share": 1.1
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 0.8
+    }
+  ],
+  "othersShare": 14.3,
+  "tradePartners": [
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 9.6
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 9.4
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 6.6
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 5.6
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "zw",
+      "flag": "🇿🇼",
+      "share": 5.4
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 4.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-26T13:26:02.477Z"
+}

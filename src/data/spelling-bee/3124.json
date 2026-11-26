@@ -1,0 +1,681 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3124,
+  "date": "2026-11-26",
+  "displayWeekday": "Thursday",
+  "nytId": 24490,
+  "editor": "Sam Ezersky",
+  "centerLetter": "a",
+  "outerLetters": [
+    "c",
+    "g",
+    "i",
+    "n",
+    "r",
+    "v"
+  ],
+  "validLetters": [
+    "a",
+    "c",
+    "g",
+    "i",
+    "n",
+    "r",
+    "v"
+  ],
+  "answers": [
+    {
+      "word": "acacia",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shrub or tree of the tribe Acacieae.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acai",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several South American palms, of the genus Euterpe, having a dark purple drupe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acing",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(US) To pass (a test, interviews etc.) perfectly.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "again",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Another time; once more.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "agar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A gelatinous material obtained from red algae, especially Gracilaria species, used as a bacterial culture medium, in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aging",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to grow old; to impart the characteristics of age to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "agrarian",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who advocates the political interests of working farmers",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "airing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bring (something) into contact with the air, so as to freshen or dry it.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "angina",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An inflammatory infection of the throat, particularly quinsy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arancini",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A baked rice ball, filled with cheese or other sauce, originally from Sicily.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arcana",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Specialized knowledge that is mysterious to the uninitiated.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arcing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move following a curved path.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "aria",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A musical piece written typically for a solo voice with orchestral accompaniment in an opera or cantata.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arnica",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several plants, of the genus Arnica, considered to have medicinal properties, especially Arnica montana.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arraign",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Arraignment.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arraigning",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To officially charge someone in a court of law.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "arranging",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To set up; to organize; to put into an orderly sequence or arrangement.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "arriving",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To reach; to get to a certain place.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "avian",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bird.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "caging",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To confine in a cage; to put into and keep in a cage.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "cairn",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rounded or conical heap of stones erected by early inhabitants of the British Isles, apparently as a sepulchral…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cancan",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "caning",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "canna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "canning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "caravan",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "caravanning",
+      "points": 18,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "caring",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "carving",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cava",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "caviar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "caving",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large, naturally-occurring cavity formed underground or in the face of a cliff or a hillside.",
+      "partOfSpeech": "noun",
+      "definitionBase": "cave"
+    },
+    {
+      "word": "cigar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "circa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "crag",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "crania",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The braincase or neurocranium; that part of the skull consisting of the bones enclosing the brain, but not including…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "craning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To extend (one's neck).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "craving",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A strong desire; yearning.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gaga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Mentally senile.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "gagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To experience the vomiting reflex.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of gaining; acquisition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gaining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To acquire possession of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go; walk; proceed.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ganging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go; walk; proceed.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "garaging",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To store in a garage.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gracing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To adorn; to decorate; to embellish and dignify.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "grain",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The harvested seeds of various grass food crops eg: wheat, corn, barley.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "graining",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To feed grain to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gran",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually affectionate) a grandmother",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ingrain",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An ingrain fabric, such as a carpet.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ingraining",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "naan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nana",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "narc",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "niacin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nirvana",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "racing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "raga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ragging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(in the plural) Tattered clothes.",
+      "partOfSpeech": "noun",
+      "definitionBase": "rag"
+    },
+    {
+      "word": "raging",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Violent uncontrolled anger.",
+      "partOfSpeech": "noun",
+      "definitionBase": "rage"
+    },
+    {
+      "word": "rain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "raining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Condensed water falling from a cloud.",
+      "partOfSpeech": "noun",
+      "definitionBase": "rain"
+    },
+    {
+      "word": "rang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ranging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To travel over (an area, etc); to roam, wander.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "rani",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The wife of a rajah.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "raring",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To rear, rise up, start backwards.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ravaging",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To devastate or destroy something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "raving",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To wander in mind or intellect; to be delirious; to talk or act irrationally; to be wild, furious, or raging.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "vagina",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The passage leading from the opening of the vulva to the cervix of the uterus for copulation and childbirth in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "vain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Overly proud of oneself, especially concerning appearance; having a high opinion of one's own accomplishments with…",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "vicar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In the Church of England, the priest of a parish, receiving a salary or stipend but not tithes.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 72,
+  "totalPoints": 402,
+  "pangramCount": 3,
+  "perfectPangramCount": 2,
+  "updatedAt": "2026-11-26T13:26:28.556Z"
+}

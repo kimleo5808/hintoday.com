@@ -1,0 +1,73 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1791,
+  "date": "2026-11-26",
+  "answer": "Kuwait",
+  "answerIso2": "kw",
+  "flag": "🇰🇼",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "K",
+    "capital": "Kuwait City"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Kuwait City",
+    "population": 4137309,
+    "area": 17818,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Kuwaiti dinar"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    }
+  ],
+  "updatedAt": "2026-11-26T13:26:02.888Z"
+}

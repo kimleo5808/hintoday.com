@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1988,
+  "date": "2026-11-28",
+  "answer": "woozy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Queasy, dizzy, or disoriented",
+    "nudge": "Intoxicated by drink or drugs",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Queasy, dizzy, or disoriented",
+    "example": "I got off the rollercoaster feeling a bit woozy.",
+    "phonetic": "/ˈwuːzi/"
+  },
+  "relatedWords": [
+    "giddy",
+    "lightheaded",
+    "whifty"
+  ],
+  "updatedAt": "2026-11-26T13:26:04.605Z"
+}

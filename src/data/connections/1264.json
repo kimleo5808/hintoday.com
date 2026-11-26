@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1264,
+  "nytId": 1382,
+  "date": "2026-11-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SHADES OF PINK",
+      "words": [
+        "BUBBLEGUM",
+        "CARNATION",
+        "BLUSH",
+        "CORAL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF CARS",
+      "words": [
+        "COMPACT",
+        "MANUAL",
+        "HYBRID",
+        "CONVERTIBLE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS HOMER SIMPSON LIKES",
+      "words": [
+        "BEER",
+        "BOWLING",
+        "DONUTS",
+        "TELEVISION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "THINGS THAT ARE POPPED",
+      "words": [
+        "BOTTLE OF CHAMPAGNE",
+        "POPCORN",
+        "WHEELIE",
+        "THE QUESTION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-26T13:26:04.718Z"
+}
