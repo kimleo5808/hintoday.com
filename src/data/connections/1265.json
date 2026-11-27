@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1265,
+  "nytId": 1383,
+  "date": "2026-11-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TOUCH LIGHTLY",
+      "words": [
+        "KISS",
+        "BRUSH",
+        "SKIM",
+        "GRAZE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEMALE ANIMALS",
+      "words": [
+        "QUEEN",
+        "VIXEN",
+        "PEAHEN",
+        "LEOPARDESS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ENDING IN PARTS OF THE FOOT",
+      "words": [
+        "MISTLETOE",
+        "MONARCH",
+        "CAMISOLE",
+        "PINWHEEL"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ASSOCIATED WITH THE COLOR PURPLE",
+      "words": [
+        "ALICE WALKER",
+        "PRINCE",
+        "ROYALTY",
+        "FLOWERY LANGUAGE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-27T13:22:35.900Z"
+}

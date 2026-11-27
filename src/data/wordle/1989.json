@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1989,
+  "date": "2026-11-29",
+  "answer": "peony",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A flowering plant of the genus Paeonia with large fragrant flowers.",
+    "nudge": "A dark red colour.",
+    "letters": 5,
+    "firstLetter": "P",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A flowering plant of the genus Paeonia with large fragrant flowers.",
+    "phonetic": "/ˈpiːəni/"
+  },
+  "updatedAt": "2026-11-27T13:22:35.713Z"
+}

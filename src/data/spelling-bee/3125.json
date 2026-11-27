@@ -1,0 +1,366 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3125,
+  "date": "2026-11-27",
+  "displayWeekday": "Friday",
+  "nytId": 19169,
+  "editor": "Sam Ezersky",
+  "centerLetter": "u",
+  "outerLetters": [
+    "a",
+    "e",
+    "f",
+    "l",
+    "p",
+    "t"
+  ],
+  "validLetters": [
+    "u",
+    "a",
+    "e",
+    "f",
+    "l",
+    "p",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "epaulet",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An ornamentation, worn on the shoulders of a military uniform, as a sign of rank",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fateful",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Momentous, significant, setting or sealing one’s fate.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "fault",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A defect; something that detracts from perfection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flauta",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of fried cylindrical tortilla or taco.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flue",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pipe or duct that carries gaseous combustion products away from the point of combustion (such as a furnace).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fluff",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Anything light, soft or fuzzy, especially fur, hair, feathers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flute",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A woodwind instrument consisting of a tube with a row of holes that produce sound through vibrations caused by air…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fuel",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Substance consumed to provide energy through combustion, or through chemical or nuclear reaction.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "full",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Containing the maximum possible amount that can fit in the space available.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "letup",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pause or period of slackening.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "luau",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An elaborate Hawaiian feast featuring traditional foods and entertainment.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "luff",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The vertical edge of a sail that is closest to the direction of the wind.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A period of rest or soothing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lulu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A remarkable person, object or idea.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lute",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fretted stringed instrument of European origin, similar to the guitar, having a bowl-shaped body or soundbox; any…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "luteal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of or pertaining to the corpus luteum",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "plateau",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A largely level expanse of land at a high elevation; tableland.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "plateful",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "puff",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The product of flatulence, or the sound of breaking wind.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pule",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of pulling (applying force)",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pullet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pulp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pupa",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pupae",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pupal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pupate",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "puppet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "putt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taupe",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taut",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tuffet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tuft",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tulle",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ululate",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 37,
+  "totalPoints": 141,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-27T13:22:45.141Z"
+}

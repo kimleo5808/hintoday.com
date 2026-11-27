@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1631,
+  "date": "2026-11-29",
+  "answer": "Liberia",
+  "answerIso2": "lr",
+  "flag": "🇱🇷",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "L",
+    "capital": "Monrovia",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 40.1
+    },
+    {
+      "name": "Passenger and Cargo Ships",
+      "section": 17,
+      "share": 17.7
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 11.3
+    },
+    {
+      "name": "Cocoa Beans",
+      "section": 4,
+      "share": 8.7
+    },
+    {
+      "name": "Rubber",
+      "section": 7,
+      "share": 7.1
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 4.4
+    },
+    {
+      "name": "Palm Oil",
+      "section": 3,
+      "share": 3.1
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 3.1
+    },
+    {
+      "name": "Diamonds",
+      "section": 14,
+      "share": 1
+    },
+    {
+      "name": "Special Purpose Ships",
+      "section": 17,
+      "share": 1
+    }
+  ],
+  "othersShare": 2.5,
+  "tradePartners": [
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 34.8
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 9.5
+    },
+    {
+      "name": "Lebanon",
+      "iso2": "lb",
+      "flag": "🇱🇧",
+      "share": 5.3
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "my",
+      "flag": "🇲🇾",
+      "share": 5.3
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 4.1
+    },
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰",
+      "share": 3.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-27T13:22:33.381Z"
+}
