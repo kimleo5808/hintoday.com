@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1534,
+  "date": "2026-11-30",
+  "answer": "rat",
+  "lemma": "rat",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A medium-sized rodent belonging to the genus Rattus.",
+    "letters": 3,
+    "firstLetter": "R",
+    "nudge": "Any of the numerous members of several rodent families (e.g. voles and mice) that resemble true ___ in appearance, usually having a pointy snout, a long, bare tail, and body length greater than about 12 cm, or 5 inches."
+  },
+  "stats": {
+    "letters": 3,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "stool pigeon",
+    "traitor",
+    "bewray",
+    "finger"
+  ],
+  "updatedAt": "2026-11-28T12:36:58.562Z"
+}

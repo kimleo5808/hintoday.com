@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1266,
+  "nytId": 1379,
+  "date": "2026-11-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "MILD OATHS",
+      "words": [
+        "FUDGE",
+        "DARN",
+        "NUTS",
+        "BLAST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "EDGE",
+      "words": [
+        "HEM",
+        "SKIRT",
+        "BORDER",
+        "RIM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SYMBOLS ON A SLOT MACHINE",
+      "words": [
+        "CHERRY",
+        "BAR",
+        "BELL",
+        "SEVEN"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SOUL ___",
+      "words": [
+        "FOOD",
+        "MUSIC",
+        "MATE",
+        "PATCH"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-11-28T12:37:00.916Z"
+}

@@ -1,0 +1,600 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3126,
+  "date": "2026-11-28",
+  "displayWeekday": "Saturday",
+  "nytId": 23359,
+  "editor": "Sam Ezersky",
+  "centerLetter": "n",
+  "outerLetters": [
+    "c",
+    "d",
+    "e",
+    "i",
+    "j",
+    "o"
+  ],
+  "validLetters": [
+    "n",
+    "c",
+    "d",
+    "e",
+    "i",
+    "j",
+    "o"
+  ],
+  "answers": [
+    {
+      "word": "cocoon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The silky protective case spun by the larvae of some insects in which they metamorphose, the pupa.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cocooned",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To envelop in a protective case",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "codeine",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An addictive alkaloid narcotic derived from opium and used as a hypnotic, analgesic and cough suppressant; often…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "codon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A handbell used for summoning monks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(money) A piece of currency, usually metallic and in the shape of a disc, but sometimes polygonal, or with a hole in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coincide",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To occupy exactly the same space.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "coincided",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To occupy exactly the same space.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "coincidence",
+      "points": 11,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of objects, the property of being coincident; occurring at the same time or place.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coined",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make of a definite fineness, and convert into coins, as a mass of metal.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "concede",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To yield or suffer; to surrender; to grant",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "conceded",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To yield or suffer; to surrender; to grant",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "condo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Joint sovereignty over a territory by two or more countries.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "condone",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To forgive, excuse or overlook (something that is considered morally wrong, offensive, or generally disliked).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "condoned",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To forgive, excuse or overlook (something that is considered morally wrong, offensive, or generally disliked).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "cone",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A surface of revolution formed by rotating a segment of a line around another line that intersects the first line.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coned",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fashion into the shape of a cone.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "conic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A conic section.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "conjoin",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To join together; to unite; to combine.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "conjoined",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To join together; to unite; to combine.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "conned",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "denied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dined",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dino",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "djinn",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "djinni",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "done",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "donee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "donned",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A university professor, particularly one at Oxford or Cambridge.",
+      "partOfSpeech": "noun",
+      "definitionBase": "don"
+    },
+    {
+      "word": "encode",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "encoded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ended",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "enjoin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "enjoined",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To lay upon, as an order or command; to give an injunction to; to direct with authority; to order; to charge.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "icon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An image, symbol, picture, or other representation usually as an object of religious devotion.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "iconic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Relating to, or having the characteristics of, an icon.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "incidence",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of something happening; occurrence.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "indeed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(modal) Truly; in fact; actually.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "indie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "innie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "innocence",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iodine",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ionic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "jinn",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "jinni",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "join",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "joined",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "need",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "needed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nene",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neocon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nice",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "niece",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nodded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An instance of inclining the head up and down, as to indicate agreement, or as a cursory greeting.",
+      "partOfSpeech": "noun",
+      "definitionBase": "nod"
+    },
+    {
+      "word": "node",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nonce",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "none",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person without religious affiliation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "noon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The ninth hour of the day counted from sunrise; around three o'clock in the afternoon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "odeon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An ancient Greek or Roman building used for performances of music and poetry.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "once",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(frequency) One and only one time.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "onion",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A monocotyledonous plant (Allium cepa), allied to garlic, used as vegetable and spice.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 63,
+  "totalPoints": 316,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-28T12:37:24.517Z"
+}

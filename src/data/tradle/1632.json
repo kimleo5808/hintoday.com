@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1632,
+  "date": "2026-11-30",
+  "answer": "Cocos (Keeling) Islands",
+  "answerIso2": "cc",
+  "flag": "🇨🇨",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Australia and New Zealand",
+    "firstLetter": "C",
+    "capital": "West Island",
+    "topExport": "Rubberworking Machinery"
+  },
+  "exports": [
+    {
+      "name": "Rubberworking Machinery",
+      "section": 16,
+      "share": 10
+    },
+    {
+      "name": "Office Machine Parts",
+      "section": 16,
+      "share": 6.2
+    },
+    {
+      "name": "Rubber Tires",
+      "section": 7,
+      "share": 6
+    },
+    {
+      "name": "Non-Knit Men's Shirts",
+      "section": 11,
+      "share": 5.3
+    },
+    {
+      "name": "Motor vehicles; parts and accessories (8701 to 8705)",
+      "section": 17,
+      "share": 4.4
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 4.3
+    },
+    {
+      "name": "Air Pumps",
+      "section": 16,
+      "share": 3.7
+    },
+    {
+      "name": "Non-Knit Women's Suits",
+      "section": 11,
+      "share": 3.3
+    },
+    {
+      "name": "Electrical Transformers",
+      "section": 16,
+      "share": 3.1
+    },
+    {
+      "name": "Microphones and Headphones",
+      "section": 16,
+      "share": 2.7
+    }
+  ],
+  "othersShare": 51,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 17.6
+    },
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "share": 12.1
+    },
+    {
+      "name": "Thailand",
+      "iso2": "th",
+      "flag": "🇹🇭",
+      "share": 10.1
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 9.7
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 8.9
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 8.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-28T12:36:59.194Z"
+}

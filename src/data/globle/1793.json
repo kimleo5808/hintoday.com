@@ -1,0 +1,57 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1793,
+  "date": "2026-11-28",
+  "answer": "Japan",
+  "answerIso2": "jp",
+  "flag": "🇯🇵",
+  "hints": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "firstLetter": "J",
+    "capital": "Tokyo"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Eastern Asia",
+    "capital": "Tokyo",
+    "population": 126529100,
+    "area": 377930,
+    "languages": [
+      "Japanese"
+    ],
+    "currencies": [
+      "Japanese yen"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷"
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "mn",
+      "flag": "🇲🇳"
+    },
+    {
+      "name": "North Korea",
+      "iso2": "kp",
+      "flag": "🇰🇵"
+    },
+    {
+      "name": "Taiwan",
+      "iso2": "tw",
+      "flag": "🇹🇼"
+    }
+  ],
+  "updatedAt": "2026-11-28T12:36:59.607Z"
+}

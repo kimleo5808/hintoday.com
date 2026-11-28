@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1990,
+  "date": "2026-11-30",
+  "answer": "worth",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Merit, excellence.",
+    "nudge": "Wealth, fortune, riches, property, possessions.",
+    "letters": 5,
+    "firstLetter": "W",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Value.",
+    "example": "I’ll have a dollar's worth of candy, please.",
+    "phonetic": "/wɜːθ/"
+  },
+  "updatedAt": "2026-11-28T12:37:00.730Z"
+}
