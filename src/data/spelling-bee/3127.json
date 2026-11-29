@@ -1,0 +1,555 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3127,
+  "date": "2026-11-29",
+  "displayWeekday": "Sunday",
+  "nytId": 20819,
+  "editor": "Sam Ezersky",
+  "centerLetter": "p",
+  "outerLetters": [
+    "a",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n"
+  ],
+  "validLetters": [
+    "p",
+    "a",
+    "g",
+    "i",
+    "l",
+    "m",
+    "n"
+  ],
+  "answers": [
+    {
+      "word": "amping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually with up) To amplify.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "apian",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(very rare) A bee.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aping",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To behave like an ape.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "appall",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fill with horror; to dismay.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "appalling",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fill with horror; to dismay.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gaping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To open the mouth wide, especially involuntarily, as in a yawn, anger, or surprise.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "glamp",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "glamping",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "Any of various luxury forms of camping.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "impala",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An African antelope, Aepyceros melampus, noted for its leaping ability; the male has ridged, curved horns.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "impaling",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To pierce (something) with any long, pointed object.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "impinging",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make a physical impact on.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lamp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A device that generates heat, light or other radiation. Especially an electric light bulb.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lapping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To enfold; to hold as in one's lap; to cherish.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "limp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An irregular, jerky or awkward gait.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "limping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To walk lamely, as if favouring one leg.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lipping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To touch or grasp with the lips; to kiss; to lap the lips against (something).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mapping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To create a visual representation of a territory, etc. via cartography.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "napalm",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A highly flammable, viscous substance, designed to stick to the body while burning, used in warfare as an incendiary…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "napping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To have a nap; to sleep for a short period of time, especially during the day.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "nipping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pagan",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person not adhering to a main world religion; a follower of a pantheistic or nature-worshipping religion.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "paginal",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paging",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "palapa",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paling",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "palling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A friend, buddy, mate, cobber; someone to hang around with.",
+      "partOfSpeech": "noun",
+      "definitionBase": "pal"
+    },
+    {
+      "word": "palm",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "palming",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "palp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pampa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "panama",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(often in the plural) A paroxysm of extreme physical pain or anguish; a feeling of sudden and transitory agony; a throe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "panini",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of grilled sandwich made of a small loaf of bread, cut horizontally, filled with meat such as salami or ham…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "panning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To wash in a pan (of earth, sand etc. when searching for gold).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "papa",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Dad, daddy, father; a familiar or old-fashioned term of address to one’s father.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "papal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Having to do with the pope or the papacy.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "papilla",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A nipple-like anatomical structure.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pigging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of swine) to give birth.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "piling",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(often used with the preposition \"up\") To lay or throw into a pile or heap; to heap up; to collect into a mass; to…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, usually round or cylindrical object designed for easy swallowing, usually containing some sort of medication.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pillaging",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To loot or plunder by force, especially in time of war.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pilling",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pimp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pimping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ping",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pinging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pining",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pinning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A needle without an eye (usually) made of drawn-out steel wire with one end sharpened and the other flattened or…",
+      "partOfSpeech": "noun",
+      "definitionBase": "pin"
+    },
+    {
+      "word": "piping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Meanings relating to a wind instrument.",
+      "partOfSpeech": "noun",
+      "definitionBase": "pipe"
+    },
+    {
+      "word": "pippin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "plain",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "plan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "planing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A drawing showing technical details of a building, machine, etc., with unwanted details omitted, and often using…",
+      "partOfSpeech": "noun",
+      "definitionBase": "plan"
+    },
+    {
+      "word": "planning",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To design (a building, machine, etc.).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 58,
+  "totalPoints": 330,
+  "pangramCount": 3,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-11-29T12:51:32.559Z"
+}

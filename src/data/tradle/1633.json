@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1633,
+  "date": "2026-12-01",
+  "answer": "Cayman Islands",
+  "answerIso2": "ky",
+  "flag": "🇰🇾",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "C",
+    "capital": "George Town",
+    "topExport": "Recreational Boats"
+  },
+  "exports": [
+    {
+      "name": "Recreational Boats",
+      "section": 17,
+      "share": 85.1
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 5.5
+    },
+    {
+      "name": "Planes, Helicopters, and/or Spacecraft",
+      "section": 17,
+      "share": 4.7
+    },
+    {
+      "name": "Passenger and Cargo Ships",
+      "section": 17,
+      "share": 1.9
+    },
+    {
+      "name": "Electric Batteries",
+      "section": 16,
+      "share": 0.8
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 0.4
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 0.4
+    },
+    {
+      "name": "Office Machine Parts",
+      "section": 16,
+      "share": 0.2
+    },
+    {
+      "name": "Surveying Equipment",
+      "section": 18,
+      "share": 0.1
+    },
+    {
+      "name": "Gas Turbines",
+      "section": 16,
+      "share": 0.1
+    }
+  ],
+  "othersShare": 0.8,
+  "tradePartners": [
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 77.2
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 3.3
+    },
+    {
+      "name": "Grenada",
+      "iso2": "gd",
+      "flag": "🇬🇩",
+      "share": 3.2
+    },
+    {
+      "name": "Malta",
+      "iso2": "mt",
+      "flag": "🇲🇹",
+      "share": 2.8
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 2.8
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 1.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-29T12:51:06.071Z"
+}

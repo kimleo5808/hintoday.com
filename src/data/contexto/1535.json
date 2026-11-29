@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1535,
+  "date": "2026-12-01",
+  "answer": "date",
+  "lemma": "date",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The fruit of the ___ palm, Phoenix dactylifera, somewhat in the shape of an olive, containing a soft, sweet pulp and enclosing a hard kernel.",
+    "letters": 4,
+    "firstLetter": "D",
+    "nudge": "The addition to a writing, inscription, coin, etc., which specifies the time (especially the day, month, and year) when the writing or inscription was given, executed, or made."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "age",
+    "elden",
+    "obsolesce",
+    "go out"
+  ],
+  "updatedAt": "2026-11-29T12:51:05.241Z"
+}

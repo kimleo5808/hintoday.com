@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1991,
+  "date": "2026-12-01",
+  "answer": "sauce",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A liquid (often thickened) condiment or accompaniment to food.",
+    "nudge": "Tomato ___ (similar to US tomato ketchup), as in:",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A liquid (often thickened) condiment or accompaniment to food.",
+    "example": "apple sauce; mint sauce",
+    "phonetic": "/sɔːs/"
+  },
+  "relatedWords": [
+    "sowl",
+    "wellspring"
+  ],
+  "updatedAt": "2026-11-29T12:51:08.275Z"
+}

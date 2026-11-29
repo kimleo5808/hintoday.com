@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1267,
+  "nytId": 1380,
+  "date": "2026-11-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BODYWEIGHT EXERCISES",
+      "words": [
+        "BURPEE",
+        "CRUNCH",
+        "MOUNTAIN CLIMBER",
+        "BEAR CRAWL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WHIT",
+      "words": [
+        "FARTHING",
+        "CENT",
+        "SOU",
+        "PITTANCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CARTOON FAMILY SURNAMES",
+      "words": [
+        "GRIFFIN",
+        "HILL",
+        "BELCHER",
+        "SIMPSON"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN WORDS FOR THE MAIN IDEA",
+      "words": [
+        "MANTICORE",
+        "ZOOLOGIST",
+        "DISAPPOINT",
+        "DEMEANING"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-11-29T12:51:08.423Z"
+}
