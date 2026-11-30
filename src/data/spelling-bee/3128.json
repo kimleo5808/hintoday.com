@@ -1,0 +1,483 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3128,
+  "date": "2026-11-30",
+  "displayWeekday": "Monday",
+  "nytId": 14034,
+  "editor": "Sam Ezersky",
+  "centerLetter": "n",
+  "outerLetters": [
+    "e",
+    "l",
+    "o",
+    "p",
+    "t",
+    "y"
+  ],
+  "validLetters": [
+    "n",
+    "e",
+    "l",
+    "o",
+    "p",
+    "t",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "entente",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An informal alliance or friendly understanding between two states.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A period of the ecclesiastical year preceding Easter, traditionally involving temporary abstention from certain…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lento",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tempo mark directing that a passage is to be played very slowly.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lepton",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A coin used since ancient times in Greece, serving in modern times as one hundredth of a phoenix, a drachma, and a…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lone",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Solitary; having no companion.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "lonely",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Unhappy because of feeling isolated from contact with other people.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "loon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An idler, a lout.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loony",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An insane or very foolish person.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nene",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The Hawaiian goose, Branta sandvicensis, which was designated the state bird of Hawaii in 1957.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "neon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The chemical element (symbol Ne) with an atomic number of 10. The lightest of the noble gases, it is a colourless…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nettle",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any plant whose foliage is covered with stinging, mildly poisonous hairs, causing an instant rash.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "netty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Neat, well-groomed, natty.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "noel",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Christmas",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "none",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person without religious affiliation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nonet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A composition for nine instruments or nine voices.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "noon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The ninth hour of the day counted from sunrise; around three o'clock in the afternoon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nope",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A negative reply, no.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "note",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(heading) A symbol or annotation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nylon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Originally, the DuPont company trade name for polyamide, a copolymer whose molecules consist of alternating diamine…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "only",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An only child.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "onto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of a function) Assuming each of the values in its codomain; having its range equal to its codomain.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "open",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Not closed",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "openly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In an open manner, visibly, not covertly.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "opponent",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who opposes another; one who works or takes a position against someone or something; one who attempts to stop…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "peen",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The (often spherical) end of the head of a hammer opposite the main hammering end.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "peloton",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A platoon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "penne",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of short, diagonally cut pasta.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "penny",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In the United Kingdom and Ireland, a copper coin worth 1/240 of a pound sterling or Irish pound before…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To enclose in a pen.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "peon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A lowly person; a peasant or serf; a labourer who is obliged to do menial work.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "peony",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flowering plant of the genus Paeonia with large fragrant flowers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "plenty",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A more-than-adequate amount.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pollen",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fine granular substance produced in flowers. Technically a collective term for pollen grains (microspores)…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pone",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A writ in law used by the superior courts to remove cases from inferior courts.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pontoon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flat-bottomed boat used as a support for a temporary bridge.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pony",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small horse; specifically, any of several small breeds of horse under 14.2 hands at the withers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "potent",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A heraldic fur formed by a regular tessellation of blue and white T shapes.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "potently",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pylon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A gateway to the inner part of an Ancient Egyptian temple.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teen",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teeny",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Very small; tiny.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "tenet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tenon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A projecting member left by cutting away the wood around it, and made to insert into a mortise, and in this way…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tentpole",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tone",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A specific pitch.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tonne",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A metric unit of mass equal to 1000 kilograms. Symbol: t",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tony",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Stylish, high-toned, upscale.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "toon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A cartoon, especially an animated television show.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "yente",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 50,
+  "totalPoints": 187,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-11-30T14:46:28.498Z"
+}

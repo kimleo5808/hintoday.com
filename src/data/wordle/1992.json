@@ -1,0 +1,20 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1992,
+  "date": "2026-12-02",
+  "answer": "dorky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "A five-letter English word — use the vowels and first letter below to narrow it down.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Like a dork."
+  },
+  "updatedAt": "2026-11-30T14:46:24.347Z"
+}

@@ -1,0 +1,64 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1795,
+  "date": "2026-11-30",
+  "answer": "Turkmenistan",
+  "answerIso2": "tm",
+  "flag": "🇹🇲",
+  "hints": {
+    "continent": "Asia",
+    "region": "Central Asia",
+    "firstLetter": "T",
+    "capital": "Ashgabat"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Central Asia",
+    "capital": "Ashgabat",
+    "population": 5850908,
+    "area": 488100,
+    "languages": [
+      "Russian",
+      "Turkmen"
+    ],
+    "currencies": [
+      "Turkmenistan manat"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Afghanistan",
+      "iso2": "af",
+      "flag": "🇦🇫"
+    },
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "kz",
+      "flag": "🇰🇿"
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "uz",
+      "flag": "🇺🇿"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Kyrgyzstan",
+      "iso2": "kg",
+      "flag": "🇰🇬"
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "tj",
+      "flag": "🇹🇯"
+    }
+  ],
+  "updatedAt": "2026-11-30T14:46:23.053Z"
+}

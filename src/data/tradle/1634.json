@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1634,
+  "date": "2026-12-02",
+  "answer": "Costa Rica",
+  "answerIso2": "cr",
+  "flag": "🇨🇷",
+  "hints": {
+    "continent": "Americas",
+    "region": "Central America",
+    "firstLetter": "C",
+    "capital": "San José",
+    "topExport": "Medical Instruments"
+  },
+  "exports": [
+    {
+      "name": "Medical Instruments",
+      "section": 18,
+      "share": 27.2
+    },
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 15.5
+    },
+    {
+      "name": "Orthopedic Appliances",
+      "section": 18,
+      "share": 8.7
+    },
+    {
+      "name": "Tropical Fruits",
+      "section": 2,
+      "share": 6.9
+    },
+    {
+      "name": "Bananas",
+      "section": 2,
+      "share": 6.2
+    },
+    {
+      "name": "Other Edible Preparations",
+      "section": 4,
+      "share": 2.9
+    },
+    {
+      "name": "Coffee",
+      "section": 2,
+      "share": 1.6
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 1.4
+    },
+    {
+      "name": "Other Plastic Products",
+      "section": 7,
+      "share": 1.1
+    },
+    {
+      "name": "Office Machine Parts",
+      "section": 16,
+      "share": 1
+    }
+  ],
+  "othersShare": 27.5,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 38.5
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 6.8
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 5.2
+    },
+    {
+      "name": "Mexico",
+      "iso2": "mx",
+      "flag": "🇲🇽",
+      "share": 4.8
+    },
+    {
+      "name": "Guatemala",
+      "iso2": "gt",
+      "flag": "🇬🇹",
+      "share": 3.7
+    },
+    {
+      "name": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪",
+      "share": 3.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-11-30T14:46:22.709Z"
+}

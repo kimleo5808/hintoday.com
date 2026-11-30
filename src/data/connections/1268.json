@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1268,
+  "nytId": 1381,
+  "date": "2026-11-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SELL",
+      "words": [
+        "HAWK",
+        "MOVE",
+        "PEDDLE",
+        "VEND"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "NEWSPAPER SECTIONS",
+      "words": [
+        "CITY",
+        "SPORTS",
+        "STYLE",
+        "OPINION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THEY HAVE EYE MASKS",
+      "words": [
+        "BANDIT",
+        "RACCOON",
+        "ROBIN",
+        "ZORRO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___ DIVE",
+      "words": [
+        "SWAN",
+        "STAGE",
+        "DUMPSTER",
+        "SCUBA"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-11-30T14:46:24.482Z"
+}

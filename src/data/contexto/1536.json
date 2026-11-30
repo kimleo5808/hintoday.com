@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1536,
+  "date": "2026-12-02",
+  "answer": "offer",
+  "lemma": "offer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A proposal that has been made.",
+    "letters": 5,
+    "firstLetter": "O",
+    "nudge": "Something put forth, bid, proffered or tendered."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-11-30T14:46:22.171Z"
+}
