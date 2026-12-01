@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1537,
+  "date": "2026-12-03",
+  "answer": "applause",
+  "lemma": "applause",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of applauding; approbation and praise publicly expressed by the clapping of hands, stamping or tapping of the feet, acclamation, huzzas, or other means; marked commendation.",
+    "letters": 8,
+    "firstLetter": "A"
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "acclaim",
+    "acclamation",
+    "approbation",
+    "approval"
+  ],
+  "updatedAt": "2026-12-01T22:07:12.019Z"
+}

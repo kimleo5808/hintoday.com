@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1269,
+  "nytId": 1393,
+  "date": "2026-12-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "HOME ELECTRONICS",
+      "words": [
+        "TV",
+        "DVR",
+        "TABLET",
+        "PC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ROUND FLAT THINGS WITH A HOLE IN THE MIDDLE",
+      "words": [
+        "WASHER",
+        "SEQUIN",
+        "CD",
+        "LP"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LETTERS THAT SOUND LIKE A WORD",
+      "words": [
+        "XL",
+        "NME",
+        "NV",
+        "QT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WORDS BEFORE \"TOWN\" IN U.S. GEOGRAPHIC NICKNAMES",
+      "words": [
+        "BEAN",
+        "CHI",
+        "TINSEL",
+        "MO"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-01T22:07:14.967Z"
+}

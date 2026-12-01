@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1635,
+  "date": "2026-12-03",
+  "answer": "Grenada",
+  "answerIso2": "gd",
+  "flag": "🇬🇩",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "G",
+    "capital": "St. George's",
+    "topExport": "Nutmeg, mace and cardamons"
+  },
+  "exports": [
+    {
+      "name": "Nutmeg, mace and cardamons",
+      "section": 2,
+      "share": 11.5
+    },
+    {
+      "name": "Non-fillet Fresh Fish",
+      "section": 1,
+      "share": 10.5
+    },
+    {
+      "name": "Aqueous Paints",
+      "section": 6,
+      "share": 7.4
+    },
+    {
+      "name": "Wheat Flours",
+      "section": 2,
+      "share": 7
+    },
+    {
+      "name": "Frozen Fruits and Nuts",
+      "section": 2,
+      "share": 6.5
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 3.7
+    },
+    {
+      "name": "Delivery Trucks",
+      "section": 17,
+      "share": 3.4
+    },
+    {
+      "name": "Nonaqueous Paints",
+      "section": 6,
+      "share": 3.3
+    },
+    {
+      "name": "Animal Food",
+      "section": 4,
+      "share": 3.3
+    },
+    {
+      "name": "Toilet Paper",
+      "section": 10,
+      "share": 3.1
+    }
+  ],
+  "othersShare": 40.3,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 29.3
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬",
+      "share": 11.4
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "tt",
+      "flag": "🇹🇹",
+      "share": 8.1
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 7.1
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "iso2": "vc",
+      "flag": "🇻🇨",
+      "share": 6.2
+    },
+    {
+      "name": "Belize",
+      "iso2": "bz",
+      "flag": "🇧🇿",
+      "share": 5.8
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-01T22:07:12.729Z"
+}

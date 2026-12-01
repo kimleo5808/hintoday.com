@@ -1,0 +1,519 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3129,
+  "date": "2026-12-01",
+  "displayWeekday": "Tuesday",
+  "nytId": 18732,
+  "editor": "Sam Ezersky",
+  "centerLetter": "f",
+  "outerLetters": [
+    "a",
+    "i",
+    "l",
+    "n",
+    "o",
+    "t"
+  ],
+  "validLetters": [
+    "f",
+    "a",
+    "i",
+    "l",
+    "n",
+    "o",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "affiant",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The individual witness whose statement is contained in an affidavit or sworn deposition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "affiliation",
+      "points": 18,
+      "pangram": true,
+      "perfect": false,
+      "definition": "The relationship resulting from affiliating one thing with another.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "afloat",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Floating",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "afoot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(predicative) That is on foot, in motion, in action, in progress.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "alfalfa",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A plant, principally of Medicago sativa, grown as a pasture crop.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aloft",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "At, to, or in the air or sky.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "aloof",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Reserved and remote; either physically or emotionally distant; standoffish.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "antifa",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A decentralised, radical political movement that opposes fascism.",
+      "partOfSpeech": "proper noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Poor quality; substandard workmanship.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "faint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of fainting, syncope.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of moving to a lower position under the effect of gravity.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "falloff",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A reduction or decline.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fantail",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several birds, of the genus Rhipidura, from Asia, Australia and New Zealand.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fatal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fatality; an event that leads to death.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fiat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An arbitrary or authoritative command or order to do something; an effectual decree.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "filial",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Pertaining to or befitting a son or daughter.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "filiation",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "The condition of being a child of a specified parent.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To occupy fully, to take up all of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "final",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A final examination; a test or examination given at the end of a term or class; the test that concludes a class.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "finial",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The knot or bunch of foliage, or foliated ornament, that forms the upper extremity of a pinnacle in Gothic architecture.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "finito",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Finished; over with",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "flail",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tool used for threshing, consisting of a long handle with a shorter stick attached with a short piece of chain…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Baked tart with sweet or savoury filling in an open-topped pastry case. (Compare quiche.)",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An area of level ground.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flatfoot",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(chiefly in the plural) A condition in which the arch of the foot makes contact with the ground",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A hard, fine-grained quartz that fractures conchoidally and generates sparks when struck.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fluttering or darting movement.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "float",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A buoyant device used to support something in water or another liquid.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flotation",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A state of floating, or being afloat.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "flotilla",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small fleet of warships (usually of the same class), or a fleet of small ships.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "foal",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A young horse or related animal, especially just after birth or less than a year old.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "foil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A very thin sheet of metal.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "foliation",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "The process of forming into a leaf or leaves.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "folio",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A leaf of a book or manuscript",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "font",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A receptacle in a church for holy water, especially one used in baptism.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fontina",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pale yellow cheese from Valle d'Aosta in Italy",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person with poor judgment or little intelligence.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "foot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "footfall",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sound made by a footstep.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "infant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A very young human being, from birth to somewhere between six months and two years of age, needing almost constant…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "infill",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "That which fills in a space, hole or gap.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "inflation",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "An act, instance of, or state of expansion or increase in size, especially by injection of a gas.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "info",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Information.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lift",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of lifting or raising.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "liftoff",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The point in the launch of a rocket or an aircraft where it leaves contact with the ground.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loaf",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(also loaf of bread) A block of bread after baking.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loft",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(except in derivatives) air, the air; the sky, the heavens.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loofa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tropical vine, of the genus Luffa, having almost cylindrical fruit with a spongy, fibrous interior; the dishcloth…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "naif",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who is naive.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nonfat",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Containing no fat; fat-free.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "nonfatal",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "offal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The internal organs of an animal, used as animal food.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tiff",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small argument; a petty quarrel.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tinfoil",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thin, pliable sheet of tin or an alloy of tin and lead, used as a protective wrapping.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 54,
+  "totalPoints": 289,
+  "pangramCount": 5,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-01T22:07:20.456Z"
+}
