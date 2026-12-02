@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1994,
+  "date": "2026-12-04",
+  "answer": "fight",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To contend in physical conflict, either singly or in war, battle etc.",
+    "nudge": "To contend in physical conflict with each other, either singly or in war, battle etc.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To contend in physical conflict, either singly or in war, battle etc.",
+    "example": "A wounded animal will fight like a maniac, relentless, savage and murderous.",
+    "phonetic": "[fʌɪt]"
+  },
+  "updatedAt": "2026-12-02T05:40:29.799Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1270,
+  "nytId": 1384,
+  "date": "2026-12-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FROM THE TOP",
+      "words": [
+        "AGAIN",
+        "OVER",
+        "ANEW",
+        "ONCE MORE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS SEEN IN A YARD",
+      "words": [
+        "HOSE",
+        "HAMMOCK",
+        "SHED",
+        "BIRDBATH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A HOT AIR BALLOON",
+      "words": [
+        "BASKET",
+        "BALLOON",
+        "BURNER",
+        "SANDBAGS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH PIECES OF LAND",
+      "words": [
+        "LOTION",
+        "PLOTZ",
+        "TRACTOR",
+        "PARCELLS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-02T05:40:29.974Z"
+}

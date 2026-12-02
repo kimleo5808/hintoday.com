@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1636,
+  "date": "2026-12-04",
+  "answer": "Latvia",
+  "answerIso2": "lv",
+  "flag": "🇱🇻",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "L",
+    "capital": "Riga",
+    "topExport": "Sawn Wood"
+  },
+  "exports": [
+    {
+      "name": "Sawn Wood",
+      "section": 9,
+      "share": 4.6
+    },
+    {
+      "name": "Wheat",
+      "section": 2,
+      "share": 4.4
+    },
+    {
+      "name": "Fuel Wood",
+      "section": 9,
+      "share": 3.7
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 3.4
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 3.3
+    },
+    {
+      "name": "Hard Liquor",
+      "section": 4,
+      "share": 2.8
+    },
+    {
+      "name": "Rough Wood",
+      "section": 9,
+      "share": 2.5
+    },
+    {
+      "name": "Plywood",
+      "section": 9,
+      "share": 2.1
+    },
+    {
+      "name": "Peat",
+      "section": 5,
+      "share": 1.9
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 1.7
+    }
+  ],
+  "othersShare": 69.6,
+  "tradePartners": [
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹",
+      "share": 18.7
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪",
+      "share": 6.7
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 6
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺",
+      "share": 5.9
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 5.8
+    },
+    {
+      "name": "Sweden",
+      "iso2": "se",
+      "flag": "🇸🇪",
+      "share": 5.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-02T05:40:28.475Z"
+}

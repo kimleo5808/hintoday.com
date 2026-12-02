@@ -1,0 +1,93 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1799,
+  "date": "2026-12-04",
+  "answer": "French Guiana",
+  "answerIso2": "gf",
+  "flag": "🇬🇫",
+  "flagSvg": "/flags/gf.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#000091",
+      "name": "Navy"
+    },
+    {
+      "hex": "#e1000f",
+      "name": "Red"
+    }
+  ],
+  "colourText": "White, Navy and Red",
+  "hints": {
+    "continent": "Americas",
+    "region": "South America",
+    "firstLetter": "F",
+    "capital": "Cayenne"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "South America",
+    "capital": "Cayenne",
+    "population": 290691,
+    "area": 83534,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷"
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴"
+    },
+    {
+      "name": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱"
+    },
+    {
+      "name": "Colombia",
+      "iso2": "co",
+      "flag": "🇨🇴"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "ec",
+      "flag": "🇪🇨"
+    },
+    {
+      "name": "Falkland Islands",
+      "iso2": "fk",
+      "flag": "🇫🇰"
+    }
+  ],
+  "outline": {
+    "path": "M30.4,5L35.6,6.4L44.5,7.7L46.8,9.1L49.7,11.9L54.7,17.3L59.7,20.9L63,22.3L63.7,22.6L70.7,29.5L71.7,31.3L72.5,34.8L72.6,36.9L72.1,37.5L70.7,38.4L70.2,39.1L72.4,38.1L73.2,37.3L73.4,36.3L73.2,34.6L73.3,31.4L73.7,30.3L74.7,30L75.4,30.3L77.6,33.4L77.9,35.1L79,39.4L79.5,40.4L80.7,42.1L80.9,43.6L80.5,46L79.9,47.2L78.2,48L77.4,48.7L76.5,51.4L73.8,53.9L71.9,56.2L71.5,57.6L68.5,63.3L65.1,68.7L64.5,69L64.1,68.8L63.5,69.3L61.8,73.1L61,76.2L58.6,80.8L56.2,86.1L56.5,87.4L55.7,88.9L52.8,92.8L47.1,96.9L46.7,97.5L45,98.3L43.9,98.2L42.2,97.7L41.4,97L38.5,97.2L35.8,94.3L34.9,93.4L34.5,93.5L34.4,94.2L31.3,96L29.2,96.2L24.2,93.8L23.7,93L23,92.9L22.1,93.4L18.5,96.1L18.4,96.9L13.7,100L7.8,98.7L3.8,97.3L2,95.3L1.7,94.4L0.4,94L2.9,93.1L6.4,89.6L7.7,86.9L8,85.7L10.3,82.4L11,81.6L12.1,77L11.2,73L10.9,71.6L13.1,68.2L14.6,67L16.9,58.9L12.9,53.9L11.7,53.6L8.6,50L6.6,46.9L5.7,41.7L4.1,34.2L4.5,33.5L5,32.6L4.9,31.5L3.5,28L3.5,24.4L4.3,20.1L6.2,17.7L8.6,13.9L11.1,12.3L12,11.2L14,10L14.8,8.9L16.4,5.8L16.4,4.8L16.3,3.4L17,1.8L20.3,0L23.5,0.7L29.8,4.2Z",
+    "viewBox": "0 0 80.9 100"
+  },
+  "updatedAt": "2026-12-02T05:40:29.490Z"
+}

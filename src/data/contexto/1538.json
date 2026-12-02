@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1538,
+  "date": "2026-12-04",
+  "answer": "child",
+  "lemma": "child",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority)",
+    "letters": 5,
+    "firstLetter": "C",
+    "nudge": "(specifically) A female ___, a girl."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-02T05:40:27.696Z"
+}
