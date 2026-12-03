@@ -1,0 +1,62 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1798,
+  "date": "2026-12-03",
+  "answer": "Cape Verde",
+  "answerIso2": "cv",
+  "flag": "🇨🇻",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "C",
+    "capital": "Praia"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Praia",
+    "population": null,
+    "area": 4033,
+    "languages": [
+      "Portuguese"
+    ],
+    "currencies": [
+      "Cape Verdean escudo"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    }
+  ],
+  "updatedAt": "2026-12-03T10:07:01.651Z"
+}

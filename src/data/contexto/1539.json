@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1539,
+  "date": "2026-12-05",
+  "answer": "organization",
+  "lemma": "organization",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The quality of being organized.",
+    "letters": 12,
+    "firstLetter": "O",
+    "nudge": "The way in which something is organized, such as a book or an article."
+  },
+  "stats": {
+    "letters": 12,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-03T10:07:00.478Z"
+}

@@ -1,0 +1,654 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3131,
+  "date": "2026-12-03",
+  "displayWeekday": "Thursday",
+  "nytId": 20405,
+  "editor": "Sam Ezersky",
+  "centerLetter": "g",
+  "outerLetters": [
+    "a",
+    "d",
+    "e",
+    "n",
+    "o",
+    "t"
+  ],
+  "validLetters": [
+    "g",
+    "a",
+    "d",
+    "e",
+    "n",
+    "o",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "adage",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An old saying which has obtained credit by long use",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "agate",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A semi-pellucid, uncrystallized variety of quartz, presenting various tints in the same specimen, with colors…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aged",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to grow old; to impart the characteristics of age to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "agenda",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A temporally organized plan for matters to be attended to.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "agent",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who exerts power, or has the power to act",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "agog",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In eager desire, eager, astir.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "dang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A damn, a negligible quantity, minimal consideration.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dodge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of dodging.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dodged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To avoid (something) by moving suddenly out of the way.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "doge",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The chief magistrate in the republics of Venice and Genoa.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dogged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pursue with the intent to catch.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "doggo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dog.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "doggone",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Damned by God.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "dong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The currency of Vietnam, 100 xus. Symbol: ₫",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dotage",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Decline in judgment and other cognitive functions, associated with aging; senility.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "edge",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The boundary line of a surface.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "edged",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move an object slowly and carefully in a particular direction.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "egad",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mild exclamation of surprise, contempt, outrage, etc.",
+      "partOfSpeech": "interjection",
+      "definitionBase": null
+    },
+    {
+      "word": "egged",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To throw eggs at.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "eggnog",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A beverage based on milk, eggs, sugar, and nutmeg; often made alcoholic with rum, brandy or whisky; popular at…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "engage",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(heading) To interact socially.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "engaged",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gadded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gadget",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gaga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gage",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gagged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ganged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gannet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gate",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gated",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(in old westerns) A Gatling gun.",
+      "partOfSpeech": "noun",
+      "definitionBase": "gat"
+    },
+    {
+      "word": "gene",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "geode",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A nodule of stone having a cavity lined with mineral or crystal matter on the inside wall.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "geotag",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To augment (photographs or other items) with metadata indicating a geographic location.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gnat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any small insect of the order Diptera, specifically within the suborder Nematocera.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "goad",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A long, pointed stick used to prod animals.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "goaded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To prod with a goad.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "goat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mammal, Capra aegagrus hircus, and similar species of the genus Capra.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "goatee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A beard trimmed to grow only at the center of the chin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "goateed",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gonad",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sex organ that produces gametes; specifically, a testicle or ovary.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gone",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move:",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A percussion instrument consisting of a metal disk that emits a sonorous sound when struck with a soft hammer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gonged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gonna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "good",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "goon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gotta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gotten",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nagged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "negate",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "negated",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nonagon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ogee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tagged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small label.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tag"
+    },
+    {
+      "word": "tang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tangent",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tango",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A Standard ballroom dance in 4/4 time; or a social dance, the Argentine tango.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tangoed",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "To dance the tango.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "teenage",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Brushwood for fences and hedges.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teenaged",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Aged between thirteen and nineteen inclusive; teenage",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "toga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A loose outer garment worn by the citizens of Ancient Rome.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "togaed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A loose outer garment worn by the citizens of Ancient Rome.",
+      "partOfSpeech": "noun",
+      "definitionBase": "toga"
+    },
+    {
+      "word": "togged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Dressed; clothed.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "tong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An instrument or tool used for manipulating things in a fire without touching them with the hands.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tonged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To use tongs.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tonnage",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The number of tons of water that a floating ship displaces.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 69,
+  "totalPoints": 299,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-12-03T10:07:26.759Z"
+}

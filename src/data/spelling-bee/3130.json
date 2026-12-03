@@ -1,0 +1,411 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3130,
+  "date": "2026-12-02",
+  "displayWeekday": "Wednesday",
+  "nytId": 14465,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "l",
+    "o"
+  ],
+  "validLetters": [
+    "i",
+    "a",
+    "b",
+    "c",
+    "d",
+    "l",
+    "o"
+  ],
+  "answers": [
+    {
+      "word": "abaci",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "aboil",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "acacia",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shrub or tree of the tribe Acacieae.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acai",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of several South American palms, of the genus Euterpe, having a dark purple drupe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acid",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sour substance.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acidic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "aioli",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "alibi",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bacilli",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "biblical",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bilabial",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bocci",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "boil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "calico",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ciao",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cicada",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cilia",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cocci",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "codicil",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "colic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "colloid",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "colloidal",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diablo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diabolical",
+      "points": 17,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diabolo",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dial",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dildo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An artificial phallus (penis) for sexual use.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Anethum graveolens (the type species of the genus Anethum), a herb, the seeds of which are moderately warming…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "idol",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A graven image or representation of anything that is revered, or believed to convey spiritual power.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "iliac",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of or pertaining to the ilium.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "labia",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The folds of tissue at the opening of the vulva, at either side of the vagina.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "labial",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A consonant articulated by the lips.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "laic",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A layperson, as opposed to a member of the clergy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "laical",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laid",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of paper) Marked with parallel lines, as if ribbed, from wires in the mould.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "libido",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The fraction of incident light or radiation reflected by a surface or body, commonly expressed as a percentage.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lilac",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large shrub of the genus Syringa, especially Syringa vulgaris, bearing white, pale-pink or purple flowers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loci",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A place or locality, especially a centre of activity or the scene of a crime.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "olio",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rich, thick, Spanish stew consisting of meat and vegetables.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 42,
+  "totalPoints": 192,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-03T10:07:38.072Z"
+}

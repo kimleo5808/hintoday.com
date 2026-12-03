@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1271,
+  "nytId": 1389,
+  "date": "2026-12-03",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WAYS TO PREPARE AN EGG",
+      "words": [
+        "SCRAMBLE",
+        "FRY",
+        "DEVIL",
+        "BOIL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF DOGS, INFORMALLY",
+      "words": [
+        "DOODLE",
+        "PIT",
+        "CHOW",
+        "LAB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SEEN ON A U.S. DOLLAR BILL",
+      "words": [
+        "WASHINGTON",
+        "EYE",
+        "PYRAMID",
+        "EAGLE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STATE ANAGRAMS",
+      "words": [
+        "SAW NOTHING",
+        "RAN MADLY",
+        "ANIME",
+        "TAXES"
+      ]
+    }
+  ],
+  "purpleTrick": "Anagram",
+  "updatedAt": "2026-12-03T10:07:02.913Z"
+}
