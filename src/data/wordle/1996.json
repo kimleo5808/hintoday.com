@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1996,
+  "date": "2026-12-06",
+  "answer": "rally",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A public gathering or mass meeting that is not mainly a protest and is organized to inspire enthusiasm for a cause.",
+    "nudge": "A protest or demonstration for or against something, but often with speeches and often without marching, especially in North America.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A public gathering or mass meeting that is not mainly a protest and is organized to inspire enthusiasm for a cause.",
+    "example": "a campaign rally",
+    "phonetic": "/ˈɹæ.li/"
+  },
+  "relatedWords": [
+    "muster",
+    "rebound"
+  ],
+  "updatedAt": "2026-12-04T16:53:00.112Z"
+}

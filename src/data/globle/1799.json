@@ -1,0 +1,98 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1799,
+  "date": "2026-12-04",
+  "answer": "Saudi Arabia",
+  "answerIso2": "sa",
+  "flag": "🇸🇦",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "S",
+    "capital": "Riyadh"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Riyadh",
+    "population": 33699947,
+    "area": 2149690,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Saudi riyal"
+    ],
+    "neighbourCount": 7
+  },
+  "neighbours": [
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    },
+    {
+      "name": "Jordan",
+      "iso2": "jo",
+      "flag": "🇯🇴"
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "kw",
+      "flag": "🇰🇼"
+    },
+    {
+      "name": "Oman",
+      "iso2": "om",
+      "flag": "🇴🇲"
+    },
+    {
+      "name": "Qatar",
+      "iso2": "qa",
+      "flag": "🇶🇦"
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Yemen",
+      "iso2": "ye",
+      "flag": "🇾🇪"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱"
+    },
+    {
+      "name": "Lebanon",
+      "iso2": "lb",
+      "flag": "🇱🇧"
+    }
+  ],
+  "updatedAt": "2026-12-04T16:52:58.621Z"
+}

@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1272,
+  "nytId": 1386,
+  "date": "2026-12-04",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STINKY",
+      "words": [
+        "RANK",
+        "RIPE",
+        "FUNKY",
+        "FOUL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOVIE LISTING INFO",
+      "words": [
+        "CAST",
+        "RATING",
+        "RUNTIME",
+        "SYNOPSIS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "TAXONOMIC RANKS",
+      "words": [
+        "ORDER",
+        "CLASS",
+        "FAMILY",
+        "KINGDOM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF SLANG FOR TOILET",
+      "words": [
+        "THROWN",
+        "LIEU",
+        "JAWN",
+        "CANNES"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-12-04T16:53:00.315Z"
+}

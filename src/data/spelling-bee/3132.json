@@ -1,0 +1,537 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3132,
+  "date": "2026-12-04",
+  "displayWeekday": "Friday",
+  "nytId": 13757,
+  "editor": "Sam Ezersky",
+  "centerLetter": "a",
+  "outerLetters": [
+    "c",
+    "f",
+    "k",
+    "o",
+    "r",
+    "t"
+  ],
+  "validLetters": [
+    "a",
+    "c",
+    "f",
+    "k",
+    "o",
+    "r",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "actor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who performs, plays a part in a theatrical play or film.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "afar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "At, to, or from a great distance; far away.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "afoot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(predicative) That is on foot, in motion, in action, in progress.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "afro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A hairstyle characterized by a tightly curled locks and a rounded shape.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aorta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The great artery which carries the blood from the heart to all parts of the body except the lungs; the main trunk of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arco",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A note in string instrument musical notation indicating that the bow is to be used in the usual way, usually…",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "attack",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An attempt to cause damage, injury to, or death of opponent or enemy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An essential oil extracted from flowers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attract",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pull toward without touching.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "attractor",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cacao",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tree, Theobroma cacao, whose seed is used to make chocolate.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carat",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A unit of weight for precious stones and pearls, equivalent to 200 milligrams.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carrot",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, especially the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, open, wheeled vehicle, drawn or pushed by a person or animal, more often used for transporting goods than…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cataract",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A waterspout",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An outer garment covering the upper torso and arms.Wp",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coatrack",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rack or stand with hooks or pegs for holding hats and coats, often placed near an entrance for temporary use",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coca",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of the four cultivated plants which belong to the family Erythroxylaceae, native to western South America.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cockatoo",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bird of the family Cacatuidae with a curved beak and a zygodactyl foot.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cocoa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The dried and partially fermented fatty seeds of the cacao tree from which chocolate is made.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cofactor",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A contributing factor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "crack",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thin and usually jagged space opened in a previously solid material.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "craft",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "croak",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fact",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "factor",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "farro",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fora",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "frack",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "frat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "karat",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "kart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "offtrack",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "okra",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "orator",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "orca",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rack",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "raft",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ratatat",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "roar",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotator",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rotorcraft",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tack",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taco",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tact",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taro",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Colocasia esculenta, raised as a food primarily for its corm, which distantly resembles potato.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tarot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(singular or plural) A card game played in various different variations.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Sharp to the taste; acid; sour.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "tartar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A red compound deposited during wine making; mostly potassium hydrogen tartrate - a source of cream of tartar.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tattoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An image made in the skin with ink and a needle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "toccata",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A piece of music (usually for a keyboard instrument) designed to emphasise the dexterity of the performer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "torta",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sandwich, served either hot or cold, on an oblong white sandwich roll, derived from Mexican cuisine",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "track",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mark left by something that has passed along.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tract",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An area or expanse.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tractor",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A vehicle used in farms e.g. for pulling farm equipment and preparing the fields.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 56,
+  "totalPoints": 243,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-04T16:53:14.461Z"
+}

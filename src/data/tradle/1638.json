@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1638,
+  "date": "2026-12-06",
+  "answer": "Bulgaria",
+  "answerIso2": "bg",
+  "flag": "🇧🇬",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "B",
+    "capital": "Sofia",
+    "topExport": "Refined Petroleum"
+  },
+  "exports": [
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 6.2
+    },
+    {
+      "name": "Explosive Ammunition",
+      "section": 19,
+      "share": 4.7
+    },
+    {
+      "name": "Refined Copper",
+      "section": 15,
+      "share": 3.7
+    },
+    {
+      "name": "Raw Copper",
+      "section": 15,
+      "share": 3.2
+    },
+    {
+      "name": "Wheat",
+      "section": 2,
+      "share": 2.8
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 2.4
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 2.4
+    },
+    {
+      "name": "Precious Metal Ore",
+      "section": 5,
+      "share": 1.8
+    },
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 1.8
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 1.4
+    }
+  ],
+  "othersShare": 69.6,
+  "tradePartners": [
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 14.4
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴",
+      "share": 11.8
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 6.8
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 6.3
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 6
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷",
+      "share": 5.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-04T16:52:58.157Z"
+}

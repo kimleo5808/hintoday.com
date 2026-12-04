@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1540,
+  "date": "2026-12-06",
+  "answer": "origin",
+  "lemma": "origin",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The beginning of something.",
+    "letters": 6,
+    "firstLetter": "O",
+    "nudge": "The source of a river, information, goods, etc."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "source",
+    "zero vector"
+  ],
+  "updatedAt": "2026-12-04T16:52:57.111Z"
+}
