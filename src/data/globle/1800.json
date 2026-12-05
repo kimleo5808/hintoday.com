@@ -1,0 +1,60 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1800,
+  "date": "2026-12-05",
+  "answer": "Eswatini",
+  "answerIso2": "sz",
+  "flag": "🇸🇿",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "E",
+    "capital": "Lobamba"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Lobamba",
+    "population": 1136191,
+    "area": 17364,
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "currencies": [
+      "Swazi lilangeni",
+      "South African rand"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Botswana",
+      "iso2": "bw",
+      "flag": "🇧🇼"
+    },
+    {
+      "name": "Lesotho",
+      "iso2": "ls",
+      "flag": "🇱🇸"
+    },
+    {
+      "name": "Namibia",
+      "iso2": "na",
+      "flag": "🇳🇦"
+    }
+  ],
+  "updatedAt": "2026-12-05T12:50:09.653Z"
+}

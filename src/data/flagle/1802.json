@@ -1,0 +1,82 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1802,
+  "date": "2026-12-07",
+  "answer": "Saint Vincent and the Grenadines",
+  "answerIso2": "vc",
+  "flag": "🇻🇨",
+  "flagSvg": "/flags/vc.svg",
+  "colours": [
+    {
+      "hex": "#199a00",
+      "name": "Green"
+    },
+    {
+      "hex": "#f4f100",
+      "name": "Gold"
+    },
+    {
+      "hex": "#0058aa",
+      "name": "Blue"
+    }
+  ],
+  "colourText": "Green, Gold and Blue",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "S",
+    "capital": "Kingstown"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Kingstown",
+    "population": 110210,
+    "area": 389,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Eastern Caribbean dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧"
+    }
+  ],
+  "outline": {
+    "path": "M34.3,31.5L32.9,31.7L25.7,28.5L23.3,25.7L21.4,22.6L21.1,22.1L21.5,16.7L23,13.9L29.9,2L30.3,1.7L33.1,0.2L33.8,0L37.8,0.7L38.2,1.3L40.3,6.6L40.5,7.3L40.7,9.6L40.3,16.9L40.2,17.7L39.5,20.5L37.3,27.1L35.2,30.7L34.9,31.2L34.3,31.5ZM15.4,87.1L14.8,87.2L14.4,86.9L13,85.7L13,85.3L15.2,81.5L15.5,81L15.9,80.9L17.5,81.2L18.1,82.3L18.2,83L18.1,83.8L17,85.3L16.3,86.3L15.4,87.1ZM4.5,99.3L1.3,100L0.7,99.7L0.2,99.3L0,98.8L0.9,97.2L1.3,96.7L2,96.5L3.5,96.5L5.1,97L5.8,97.2L6.2,97.6L6,98.2L4.5,99.3ZM29,48.3L26.2,51.2L25.2,50.4L24.6,49.5L27.6,45.1L30.2,42.7L31,42.4L31.3,43.8L29.3,47.8L29,48.3Z",
+    "viewBox": "0 0 40.7 100"
+  },
+  "updatedAt": "2026-12-05T12:50:10.412Z"
+}

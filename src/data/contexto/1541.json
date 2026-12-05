@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1541,
+  "date": "2026-12-07",
+  "answer": "leopard",
+  "lemma": "leopard",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Panthera pardus, a large wild cat with a spotted coat native to Africa and Asia, especially the male of the species (in contrast to leopardess).",
+    "letters": 7,
+    "firstLetter": "L",
+    "nudge": "(inexact) A similar-looking, large wild cat named after the ___."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "clouded leopard",
+    "pard",
+    "pardal",
+    "snow leopard"
+  ],
+  "updatedAt": "2026-12-05T12:50:08.497Z"
+}

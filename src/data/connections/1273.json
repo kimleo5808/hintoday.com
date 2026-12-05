@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1273,
+  "nytId": 1392,
+  "date": "2026-12-05",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ADD PROTECTIVE MATERIAL TO",
+      "words": [
+        "LINE",
+        "PAD",
+        "CUSHION",
+        "INSULATE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WAYS TO BRUSQUELY ADDRESS A STRANGER",
+      "words": [
+        "JACK",
+        "MAC",
+        "BUSTER",
+        "BUB"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SPACESHIP FEATURES",
+      "words": [
+        "POD",
+        "COCKPIT",
+        "AIRLOCK",
+        "THRUSTER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "WHAT \"MOBILE\" MIGHT REFER TO",
+      "words": [
+        "PORTABLE",
+        "PHONE",
+        "ALABAMA CITY",
+        "CALDER SCULPTURE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-05T12:50:10.871Z"
+}

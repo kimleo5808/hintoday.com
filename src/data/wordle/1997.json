@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1997,
+  "date": "2026-12-07",
+  "answer": "diode",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An electronic device that allows current to flow in one direction only; used chiefly as a rectifier.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 3,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "An electronic device that allows current to flow in one direction only; used chiefly as a rectifier.",
+    "phonetic": "/ˈdaɪəʊd/"
+  },
+  "updatedAt": "2026-12-05T12:50:10.678Z"
+}

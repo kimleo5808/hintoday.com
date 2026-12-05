@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1639,
+  "date": "2026-12-07",
+  "answer": "Sri Lanka",
+  "answerIso2": "lk",
+  "flag": "🇱🇰",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "S",
+    "capital": "Colombo",
+    "topExport": "Tea"
+  },
+  "exports": [
+    {
+      "name": "Tea",
+      "section": 2,
+      "share": 9.5
+    },
+    {
+      "name": "Other Women's Undergarments",
+      "section": 11,
+      "share": 5
+    },
+    {
+      "name": "Knit Women's Undergarments",
+      "section": 11,
+      "share": 4.3
+    },
+    {
+      "name": "Non-Knit Women's Suits",
+      "section": 11,
+      "share": 3.7
+    },
+    {
+      "name": "Precious Stones",
+      "section": 14,
+      "share": 3.3
+    },
+    {
+      "name": "Used Rubber Tires",
+      "section": 7,
+      "share": 3.1
+    },
+    {
+      "name": "Non-Knit Men's Suits",
+      "section": 11,
+      "share": 3.1
+    },
+    {
+      "name": "Knit T-shirts",
+      "section": 11,
+      "share": 3
+    },
+    {
+      "name": "Knit Gloves",
+      "section": 11,
+      "share": 3
+    },
+    {
+      "name": "Knit Men's Undergarments",
+      "section": 11,
+      "share": 2.7
+    }
+  ],
+  "othersShare": 59.3,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 22.1
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 7.5
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 6.4
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 5.9
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 3.9
+    },
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 3.2
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-05T12:50:09.208Z"
+}

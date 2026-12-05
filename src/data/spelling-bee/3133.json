@@ -1,0 +1,537 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3133,
+  "date": "2026-12-05",
+  "displayWeekday": "Saturday",
+  "nytId": 9863,
+  "editor": "Sam Ezersky",
+  "centerLetter": "o",
+  "outerLetters": [
+    "b",
+    "g",
+    "i",
+    "n",
+    "r",
+    "z"
+  ],
+  "validLetters": [
+    "o",
+    "b",
+    "g",
+    "i",
+    "n",
+    "r",
+    "z"
+  ],
+  "answers": [
+    {
+      "word": "bingo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A game of chance for two or more players, who mark off numbers on a grid as they are announced by the caller; the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bobbin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A spool or cylinder around which wire is coiled.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bobbing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move gently and vertically, in either a single motion or repeatedly up and down, at or near the surface of a body…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bogging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(now often with \"down\") To sink or submerge someone or something into bogland.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "boing",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sound made by an elastic object (such as a spring) when bouncing; the sound of a bounce.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bonbon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sweet, especially a small chocolate-covered candy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The clang of a large bell.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bongo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A striped bovine mammal found in Africa, Tragelaphus eurycerus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boning",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To prepare (meat, etc) by removing the bone or bones from.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bonobo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The pygmy chimpanzee, Pan paniscus, from Africa south of the Congo river.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boob",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Idiot, fool.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "booboo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mistake or error.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "booing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To shout extended boos derisively.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "boon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A prayer; petition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boor",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A peasant.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boozing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To drink alcohol.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "boring",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To inspire boredom in somebody.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "born",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To carry or convey, literally or figuratively.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "boron",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The chemical element (symbol B) with an atomic number of 5, which is a metalloid found in its pure form as a dark…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "borzoi",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dog of a particular breed, similar in shape to a greyhound but with longer silkier hair.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bozo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stupid, foolish, or ridiculous person, especially a man.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "brio",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Vigour or vivacity.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bronzing",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gibbon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "going",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gong",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gonging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gonzo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "goon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gorging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gorgon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "goring",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "grog",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "groin",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ignoring",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To deliberately not listen or pay attention to.",
+      "partOfSpeech": "verb",
+      "definitionBase": "ignore"
+    },
+    {
+      "word": "inborn",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ionizing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iron",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A common, inexpensive metal, silvery grey when untarnished, that rusts, is attracted by magnets, and is used in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ironing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pass an iron over (clothing or some other item made of cloth) in order to remove creases.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "noggin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small mug, cup or ladle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "noir",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "noob",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "noon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nori",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ongoing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "onion",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oozing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "origin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "orzo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ribbon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ribboning",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rigor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "robbing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To steal from, especially using force or violence.",
+      "partOfSpeech": "verb",
+      "definitionBase": "rob"
+    },
+    {
+      "word": "robin",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "robing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A long loose outer garment, often signifying honorary stature.",
+      "partOfSpeech": "noun",
+      "definitionBase": "robe"
+    },
+    {
+      "word": "zoning",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Each of the five regions of the earth's surface into which it was divided by climatic differences, namely the torrid…",
+      "partOfSpeech": "noun",
+      "definitionBase": "zone"
+    }
+  ],
+  "totalWords": 56,
+  "totalPoints": 270,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-05T12:50:34.363Z"
+}
