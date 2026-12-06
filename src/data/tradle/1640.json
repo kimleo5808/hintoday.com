@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1640,
+  "date": "2026-12-08",
+  "answer": "Ukraine",
+  "answerIso2": "ua",
+  "flag": "🇺🇦",
+  "hints": {
+    "continent": "Europe",
+    "region": "Eastern Europe",
+    "firstLetter": "U",
+    "capital": "Kyiv",
+    "topExport": "Corn"
+  },
+  "exports": [
+    {
+      "name": "Corn",
+      "section": 2,
+      "share": 12.7
+    },
+    {
+      "name": "Seed Oils",
+      "section": 3,
+      "share": 11.7
+    },
+    {
+      "name": "Wheat",
+      "section": 2,
+      "share": 10
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 6.4
+    },
+    {
+      "name": "Rapeseed",
+      "section": 2,
+      "share": 4.2
+    },
+    {
+      "name": "Soybeans",
+      "section": 2,
+      "share": 3.1
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 2.9
+    },
+    {
+      "name": "Other Vegetable Residues",
+      "section": 4,
+      "share": 2.3
+    },
+    {
+      "name": "Poultry Meat",
+      "section": 1,
+      "share": 2.1
+    },
+    {
+      "name": "Semi-Finished Iron",
+      "section": 15,
+      "share": 2.1
+    }
+  ],
+  "othersShare": 42.5,
+  "tradePartners": [
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 10.3
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 6.6
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 6.6
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 6.6
+    },
+    {
+      "name": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "share": 5.2
+    },
+    {
+      "name": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬",
+      "share": 5.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-06T12:47:50.719Z"
+}

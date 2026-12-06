@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 1998,
+  "date": "2026-12-08",
+  "answer": "smoky",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Filled with smoke.",
+    "nudge": "Giving off smoke.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Filled with smoke.",
+    "example": "a smoky cabin",
+    "phonetic": "/ˈsmoʊki/"
+  },
+  "relatedWords": [
+    "fumid",
+    "fumous"
+  ],
+  "updatedAt": "2026-12-06T12:47:52.146Z"
+}

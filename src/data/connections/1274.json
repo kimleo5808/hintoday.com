@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1274,
+  "nytId": 1390,
+  "date": "2026-12-06",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WRITTEN MESSAGE",
+      "words": [
+        "LETTER",
+        "DISPATCH",
+        "COMMUNICATION",
+        "MISSIVE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "IDENTIFYING TRAIT",
+      "words": [
+        "STAMP",
+        "SIGNATURE",
+        "CALLING CARD",
+        "HALLMARK"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PLACES TO GET THE TEA",
+      "words": [
+        "TEAPOT",
+        "TABLOID",
+        "WATER COOLER",
+        "GRAPEVINE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STREET ___",
+      "words": [
+        "FIGHTER",
+        "ADDRESS",
+        "LEGAL",
+        "SMARTS"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-12-06T12:47:52.318Z"
+}

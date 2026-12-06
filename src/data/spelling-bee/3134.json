@@ -1,0 +1,258 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3134,
+  "date": "2026-12-06",
+  "displayWeekday": "Sunday",
+  "nytId": 24192,
+  "editor": "Sam Ezersky",
+  "centerLetter": "u",
+  "outerLetters": [
+    "a",
+    "d",
+    "m",
+    "o",
+    "p",
+    "r"
+  ],
+  "validLetters": [
+    "u",
+    "a",
+    "d",
+    "m",
+    "o",
+    "p",
+    "r"
+  ],
+  "answers": [
+    {
+      "word": "amour",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Love, affection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arum",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flower or plant in the genus Arum",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aura",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Distinctive atmosphere or quality associated with something.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aurora",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An atmospheric phenomenon created by charged particles from the sun striking the upper atmosphere, creating coloured…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dour",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Stern, harsh and forbidding.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "drum",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A percussive musical instrument spanned with a thin covering on at least one end for striking, forming an acoustic…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dumdum",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A soft-nosed bullet that expands on impact to cause a gaping wound.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dump",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A place where waste or garbage is left; a ground or place for dumping ashes, refuse, etc.; a disposal site.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "durum",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Triticum turgidum subsp. durum, syn. Triticum durum (hard wheat), the flour of which is used to make pasta and bread.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "maraud",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move about in roving fashion looking for plunder.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mudroom",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A room used as a barrier between outdoors and indoors.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "murmur",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any low, indistinct sound, like that of running water.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "muumuu",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A long loose-fitting dress made of lightweight fabric printed with bright, stylized Hawaiian themes (such as flowers…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "paramour",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(somewhat obsolete) An illicit lover, either male or female.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pompadour",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A women's hairstyle in which the hair is swept upwards from the face and worn high over the forehead.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pour",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of pouring.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "proud",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Feeling honoured (by something); feeling happy or satisfied about an event or fact; gratified.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "puma",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The mountain lion or cougar, Puma concolor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pump",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A device for moving or compressing a liquid or gas.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pupa",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An insect in the development stage between larva and adult.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "purr",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The vibrating sound made by a cat in its throat when contented.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rumor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A statement or claim of questionable accuracy, from no known reliable source, usually spread by word of mouth.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rump",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "updo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "uproar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 25,
+  "totalPoints": 99,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-06T12:47:55.400Z"
+}

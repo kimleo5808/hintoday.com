@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1542,
+  "date": "2026-12-08",
+  "answer": "place",
+  "lemma": "place",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(physical) An area; somewhere within an area.",
+    "letters": 5,
+    "firstLetter": "P",
+    "nudge": "A location or position in space."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "frame of mind",
+    "mindset",
+    "mood",
+    "location"
+  ],
+  "updatedAt": "2026-12-06T12:47:49.917Z"
+}

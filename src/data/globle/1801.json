@@ -1,0 +1,73 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1801,
+  "date": "2026-12-06",
+  "answer": "Montenegro",
+  "answerIso2": "me",
+  "flag": "🇲🇪",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "M",
+    "capital": "Podgorica"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Podgorica",
+    "population": 631219,
+    "area": 13812,
+    "languages": [
+      "Montenegrin"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Albania",
+      "iso2": "al",
+      "flag": "🇦🇱"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "ba",
+      "flag": "🇧🇦"
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷"
+    },
+    {
+      "name": "Kosovo",
+      "iso2": "xk",
+      "flag": "🇽🇰"
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Bulgaria",
+      "iso2": "bg",
+      "flag": "🇧🇬"
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "mk",
+      "flag": "🇲🇰"
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴"
+    }
+  ],
+  "updatedAt": "2026-12-06T12:47:51.091Z"
+}
