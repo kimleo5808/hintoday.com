@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1543,
+  "date": "2026-12-09",
+  "answer": "album",
+  "lemma": "album",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A book specially designed to keep photographs, stamps, or autographs.",
+    "letters": 5,
+    "firstLetter": "A",
+    "nudge": "A collection, especially of literary items"
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "lp",
+    "disc",
+    "disk",
+    "long-playing"
+  ],
+  "updatedAt": "2026-12-07T14:31:38.559Z"
+}

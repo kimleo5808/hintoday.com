@@ -1,0 +1,195 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3135,
+  "date": "2026-12-07",
+  "displayWeekday": "Monday",
+  "nytId": 23572,
+  "editor": "Sam Ezersky",
+  "centerLetter": "y",
+  "outerLetters": [
+    "a",
+    "m",
+    "n",
+    "o",
+    "t",
+    "x"
+  ],
+  "validLetters": [
+    "y",
+    "a",
+    "m",
+    "n",
+    "o",
+    "t",
+    "x"
+  ],
+  "answers": [
+    {
+      "word": "anatomy",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The art of studying the different parts of any organized body, to discover their situation, structure, and economy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "annoy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A feeling of discomfort or vexation caused by what one dislikes.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "antonym",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A word which has the opposite meaning of another word.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "antonymy",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "many",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A multitude; a great aggregate; a mass of people; the generality; the common herd.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mayo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A white person.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mommy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually childish) Mother.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mononym",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A single name by which a person, thing etc is known.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "monotony",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Tedium as a result of repetition or a lack of variety.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moony",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of mooning, flashing the buttocks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "myna",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One of the South and East Asian birds of the starling family Sturnidae.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nanny",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A child's nurse.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "natty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Smart and fashionable.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "oaty",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "onyx",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A banded variety of chalcedony, a cryptocrystalline form of quartz.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tatty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Potato",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taxonomy",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "The science or the technique used to make a classification.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tony",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Stylish, high-toned, upscale.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 18,
+  "totalPoints": 88,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-07T14:31:43.894Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1641,
+  "date": "2026-12-09",
+  "answer": "Zambia",
+  "answerIso2": "zm",
+  "flag": "🇿🇲",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "Z",
+    "capital": "Lusaka",
+    "topExport": "Raw Copper"
+  },
+  "exports": [
+    {
+      "name": "Raw Copper",
+      "section": 15,
+      "share": 51
+    },
+    {
+      "name": "Refined Copper",
+      "section": 15,
+      "share": 17.2
+    },
+    {
+      "name": "Nickel Ore",
+      "section": 5,
+      "share": 3.7
+    },
+    {
+      "name": "Precious Stones",
+      "section": 14,
+      "share": 3.5
+    },
+    {
+      "name": "Raw Tobacco",
+      "section": 4,
+      "share": 2.3
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 1.7
+    },
+    {
+      "name": "Cement",
+      "section": 5,
+      "share": 1.1
+    },
+    {
+      "name": "Flavored Water",
+      "section": 4,
+      "share": 1
+    },
+    {
+      "name": "Ferroalloys",
+      "section": 15,
+      "share": 0.9
+    },
+    {
+      "name": "Synthetic Reconstructed Jewellery Stones",
+      "section": 14,
+      "share": 0.8
+    }
+  ],
+  "othersShare": 16.8,
+  "tradePartners": [
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 33
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 20.6
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 13.8
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩",
+      "share": 8.2
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 3.5
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "share": 2.7
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-07T14:31:39.439Z"
+}
