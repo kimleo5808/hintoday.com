@@ -1,0 +1,357 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3136,
+  "date": "2026-12-08",
+  "displayWeekday": "Tuesday",
+  "nytId": 22775,
+  "editor": "Sam Ezersky",
+  "centerLetter": "b",
+  "outerLetters": [
+    "e",
+    "i",
+    "l",
+    "m",
+    "o",
+    "z"
+  ],
+  "validLetters": [
+    "b",
+    "e",
+    "i",
+    "l",
+    "m",
+    "o",
+    "z"
+  ],
+  "answers": [
+    {
+      "word": "belie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To lie around; encompass.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bell",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A percussive instrument made of metal or other hard material, typically but not always in the shape of an inverted…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "belle",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An attractive woman.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bezel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sloping edge or face on a cutting tool.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bible",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An exemplar of the Bible.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bile",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bitter brownish-yellow or greenish-yellow secretion produced by the liver, stored in the gall bladder, and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various bladed or pointed hand weapons, originally designating an Anglo-Saxon sword, and later a weapon of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "biome",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any major regional biological community such as that of forest or desert",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blob",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shapeless or amorphous mass; a vague shape or amount, especially of a liquid or semisolid substance; a clump…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bloom",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A blossom; the flower of a plant; an expanded bud.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bobble",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A furry ball attached on top of a hat.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boil",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A localized accumulation of pus in the skin, resulting from infection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The rounded seed-bearing capsule of a cotton or flax plant.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bolo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A long, heavy, single-edged machete.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bomb",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An explosive device used or intended as a weapon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bombe",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dessert made from ice cream frozen in a (generally spherical or hemispherical) mold.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boob",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Idiot, fool.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "booboo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mistake or error.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boom",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "booze",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bozo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "embezzle",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "emblem",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "imbibe",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "immobile",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "immobilize",
+      "points": 17,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "libel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "libelee",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "limb",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "limbo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lobe",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lobo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mobile",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mobilize",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "oboe",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "zombie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 36,
+  "totalPoints": 156,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-08T15:05:16.924Z"
+}

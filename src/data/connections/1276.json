@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1276,
+  "nytId": 1391,
+  "date": "2026-12-08",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "EXTEND WITH EFFORT",
+      "words": [
+        "CRANE",
+        "STRAIN",
+        "REACH",
+        "STRETCH"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS WITH NUMBERED BUTTONS",
+      "words": [
+        "CALCULATOR",
+        "ELEVATOR",
+        "TELEPHONE",
+        "ATM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "COFFEE-MAKING VERBS",
+      "words": [
+        "GRIND",
+        "MEASURE",
+        "BREW",
+        "POUR"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH TABLEWARE",
+      "words": [
+        "CUPID",
+        "PLATEAU",
+        "FORKLIFT",
+        "SPOONERISM"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-08T15:05:07.141Z"
+}

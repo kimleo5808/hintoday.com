@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1642,
+  "date": "2026-12-10",
+  "answer": "South Africa",
+  "answerIso2": "za",
+  "flag": "🇿🇦",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "S",
+    "capital": "Pretoria",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 18.6
+    },
+    {
+      "name": "Platinum",
+      "section": 14,
+      "share": 10.9
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 6.3
+    },
+    {
+      "name": "Chromium Ore",
+      "section": 5,
+      "share": 4.9
+    },
+    {
+      "name": "Coal, Briquettes and Similar Manufactured Solid Fuels",
+      "section": 5,
+      "share": 4.7
+    },
+    {
+      "name": "Iron Ore",
+      "section": 5,
+      "share": 4.4
+    },
+    {
+      "name": "Ferroalloys",
+      "section": 15,
+      "share": 3.2
+    },
+    {
+      "name": "Diamonds",
+      "section": 14,
+      "share": 3
+    },
+    {
+      "name": "Delivery Trucks",
+      "section": 17,
+      "share": 2.9
+    },
+    {
+      "name": "Manganese Ore",
+      "section": 5,
+      "share": 2.1
+    }
+  ],
+  "othersShare": 39,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 18.4
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 9.2
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "share": 8.2
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 7.7
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 5.9
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿",
+      "share": 4.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-08T15:05:04.714Z"
+}

@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1544,
+  "date": "2026-12-10",
+  "answer": "dancer",
+  "lemma": "dancer",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A person who dances, usually as a job or profession.",
+    "letters": 6,
+    "firstLetter": "D"
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "exotic dancer",
+    "stepper"
+  ],
+  "updatedAt": "2026-12-08T15:05:03.677Z"
+}

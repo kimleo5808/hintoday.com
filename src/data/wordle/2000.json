@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2000,
+  "date": "2026-12-10",
+  "answer": "sappy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Excessively sweet, emotional, nostalgic; cheesy; mushy. (British equivalent: soppy)",
+    "nudge": "Having (a particularly large amount of) sap.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Excessively sweet, emotional, nostalgic; cheesy; mushy. (British equivalent: soppy)",
+    "example": "It was a sappy love song, but it reminded them of their first dance.",
+    "phonetic": "/ˈsæpi/"
+  },
+  "updatedAt": "2026-12-08T15:05:06.988Z"
+}
