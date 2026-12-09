@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1545,
+  "date": "2026-12-11",
+  "answer": "artery",
+  "lemma": "artery",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An efferent blood vessel from the heart, conveying blood away from the heart regardless of oxygenation status; see pulmonary ___.",
+    "letters": 6,
+    "firstLetter": "A",
+    "nudge": "A major transit corridor."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-09T17:32:57.047Z"
+}

@@ -1,0 +1,393 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3137,
+  "date": "2026-12-09",
+  "displayWeekday": "Wednesday",
+  "nytId": 27664,
+  "editor": "Sam Ezersky",
+  "centerLetter": "l",
+  "outerLetters": [
+    "n",
+    "o",
+    "u",
+    "c",
+    "e",
+    "h"
+  ],
+  "validLetters": [
+    "l",
+    "n",
+    "o",
+    "u",
+    "c",
+    "e",
+    "h"
+  ],
+  "answers": [
+    {
+      "word": "cell",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A single-room dwelling for a hermit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cello",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large stringed instrument of the violin family with four strings, tuned from lowest to highest C-G-D-A, and played…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cellule",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clench",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Tight grip.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cloche",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A glass covering, originally bell-shaped, for garden plants to prevent frost damage and promote early growth.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clone",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A living organism (originally a plant) produced asexually from a single ancestor, to which it is genetically identical.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clue",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strand of yarn etc. as used to guide one through a labyrinth; something which points the way, a guide.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "colleen",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Girl",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "colon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The punctuation mark \":\".",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "colonel",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A commissioned officer in an armed military organization, typically the highest rank before flag officer ranks…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A moderate or refreshing state of cold; moderate temperature of the air between hot and cold; coolness.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coulee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stream.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A selection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "echelon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A level or rank in an organization, profession, or society.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "heel",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The rear part of the foot, where it joins the leg.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hell",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hellhole",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A place of intense hatred, misery, or turmoil.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hello",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "\"Hello!\" or an equivalent greeting.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hole",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A hollow place or cavity; an excavation; a pit; an opening in or through a solid body, a fabric, etc.; a…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The outer covering of a fruit or seed.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lech",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strong, lecherous desire or craving.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "leech",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An aquatic blood-sucking annelid of class Hirudinea, especially Hirudo medicinalis.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loch",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A lake.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loco",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A direction in written or printed music to be returning to the proper pitch after having played an octave higher or…",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "loll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To act lazily or indolently while reclining; to lean; to lie at ease.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lone",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Solitary; having no companion.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "loon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An idler, a lout.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "louche",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make (an alcoholic beverage, e.g. absinthe or ouzo) cloudy by mixing it with water, due to the presence of…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A period of rest or soothing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lulu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A remarkable person, object or idea.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lunch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A light meal usually eaten around midday, notably when not as main meal of the day.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "luncheon",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A formal meal served in the middle of the day.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lune",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fit of lunacy or madness; a period of frenzy; a crazy or unreasonable freak.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "noel",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Christmas",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nucleon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One of the subatomic particles of the atomic nucleus, i.e. a proton or a neutron.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "null",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A non-existent or empty value or set of values.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "oleo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The various fats and oils that go into the making of margarine.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "uncle",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The brother or brother-in-law of one’s parent.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "unclench",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To open (something that was clenched).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "uncool",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Not in accord with the current fashion, standards or mores of a particular group; not cool",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 40,
+  "totalPoints": 151,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-09T17:33:01.295Z"
+}

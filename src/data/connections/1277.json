@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1277,
+  "nytId": 1399,
+  "date": "2026-12-09",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GLIMPSE",
+      "words": [
+        "GANDER",
+        "LOOK",
+        "PEEP",
+        "GLANCE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SCUBA GEAR",
+      "words": [
+        "FINS",
+        "MASK",
+        "TANK",
+        "REGULATOR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ZODIAC SYMBOLS",
+      "words": [
+        "SCALES",
+        "BULL",
+        "RAM",
+        "LION"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SILLY ___",
+      "words": [
+        "STRING",
+        "GOOSE",
+        "BILLY",
+        "PUTTY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-12-09T17:32:59.450Z"
+}
