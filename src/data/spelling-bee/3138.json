@@ -1,0 +1,555 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3138,
+  "date": "2026-12-10",
+  "displayWeekday": "Thursday",
+  "nytId": 23342,
+  "editor": "Sam Ezersky",
+  "centerLetter": "a",
+  "outerLetters": [
+    "g",
+    "i",
+    "m",
+    "n",
+    "p",
+    "v"
+  ],
+  "validLetters": [
+    "a",
+    "g",
+    "i",
+    "m",
+    "n",
+    "p",
+    "v"
+  ],
+  "answers": [
+    {
+      "word": "again",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Another time; once more.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "aging",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to grow old; to impart the characteristics of age to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "aiming",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To point or direct a missile, or a weapon which propels as missile, towards an object or spot with the intent of…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "amping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually with up) To amplify.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "angina",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An inflammatory infection of the throat, particularly quinsy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "anima",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The soul or animating principle of a living thing, especially as contrasted with the animus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "apian",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(very rare) A bee.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aping",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To behave like an ape.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "avian",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A bird.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gaga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Mentally senile.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "gagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To experience the vomiting reflex.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of gaining; acquisition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gaining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To acquire possession of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gamin",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A homeless boy; a male street urchin; also (more generally), a cheeky, street-smart boy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gaming",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To gamble.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gamma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The third letter of the Greek alphabet (Γ, γ), preceded by beta (Β, β) and followed by delta, (Δ, δ).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go; walk; proceed.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ganging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go; walk; proceed.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gaping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To open the mouth wide, especially involuntarily, as in a yawn, anger, or surprise.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "imaging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To represent by an image or symbol; to portray.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "imagining",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To form a mental image of something; to envision or create something in one's mind.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "imam",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually capitalized) A Shi'ite Muslim leader.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "magi",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A magician, wizard or sorcerer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "magma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The molten matter within the earth, the source of the material of lava flows, dikes of eruptive rocks, etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "maim",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A serious wound",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "maiming",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To wound seriously; to cause permanent loss of function of a limb or part of the body.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "main",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Short for mainline.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mama",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(hypocoristic, usually childish) Mother, female parent.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mamma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The milk-secreting organ of female humans and other mammals which includes the mammary gland and the nipple or teat…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "managing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To direct or be in charge of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "manga",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A comic originating in Japan.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mania",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Violent derangement of mind; madness; insanity.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "manna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Food miraculously produced for the Israelites in the desert in the book of Exodus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "manning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To supply (something) with staff or crew (of either sex).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mapping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To create a visual representation of a territory, etc. via cartography.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "minima",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The lowest limit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "minivan",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small van.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "naan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of round, flat bread baked in a tandoor popular in South and Central Asian cuisine.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To continuously remind or complain to (someone) in an annoying way, often about insignificant or unnecessary matters.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "naming",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(ditransitive) To give a name to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "nana",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A banana",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "napping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To have a nap; to sleep for a short period of time, especially during the day.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pagan",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person not adhering to a main world religion; a follower of a pantheistic or nature-worshipping religion.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "paging",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To hurt; to put to bodily uneasiness or anguish; to afflict with uneasy sensations of any degree of intensity; to…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pampa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "panama",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "panini",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "panning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "papa",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paving",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vagina",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vamp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vamping",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vaping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A device with a heating element, used to vaporize a liquid.",
+      "partOfSpeech": "noun",
+      "definitionBase": "vape"
+    }
+  ],
+  "totalWords": 58,
+  "totalPoints": 283,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-12-10T19:06:44.956Z"
+}

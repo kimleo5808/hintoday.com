@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1643,
+  "date": "2026-12-11",
+  "answer": "Mozambique",
+  "answerIso2": "mz",
+  "flag": "🇲🇿",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "M",
+    "capital": "Maputo",
+    "topExport": "Petroleum Gas"
+  },
+  "exports": [
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 23.9
+    },
+    {
+      "name": "Coal, Briquettes and Similar Manufactured Solid Fuels",
+      "section": 5,
+      "share": 21.8
+    },
+    {
+      "name": "Raw Aluminium",
+      "section": 15,
+      "share": 13.3
+    },
+    {
+      "name": "Titanium Ore",
+      "section": 5,
+      "share": 6.8
+    },
+    {
+      "name": "Electricity",
+      "section": 5,
+      "share": 4.4
+    },
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 2.8
+    },
+    {
+      "name": "Dried Legumes",
+      "section": 2,
+      "share": 2.8
+    },
+    {
+      "name": "Precious Stones",
+      "section": 14,
+      "share": 2.6
+    },
+    {
+      "name": "Other Oily Seeds",
+      "section": 2,
+      "share": 2
+    },
+    {
+      "name": "Coke",
+      "section": 5,
+      "share": 1.8
+    }
+  ],
+  "othersShare": 17.8,
+  "tradePartners": [
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 18.2
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 16.9
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 9.1
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 7.8
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 7.5
+    },
+    {
+      "name": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "share": 3.3
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-10T19:06:28.315Z"
+}

@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1546,
+  "date": "2026-12-12",
+  "answer": "distribution",
+  "lemma": "distribution",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "An act of distributing or state of being distributed.",
+    "letters": 12,
+    "firstLetter": "D",
+    "nudge": "An apportionment by law (of funds, property)."
+  },
+  "stats": {
+    "letters": 12,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-10T19:06:27.433Z"
+}

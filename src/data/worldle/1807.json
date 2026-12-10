@@ -1,0 +1,66 @@
+{
+  "game": "worldle",
+  "puzzleNumber": 1807,
+  "date": "2026-12-12",
+  "answer": "Barbados",
+  "answerIso2": "bb",
+  "flag": "🇧🇧",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "B",
+    "capital": "Bridgetown"
+  },
+  "countryFile": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "capital": "Bridgetown",
+    "population": 286641,
+    "area": 430,
+    "languages": [
+      "English"
+    ],
+    "currencies": [
+      "Barbadian dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Aruba",
+      "iso2": "aw",
+      "flag": "🇦🇼"
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "ai",
+      "flag": "🇦🇮"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "ag",
+      "flag": "🇦🇬"
+    },
+    {
+      "name": "Bahamas",
+      "iso2": "bs",
+      "flag": "🇧🇸"
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "bl",
+      "flag": "🇧🇱"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "cu",
+      "flag": "🇨🇺"
+    }
+  ],
+  "outline": {
+    "path": "M42.9,100L39.5,94.1L38,93L30,91.2L19.1,89.7L17.6,88.9L16.3,87.7L11.5,82.8L10.5,81.6L5.9,67.5L5.5,65.6L0,17.2L0.4,13.3L2.2,7.6L2.9,5.9L5,3.2L6.2,2L9.6,0.8L13.5,0L16,0.1L21.6,1.8L23.2,2.6L29.2,13.3L30.6,16.4L31.7,20.1L32,22L34,27.1L35.7,30L36.6,31.5L38.9,34L47,42.8L49.7,44.9L61.2,52.8L64.4,54.5L66.5,54.7L73.8,57.3L75.4,58L78.2,60.1L79,64L78.9,66.4L77.9,70.4L74.8,76.9L73,79.9L71.1,82.9L68.9,85.5L66.3,87.8L54.2,96.9L50.7,98.4L42.9,100Z",
+    "viewBox": "0 0 79 100"
+  },
+  "updatedAt": "2026-12-10T19:06:29.771Z"
+}
