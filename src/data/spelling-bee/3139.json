@@ -1,0 +1,195 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3139,
+  "date": "2026-12-11",
+  "displayWeekday": "Friday",
+  "nytId": 23311,
+  "editor": "Sam Ezersky",
+  "centerLetter": "u",
+  "outerLetters": [
+    "e",
+    "i",
+    "k",
+    "l",
+    "p",
+    "y"
+  ],
+  "validLetters": [
+    "u",
+    "e",
+    "i",
+    "k",
+    "l",
+    "p",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "lieu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Place, stead; See in lieu or in lieu of",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A period of rest or soothing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lulu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A remarkable person, object or idea.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pileup",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pile, a group of people or things which have piled up on one another, especially",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "puke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Vomit.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pule",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A plaintive melancholy whine.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "puli",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One of a breed of Hungarian sheepdog with a distinctive thick, corded coat.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of pulling (applying force)",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pulley",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One of the simple machines; a sheave, a wheel with a grooved rim, in which a pulled rope or chain lifts an object…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pulp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A soft, moist, shapeless mass or matter.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pulpy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Having the characteristics of pulp",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "pupil",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A learner under the supervision of a teacher or professor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "puppy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A young dog, especially before sexual maturity (12-18 months)",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "puppylike",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ukulele",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small four-stringed guitar.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "upkeep",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Maintenance; the act or effort of keeping something in good and working condition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "yule",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Alternative letter-case form of Yule",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "yuppie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A young upwardly mobile urban professional person with an affluent lifestyle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 18,
+  "totalPoints": 71,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-11T20:21:01.809Z"
+}

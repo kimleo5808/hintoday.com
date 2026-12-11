@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1547,
+  "date": "2026-12-13",
+  "answer": "horizon",
+  "lemma": "horizon",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The visible horizontal line or point (in all directions) that appears to connect the Earth to the sky.",
+    "letters": 7,
+    "firstLetter": "H",
+    "nudge": "The range or limit of one's knowledge, experience or interest; a boundary or threshold."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "skyline",
+    "skysill"
+  ],
+  "updatedAt": "2026-12-11T20:20:53.154Z"
+}

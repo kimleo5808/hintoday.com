@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1279,
+  "nytId": 1402,
+  "date": "2026-12-11",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NOBLE TITLES",
+      "words": [
+        "COUNT",
+        "LORD",
+        "DUKE",
+        "EARL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "WORDS USED TO DESCRIBE MUSICAL NOTE LENGTHS",
+      "words": [
+        "DOTTED",
+        "WHOLE",
+        "HALF",
+        "EIGHTH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "CONSPICUOUS",
+      "words": [
+        "GROSS",
+        "PATENT",
+        "MARKED",
+        "OBVIOUS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "SYNONYMS FOR \"CAREFULLY,\" MINUS \"LY\"",
+      "words": [
+        "DELICATE",
+        "GINGER",
+        "GENT",
+        "CAUTIOUS"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-11T20:20:59.916Z"
+}

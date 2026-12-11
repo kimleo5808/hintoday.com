@@ -1,0 +1,21 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2003,
+  "date": "2026-12-13",
+  "answer": "remap",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To assign differently; to relabel or repurpose.",
+    "letters": 5,
+    "firstLetter": "R",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To assign differently; to relabel or repurpose.",
+    "example": "He remapped the variable in the code to hold the value directly, instead of a pointer to the value."
+  },
+  "updatedAt": "2026-12-11T20:20:59.765Z"
+}
