@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1645,
+  "date": "2026-12-13",
+  "answer": "Aruba",
+  "answerIso2": "aw",
+  "flag": "🇦🇼",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "A",
+    "capital": "Oranjestad",
+    "topExport": "Jewellery"
+  },
+  "exports": [
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 55.8
+    },
+    {
+      "name": "Other Fruits",
+      "section": 2,
+      "share": 4.5
+    },
+    {
+      "name": "Grapes",
+      "section": 2,
+      "share": 4.1
+    },
+    {
+      "name": "Tropical Fruits",
+      "section": 2,
+      "share": 3.7
+    },
+    {
+      "name": "Citrus",
+      "section": 2,
+      "share": 3.3
+    },
+    {
+      "name": "Scrap Iron",
+      "section": 15,
+      "share": 2
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 1.8
+    },
+    {
+      "name": "Washing and Bottling Machines",
+      "section": 16,
+      "share": 1.1
+    },
+    {
+      "name": "Beauty Products",
+      "section": 6,
+      "share": 1.1
+    },
+    {
+      "name": "Other Vegetables",
+      "section": 2,
+      "share": 1.1
+    }
+  ],
+  "othersShare": 21.5,
+  "tradePartners": [
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦",
+      "share": 64.6
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "sk",
+      "flag": "🇸🇰",
+      "share": 22.6
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 3.8
+    },
+    {
+      "name": "Chinese Taipei",
+      "iso2": "tw",
+      "flag": "🇹🇼",
+      "share": 1.9
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 1.7
+    },
+    {
+      "name": "Guyana",
+      "iso2": "gy",
+      "flag": "🇬🇾",
+      "share": 1.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-12T19:10:18.952Z"
+}

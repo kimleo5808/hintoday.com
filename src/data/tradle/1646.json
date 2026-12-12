@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1646,
+  "date": "2026-12-14",
+  "answer": "Qatar",
+  "answerIso2": "qa",
+  "flag": "🇶🇦",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "Q",
+    "capital": "Doha",
+    "topExport": "Petroleum Gas"
+  },
+  "exports": [
+    {
+      "name": "Petroleum Gas",
+      "section": 5,
+      "share": 50.3
+    },
+    {
+      "name": "Crude Petroleum",
+      "section": 5,
+      "share": 23.8
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 13.5
+    },
+    {
+      "name": "Ethylene Polymers",
+      "section": 7,
+      "share": 2.2
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 2
+    },
+    {
+      "name": "Raw Aluminium",
+      "section": 15,
+      "share": 1.8
+    },
+    {
+      "name": "Hydrogen, rare gases and other non-metals",
+      "section": 6,
+      "share": 1.2
+    },
+    {
+      "name": "Sulphur",
+      "section": 5,
+      "share": 0.7
+    },
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 0.6
+    },
+    {
+      "name": "Acyclic Hydrocarbons",
+      "section": 6,
+      "share": 0.4
+    }
+  ],
+  "othersShare": 3.5,
+  "tradePartners": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 22.3
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 15.9
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 14.2
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 8
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 6.4
+    },
+    {
+      "name": "Chinese Taipei",
+      "iso2": "tw",
+      "flag": "🇹🇼",
+      "share": 4.9
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-12T19:10:19.359Z"
+}

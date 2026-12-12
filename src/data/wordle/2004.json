@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2004,
+  "date": "2026-12-14",
+  "answer": "vista",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A distant view or prospect, especially one seen through some opening, avenue or passage.",
+    "nudge": "A site offering such a view.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A distant view or prospect, especially one seen through some opening, avenue or passage.",
+    "example": "a vista of pleasure to come",
+    "phonetic": "/ˈviːstə/"
+  },
+  "updatedAt": "2026-12-12T19:10:21.574Z"
+}

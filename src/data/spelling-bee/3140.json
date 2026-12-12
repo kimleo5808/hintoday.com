@@ -1,0 +1,663 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3140,
+  "date": "2026-12-12",
+  "displayWeekday": "Saturday",
+  "nytId": 23295,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "a",
+    "c",
+    "e",
+    "n",
+    "p",
+    "u"
+  ],
+  "validLetters": [
+    "t",
+    "a",
+    "c",
+    "e",
+    "n",
+    "p",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "accent",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A higher-pitched or stronger articulation of a particular syllable of a word or phrase in order to distinguish it…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "accentuate",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pronounce with an accent or vocal stress.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "accept",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To receive, especially with a consent, with favour, or with approval.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "acceptance",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of accepting; a receiving of something offered, with acquiescence, approbation, or satisfaction; especially…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "acetate",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any salt or ester of acetic acid.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "actuate",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To activate, or to put into motion; to animate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "acute",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who has the acute form of a disorder, such as schizophrenia.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ante",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A price or cost, as in up the ante.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "antenna",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A feeler organ on the head of an insect, crab, or other animal.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "antennae",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A feeler organ on the head of an insect, crab, or other animal.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attenuate",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To reduce in size, force, value, amount, or degree.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "attune",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bring into musical accord.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "aunt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sister or sister-in-law of one’s parent.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cant",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An argot, the jargon of a particular class or subgroup.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cantata",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A vocal composition accompanied by instruments and generally containing more than one movement, typical of 17th and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "canteen",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small cafeteria or snack bar, especially one in a military establishment, school, or place of work.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "catnap",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A brief, light sleep.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(money) A subunit of currency equal to one-hundredth of the main unit of currency in many countries. Symbol: ¢.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cetacean",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An animal belonging to the order Cetacea, including dolphins, porpoises, and whales.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cute",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Possessing physical features, behaviors, personality traits or other properties that are mainly attributed to…",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "cutup",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eaten",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "enact",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "entente",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "natant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neaten",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pact",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pancetta",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pant",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pate",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "patent",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "patentee",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peanut",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pennant",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pentane",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "punctuate",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "punt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pupate",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "puppet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "putt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tacet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tact",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sense of touch; feeling.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tapa",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A kind of cloth prepared by the Polynesians from the inner bark of the paper mulberry.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tape",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Flexible material in a roll with a sticky surface on one or both sides; adhesive tape.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tappet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A lever or projection which is moved by some other piece, as a cam, or intended to tap or touch something else, in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taunt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A scornful or mocking remark; a jeer or mockery",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taupe",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dark brownish-grey colour, the colour of moleskin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taut",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make taut; to tauten, to tighten.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tauten",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teacup",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small cup, usually with a handle, used for drinking tea; normally sits in a saucer as part of a tea set.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teen",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teepee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tenant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tenet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tepee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tuna",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tune",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tuneup",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unacceptance",
+      "points": 19,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unapt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "uncut",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "uneaten",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "untune",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 70,
+  "totalPoints": 344,
+  "pangramCount": 2,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-12T19:10:42.330Z"
+}

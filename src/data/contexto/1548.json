@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1548,
+  "date": "2026-12-14",
+  "answer": "vegetable",
+  "lemma": "vegetable",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A plant raised for some edible part of it, such as the leaves, roots, fruit or flowers, but excluding any plant considered to be a fruit, grain, herb, or spice in the culinary sense.",
+    "letters": 9,
+    "firstLetter": "V",
+    "nudge": "The edible part of such a plant."
+  },
+  "stats": {
+    "letters": 9,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "cabbage",
+    "veg",
+    "veggie"
+  ],
+  "updatedAt": "2026-12-12T19:10:18.321Z"
+}

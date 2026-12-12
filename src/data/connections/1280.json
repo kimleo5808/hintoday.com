@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1280,
+  "nytId": 1388,
+  "date": "2026-12-12",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PERSONAL WELL-BEING",
+      "words": [
+        "SAKE",
+        "GOOD",
+        "BENEFIT",
+        "INTEREST"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VIDEO GAME PROTAGONISTS, DESCRIPTIVELY",
+      "words": [
+        "HEDGEHOG",
+        "GORILLA",
+        "PLUMBER",
+        "TOMB RAIDER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "LEFT, IN DIFFERENT CONTEXTS",
+      "words": [
+        "SINISTER",
+        "PORT",
+        "LEFT",
+        "WEST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN PARTS OF THE FACE",
+      "words": [
+        "URCHIN",
+        "VERMOUTH",
+        "HIGHBROW",
+        "DIAGNOSE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-12T19:10:21.735Z"
+}
