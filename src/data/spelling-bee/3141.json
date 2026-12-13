@@ -1,0 +1,447 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3141,
+  "date": "2026-12-13",
+  "displayWeekday": "Sunday",
+  "nytId": 11190,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "c",
+    "d",
+    "e",
+    "f",
+    "m",
+    "o"
+  ],
+  "validLetters": [
+    "i",
+    "c",
+    "d",
+    "e",
+    "f",
+    "m",
+    "o"
+  ],
+  "answers": [
+    {
+      "word": "cocci",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any approximately spherical bacterium.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "codified",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To reduce to a code, to arrange into a code.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "coif",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A hairdo.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coifed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To style or arrange hair.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "coiffed",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To style or arrange hair.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "comedic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Relating to comedy.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "comic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A comedian.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "commodified",
+      "points": 18,
+      "pangram": true,
+      "perfect": false,
+      "definition": "Subjected to commodification",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "decide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To resolve (a contest, problem, dispute, etc.); to choose, determine, or settle",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "decided",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To resolve (a contest, problem, dispute, etc.); to choose, determine, or settle",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "defied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To challenge (someone) or brave (a hazard or opposition).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deice",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "deiced",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "deicide",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The killing of a god or goddess; godslaughter.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "deified",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make a god of (something or someone).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dice",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Gaming with one or more dice.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "diced",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To play dice.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "died",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stop living; to become dead; to undergo death.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dime",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dimmed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diode",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ecocide",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "eddied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "edifice",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "edified",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fief",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fiefdom",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fife",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "fifed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "foci",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "foodie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iced",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Water in frozen (solid) form.",
+      "partOfSpeech": "noun",
+      "definitionBase": "ice"
+    },
+    {
+      "word": "idiom",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iodide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "medic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A doctor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "medico",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A physician or medical doctor; sometimes also a medical student.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mice",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any small rodent of the genus Mus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "midi",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A native or inhabitant of Berlin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "miff",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small argument; a quarrel.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "miffed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually used in the passive) To offend slightly.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mime",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A form of acting without words; pantomime.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mimed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To mimic.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "mimeo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mimeograph.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mimic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who practices mimicry, or mime.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "modified",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any vehicle used in modified racing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "office",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 46,
+  "totalPoints": 230,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-13T18:43:27.463Z"
+}

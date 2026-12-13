@@ -1,0 +1,89 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1808,
+  "date": "2026-12-13",
+  "answer": "Kenya",
+  "answerIso2": "ke",
+  "flag": "🇰🇪",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "K",
+    "capital": "Nairobi"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Nairobi",
+    "population": 51393010,
+    "area": 580367,
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currencies": [
+      "Kenyan shilling"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "Somalia",
+      "iso2": "so",
+      "flag": "🇸🇴"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸"
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "tz",
+      "flag": "🇹🇿"
+    },
+    {
+      "name": "Uganda",
+      "iso2": "ug",
+      "flag": "🇺🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Burundi",
+      "iso2": "bi",
+      "flag": "🇧🇮"
+    },
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "mg",
+      "flag": "🇲🇬"
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿"
+    }
+  ],
+  "updatedAt": "2026-12-13T18:43:11.183Z"
+}

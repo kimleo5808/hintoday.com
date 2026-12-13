@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1281,
+  "nytId": 1397,
+  "date": "2026-12-13",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "\"BYE!\"",
+      "words": [
+        "CHEERIO",
+        "PEACE",
+        "LATER",
+        "TOODLES"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FACADE",
+      "words": [
+        "SCREEN",
+        "COVER",
+        "DISGUISE",
+        "FRONT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS WITH FOAMY TOPS",
+      "words": [
+        "BEER",
+        "BUBBLE BATH",
+        "WHITECAP",
+        "CAPPUCCINO"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "KINDS OF GOGGLES",
+      "words": [
+        "SAFETY",
+        "SWIMMING",
+        "SKI",
+        "NIGHT VISION"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-13T18:43:12.819Z"
+}

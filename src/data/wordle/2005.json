@@ -1,0 +1,25 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2005,
+  "date": "2026-12-15",
+  "answer": "afire",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "On fire (often metaphorically).",
+    "letters": 5,
+    "firstLetter": "A",
+    "vowels": 3,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "On fire (often metaphorically).",
+    "phonetic": "/əˈfaɪə(ɹ)/"
+  },
+  "relatedWords": [
+    "ablaze",
+    "aflame"
+  ],
+  "updatedAt": "2026-12-13T18:43:12.665Z"
+}
