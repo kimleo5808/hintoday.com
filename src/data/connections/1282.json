@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1282,
+  "nytId": 1398,
+  "date": "2026-12-14",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "KITCHEN GADGETS",
+      "words": [
+        "PARER",
+        "PESTLE",
+        "SIEVE",
+        "MANDOLINE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "OLD-TIMEY EXPRESSIONS OF DISMISSAL",
+      "words": [
+        "PSHAW",
+        "POOH",
+        "HARRUMPH",
+        "BAH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS BURNED FOR SCENT",
+      "words": [
+        "MYRRH",
+        "SAGE",
+        "PALO SANTO",
+        "SANDALWOOD"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH SYNONYMS FOR FORTHRIGHT",
+      "words": [
+        "PLAINTIFF",
+        "DIRECTORY",
+        "FRANKINCENSE",
+        "CANDIDE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-14T20:16:54.541Z"
+}

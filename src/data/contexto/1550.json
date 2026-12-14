@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1550,
+  "date": "2026-12-16",
+  "answer": "safety",
+  "lemma": "safety",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The condition or feeling of being safe; security; certainty.",
+    "letters": 6,
+    "firstLetter": "S",
+    "nudge": "A mechanism on a weapon or dangerous equipment designed to prevent accidental firing."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-14T20:16:50.255Z"
+}

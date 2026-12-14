@@ -1,0 +1,510 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3142,
+  "date": "2026-12-14",
+  "displayWeekday": "Monday",
+  "nytId": 23445,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "a",
+    "d",
+    "g",
+    "i",
+    "n",
+    "p"
+  ],
+  "validLetters": [
+    "t",
+    "a",
+    "d",
+    "g",
+    "i",
+    "n",
+    "p"
+  ],
+  "answers": [
+    {
+      "word": "adapt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make suitable; to make to correspond; to fit or suit",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "adapting",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To make suitable; to make to correspond; to fit or suit",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "agita",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Dyspepsia",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "agitating",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To disturb or excite; to perturb or stir up (a person).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "anti",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person opposed to a concept or principle.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attain",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To gain (an object or desired result).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "attaining",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To gain (an object or desired result).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "data",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(plural: data) A measurement of something on a scale understood by both the recorder (a person or device) and the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dating",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To note the time or place of writing or executing; to express in an instrument the time of its execution.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "digit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stage of proficiency or qualification in a course of study, now especially an award bestowed by a university or…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A blow, stroke, especially dealt in a fight.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gait",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Manner of walking or stepping; bearing or carriage while moving.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gating",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To keep something inside by means of a closed gate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "giant",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mythical human of very great size.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gnat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any small insect of the order Diptera, specifically within the suborder Nematocera.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "igniting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To set fire to (something), to light (something)",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "inapt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Unapt",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "indignant",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Showing anger or indignation, especially at something unjust or wrong.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "initiating",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To begin; to start.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "natant",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Floating or swimming (in water)",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "paginating",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To number the pages of (a book or other document); to foliate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "paint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A substance that is applied as a liquid or paste, and dries into a solid coating that protects or adds color/colour…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "painting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To apply paint to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pandit",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(Nepal) An honorary title for a learned man or scholar.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pant",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A quick breathing; a catching of the breath; a gasp.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "panting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To breathe quickly or in a labored manner, as after exertion or from eagerness or excitement; to respire with…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "patina",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A paten, flat type of dish",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "patting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To (gently) tap the flat of one's hand on a person or thing.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pinata",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(Latin American culture) A doll or other decorated container that is filled with candy and hit with a hammer or a…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A unit of volume, equivalent to:",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pipit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various small passerine birds, mainly from the genus Anthus, that are often drab, ground feeding insectivores…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pita",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flat bread pouch used for making sandwiches such as gyros or falafels.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pitapat",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A series of quick tapping sounds",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pitting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make pits in; to mark with little hollows.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To label (something).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "taiga",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A subarctic zone of evergreen coniferous forests situated south of the tundras and north of the steppes in the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taint",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A contamination, decay or putrefaction, especially in food",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tainting",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To contaminate or corrupt (something) with an external agent, either physically or morally.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A refreshingly sharp aroma or flavor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tannin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Tannic acid or any of its derivatives.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tanning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To change to a tan colour due to exposure to the sun.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tapa",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A kind of cloth prepared by the Polynesians from the inner bark of the paper mulberry.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "taping",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bind with adhesive tape.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tapping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To furnish with taps.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tatting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An image made in the skin with ink and a needle.",
+      "partOfSpeech": "noun",
+      "definitionBase": "tatt"
+    },
+    {
+      "word": "tiding",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to float with the tide; to drive or carry with the tide or stream.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tinging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tinning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To place into a tin in order to preserve.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A slight coloring.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tinting",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To shade, to color.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tipi",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Alternative form of teepee",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tipping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To provide with a tip; to cover the tip of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "titan",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something or someone of very large stature, greatness, or godliness.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 53,
+  "totalPoints": 292,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-14T20:17:02.084Z"
+}

@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1648,
+  "date": "2026-12-16",
+  "answer": "Vietnam",
+  "answerIso2": "vn",
+  "flag": "🇻🇳",
+  "hints": {
+    "continent": "Asia",
+    "region": "South-Eastern Asia",
+    "firstLetter": "V",
+    "capital": "Hanoi",
+    "topExport": "Broadcasting Equipment"
+  },
+  "exports": [
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 16.4
+    },
+    {
+      "name": "Office Machine Parts",
+      "section": 16,
+      "share": 6.7
+    },
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 6.4
+    },
+    {
+      "name": "Computers",
+      "section": 16,
+      "share": 5.8
+    },
+    {
+      "name": "Textile Footwear",
+      "section": 12,
+      "share": 2.7
+    },
+    {
+      "name": "Broadcasting Accessories",
+      "section": 16,
+      "share": 2.2
+    },
+    {
+      "name": "Leather Footwear",
+      "section": 12,
+      "share": 2.2
+    },
+    {
+      "name": "Other Furniture",
+      "section": 20,
+      "share": 2
+    },
+    {
+      "name": "Microphones and Headphones",
+      "section": 16,
+      "share": 1.8
+    },
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 1.6
+    }
+  ],
+  "othersShare": 52.2,
+  "tradePartners": [
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 27.8
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 18.6
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 5.6
+    },
+    {
+      "name": "Japan",
+      "iso2": "jp",
+      "flag": "🇯🇵",
+      "share": 5.2
+    },
+    {
+      "name": "Hong Kong",
+      "iso2": "hk",
+      "flag": "🇭🇰",
+      "share": 4.2
+    },
+    {
+      "name": "Germany",
+      "iso2": "de",
+      "flag": "🇩🇪",
+      "share": 3.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-14T20:16:51.669Z"
+}
