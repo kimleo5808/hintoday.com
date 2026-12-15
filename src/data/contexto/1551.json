@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1551,
+  "date": "2026-12-17",
+  "answer": "forehead",
+  "lemma": "forehead",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The part of the face above the eyebrows and below the hairline.",
+    "letters": 8,
+    "firstLetter": "F",
+    "nudge": "Confidence; audacity"
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "brow"
+  ],
+  "updatedAt": "2026-12-15T23:58:12.166Z"
+}

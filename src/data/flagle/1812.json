@@ -1,0 +1,99 @@
+{
+  "game": "flagle",
+  "puzzleNumber": 1812,
+  "date": "2026-12-17",
+  "answer": "Burundi",
+  "answerIso2": "bi",
+  "flag": "🇧🇮",
+  "flagSvg": "/flags/bi.svg",
+  "colours": [
+    {
+      "hex": "#ffffff",
+      "name": "White"
+    },
+    {
+      "hex": "#cf0921",
+      "name": "Red"
+    },
+    {
+      "hex": "#18b637",
+      "name": "Green"
+    }
+  ],
+  "colourText": "White, Red and Green",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "B",
+    "capital": "Gitega"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "capital": "Gitega",
+    "population": 11175378,
+    "area": 27834,
+    "languages": [
+      "French",
+      "Kirundi"
+    ],
+    "currencies": [
+      "Burundian franc"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "DR Congo",
+      "iso2": "cd",
+      "flag": "🇨🇩"
+    },
+    {
+      "name": "Rwanda",
+      "iso2": "rw",
+      "flag": "🇷🇼"
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "tz",
+      "flag": "🇹🇿"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Comoros",
+      "iso2": "km",
+      "flag": "🇰🇲"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹"
+    },
+    {
+      "name": "British Indian Ocean Territory",
+      "iso2": "io",
+      "flag": "🇮🇴"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "ke",
+      "flag": "🇰🇪"
+    }
+  ],
+  "outline": {
+    "path": "M11.4,67.6L11.8,65.3L12,55.7L11.2,50.7L10.4,46.5L11,45.8L10.7,44.1L10.6,39.7L11.9,36.2L11.5,34.7L10.7,33.6L9.6,33.7L7.6,32.5L0,23.4L0.2,22L0.8,21.3L2.6,20.3L3.2,18.7L3,17.4L3.5,14.3L4.8,13.7L13.7,15.6L15.9,17.9L17.2,20.2L16.4,21.7L17.6,24.4L18.4,24.6L22.2,23.6L25.5,24.6L27.2,23.3L28.7,23.4L30,22.5L33.5,23.6L38.9,22.1L41.4,20.4L43,18.1L43.3,12.5L44.9,0.5L51.7,5.3L54.3,6.2L63.7,1.8L65.1,0L67.1,0.8L68,1.7L70.6,3.9L73.5,4.8L71.5,7.4L66.4,25.4L66.7,26.4L72.6,27.9L73.5,27.8L77.5,30.3L77.7,31.3L82.2,32.2L85.6,36.3L86.7,39.4L85.9,44.6L84.4,45.9L82.5,46.6L77.6,48L76.7,49L76.5,50L77.6,50.3L78.1,50.9L78,51.9L76.3,53.8L74.9,54L72,55.4L68,58.1L65.3,65.7L66,68.5L64.9,68.8L63.2,68.5L61.9,69.4L57.6,77.5L48.4,91.7L36.3,99.5L20.4,100L19.1,89.8L18.7,86.6L16.7,81.5L15.3,79.4L13.2,77L12.3,76.3L11.5,73.8L11.2,68.8Z",
+    "viewBox": "0 0 86.8 100"
+  },
+  "updatedAt": "2026-12-15T23:58:14.012Z"
+}

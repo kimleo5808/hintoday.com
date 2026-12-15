@@ -1,0 +1,501 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3143,
+  "date": "2026-12-15",
+  "displayWeekday": "Tuesday",
+  "nytId": 28203,
+  "editor": "Sam Ezersky",
+  "centerLetter": "o",
+  "outerLetters": [
+    "a",
+    "k",
+    "l",
+    "n",
+    "p",
+    "t"
+  ],
+  "validLetters": [
+    "o",
+    "a",
+    "k",
+    "l",
+    "n",
+    "p",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "allot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To distribute or apportion by (or as if by) lot.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "alto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A musical part or section higher than tenor and lower than soprano, formerly the part that performed a countermelody…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "annatto",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tropical American evergreen shrub, Bixa orellana; the lipstick tree; the fruit of the tree.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "anon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Straight away; at once.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "atoll",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of island consisting of a ribbon reef that nearly or entirely surrounds a lagoon and supports, in most cases…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "atonal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Lacking a tonal center or key.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "atop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "On, to, or at the top.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "kapok",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A silky fibre obtained from the silk-cotton tree used for insulation and stuffing for pillows, mattresses, etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "knoll",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small mound or rounded hill.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "knot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A looping of a piece of string or of any other long, flexible material that cannot be untangled without passing one…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "koala",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tree-dwelling marsupial, Phascolarctos cinereus, that resembles a small bear with a broad head, large ears and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "koan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A story about a Zen master and his student, sometimes like a riddle, other times like a fable, which has become an…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kola",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The kola plant, genus Cola, famous for its nut, or one of these nuts.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kook",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An eccentric, strange or crazy person.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "laptop",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A laptop computer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "llano",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A plain or steppe in parts of Latin America.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act or instance of lending, an act or instance of granting something for temporary use.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To act lazily or indolently while reclining; to lean; to lie at ease.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "lollop",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To walk or move with a bouncing or undulating motion and at an unhurried pace.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "look",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An idler, a lout.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A length of thread, line or rope that is doubled over to make an opening.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A kind of scoop or ladle, chiefly used to remove the scum from brine-pans in saltworks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lotto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A game of chance similar to bingo",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nook",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small corner formed by two walls; an alcove.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "noon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The ninth hour of the day counted from sunrise; around three o'clock in the afternoon.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "onto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of a function) Assuming each of the values in its codomain; having its range equal to its codomain.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "opal",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mineral consisting, like quartz, of silica, but inferior to quartz in hardness and specific gravity, of the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "palooka",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stupid, oafish or clumsy person.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "plankton",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "Small (often microscopic) organisms that float in the water. (A single organism is known as a plankter.)",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "platoon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A unit of thirty to forty soldiers typically commanded by a lieutenant and forming part of a company.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "plonk",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sound of something solid landing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "plop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sound or action like liquid hitting a hard surface, or an object falling into a body of water.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "plot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(authorship) The course of a story, comprising a series of incidents which are gradually unfolded, sometimes by…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "polka",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A lively dance originating in Bohemia.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "poll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A survey of people, usually statistically analyzed to gauge wider public opinion.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "polo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pontoon",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A flat-bottomed boat used as a support for a temporary bridge.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small and rather deep collection of (usually) fresh water, as one supplied by a spring, or occurring in the course…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "poop",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "poppa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "potato",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "talon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tattoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tonal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "took",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "topknot",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "total",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 52,
+  "totalPoints": 173,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-15T23:58:23.014Z"
+}

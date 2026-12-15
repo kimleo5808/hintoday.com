@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2007,
+  "date": "2026-12-17",
+  "answer": "vroom",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The sound of an engine revving up.",
+    "nudge": "To move with great speed; to zoom.",
+    "letters": 5,
+    "firstLetter": "V",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "The sound of an engine revving up.",
+    "example": "I never saw my uncle’s Ferrari, but I could always hear it going vroom as it flew past by my house.",
+    "phonetic": "/vɹuːm/"
+  },
+  "updatedAt": "2026-12-15T23:58:14.497Z"
+}

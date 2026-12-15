@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1283,
+  "nytId": 1401,
+  "date": "2026-12-15",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "ASPECTS OF MUSICAL TIMING",
+      "words": [
+        "BEAT",
+        "METER",
+        "RHYTHM",
+        "TEMPO"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS MADE WITH WIRE",
+      "words": [
+        "WHISK",
+        "BIRDCAGE",
+        "SLINKY",
+        "BRACES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SLANG FOR CAR",
+      "words": [
+        "WHIP",
+        "RIDE",
+        "AUTO",
+        "WHEELS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HEAVY ___",
+      "words": [
+        "WATER",
+        "CREAM",
+        "METAL",
+        "HITTER"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-12-15T23:58:14.637Z"
+}
