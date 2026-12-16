@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1650,
+  "date": "2026-12-18",
+  "answer": "Saint Barthélemy",
+  "answerIso2": "bl",
+  "flag": "🇧🇱",
+  "hints": {
+    "continent": "Americas",
+    "region": "Caribbean",
+    "firstLetter": "S",
+    "capital": "Gustavia",
+    "topExport": "Jewellery"
+  },
+  "exports": [
+    {
+      "name": "Jewellery",
+      "section": 14,
+      "share": 19.9
+    },
+    {
+      "name": "Fruit Juice",
+      "section": 4,
+      "share": 12.9
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 9.8
+    },
+    {
+      "name": "Other Slag and Ash",
+      "section": 5,
+      "share": 4.3
+    },
+    {
+      "name": "Nitrogenous Fertilizers",
+      "section": 6,
+      "share": 3.6
+    },
+    {
+      "name": "Photographic Chemicals",
+      "section": 6,
+      "share": 3.6
+    },
+    {
+      "name": "Precious Metal Watches",
+      "section": 18,
+      "share": 2.9
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 2.6
+    },
+    {
+      "name": "Special Pharmaceuticals",
+      "section": 6,
+      "share": 2.3
+    },
+    {
+      "name": "Amino-resins",
+      "section": 7,
+      "share": 2.2
+    }
+  ],
+  "othersShare": 35.9,
+  "tradePartners": [
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 47
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "share": 21.1
+    },
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪",
+      "share": 11
+    },
+    {
+      "name": "South Korea",
+      "iso2": "kr",
+      "flag": "🇰🇷",
+      "share": 3.6
+    },
+    {
+      "name": "Spain",
+      "iso2": "es",
+      "flag": "🇪🇸",
+      "share": 2.9
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "tt",
+      "flag": "🇹🇹",
+      "share": 2.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-16T14:59:42.714Z"
+}

@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1552,
+  "date": "2026-12-18",
+  "answer": "battle",
+  "lemma": "battle",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A contest, a struggle.",
+    "letters": 6,
+    "firstLetter": "B",
+    "nudge": "A general action, fight, or encounter, in which all the divisions of an army are or may be engaged; a combat, an engagement."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-16T14:59:42.042Z"
+}

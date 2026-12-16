@@ -1,0 +1,213 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3144,
+  "date": "2026-12-16",
+  "displayWeekday": "Wednesday",
+  "nytId": 28199,
+  "editor": "Sam Ezersky",
+  "centerLetter": "w",
+  "outerLetters": [
+    "d",
+    "h",
+    "i",
+    "l",
+    "o",
+    "t"
+  ],
+  "validLetters": [
+    "w",
+    "d",
+    "h",
+    "i",
+    "l",
+    "o",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "hollow",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small valley between mountains.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "howl",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The protracted, mournful cry of a dog or a wolf, or other like sound.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "twilit",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To illuminate faintly.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "twill",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pattern, characterised by diagonal ridges, created by the regular interlacing of threads of the warp and weft…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "twit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A reproach, gibe or taunt.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "whit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The smallest part or particle imaginable; an iota.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "widow",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A woman whose spouse has died (and who has not remarried); feminine of widower.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "widowhood",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The state or period of being a widow or widower.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "width",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The state of being wide.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "wild",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The undomesticated state of a wild animal",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "wildwood",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Woodland that has developed naturally, especially where a suitable climate has developed with it.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "will",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(now uncommon or literary) To wish, desire (something).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "willow",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various deciduous trees or shrubs in the genus Salix, in the willow family Salicaceae, found primarily on…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "wilt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of wilting or the state of being wilted.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "with",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Along, together with others, in a group, etc.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "withhold",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "wood",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The substance making up the central part of the trunk and branches of a tree. Used as a material for construction…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "woohoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "wool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The hair of the sheep, llama and some other ruminants.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "woot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 20,
+  "totalPoints": 81,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-16T14:59:48.929Z"
+}

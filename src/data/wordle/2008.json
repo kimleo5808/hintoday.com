@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2008,
+  "date": "2026-12-18",
+  "answer": "tread",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To step or walk (on or over something); to trample.",
+    "nudge": "To step or walk upon.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To step or walk (on or over something); to trample.",
+    "example": "Don't tread on the lawn.",
+    "phonetic": "/tɹɛd/"
+  },
+  "relatedWords": [
+    "run"
+  ],
+  "updatedAt": "2026-12-16T14:59:45.321Z"
+}

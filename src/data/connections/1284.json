@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1284,
+  "nytId": 1409,
+  "date": "2026-12-16",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "GROUP",
+      "words": [
+        "PARTY",
+        "BAND",
+        "TEAM",
+        "SQUAD"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MAGAZINES",
+      "words": [
+        "TIME",
+        "VARIETY",
+        "WIRED",
+        "ESQUIRE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "SUPER MARIO ___ GAMES",
+      "words": [
+        "WORLD",
+        "GALAXY",
+        "KART",
+        "BROS."
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+      "words": [
+        "WAYNE'S",
+        "LESSONS",
+        "TAPIRS",
+        "RESEEDS"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-12-16T14:59:45.525Z"
+}
