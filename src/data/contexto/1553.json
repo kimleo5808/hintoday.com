@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1553,
+  "date": "2026-12-19",
+  "answer": "detail",
+  "lemma": "detail",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Something small enough to escape casual notice.",
+    "letters": 6,
+    "firstLetter": "D",
+    "nudge": "A profusion of ___."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "contingent",
+    "detachment",
+    "portion",
+    "section"
+  ],
+  "updatedAt": "2026-12-17T10:43:25.272Z"
+}

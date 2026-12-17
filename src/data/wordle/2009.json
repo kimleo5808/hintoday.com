@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2009,
+  "date": "2026-12-19",
+  "answer": "stuck",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To become or remain attached; to adhere.",
+    "nudge": "To jam; to stop moving.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "To become or remain attached; to adhere.",
+    "example": "The tape will not stick if it melts.",
+    "phonetic": "/ˈstʌk/"
+  },
+  "relatedWords": [
+    "abide",
+    "cleave",
+    "cling",
+    "agglutinate"
+  ],
+  "updatedAt": "2026-12-17T10:43:27.548Z"
+}

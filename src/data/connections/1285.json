@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1285,
+  "nytId": 1400,
+  "date": "2026-12-17",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FAIL TO INCLUDE",
+      "words": [
+        "OVERLOOK",
+        "MISS",
+        "SKIP",
+        "OMIT"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS THAT MAKE A CLACKING SOUND",
+      "words": [
+        "KNITTING NEEDLES",
+        "TYPEWRITER",
+        "MAHJONG TILES",
+        "TAP SHOES"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+      "words": [
+        "JINX",
+        "TWINS",
+        "GREAT MINDS",
+        "SAME"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN LIQUORS",
+      "words": [
+        "HOPSCOTCH",
+        "REDRUM",
+        "VIRGIN",
+        "FRYE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-17T10:43:27.950Z"
+}

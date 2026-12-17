@@ -1,0 +1,600 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3145,
+  "date": "2026-12-17",
+  "displayWeekday": "Thursday",
+  "nytId": 13037,
+  "editor": "Sam Ezersky",
+  "centerLetter": "c",
+  "outerLetters": [
+    "d",
+    "e",
+    "k",
+    "n",
+    "o",
+    "u"
+  ],
+  "validLetters": [
+    "c",
+    "d",
+    "e",
+    "k",
+    "n",
+    "o",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "cede",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To give up; yield to another.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ceded",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To give up; yield to another.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "cock",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A male bird, especially:",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cocked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To lift the cock of a firearm or crossbow; to prepare (a gun or crossbow) to be fired.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "cocoon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The silky protective case spun by the larvae of some insects in which they metamorphose, the pupa.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cocooned",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To envelop in a protective case",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "code",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A short symbol, often with little relation to the item it represents.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coded",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To write software programs.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "codon",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A handbell used for summoning monks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A young woman who attends college.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Solid residue from roasting coal in a coke oven; used principally as a fuel and in the production of steel and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "concede",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To yield or suffer; to surrender; to grant",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "conceded",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To yield or suffer; to surrender; to grant",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "condo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Joint sovereignty over a territory by two or more countries.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "condone",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To forgive, excuse or overlook (something that is considered morally wrong, offensive, or generally disliked).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "condoned",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To forgive, excuse or overlook (something that is considered morally wrong, offensive, or generally disliked).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "cone",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A surface of revolution formed by rotating a segment of a line around another line that intersects the first line.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "coned",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fashion into the shape of a cone.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "conk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A marine gastropod of the family Strombidae which lives in its own spiral shell.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "conked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "conned",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cooed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cook",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cooked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cuckoo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cuckooed",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cued",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cuke",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "deck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "decked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any raised flat surface that can be walked on: a balcony; a porch; a raised patio; a flat rooftop.",
+      "partOfSpeech": "noun",
+      "definitionBase": "deck"
+    },
+    {
+      "word": "deco",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "decode",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A product of decoding",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "decoded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To convert from an encrypted form to plain text.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deduce",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "deduced",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To reach a conclusion by applying rules of logic to given premises.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "denounce",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make known in a formal manner; to proclaim; to announce; to declare.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "denounced",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make known in a formal manner; to proclaim; to announce; to declare.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deuce",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A card with two pips, one of four in a standard deck of playing cards.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dock",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of the genus Rumex of coarse weedy plants with small green flowers related to buckwheat, especially common dock…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "docked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cut off a section of an animal's tail, to practise a caudectomy.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "duck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To quickly lower the head or body in order to prevent it from being struck by something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ducked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To quickly lower the head or body in order to prevent it from being struck by something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dunce",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An unintelligent person.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "educe",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An inference.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "educed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To direct the course of (a flow, journey etc.); to lead in a particular direction.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "encode",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To convert (plain text) into code.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "encoded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To convert (plain text) into code.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "knock",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Sudden fatigue as a result of glycogen depletion from not having taken in enough nutrition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "knocked",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To strike for admittance; to rap upon, as a door.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "neck",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "necked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neocon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nock",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nocked",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nonce",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "once",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ounce",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unceded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "uncock",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "uncocked",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "uncooked",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "undock",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "undocked",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To remove (a ship) from a dock.",
+      "partOfSpeech": "verb",
+      "definitionBase": "undock"
+    }
+  ],
+  "totalWords": 63,
+  "totalPoints": 328,
+  "pangramCount": 3,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-17T10:43:51.909Z"
+}

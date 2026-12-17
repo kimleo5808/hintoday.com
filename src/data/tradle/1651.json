@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1651,
+  "date": "2026-12-19",
+  "answer": "French Southern and Antarctic Lands",
+  "answerIso2": "tf",
+  "flag": "🇹🇫",
+  "hints": {
+    "continent": "Antarctic",
+    "region": "",
+    "firstLetter": "F",
+    "capital": "Port-aux-Français",
+    "topExport": "Non-fillet Frozen Fish"
+  },
+  "exports": [
+    {
+      "name": "Non-fillet Frozen Fish",
+      "section": 1,
+      "share": 38.7
+    },
+    {
+      "name": "Fish Fillets",
+      "section": 1,
+      "share": 13.7
+    },
+    {
+      "name": "Centrifuges",
+      "section": 16,
+      "share": 12.5
+    },
+    {
+      "name": "Perfumes",
+      "section": 6,
+      "share": 9.4
+    },
+    {
+      "name": "Crustaceans",
+      "section": 1,
+      "share": 8.3
+    },
+    {
+      "name": "Packaged Medicaments",
+      "section": 6,
+      "share": 5.2
+    },
+    {
+      "name": "Other Vegetable Residues",
+      "section": 4,
+      "share": 3.2
+    },
+    {
+      "name": "Beauty Products",
+      "section": 6,
+      "share": 1.9
+    },
+    {
+      "name": "Aircraft parts (gliders, balloons, and powered aircraft)",
+      "section": 17,
+      "share": 1.3
+    },
+    {
+      "name": "Fat and Oil Residues",
+      "section": 3,
+      "share": 0.4
+    }
+  ],
+  "othersShare": 5.4,
+  "tradePartners": [
+    {
+      "name": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "share": 61.1
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦",
+      "share": 20.2
+    },
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 6.6
+    },
+    {
+      "name": "Poland",
+      "iso2": "pl",
+      "flag": "🇵🇱",
+      "share": 5.3
+    },
+    {
+      "name": "Bulgaria",
+      "iso2": "bg",
+      "flag": "🇧🇬",
+      "share": 3.2
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "share": 0.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-17T10:43:25.843Z"
+}
