@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1554,
+  "date": "2026-12-20",
+  "answer": "invitation",
+  "lemma": "invitation",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The act of inviting; solicitation; the requesting of a person's company.",
+    "letters": 10,
+    "firstLetter": "I",
+    "nudge": "A document or verbal message conveying an ___."
+  },
+  "stats": {
+    "letters": 10,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "invitement"
+  ],
+  "updatedAt": "2026-12-18T10:14:03.040Z"
+}

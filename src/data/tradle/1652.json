@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1652,
+  "date": "2026-12-20",
+  "answer": "Samoa",
+  "answerIso2": "ws",
+  "flag": "🇼🇸",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "S",
+    "capital": "Apia",
+    "topExport": "Insulated Wire"
+  },
+  "exports": [
+    {
+      "name": "Insulated Wire",
+      "section": 16,
+      "share": 21.8
+    },
+    {
+      "name": "Refined Petroleum",
+      "section": 5,
+      "share": 18.7
+    },
+    {
+      "name": "Coconut Oil",
+      "section": 3,
+      "share": 4.7
+    },
+    {
+      "name": "Integrated Circuits",
+      "section": 16,
+      "share": 3.8
+    },
+    {
+      "name": "Leather Footwear",
+      "section": 12,
+      "share": 3.6
+    },
+    {
+      "name": "Leather Machinery",
+      "section": 16,
+      "share": 3
+    },
+    {
+      "name": "Broadcasting Equipment",
+      "section": 16,
+      "share": 2.7
+    },
+    {
+      "name": "Cars",
+      "section": 17,
+      "share": 2.5
+    },
+    {
+      "name": "Optical Fibers and optical fibre bundles",
+      "section": 18,
+      "share": 2.4
+    },
+    {
+      "name": "Video Displays",
+      "section": 16,
+      "share": 1.9
+    }
+  ],
+  "othersShare": 34.9,
+  "tradePartners": [
+    {
+      "name": "Singapore",
+      "iso2": "sg",
+      "flag": "🇸🇬",
+      "share": 16.2
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "nz",
+      "flag": "🇳🇿",
+      "share": 14.9
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩",
+      "share": 11.1
+    },
+    {
+      "name": "Australia",
+      "iso2": "au",
+      "flag": "🇦🇺",
+      "share": 10.6
+    },
+    {
+      "name": "United States",
+      "iso2": "us",
+      "flag": "🇺🇸",
+      "share": 8.3
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳",
+      "share": 7.1
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-18T10:14:03.614Z"
+}

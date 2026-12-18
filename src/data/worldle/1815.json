@@ -1,0 +1,68 @@
+{
+  "game": "worldle",
+  "puzzleNumber": 1815,
+  "date": "2026-12-20",
+  "answer": "Tuvalu",
+  "answerIso2": "tv",
+  "flag": "🇹🇻",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "firstLetter": "T",
+    "capital": "Funafuti"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Polynesia",
+    "capital": "Funafuti",
+    "population": 11508,
+    "area": 26,
+    "languages": [
+      "English",
+      "Tuvaluan"
+    ],
+    "currencies": [
+      "Australian dollar",
+      "Tuvaluan dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "American Samoa",
+      "iso2": "as",
+      "flag": "🇦🇸"
+    },
+    {
+      "name": "Cook Islands",
+      "iso2": "ck",
+      "flag": "🇨🇰"
+    },
+    {
+      "name": "Niue",
+      "iso2": "nu",
+      "flag": "🇳🇺"
+    },
+    {
+      "name": "Pitcairn Islands",
+      "iso2": "pn",
+      "flag": "🇵🇳"
+    },
+    {
+      "name": "French Polynesia",
+      "iso2": "pf",
+      "flag": "🇵🇫"
+    },
+    {
+      "name": "Tokelau",
+      "iso2": "tk",
+      "flag": "🇹🇰"
+    }
+  ],
+  "outline": {
+    "path": "M117.4,99.7L117,100L116.4,96.3L116.5,96.1L116.7,96L116.8,96.1L117.2,96.8L117.5,97.2L117.8,97.7L117.8,98.3L117.8,98.9L117.6,99.3L117.4,99.7ZM0.6,7.9L0.4,8L0.2,8L0.1,7.8L0,7.6L0,7.3L0.2,7L0.3,6.9L0.5,6.8L0.7,7L0.8,7.6L0.7,7.8L0.6,7.9ZM84.3,77.9L84.1,78L84,77.8L84.1,77.3L84.2,77.1L84.3,77L84.5,76.9L84.7,77L84.7,77.3L84.7,77.4L84.5,77.8L84.3,77.9ZM96.5,56.3L96.3,56.4L96.1,56.4L95.9,56.2L95.9,56L95.9,55.8L96.1,55.6L96.5,55.8L96.6,55.9L96.6,56.2L96.5,56.3ZM40.1,1L39.9,1L39.7,1L39.4,0.7L39.4,0.4L39.6,0L40.7,0.4L40.6,0.6L40.5,0.8L40.3,0.9L40.1,1ZM83.1,79.8L83,80L82.7,80L82.6,79.8L82.8,79.1L83.1,78.5L83.2,78.4L83.4,78.5L83.4,78.8L83.1,79.8Z",
+    "viewBox": "0 0 117.8 100"
+  },
+  "updatedAt": "2026-12-18T10:14:04.412Z"
+}

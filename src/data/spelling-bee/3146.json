@@ -1,0 +1,591 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3146,
+  "date": "2026-12-18",
+  "displayWeekday": "Friday",
+  "nytId": 28225,
+  "editor": "Sam Ezersky",
+  "centerLetter": "l",
+  "outerLetters": [
+    "a",
+    "b",
+    "c",
+    "o",
+    "r",
+    "t"
+  ],
+  "validLetters": [
+    "l",
+    "a",
+    "b",
+    "c",
+    "o",
+    "r",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "allocator",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "allot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To distribute or apportion by (or as if by) lot.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "altar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A table or similar flat-topped structure used for religious rites.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "alto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A musical part or section higher than tenor and lower than soprano, formerly the part that performed a countermelody…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aortal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "atoll",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of island consisting of a ribbon reef that nearly or entirely surrounds a lagoon and supports, in most cases…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ball",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A solid or hollow sphere, or roughly spherical mass.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ballot",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Originally, a small ball placed in a container to cast a vote; now, by extension, a piece of paper or card used for…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blab",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One who blabs; a babbler; a telltale; a gossip or gossiper.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cry, as a calf or sheep; to bleat.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bloat",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Distention of the abdomen from death.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blob",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shapeless or amorphous mass; a vague shape or amount, especially of a liquid or semisolid substance; a clump…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bloc",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A group of voters or politicians who share common goals.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A blemish, spot or stain made by a coloured substance.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blotto",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who is (very) drunk or intoxicated.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bola",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A throwing weapon made of weights on the ends of a cord.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The rounded seed-bearing capsule of a cotton or flax plant.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bolo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A long, heavy, single-edged machete.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bolt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A (usually) metal fastener consisting of a cylindrical body that is threaded, with a larger head on one end. It can…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cabal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "# A putative, secret organization of individuals gathered for a political purpose.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cabala",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "call",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "calla",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "callaloo",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "carol",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "catcall",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cloaca",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coal",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cobalt",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cola",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "collab",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "collaborator",
+      "points": 19,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "collar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "collator",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "color",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "colt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "coral",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "corolla",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "corral",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "labor",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lobo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "local",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "locator",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loco",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "loll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To act lazily or indolently while reclining; to lean; to lie at ease.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "loot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lotto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A game of chance similar to bingo",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "octal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The number system that uses the eight digits 0, 1, 2, 3, 4, 5, 6, 7.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "oral",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A spoken test or examination, particularly in a language class.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "robocall",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An automated phone call, commonly for telemarketing purposes, that uses both an autodialer and a recorded message.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "roll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rollbar",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strong U-shaped bar fastened to the frame of a vehicle, such as an off-road vehicle or a race car to protect the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tabla",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pair of tuned hand drums, used in various musical genres of the Indian subcontinent, that are similar to bongos.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "talc",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Originally a large range of transparent or glistening foliated minerals. Examples include mica, selenite and the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(possibly nonstandard) Someone or something that is tall.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "toll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Loss or damage incurred through a disaster.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mechanical device intended to make a task easier.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "toolbar",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A row of buttons, usually marked with icons, used to activate the functions of an application or operating system",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "total",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An amount obtained by the addition of smaller amounts.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "troll",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A supernatural being of varying size, now especially a grotesque humanoid creature living in caves or hills or under…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 62,
+  "totalPoints": 248,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-18T10:14:18.375Z"
+}

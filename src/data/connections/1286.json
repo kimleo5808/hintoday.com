@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1286,
+  "nytId": 1411,
+  "date": "2026-12-18",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "RELATING TO SOUND",
+      "words": [
+        "SONIC",
+        "AUDIO",
+        "ACOUSTIC",
+        "PHONIC"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "GYMNASTICS APPARATUS",
+      "words": [
+        "HORSE",
+        "BARS",
+        "RINGS",
+        "BEAM"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "PARTS OF A TAILCOAT",
+      "words": [
+        "TAILS",
+        "CUFFS",
+        "COLLAR",
+        "LAPELS"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "BRASS ___",
+      "words": [
+        "BAND",
+        "MONKEY",
+        "TACKS",
+        "KNUCKLES"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-12-18T10:14:04.973Z"
+}

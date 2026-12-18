@@ -1,0 +1,78 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1813,
+  "date": "2026-12-18",
+  "answer": "Albania",
+  "answerIso2": "al",
+  "flag": "🇦🇱",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "A",
+    "capital": "Tirana"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Tirana",
+    "population": 2866376,
+    "area": 28748,
+    "languages": [
+      "Albanian"
+    ],
+    "currencies": [
+      "Albanian lek"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Montenegro",
+      "iso2": "me",
+      "flag": "🇲🇪"
+    },
+    {
+      "name": "Greece",
+      "iso2": "gr",
+      "flag": "🇬🇷"
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "mk",
+      "flag": "🇲🇰"
+    },
+    {
+      "name": "Kosovo",
+      "iso2": "xk",
+      "flag": "🇽🇰"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Bulgaria",
+      "iso2": "bg",
+      "flag": "🇧🇬"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "ba",
+      "flag": "🇧🇦"
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷"
+    },
+    {
+      "name": "Romania",
+      "iso2": "ro",
+      "flag": "🇷🇴"
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸"
+    }
+  ],
+  "updatedAt": "2026-12-18T10:14:04.052Z"
+}

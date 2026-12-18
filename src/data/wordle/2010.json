@@ -1,0 +1,28 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2010,
+  "date": "2026-12-20",
+  "answer": "nexus",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A form of connection.",
+    "nudge": "A connected group.",
+    "letters": 5,
+    "firstLetter": "N",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A form of connection.",
+    "phonetic": "/ˈnɛk.suːs/"
+  },
+  "relatedWords": [
+    "bond",
+    "link",
+    "tie",
+    "hub"
+  ],
+  "updatedAt": "2026-12-18T10:14:04.853Z"
+}
