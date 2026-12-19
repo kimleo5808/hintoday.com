@@ -1,0 +1,55 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1814,
+  "date": "2026-12-19",
+  "answer": "Lesotho",
+  "answerIso2": "ls",
+  "flag": "🇱🇸",
+  "hints": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "firstLetter": "L",
+    "capital": "Maseru"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Southern Africa",
+    "capital": "Maseru",
+    "population": 2108132,
+    "area": 30355,
+    "languages": [
+      "English",
+      "Sotho"
+    ],
+    "currencies": [
+      "Lesotho loti",
+      "South African rand"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Botswana",
+      "iso2": "bw",
+      "flag": "🇧🇼"
+    },
+    {
+      "name": "Namibia",
+      "iso2": "na",
+      "flag": "🇳🇦"
+    },
+    {
+      "name": "Eswatini",
+      "iso2": "sz",
+      "flag": "🇸🇿"
+    }
+  ],
+  "updatedAt": "2026-12-19T09:47:58.102Z"
+}

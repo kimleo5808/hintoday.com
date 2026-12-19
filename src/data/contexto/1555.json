@@ -1,0 +1,22 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1555,
+  "date": "2026-12-21",
+  "answer": "mayonnaise",
+  "lemma": "mayonnaise",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A dressing made from vegetable oil, raw egg yolks and seasoning, used on salads, with french fries, in sandwiches etc.",
+    "letters": 10,
+    "firstLetter": "M",
+    "nudge": "Any cold dish with that dressing as an ingredient."
+  },
+  "stats": {
+    "letters": 10,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "mayo"
+  ],
+  "updatedAt": "2026-12-19T09:47:37.293Z"
+}

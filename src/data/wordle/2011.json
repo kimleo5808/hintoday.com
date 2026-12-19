@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2011,
+  "date": "2026-12-21",
+  "answer": "flush",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A group of birds that have suddenly started up from undergrowth, trees etc.",
+    "nudge": "To cause to take flight from concealment.",
+    "letters": 5,
+    "firstLetter": "F",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A group of birds that have suddenly started up from undergrowth, trees etc.",
+    "example": "The hunters flushed the tiger from the canebrake.",
+    "phonetic": "/ˈflʌʃ/"
+  },
+  "relatedWords": [
+    "double-clean",
+    "forced",
+    "justified",
+    "blush"
+  ],
+  "updatedAt": "2026-12-19T09:47:59.272Z"
+}

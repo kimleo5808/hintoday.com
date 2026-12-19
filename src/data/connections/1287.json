@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1287,
+  "nytId": 1408,
+  "date": "2026-12-19",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "OPEN PUBLIC SPACES",
+      "words": [
+        "GREEN",
+        "COMMON",
+        "QUAD",
+        "SQUARE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SOCIAL MEDIA PIC ADD-ONS",
+      "words": [
+        "FILTER",
+        "TAG",
+        "STICKER",
+        "CAPTION"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RUMMAGE (AROUND)",
+      "words": [
+        "FISH",
+        "FERRET",
+        "FUMBLE",
+        "ROOT"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+      "words": [
+        "AQUARIUM",
+        "ARIEL",
+        "LEG",
+        "CANCEL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-19T09:47:59.448Z"
+}

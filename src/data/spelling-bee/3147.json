@@ -1,0 +1,402 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3147,
+  "date": "2026-12-19",
+  "displayWeekday": "Saturday",
+  "nytId": 28232,
+  "editor": "Sam Ezersky",
+  "centerLetter": "t",
+  "outerLetters": [
+    "e",
+    "h",
+    "m",
+    "n",
+    "p",
+    "u"
+  ],
+  "validLetters": [
+    "t",
+    "e",
+    "h",
+    "m",
+    "n",
+    "p",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "entente",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An informal alliance or friendly understanding between two states.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hunt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of hunting.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "meet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sports competition, especially for track and field (a track meet) or swimming (a swim meet).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "meetup",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An arranged informal meeting.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mentee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who is being mentored",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mete",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To measure.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "meth",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Methamphetamine, especially in the form of the crystalline hydrochloride.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mute",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A stopped consonant; a stop.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mutt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mongrel dog (or sometimes cat); an animal of mixed breed or uncertain origin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nepenthe",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A drug mentioned in Homer's Odyssey (c. 8th century B.C.E.) as bringing relief from anxiety or grief; hence, any…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To enclose in a pen.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "punt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pontoon; a narrow shallow boat propelled by a pole.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "puppet",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any small model of a person or animal able to be moved by strings or rods, or in the form of a glove.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "putt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of tapping a golf ball lightly on a putting green.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teem",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To be stocked to overflowing.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "teen",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A teenager.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teepee",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To toilet paper; to throw toilet paper in rolls over a structure, so the structure becomes draped with it.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "teeth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The ability to be enforced, or to be enforced to any useful effect.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teethe",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To grow teeth.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "temp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Abbreviation of tempore.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tempeh",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An Indonesian food made from partially-cooked fermented soybeans, mixed with a fungus (Rhizopus oligosporus).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tempt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tenement",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tenet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tent",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tenth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tepee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "thee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "them",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "theme",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "then",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "thump",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tune",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tuneup",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "umpteen",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "umpteenth",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unmet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unmute",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "untune",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 41,
+  "totalPoints": 163,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-19T09:48:08.394Z"
+}
