@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1556,
+  "date": "2026-12-22",
+  "answer": "passion",
+  "lemma": "passion",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Any great, strong, powerful emotion, especially romantic love or extreme hate.",
+    "letters": 7,
+    "firstLetter": "P",
+    "nudge": "Fervor, determination."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "ardor",
+    "fire in the belly",
+    "zeal"
+  ],
+  "updatedAt": "2026-12-20T09:51:14.419Z"
+}

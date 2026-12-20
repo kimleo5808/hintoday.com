@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1288,
+  "nytId": 1407,
+  "date": "2026-12-20",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "BALLPARK AREAS",
+      "words": [
+        "DUGOUT",
+        "MOUND",
+        "BULLPEN",
+        "BLEACHERS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "LIP MAKEUP FORMATS",
+      "words": [
+        "CRAYON",
+        "LINER",
+        "STAIN",
+        "GLOSS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+      "words": [
+        "KING",
+        "ANGEL",
+        "CLIPPER",
+        "RAM"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH MINOR IMPERFECTIONS",
+      "words": [
+        "CHIPMUNK",
+        "DINGHY",
+        "DENTIST",
+        "NICKEL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-20T09:51:18.233Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2012,
+  "date": "2026-12-22",
+  "answer": "dozen",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A set of twelve.",
+    "nudge": "(as plural only, always followed by of) A large, unspecified number of, comfortably estimated in small multiples of twelve, thus generally implied to be significantly more than ten or twelve, but less than perhaps one or two hundred; many.",
+    "letters": 5,
+    "firstLetter": "D",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A set of twelve.",
+    "example": "Can I have a dozen eggs, please?",
+    "phonetic": "/ˈdʌzən/"
+  },
+  "relatedWords": [
+    "heaps",
+    "hundreds",
+    "loads",
+    "lots"
+  ],
+  "updatedAt": "2026-12-20T09:51:18.023Z"
+}

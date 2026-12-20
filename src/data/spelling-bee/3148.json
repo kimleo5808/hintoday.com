@@ -1,0 +1,474 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3148,
+  "date": "2026-12-20",
+  "displayWeekday": "Sunday",
+  "nytId": 11080,
+  "editor": "Sam Ezersky",
+  "centerLetter": "e",
+  "outerLetters": [
+    "a",
+    "g",
+    "h",
+    "i",
+    "n",
+    "p"
+  ],
+  "validLetters": [
+    "e",
+    "a",
+    "g",
+    "h",
+    "i",
+    "n",
+    "p"
+  ],
+  "answers": [
+    {
+      "word": "agape",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In a state of astonishment, wonder, expectation, or eager attention; as with mouth hanging open.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "ageing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to grow old; to impart the characteristics of age to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "apnea",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The cessation of breathing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "egging",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To throw eggs at.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "engage",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(heading) To interact socially.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "engaging",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(heading) To interact socially.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "engine",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large construction used in warfare, such as a battering ram, catapult etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "epee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sharp-pointed dueling sword with a bell-shaped guard, used (with the end blunted) in sport fencing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gage",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Something, such as a glove or other pledge, thrown down as a challenge to combat (now usually figurative).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gape",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of gaping; a yawn.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gene",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A theoretical unit of heredity of living organisms; a gene may take several values and in principle predetermines a…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "genie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A jinn, a being descended from the jann, normally invisible to the human eye, but who may also appear in animal or…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "genii",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Someone possessing extraordinary intelligence or skill; especially somebody who has demonstrated this by a creative…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ghee",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of clarified butter used in South Asian cooking; usli ghee.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "happen",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To occur or take place.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "happening",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To occur or take place.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "heap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A crowd; a throng; a multitude or great number of people.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "heaping",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "To pile in a heap.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "heinie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The buttocks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "henge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A prehistoric enclosure in the form of a circle or circular arc defined by a raised circular bank and a circular…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "henna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shrub, Lawsonia inermis, having fragrant reddish flowers",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hennaing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hinge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hippie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "inane",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "innie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nape",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neigh",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "neighing",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nene",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ninepin",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "paean",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "page",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pane",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peahen",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peeing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Urine.",
+      "partOfSpeech": "noun",
+      "definitionBase": "pee"
+    },
+    {
+      "word": "peen",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peep",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "peeping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A quiet sound, particularly one from a baby bird.",
+      "partOfSpeech": "noun",
+      "definitionBase": "peep"
+    },
+    {
+      "word": "pegging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fasten using a peg.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "penne",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of short, diagonally cut pasta.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "penning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To enclose in a pen.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "pepping",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To inject with energy and enthusiasm.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "phage",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A virus that is parasitic on bacteria.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pigpen",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A pigsty; an enclosure where pigs are kept.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any coniferous tree of the genus Pinus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pipe",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Meanings relating to a wind instrument.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 49,
+  "totalPoints": 230,
+  "pangramCount": 2,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-12-20T09:51:31.410Z"
+}
