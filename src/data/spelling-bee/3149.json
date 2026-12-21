@@ -1,0 +1,240 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3149,
+  "date": "2026-12-21",
+  "displayWeekday": "Monday",
+  "nytId": 22732,
+  "editor": "Sam Ezersky",
+  "centerLetter": "k",
+  "outerLetters": [
+    "a",
+    "m",
+    "n",
+    "o",
+    "r",
+    "w"
+  ],
+  "validLetters": [
+    "k",
+    "a",
+    "m",
+    "n",
+    "o",
+    "r",
+    "w"
+  ],
+  "answers": [
+    {
+      "word": "amok",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "anorak",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A heavy weatherproof jacket with an attached hood; a parka or windcheater.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "karma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The sum total of a person's actions, which determine the person's next incarnation in samsara, the cycle of death…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "know",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Knowledge; the state of knowing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "known",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To perceive the truth or factuality of; to be certain of or that.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "koan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A story about a Zen master and his student, sometimes like a riddle, other times like a fable, which has become an…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kook",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An eccentric, strange or crazy person.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "korma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A curry made from various spices especially coriander and cumin; and often with yoghurt sauce or nuts.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "krona",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The official currency of Sweden.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "kronor",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The official currency of Sweden.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mako",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Mako shark",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mark",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(heading) Boundary, land within a boundary.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "monk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A male member of a monastic order who has devoted his life for religious service.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nonwork",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nook",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small corner formed by two walls; an alcove.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "okra",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The edible immature mucilaginous seed pod (properly, capsule) of the Abelmoschus esculentus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rank",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Strong of its kind or in character; unmitigated; virulent; thorough; utter (used of negative things).",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "rook",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A European bird, Corvus frugilegus, of the crow family.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "wonk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An overly studious person, particularly student.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "work",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(heading) Employment.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "workman",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "workroom",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "workwoman",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 23,
+  "totalPoints": 90,
+  "pangramCount": 2,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-12-21T11:25:58.120Z"
+}

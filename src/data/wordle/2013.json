@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2013,
+  "date": "2026-12-23",
+  "answer": "hedge",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thicket of bushes or other shrubbery, especially one planted as a fence between two portions of land, or to separate the parts of a garden.",
+    "nudge": "A barrier (often consisting of a line of persons or objects) to protect someone or something from harm.",
+    "letters": 5,
+    "firstLetter": "H",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A thicket of bushes or other shrubbery, especially one planted as a fence between two portions of land, or to separate the parts of a garden.",
+    "example": "He trims the hedge once a week.",
+    "phonetic": "/hɛdʒ/"
+  },
+  "updatedAt": "2026-12-21T11:25:55.329Z"
+}

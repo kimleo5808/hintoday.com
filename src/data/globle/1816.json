@@ -1,0 +1,55 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1816,
+  "date": "2026-12-21",
+  "answer": "Papua New Guinea",
+  "answerIso2": "pg",
+  "flag": "🇵🇬",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "firstLetter": "P",
+    "capital": "Port Moresby"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Melanesia",
+    "capital": "Port Moresby",
+    "population": 8606316,
+    "area": 462840,
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "currencies": [
+      "Papua New Guinean kina"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Fiji",
+      "iso2": "fj",
+      "flag": "🇫🇯"
+    },
+    {
+      "name": "Solomon Islands",
+      "iso2": "sb",
+      "flag": "🇸🇧"
+    },
+    {
+      "name": "Vanuatu",
+      "iso2": "vu",
+      "flag": "🇻🇺"
+    }
+  ],
+  "updatedAt": "2026-12-21T11:25:54.290Z"
+}

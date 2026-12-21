@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1289,
+  "nytId": 1416,
+  "date": "2026-12-21",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INFORMAL WORDS FOR FOOD",
+      "words": [
+        "GRUB",
+        "CHOW",
+        "NOSH",
+        "EATS"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A VIOLIN",
+      "words": [
+        "BRIDGE",
+        "NECK",
+        "STRINGS",
+        "PEGS"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "GYMNASTICS JUMPS",
+      "words": [
+        "STRADDLE",
+        "PIKE",
+        "SPLIT",
+        "TUCK"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ANIMALS THAT CAN PRECEDE THE WORD \"HOLE\"",
+      "words": [
+        "RABBIT",
+        "WORM",
+        "FOX",
+        "PIGEON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-21T11:25:55.424Z"
+}
