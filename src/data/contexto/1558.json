@@ -1,0 +1,23 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1558,
+  "date": "2026-12-24",
+  "answer": "reunion",
+  "lemma": "reunion",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The process or act of reuniting.",
+    "letters": 7,
+    "firstLetter": "R",
+    "nudge": "A planned event at which members of a dispersed group meet together."
+  },
+  "stats": {
+    "letters": 7,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "reunite",
+    "reunition"
+  ],
+  "updatedAt": "2026-12-24T11:06:19.298Z"
+}

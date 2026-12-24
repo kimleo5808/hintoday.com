@@ -1,0 +1,276 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3152,
+  "date": "2026-12-24",
+  "displayWeekday": "Thursday",
+  "nytId": 27877,
+  "editor": "Sam Ezersky",
+  "centerLetter": "e",
+  "outerLetters": [
+    "c",
+    "h",
+    "i",
+    "m",
+    "n",
+    "y"
+  ],
+  "validLetters": [
+    "e",
+    "c",
+    "h",
+    "i",
+    "m",
+    "n",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "chime",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A musical instrument producing a sound when struck, similar to a bell (e.g. a tubular metal bar) or actually a bell.…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "chimney",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "A vertical tube or hollow column used to emit environmentally polluting gaseous and solid matter (including but not…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "chyme",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The thick semifluid mass of partly digested food that is passed from the stomach to the duodenum.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "emcee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rapper.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "eminence",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Someone of high rank, reputation or social status.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "enemy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Someone who is hostile to, feels hatred towards, opposes the interests of, or intends injury to someone else.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "heinie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The buttocks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "heme",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The component of hemoglobin (and other hemoproteins) responsible for binding oxygen. It consists of an iron ion that…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hence",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "From here, from this place, away",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "henchmen",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A loyal and trusted follower or subordinate.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hymen",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A membrane which completely or partially occludes the vaginal opening in human females.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "icemen",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person who trades in ice.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "imminence",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The state or condition of being about to happen; imminent quality.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "innie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A navel that is formed of a hollow in the abdomen (as opposed to one that protrudes from the abdomen).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "meme",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any unit of cultural information, such as a practice or idea, that is transmitted verbally or by repeated action…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mice",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any small rodent of the genus Mus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mien",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Demeanor; facial expression or attitude, especially one which is intended by its bearer.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mime",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A form of acting without words; pantomime.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mince",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Finely chopped meat.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nene",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nice",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "niche",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "niece",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nine",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yecch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yech",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 27,
+  "totalPoints": 116,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-12-24T11:06:29.020Z"
+}

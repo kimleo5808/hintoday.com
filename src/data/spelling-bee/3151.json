@@ -1,0 +1,303 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3151,
+  "date": "2026-12-23",
+  "displayWeekday": "Wednesday",
+  "nytId": 27679,
+  "editor": "Sam Ezersky",
+  "centerLetter": "n",
+  "outerLetters": [
+    "o",
+    "t",
+    "b",
+    "h",
+    "i",
+    "l"
+  ],
+  "validLetters": [
+    "n",
+    "o",
+    "t",
+    "b",
+    "h",
+    "i",
+    "l"
+  ],
+  "answers": [
+    {
+      "word": "billion",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "billionth",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "biotin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "blin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "blini",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bobbin",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bonbon",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bonito",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bonobo",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "boon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hobnob",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "inhibit",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "inhibition",
+      "points": 10,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of inhibiting.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "into",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To or towards the inside of.",
+      "partOfSpeech": "preposition",
+      "definitionBase": null
+    },
+    {
+      "word": "lint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fine material made by scraping cotton or linen cloth; used for dressing wounds.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lion",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A big cat, Panthera leo, native to Africa, India and formerly much of Europe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The part of the body (of humans and quadrupeds) at each side of the backbone, between the ribs and hips",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An idler, a lout.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lotion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A low- to medium-viscosity topical preparation intended for application to unbroken skin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ninth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nonillion",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "noob",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(often pejorative) A newb or newbie; refers to the idea that someone is new to a game, concept, or idea; implying a…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "noon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "notion",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Mental apprehension of whatever may be known, thought, or imagined; idea, concept.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "onion",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A monocotyledonous plant (Allium cepa), allied to garlic, used as vegetable and spice.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "onto",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of a function) Assuming each of the values in its codomain; having its range equal to its codomain.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "thin",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A loss or tearing of paper from the back of a stamp, although not sufficient to create a complete hole.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tint",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toon",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 30,
+  "totalPoints": 126,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-24T11:06:37.968Z"
+}

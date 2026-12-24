@@ -1,0 +1,74 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1819,
+  "date": "2026-12-24",
+  "answer": "Bhutan",
+  "answerIso2": "bt",
+  "flag": "🇧🇹",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "firstLetter": "B",
+    "capital": "Thimphu"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Southern Asia",
+    "capital": "Thimphu",
+    "population": 754394,
+    "area": 38394,
+    "languages": [
+      "Dzongkha"
+    ],
+    "currencies": [
+      "Bhutanese ngultrum",
+      "Indian rupee"
+    ],
+    "neighbourCount": 2
+  },
+  "neighbours": [
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳"
+    },
+    {
+      "name": "India",
+      "iso2": "in",
+      "flag": "🇮🇳"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Afghanistan",
+      "iso2": "af",
+      "flag": "🇦🇫"
+    },
+    {
+      "name": "Bangladesh",
+      "iso2": "bd",
+      "flag": "🇧🇩"
+    },
+    {
+      "name": "Iran",
+      "iso2": "ir",
+      "flag": "🇮🇷"
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "lk",
+      "flag": "🇱🇰"
+    },
+    {
+      "name": "Maldives",
+      "iso2": "mv",
+      "flag": "🇲🇻"
+    },
+    {
+      "name": "Nepal",
+      "iso2": "np",
+      "flag": "🇳🇵"
+    }
+  ],
+  "updatedAt": "2026-12-24T11:06:21.260Z"
+}

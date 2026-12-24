@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1292,
+  "nytId": 1420,
+  "date": "2026-12-24",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "STRETCH OF TIME",
+      "words": [
+        "CHAPTER",
+        "PERIOD",
+        "STAGE",
+        "PHASE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS CALCULATED IN GEOMETRY",
+      "words": [
+        "VOLUME",
+        "AREA",
+        "ANGLE",
+        "LENGTH"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BREADMAKING VERBS",
+      "words": [
+        "SCORE",
+        "KNEAD",
+        "PROOF",
+        "BAKE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+      "words": [
+        "MASSAGE",
+        "CLOCKWISE",
+        "ULTRASOUND",
+        "INSPIRATIONAL"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-24T11:06:23.901Z"
+}

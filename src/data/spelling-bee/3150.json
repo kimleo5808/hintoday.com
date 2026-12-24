@@ -1,0 +1,321 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3150,
+  "date": "2026-12-22",
+  "displayWeekday": "Tuesday",
+  "nytId": 28068,
+  "editor": "Sam Ezersky",
+  "centerLetter": "i",
+  "outerLetters": [
+    "c",
+    "h",
+    "p",
+    "r",
+    "t",
+    "y"
+  ],
+  "validLetters": [
+    "i",
+    "c",
+    "h",
+    "p",
+    "r",
+    "t",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "chic",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chichi",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chip",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chippy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chirp",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chirpy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "chit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cirri",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "citric",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "city",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "critic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cryptic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hippy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "hitch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "itch",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "itchy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "itty",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pipit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pitch",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pitchy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pith",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The soft, spongy substance in the center of the stems of many plants and trees.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pithy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Concise and meaningful.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "pity",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A feeling of sympathy at the misfortune or suffering of someone or something.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pricy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Expensive, dear.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "pyrrhic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of or relating to Pyrrhus (319/318–272 BC), Greek general and statesman.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "rich",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To enrich.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "thirty",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A rack of thirty beers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tipi",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Alternative form of teepee",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tippy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A dandy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "trip",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A journey; an excursion or jaunt",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "trippy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Strange, similar to the effects of a hallucinogen.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "triptych",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "A picture or series of pictures painted on three tablets connected by hinges.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 32,
+  "totalPoints": 138,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-24T11:06:47.767Z"
+}

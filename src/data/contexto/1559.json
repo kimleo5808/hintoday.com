@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1559,
+  "date": "2026-12-25",
+  "answer": "carol",
+  "lemma": "carol",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A small closet or enclosure built against a window on the inner side, to sit in for study.",
+    "letters": 5,
+    "firstLetter": "C",
+    "nudge": "Hence, a partially partitioned space for studying or reading, often in a library."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-24T11:06:19.106Z"
+}
