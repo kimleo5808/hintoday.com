@@ -1,0 +1,418 @@
+{
+  "game": "mini-crossword",
+  "puzzleNumber": 4494,
+  "nytId": 24821,
+  "date": "2026-12-09",
+  "constructors": [
+    "Joel Fagliano"
+  ],
+  "editor": null,
+  "width": 6,
+  "height": 6,
+  "whiteCells": 29,
+  "blockCells": 7,
+  "cells": [
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "H",
+      "label": "1",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": "2",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": "3",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "4",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "P",
+      "label": "5",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "F",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "6",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "F",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": "7",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "K",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "8",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "C",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "9",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "K",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "Y",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "Y",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    }
+  ],
+  "across": [
+    {
+      "label": "1",
+      "direction": "Across",
+      "clue": "\"Curb Your Enthusiasm\" airer",
+      "answer": "HBO",
+      "length": 3,
+      "firstLetter": "H",
+      "pattern": "H _ O",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Across",
+      "clue": "Comedic send-up",
+      "answer": "SPOOF",
+      "length": 5,
+      "firstLetter": "S",
+      "pattern": "S _ _ _ F",
+      "clueType": "Straight",
+      "cells": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Across",
+      "clue": "Many, many",
+      "answer": "ALOTOF",
+      "length": 6,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ _ F",
+      "clueType": "Straight",
+      "cells": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Across",
+      "clue": "Fried potato pancakes",
+      "answer": "LATKES",
+      "length": 6,
+      "firstLetter": "L",
+      "pattern": "L _ _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "label": "8",
+      "direction": "Across",
+      "clue": "Performed on Broadway",
+      "answer": "ACTED",
+      "length": 5,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "label": "9",
+      "direction": "Across",
+      "clue": "Vodka brand in blue bottles",
+      "answer": "SKYY",
+      "length": 4,
+      "firstLetter": "S",
+      "pattern": "S _ _ Y",
+      "clueType": "Straight",
+      "cells": [
+        30,
+        31,
+        32,
+        33
+      ]
+    }
+  ],
+  "down": [
+    {
+      "label": "1",
+      "direction": "Down",
+      "clue": "Laptop shortcut",
+      "answer": "HOTKEY",
+      "length": 6,
+      "firstLetter": "H",
+      "pattern": "H _ _ _ _ Y",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        9,
+        15,
+        21,
+        27,
+        33
+      ]
+    },
+    {
+      "label": "2",
+      "direction": "Down",
+      "clue": "Reacted to a bad call, maybe",
+      "answer": "BOOED",
+      "length": 5,
+      "firstLetter": "B",
+      "pattern": "B _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        4,
+        10,
+        16,
+        22,
+        28
+      ]
+    },
+    {
+      "label": "3",
+      "direction": "Down",
+      "clue": "Turn-___ (causes of the ick)",
+      "answer": "OFFS",
+      "length": 4,
+      "firstLetter": "O",
+      "pattern": "O _ _ S",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        5,
+        11,
+        17,
+        23
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Down",
+      "clue": "Office messaging software",
+      "answer": "SLACK",
+      "length": 5,
+      "firstLetter": "S",
+      "pattern": "S _ _ _ K",
+      "clueType": "Straight",
+      "cells": [
+        7,
+        13,
+        19,
+        25,
+        31
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Down",
+      "clue": "#1 kind of training for kids?",
+      "answer": "POTTY",
+      "length": 5,
+      "firstLetter": "P",
+      "pattern": "P _ _ _ Y",
+      "clueType": "Wordplay",
+      "cells": [
+        8,
+        14,
+        20,
+        26,
+        32
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Down",
+      "clue": "\"Ah well, so it goes\"",
+      "answer": "ALAS",
+      "length": 4,
+      "firstLetter": "A",
+      "pattern": "A _ _ S",
+      "clueType": "Spoken phrase",
+      "cells": [
+        12,
+        18,
+        24,
+        30
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-25T02:28:35.898Z"
+}

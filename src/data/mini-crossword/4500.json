@@ -1,0 +1,331 @@
+{
+  "game": "mini-crossword",
+  "puzzleNumber": 4500,
+  "nytId": 24549,
+  "date": "2026-12-15",
+  "constructors": [
+    "Sam Ezersky"
+  ],
+  "editor": "Joel Fagliano",
+  "width": 5,
+  "height": 5,
+  "whiteCells": 23,
+  "blockCells": 2,
+  "cells": [
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": "1",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "2",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": "3",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": "4",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "5",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "6",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "P",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "7",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "8",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "P",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    }
+  ],
+  "across": [
+    {
+      "label": "1",
+      "direction": "Across",
+      "clue": "Repair, as socks",
+      "answer": "DARN",
+      "length": 4,
+      "firstLetter": "D",
+      "pattern": "D _ _ N",
+      "clueType": "Straight",
+      "cells": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Across",
+      "clue": "Leg bone that's connected to the fibula",
+      "answer": "TIBIA",
+      "length": 5,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ A",
+      "clueType": "Straight",
+      "cells": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Across",
+      "clue": "Change with the times",
+      "answer": "ADAPT",
+      "length": 5,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ T",
+      "clueType": "Straight",
+      "cells": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Across",
+      "clue": "Ziti shapes",
+      "answer": "TUBES",
+      "length": 5,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "label": "8",
+      "direction": "Across",
+      "clue": "Exchange some socks?",
+      "answer": "SPAR",
+      "length": 4,
+      "firstLetter": "S",
+      "pattern": "S _ _ R",
+      "clueType": "Wordplay",
+      "cells": [
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  ],
+  "down": [
+    {
+      "label": "1",
+      "direction": "Down",
+      "clue": "Made into a bun with bobby pins, perhaps",
+      "answer": "DIDUP",
+      "length": 5,
+      "firstLetter": "D",
+      "pattern": "D _ _ _ P",
+      "clueType": "Straight",
+      "cells": [
+        1,
+        6,
+        11,
+        16,
+        21
+      ]
+    },
+    {
+      "label": "2",
+      "direction": "Down",
+      "clue": "Addis ___ (capital of Ethiopia)",
+      "answer": "ABABA",
+      "length": 5,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ A",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        2,
+        7,
+        12,
+        17,
+        22
+      ]
+    },
+    {
+      "label": "3",
+      "direction": "Down",
+      "clue": "Like bananas that are more yellow than green",
+      "answer": "RIPER",
+      "length": 5,
+      "firstLetter": "R",
+      "pattern": "R _ _ _ R",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        8,
+        13,
+        18,
+        23
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Down",
+      "clue": "D.C. ballplayers",
+      "answer": "NATS",
+      "length": 4,
+      "firstLetter": "N",
+      "pattern": "N _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        4,
+        9,
+        14,
+        19
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Down",
+      "clue": "Ink-and-needle drawings, familiarly",
+      "answer": "TATS",
+      "length": 4,
+      "firstLetter": "T",
+      "pattern": "T _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        5,
+        10,
+        15,
+        20
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-25T02:28:50.909Z"
+}

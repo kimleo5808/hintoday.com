@@ -70,6 +70,16 @@ export const games: Game[] = [
     accent: '#a21caf',
   },
   {
+    slug: 'mini-crossword',
+    name: 'NYT Mini',
+    category: 'Word games',
+    descriptor: 'Crack the 5×5 daily crossword',
+    status: 'live',
+    href: '/nyt-mini-crossword-answers/',
+    icon: 'grid',
+    accent: '#181a20',
+  },
+  {
     slug: 'letter-boxed',
     name: 'Letter Boxed',
     category: 'Word games',
@@ -78,6 +88,16 @@ export const games: Game[] = [
     href: '/letter-boxed-answers/',
     icon: 'box',
     accent: '#334155',
+  },
+  {
+    slug: 'globle-capitals',
+    name: 'Globle Capitals',
+    category: 'Geography games',
+    descriptor: 'Find the mystery capital city',
+    status: 'live',
+    href: '/globle-capitals-answer-today/',
+    icon: 'globe',
+    accent: '#b91c1c',
   },
   {
     slug: 'globle',
@@ -150,6 +170,12 @@ export function gamesInCategory(category: Game['category']): Game[] {
  */
 export function findGameByPath(path: string): Game | undefined {
   const clean = path.endsWith('/') ? path : `${path}/`;
+  if (clean.startsWith('/nyt-mini-crossword-')) {
+    return liveGames.find((g) => g.slug === 'mini-crossword');
+  }
+  if (clean.startsWith('/nyt-pips-')) {
+    return liveGames.find((g) => g.slug === 'pips');
+  }
   return liveGames.find(
     (g) => clean === g.href || clean.startsWith(`/${g.slug}/`) || clean.startsWith(`/${g.slug}-`),
   );

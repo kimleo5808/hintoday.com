@@ -1,0 +1,336 @@
+{
+  "game": "mini-crossword",
+  "puzzleNumber": 4492,
+  "nytId": 24800,
+  "date": "2026-12-07",
+  "constructors": [
+    "Joel Fagliano"
+  ],
+  "editor": null,
+  "width": 5,
+  "height": 5,
+  "whiteCells": 24,
+  "blockCells": 1,
+  "cells": [
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": "1",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": "2",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "M",
+      "label": "3",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "4",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": "5",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "6",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "7",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "Y",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "C",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "K",
+      "label": "8",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "H",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "Y",
+      "label": null,
+      "type": 1
+    }
+  ],
+  "across": [
+    {
+      "label": "1",
+      "direction": "Across",
+      "clue": "Capital of Peru",
+      "answer": "LIMA",
+      "length": 4,
+      "firstLetter": "L",
+      "pattern": "L _ _ A",
+      "clueType": "Straight",
+      "cells": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Across",
+      "clue": "Former president with the memoir \"Promise Me, America\"",
+      "answer": "BIDEN",
+      "length": 5,
+      "firstLetter": "B",
+      "pattern": "B _ _ _ N",
+      "clueType": "Straight",
+      "cells": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Across",
+      "clue": "Cancel, as a mission",
+      "answer": "ABORT",
+      "length": 5,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ T",
+      "clueType": "Straight",
+      "cells": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Across",
+      "clue": "Aligns across multiple devices",
+      "answer": "SYNCS",
+      "length": 5,
+      "firstLetter": "S",
+      "pattern": "S _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "label": "8",
+      "direction": "Across",
+      "clue": "\"Saturday Night Live\" character who asks \"We talkin' tech?\"",
+      "answer": "KATHY",
+      "length": 5,
+      "firstLetter": "K",
+      "pattern": "K _ _ _ Y",
+      "clueType": "Spoken phrase",
+      "cells": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "down": [
+    {
+      "label": "1",
+      "direction": "Down",
+      "clue": "Egypt's neighbor",
+      "answer": "LIBYA",
+      "length": 5,
+      "firstLetter": "L",
+      "pattern": "L _ _ _ A",
+      "clueType": "Straight",
+      "cells": [
+        1,
+        6,
+        11,
+        16,
+        21
+      ]
+    },
+    {
+      "label": "2",
+      "direction": "Down",
+      "clue": "\"Not me!\"",
+      "answer": "IDONT",
+      "length": 5,
+      "firstLetter": "I",
+      "pattern": "I _ _ _ T",
+      "clueType": "Spoken phrase",
+      "cells": [
+        2,
+        7,
+        12,
+        17,
+        22
+      ]
+    },
+    {
+      "label": "3",
+      "direction": "Down",
+      "clue": "Branded sweatshirts and mugs, say",
+      "answer": "MERCH",
+      "length": 5,
+      "firstLetter": "M",
+      "pattern": "M _ _ _ H",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        8,
+        13,
+        18,
+        23
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Down",
+      "clue": "Unable to sit still",
+      "answer": "ANTSY",
+      "length": 5,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ Y",
+      "clueType": "Straight",
+      "cells": [
+        4,
+        9,
+        14,
+        19,
+        24
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Down",
+      "clue": "Lie out in the sun",
+      "answer": "BASK",
+      "length": 4,
+      "firstLetter": "B",
+      "pattern": "B _ _ K",
+      "clueType": "Straight",
+      "cells": [
+        5,
+        10,
+        15,
+        20
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-25T02:28:30.807Z"
+}

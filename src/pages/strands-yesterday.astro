@@ -1,0 +1,367 @@
+---
+// Yesterday's NYT Strands Answers — /strands-yesterday/
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StrandsBoard from '../components/StrandsBoard.astro';
+import FigSpangram from '../components/FigSpangram.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getYesterday, getToday, allPuzzles, formatLongDate } from '../lib/strands';
+
+const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 8);
+const path = '/strands-yesterday/';
+const site = 'https://hintoday.com';
+const pageUrl = `${site}${path}`;
+
+const shortDate = (iso: string) =>
+  new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(
+    new Date(`${iso}T00:00:00Z`),
+  );
+
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const sDate = puzzle ? shortDate(puzzle.date) : '';
+
+const title = puzzle
+  ? `Yesterday's Strands Answers (${sDate}) – Spangram & Grid`
+  : `Yesterday's NYT Strands Answers – Spangram & Board`;
+const description = puzzle
+  ? `Yesterday's NYT Strands answers for ${sDate} (theme "${puzzle.clue}"): the spangram ${puzzle.spangram}, all ${puzzle.themeWords.length} theme words, and the full solved board.`
+  : `Yesterday's NYT Strands answers, spangram, theme words, and complete solved board diagram.`;
+
+const faq = [
+  {
+    q: 'What were yesterday\'s NYT Strands answers?',
+    a: puzzle
+      ? `Yesterday's NYT Strands answers for ${longDate} (puzzle #${puzzle.puzzleNumber}, theme "${puzzle.clue}") featured the spangram ${puzzle.spangram} plus ${puzzle.themeWords.length} theme words: ${puzzle.themeWords.join(', ')}. The full solved 8×6 board is shown above.`
+      : 'Yesterday\'s solved board, spangram, and theme words appear at the top of this page.',
+  },
+  {
+    q: 'What was yesterday\'s Strands spangram?',
+    a: puzzle
+      ? `Yesterday's Strands spangram was ${puzzle.spangram} (${puzzle.spangram.length} letters), spanning opposite edges of the board to tie every theme word together under the clue "${puzzle.clue}".`
+      : 'Every daily Strands puzzle contains one yellow spangram connecting two opposite edges of the grid.',
+  },
+  {
+    q: 'Can you play yesterday\'s NYT Strands puzzle?',
+    a: 'The New York Times rotates Strands at local midnight and does not offer a built-in free archive for past boards. Checking yesterday\'s Strands answers and solved grid here on HinToday lets you verify missed words and see how the board was partitioned.',
+  },
+  {
+    q: 'Where are today\'s NYT Strands answers?',
+    a: `Today's Strands puzzle (#${today.puzzleNumber}, ${formatLongDate(today.date)}) is live on our Strands answers today page with spoiler-free progressive hints first.`,
+  },
+  {
+    q: 'How do you spot the spangram faster on future Strands boards?',
+    a: 'Look for a long word or compound phrase that literally explains the theme clue and stretches either top-to-bottom or left-to-right across the grid. Finding the spangram splits the board into isolated pockets that make the remaining theme words much easier to trace.',
+  },
+];
+
+const articleLd = puzzle && {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Yesterday's Strands Answers – ${longDate} (#${puzzle.puzzleNumber})`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: pageUrl,
+  publisher: { '@type': 'Organization', name: 'HinToday', url: `${site}/` },
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Strands Answers Today', item: `${site}/strands-answers-today/` },
+    { '@type': 'ListItem', position: 3, name: 'Yesterday', item: pageUrl },
+  ],
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="yesterday's strands answers, strands yesterday, nyt strands yesterday spangram, previous strands answers"
+>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span>
+    <a href="/strands-answers-today/">Strands</a> <span>›</span>
+    <span class="here">Yesterday</span>
+  </nav>
+
+  <article>
+    <header class="masthead">
+      <div class="mh-top">
+        <h1>Yesterday's NYT Strands Answers</h1>
+        {
+          puzzle && (
+            <p class="mh-pill">
+              <span>{longDate}</span>
+              <span>·</span>
+              <span>#{puzzle.puzzleNumber}</span>
+              <span>·</span>
+              <span>{puzzle.themeWords.length + 1} words</span>
+            </p>
+          )
+        }
+      </div>
+      <p class="mh-lead">
+        {
+          puzzle ? (
+            <>
+              Complete solved 8×6 board, yellow spangram, and every theme word for yesterday's Strands (
+              {sDate}). Need today's spoiler-free clues instead?{' '}
+              <a href="/strands-answers-today/">Open today's Strands answers</a> or browse the{' '}
+              <a href="/strands/archive/">full Strands archive</a>.
+            </>
+          ) : (
+            <>
+              Yesterday's board is unavailable. <a href="/strands-answers-today/">See today's Strands answers</a>.
+            </>
+          )
+        }
+      </p>
+    </header>
+
+    {
+      puzzle && (
+        <section class="desk" aria-label="Yesterday's solved Strands board and answers">
+          <div class="board-col">
+            <div class="board-card">
+              <p class="board-clue">Theme clue: <strong>&ldquo;{puzzle.clue}&rdquo;</strong></p>
+              <StrandsBoard puzzle={puzzle} solved={true} size={310} />
+            </div>
+          </div>
+
+          <div class="words-col">
+            <div class="panel spangram-panel">
+              <span class="p-kicker">Spangram</span>
+              <p class="spangram-word">{puzzle.spangram}</p>
+              <p class="p-sub">
+                {puzzle.spangram.length} letters · spans {puzzle.spangramEdges.join(' to ') || 'opposite edges'}
+              </p>
+            </div>
+
+            <div class="panel">
+              <div class="p-head">
+                <h2>Theme Words ({puzzle.themeWords.length})</h2>
+                <span class="p-count">100% of grid covered</span>
+              </div>
+              <ul class="word-chips">
+                {puzzle.themeWords.map((w) => (
+                  <li>
+                    <strong>{w}</strong>
+                    <span>{w.length} letters</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div class="quick-links">
+              <a class="qlink" href="/strands-answers-today/">Today's Strands (#{today.puzzleNumber})</a>
+              <a class="qlink" href="/strands/archive/">Browse Strands archive ({allPuzzles().length} days)</a>
+            </div>
+          </div>
+        </section>
+      )
+    }
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>Yesterday's Strands recap &amp; strategy</span></div>
+
+    <div class="guide-stack">
+      {
+        puzzle && (
+          <section class="guide">
+            <h2>How Yesterday's Strands Board Fit Together</h2>
+            <p>
+              Yesterday's NYT Strands answers for {longDate} revolved around the official clue{' '}
+              <strong>&ldquo;{puzzle.clue}&rdquo;</strong>. Every single letter in the 48-square grid
+              belonged to either the yellow spangram <strong>{puzzle.spangram}</strong> or one of the{' '}
+              {puzzle.themeWords.length} blue theme words ({puzzle.themeWords.join(', ')}), with zero
+              leftover or overlapping tiles.
+            </p>
+            <p>
+              Behind the scenes, yesterday's board also accepted {puzzle.hintWordCount} valid
+              non-theme dictionary words of four or more letters — every three of those unlocked an
+              in-game hint highlight. Seeing the completed paths above makes it easy to spot why one
+              tight corner or diagonal turn may have held up your solve.
+            </p>
+          </section>
+        )
+      }
+
+      <section class="guide">
+        <h2>Why Reviewing Yesterday's Strands Answers Sharpens Pattern Recognition</h2>
+        <p>
+          Unlike classic word searches where words only travel in straight lines, NYT Strands paths
+          can bend in all eight directions — up, down, left, right, and diagonally — without crossing
+          themselves. Reviewing yesterday's Strands answers on a drawn board trains your eye to spot
+          common NYT editor habits faster than reading a plain word list ever can.
+        </p>
+        <FigSpangram />
+        <ul class="guide-list">
+          <li>
+            <strong>Watch how the spangram partitions the grid.</strong> Because the spangram must
+            touch two opposite edges, it almost always divides the 8×6 rectangle into two clean halves.
+            Once you trace it, remaining theme words can never cross that yellow boundary.
+          </li>
+          <li>
+            <strong>Spot suffix clusters in corners.</strong> Endings like <code>-ING</code>,{' '}
+            <code>-TION</code>, <code>-ER</code>, and <code>-ED</code> frequently anchor the bottom
+            or right edges of a Strands grid. Locking a corner first shrinks the central tangle.
+          </li>
+          <li>
+            <strong>Decode figurative theme clues.</strong> Many Strands clues use idioms or double
+            meanings rather than literal categories. Checking how yesterday's clue mapped to its
+            spangram helps you recognize the editor's wordplay tone tomorrow.
+          </li>
+        </ul>
+      </section>
+
+      <section class="guide">
+        <h2>Recent NYT Strands Themes and Spangrams</h2>
+        <p>
+          Missed more than one day this week? Here are the latest editions recorded on HinToday, or
+          jump to our <a href="/strands/archive/">complete Strands archive</a> for every past theme
+          and spangram grouped by month:
+        </p>
+        <ul class="recent-list">
+          {
+            recent.map((r, i) => (
+              <li>
+                <span class="rec-date">
+                  {i === 0 ? (
+                    <a href="/strands-answers-today/">{formatLongDate(r.date)} (Today)</a>
+                  ) : (
+                    formatLongDate(r.date)
+                  )}
+                </span>
+                <span class="rec-meta">
+                  &ldquo;{r.clue}&rdquo; · {i === 0 ? 'Spoiler hidden' : r.spangram}
+                </span>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section class="guide">
+        <h2>More Daily NYT Puzzle Answers on HinToday</h2>
+        <p>
+          Keep your morning puzzle routine in one place with spoiler-free hints and yesterday recaps
+          for <a href="/nyt-mini-crossword-answers/">NYT Mini Crossword</a>,{' '}
+          <a href="/connections-answer-today/">NYT Connections</a>,{' '}
+          <a href="/spelling-bee-answers-today/">NYT Spelling Bee</a>,{' '}
+          <a href="/letter-boxed-answers/">Letter Boxed</a>, and{' '}
+          <a href="/nyt-pips-hints/">NYT Pips</a>.
+        </p>
+      </section>
+
+      <section class="guide">
+        <h2>Managing the 3-Word Hint Economy Without Losing Momentum</h2>
+        <p>
+          Every valid non-theme word of four or more letters fills one third of the in-game hint
+          meter, and once you bank three filler words the button illuminates the letters of an
+          unfound theme answer. Studying yesterday's completed board shows when spending a hint pays
+          off most: if the grid has two unfound entries entangled in the middle, burning three easy
+          plurals or past-tense verbs to reveal one boundary immediately isolates the remaining path.
+        </p>
+        <p>
+          Another subtle trick visible on past solved grids is watching for isolated high-value
+          consonants like <code>K</code>, <code>V</code>, <code>X</code>, <code>Y</code>, or{' '}
+          <code>Z</code>. Because zero filler letters exist on an 8×6 Strands board, any rare letter
+          must belong to an actual answer. Tracing outward from that letter through its eight
+          adjacent neighbors almost always exposes a theme word or the yellow spangram faster than
+          scanning row by row.
+        </p>
+      </section>
+
+      <section class="guide faq">
+        <h2>Yesterday's Strands Answers FAQ</h2>
+        <div class="faq-list">
+          {
+            faq.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <div class="faq-body">{f.a}</div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .masthead { margin: 0.7rem 0 0.9rem; padding-bottom: 0.85rem; border-bottom: 2px solid var(--fg); }
+    .mh-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
+    .masthead h1 { margin: 0; font-size: clamp(1.65rem, 3.6vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; }
+    .mh-pill { margin: 0; display: inline-flex; gap: 0.45rem; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); padding: 0.28rem 0.72rem; border-radius: 980px; }
+    .mh-lead { margin: 0.45rem 0 0; font-size: 0.98rem; color: var(--muted); max-width: 68ch; }
+
+    .desk { display: grid; grid-template-columns: 344px minmax(0, 1fr); gap: 1.25rem; align-items: start; margin: 1rem 0 1.4rem; }
+    .board-card { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 16px; padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+    .board-clue { margin: 0; font-size: 0.95rem; color: var(--muted); text-align: center; }
+    .board-clue strong { color: var(--fg); }
+
+    .words-col { display: grid; gap: 1rem; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.15rem; }
+    .spangram-panel { border-left: 4px solid #d97706; background: color-mix(in srgb, #f59e0b 7%, var(--card)); }
+    .p-kicker { font-size: 0.74rem; font-weight: 700; color: #b45309; }
+    .spangram-word { margin: 0.2rem 0 0.25rem; font-family: var(--font-mono); font-size: 1.7rem; font-weight: 800; letter-spacing: 0.06em; color: var(--fg); }
+    .p-sub { margin: 0; font-size: 0.88rem; color: var(--muted); }
+    .p-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.75rem; }
+    .p-head h2 { margin: 0; font-size: 1.05rem; }
+    .p-count { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
+    .word-chips { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.55rem; }
+    .word-chips li { display: flex; justify-content: space-between; align-items: baseline; gap: 0.4rem; padding: 0.55rem 0.75rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--line); }
+    .word-chips strong { font-family: var(--font-mono); font-size: 0.94rem; letter-spacing: 0.04em; }
+    .word-chips span { font-size: 0.76rem; color: var(--muted); }
+
+    .quick-links { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .qlink { font-weight: 700; font-size: 0.9rem; padding: 0.6rem 1rem; border-radius: 980px; border: 1px solid var(--line); background: var(--card); color: var(--brand); }
+    .qlink:hover { text-decoration: none; border-color: var(--brand); background: var(--bg-soft); }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.5rem 0 1.7rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
+
+    .guide-stack { max-width: 780px; }
+    .guide { margin: 0 0 2.2rem; }
+    .guide h2 { margin: 0 0 0.7rem; font-size: clamp(1.3rem, 2.8vw, 1.62rem); }
+    .guide p { margin: 0 0 0.9rem; line-height: 1.7; }
+    .guide code { font-family: var(--font-mono); font-size: 0.88em; background: var(--bg-soft); border: 1px solid var(--line); padding: 0.08rem 0.35rem; border-radius: 4px; }
+    .guide-list { padding-left: 1.25rem; }
+    .guide-list li { margin: 0.5rem 0; line-height: 1.65; }
+
+    .recent-list { list-style: none; margin: 0.9rem 0 0; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; }
+    .recent-list li { display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; padding: 0.7rem 1rem; font-size: 0.92rem; }
+    .recent-list li + li { border-top: 1px solid var(--line); }
+    .rec-date { font-weight: 700; }
+    .rec-meta { font-family: var(--font-mono); font-size: 0.82rem; color: var(--muted); }
+
+    .faq-list { display: grid; gap: 0.65rem; }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 0.95rem 1.1rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.1rem 1rem; color: var(--muted); line-height: 1.65; }
+
+    @media (max-width: 820px) { .desk { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>

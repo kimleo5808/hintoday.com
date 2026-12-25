@@ -1,0 +1,555 @@
+{
+  "game": "mini-crossword",
+  "puzzleNumber": 4490,
+  "nytId": 24776,
+  "date": "2026-12-05",
+  "constructors": [
+    "Joel Fagliano"
+  ],
+  "editor": null,
+  "width": 7,
+  "height": 7,
+  "whiteCells": 39,
+  "blockCells": 10,
+  "cells": [
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": "1",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": "2",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "3",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "M",
+      "label": "4",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "5",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "6",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "H",
+      "label": "7",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "H",
+      "label": "8",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "Y",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": "9",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": "10",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": "11",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "12",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": "13",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "C",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "14",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "M",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "Y",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    }
+  ],
+  "across": [
+    {
+      "label": "1",
+      "direction": "Across",
+      "clue": "White House couple of the early 2010s",
+      "answer": "OBAMAS",
+      "length": 6,
+      "firstLetter": "O",
+      "pattern": "O _ _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Across",
+      "clue": "Capital of Montana",
+      "answer": "HELENA",
+      "length": 6,
+      "firstLetter": "H",
+      "pattern": "H _ _ _ _ A",
+      "clueType": "Straight",
+      "cells": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "label": "8",
+      "direction": "Across",
+      "clue": "Working arrangement that splits remote and in-person",
+      "answer": "HYBRID",
+      "length": 6,
+      "firstLetter": "H",
+      "pattern": "H _ _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "label": "9",
+      "direction": "Across",
+      "clue": "Rowboat paddle",
+      "answer": "OAR",
+      "length": 3,
+      "firstLetter": "O",
+      "pattern": "O _ R",
+      "clueType": "Straight",
+      "cells": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "label": "10",
+      "direction": "Across",
+      "clue": "Narcissistic bar owner on \"It's Always Sunny in Philadelphia\"",
+      "answer": "DENNIS",
+      "length": 6,
+      "firstLetter": "D",
+      "pattern": "D _ _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "label": "13",
+      "direction": "Across",
+      "clue": "Kind of injustice written about in James Baldwin's \"The Fire Next Time\"",
+      "answer": "RACIAL",
+      "length": 6,
+      "firstLetter": "R",
+      "pattern": "R _ _ _ _ L",
+      "clueType": "Straight",
+      "cells": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "label": "14",
+      "direction": "Across",
+      "clue": "Like sauna rooms",
+      "answer": "STEAMY",
+      "length": 6,
+      "firstLetter": "S",
+      "pattern": "S _ _ _ _ Y",
+      "clueType": "Straight",
+      "cells": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    }
+  ],
+  "down": [
+    {
+      "label": "1",
+      "direction": "Down",
+      "clue": "\"Now I get it!\"",
+      "answer": "OHH",
+      "length": 3,
+      "firstLetter": "O",
+      "pattern": "O _ H",
+      "clueType": "Spoken phrase",
+      "cells": [
+        1,
+        8,
+        15
+      ]
+    },
+    {
+      "label": "2",
+      "direction": "Down",
+      "clue": "\"Cowboy Carter\" singer",
+      "answer": "BEYONCE",
+      "length": 7,
+      "firstLetter": "B",
+      "pattern": "B _ _ _ _ _ E",
+      "clueType": "Straight",
+      "cells": [
+        2,
+        9,
+        16,
+        23,
+        30,
+        37,
+        44
+      ]
+    },
+    {
+      "label": "3",
+      "direction": "Down",
+      "clue": "Country that's west of North Macedonia",
+      "answer": "ALBANIA",
+      "length": 7,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ _ _ A",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        10,
+        17,
+        24,
+        31,
+        38,
+        45
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Down",
+      "clue": "___-Webster",
+      "answer": "MERRIAM",
+      "length": 7,
+      "firstLetter": "M",
+      "pattern": "M _ _ _ _ _ M",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        4,
+        11,
+        18,
+        25,
+        32,
+        39,
+        46
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Down",
+      "clue": "If you take it away, a Midi becomes mid",
+      "answer": "ANI",
+      "length": 3,
+      "firstLetter": "A",
+      "pattern": "A _ I",
+      "clueType": "Straight",
+      "cells": [
+        5,
+        12,
+        19
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Down",
+      "clue": "Feeling blue",
+      "answer": "SAD",
+      "length": 3,
+      "firstLetter": "S",
+      "pattern": "S _ D",
+      "clueType": "Straight",
+      "cells": [
+        6,
+        13,
+        20
+      ]
+    },
+    {
+      "label": "10",
+      "direction": "Down",
+      "clue": "Medical professionals: Abbr.",
+      "answer": "DRS",
+      "length": 3,
+      "firstLetter": "D",
+      "pattern": "D _ S",
+      "clueType": "Straight",
+      "cells": [
+        28,
+        35,
+        42
+      ]
+    },
+    {
+      "label": "11",
+      "direction": "Down",
+      "clue": "What's perfectly safe to do before swimming, despite the common misconception",
+      "answer": "EAT",
+      "length": 3,
+      "firstLetter": "E",
+      "pattern": "E _ T",
+      "clueType": "Straight",
+      "cells": [
+        29,
+        36,
+        43
+      ]
+    },
+    {
+      "label": "12",
+      "direction": "Down",
+      "clue": "Mischievous",
+      "answer": "SLY",
+      "length": 3,
+      "firstLetter": "S",
+      "pattern": "S _ Y",
+      "clueType": "Straight",
+      "cells": [
+        33,
+        40,
+        47
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-25T02:28:26.280Z"
+}

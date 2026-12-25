@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-labelledby="t2 d2">
+  <title id="t2">NYT Mini Crossword Weekly Release Schedule and Grid Size</title>
+  <desc id="d2">Comparison of NYT Mini Crossword release times: 10 PM ET for Sunday through Friday 5 by 5 grids, and 6 PM ET for the larger Saturday 7 by 7 grid.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .title { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #16181d; }
+      .sub { font: 500 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #5c6375; }
+      .day { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #16181d; text-anchor: middle; }
+      .size { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-anchor: middle; }
+      .time { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="880" height="300" rx="18" class="bg"/>
+  <rect x="1" y="1" width="878" height="298" rx="17" fill="none" stroke="#e4e8f0" stroke-width="2"/>
+
+  <text x="36" y="42" class="title">NYT Mini Release Rhythm: 5 × 5 Weekdays vs. 7 × 7 Saturday</text>
+  <text x="36" y="65" class="sub">Each puzzle unlocks the evening before its print date (Eastern Time). Saturday expands to a bigger grid.</text>
+
+  <!-- 7 Day Columns -->
+  <!-- Sun to Fri -->
+  <g transform="translate(36, 92)">
+    <!-- Sun -->
+    <g transform="translate(0, 0)">
+      <rect width="106" height="168" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+      <text x="53" y="28" class="day">Sun</text>
+      <rect x="28" y="44" width="50" height="50" rx="4" fill="#ffffff" stroke="#181a20" stroke-width="1.8"/>
+      <path d="M38 44v50 M48 44v50 M58 44v50 M68 44v50 M28 54h50 M28 64h50 M28 74h50 M28 84h50" stroke="#cbd3e3" stroke-width="1"/>
+      <rect x="28" y="44" width="10" height="10" fill="#181a20"/>
+      <rect x="68" y="84" width="10" height="10" fill="#181a20"/>
+      <text x="53" y="118" class="size" fill="#1476cf">5 × 5</text>
+      <text x="53" y="142" class="time" fill="#5c6375">10 PM ET</text>
+      <text x="53" y="157" class="time" fill="#8b93a6">(Sat night)</text>
+    </g>
+
+    <!-- Mon -->
+    <g transform="translate(116, 0)">
+      <rect width="106" height="168" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+      <text x="53" y="28" class="day">Mon</text>
+      <rect x="28" y="44" width="50" height="50" rx="4" fill="#ffffff" stroke="#181a20" stroke-width="1.8"/>
+      <path d="M38 44v50 M48 44v50 M58 44v50 M68 44v50 M28 54h50 M28 64h50 M28 74h50 M28 84h50" stroke="#cbd3e3" stroke-width="1"/>
+      <rect x="68" y="44" width="10" height="10" fill="#181a20"/>
+      <rect x="28" y="84" width="10" height="10" fill="#181a20"/>
+      <text x="53" y="118" class="size" fill="#1476cf">5 × 5</text>
+      <text x="53" y="142" class="time" fill="#5c6375">10 PM ET</text>
+      <text x="53" y="157" class="time" fill="#8b93a6">(Sun night)</text>
+    </g>
+
+    <!-- Tue -->
+    <g transform="translate(232, 0)">
+      <rect width="106" height="168" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+      <text x="53" y="28" class="day">Tue</text>
+      <rect x="28" y="44" width="50" height="50" rx="4" fill="#ffffff" stroke="#181a20" stroke-width="1.8"/>
+      <path d="M38 44v50 M48 44v50 M58 44v50 M68 44v50 M28 54h50 M28 64h50 M28 74h50 M28 84h50" stroke="#cbd3e3" stroke-width="1"/>
+      <rect x="28" y="44" width="10" height="10" fill="#181a20"/>
+      <rect x="68" y="44" width="10" height="10" fill="#181a20"/>
+      <text x="53" y="118" class="size" fill="#1476cf">5 × 5</text>
+      <text x="53" y="142" class="time" fill="#5c6375">10 PM ET</text>
+      <text x="53" y="157" class="time" fill="#8b93a6">(Mon night)</text>
+    </g>
+
+    <!-- Wed -->
+    <g transform="translate(348, 0)">
+      <rect width="106" height="168" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+      <text x="53" y="28" class="day">Wed</text>
+      <rect x="28" y="44" width="50" height="50" rx="4" fill="#ffffff" stroke="#181a20" stroke-width="1.8"/>
+      <path d="M38 44v50 M48 44v50 M58 44v50 M68 44v50 M28 54h50 M28 64h50 M28 74h50 M28 84h50" stroke="#cbd3e3" stroke-width="1"/>
+      <rect x="28" y="84" width="10" height="10" fill="#181a20"/>
+      <rect x="68" y="84" width="10" height="10" fill="#181a20"/>
+      <text x="53" y="118" class="size" fill="#1476cf">5 × 5</text>
+      <text x="53" y="142" class="time" fill="#5c6375">10 PM ET</text>
+      <text x="53" y="157" class="time" fill="#8b93a6">(Tue night)</text>
+    </g>
+
+    <!-- Thu -->
+    <g transform="translate(464, 0)">
+      <rect width="106" height="168" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+      <text x="53" y="28" class="day">Thu</text>
+      <rect x="28" y="44" width="50" height="50" rx="4" fill="#ffffff" stroke="#181a20" stroke-width="1.8"/>
+      <path d="M38 44v50 M48 44v50 M58 44v50 M68 44v50 M28 54h50 M28 64h50 M28 74h50 M28 84h50" stroke="#cbd3e3" stroke-width="1"/>
+      <rect x="28" y="44" width="10" height="10" fill="#181a20"/>
+      <rect x="68" y="84" width="10" height="10" fill="#181a20"/>
+      <text x="53" y="118" class="size" fill="#1476cf">5 × 5</text>
+      <text x="53" y="142" class="time" fill="#5c6375">10 PM ET</text>
+      <text x="53" y="157" class="time" fill="#8b93a6">(Wed night)</text>
+    </g>
+
+    <!-- Fri -->
+    <g transform="translate(580, 0)">
+      <rect width="106" height="168" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+      <text x="53" y="28" class="day">Fri</text>
+      <rect x="28" y="44" width="50" height="50" rx="4" fill="#ffffff" stroke="#181a20" stroke-width="1.8"/>
+      <path d="M38 44v50 M48 44v50 M58 44v50 M68 44v50 M28 54h50 M28 64h50 M28 74h50 M28 84h50" stroke="#cbd3e3" stroke-width="1"/>
+      <rect x="68" y="44" width="10" height="10" fill="#181a20"/>
+      <rect x="28" y="84" width="10" height="10" fill="#181a20"/>
+      <text x="53" y="118" class="size" fill="#1476cf">5 × 5</text>
+      <text x="53" y="142" class="time" fill="#5c6375">10 PM ET</text>
+      <text x="53" y="157" class="time" fill="#8b93a6">(Thu night)</text>
+    </g>
+
+    <!-- Sat (Highlighted 7x7 Bigger Grid) -->
+    <g transform="translate(696, 0)">
+      <rect width="112" height="168" rx="12" fill="#e8f3fe" stroke="#1476cf" stroke-width="2"/>
+      <text x="56" y="28" class="day" fill="#0d4f94">Saturday</text>
+      <rect x="28" y="40" width="56" height="56" rx="4" fill="#ffffff" stroke="#1476cf" stroke-width="2"/>
+      <path d="M36 40v56 M44 40v56 M52 40v56 M60 40v56 M68 40v56 M76 40v56 M28 48h56 M28 56h56 M28 64h56 M28 72h56 M28 80h56 M28 88h56" stroke="#b9d6f7" stroke-width="1"/>
+      <rect x="28" y="40" width="8" height="8" fill="#1476cf"/>
+      <rect x="36" y="40" width="8" height="8" fill="#1476cf"/>
+      <rect x="68" y="88" width="8" height="8" fill="#1476cf"/>
+      <rect x="76" y="88" width="8" height="8" fill="#1476cf"/>
+      <text x="56" y="118" class="size" fill="#0d4f94">7 × 7</text>
+      <text x="56" y="142" class="time" fill="#1476cf">6 PM ET</text>
+      <text x="56" y="157" class="time" fill="#1476cf">(Fri evening)</text>
+    </g>
+  </g>
+</svg>

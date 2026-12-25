@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="tgc dgc">
+  <title id="tgc">Globle Capitals Distance Heat Scale and Triangulation Guide</title>
+  <desc id="dgc">Diagram showing how Globle Capitals colors capital-city guesses from cool cream to deep crimson as distance shrinks toward zero kilometers.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .h { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #16181d; }
+      .sub { font: 500 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #5c6375; }
+      .lbl { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; text-anchor: middle; }
+      .km { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5c6375; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="880" height="280" rx="18" class="bg"/>
+  <rect x="1" y="1" width="878" height="278" rx="17" fill="none" stroke="#e4e8f0" stroke-width="2"/>
+
+  <text x="36" y="42" class="h">How Globle: Capitals Heat Rings Narrow the Map</text>
+  <text x="36" y="65" class="sub">Every guess lights up its country by distance to the mystery capital. Three spaced guesses triangulate the exact region.</text>
+
+  <!-- 5 heat blocks -->
+  <g transform="translate(36, 94)">
+    <rect x="0"   y="0" width="152" height="72" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="76"  y="32" class="lbl" fill="#92400e">Cold</text>
+    <text x="76"  y="54" class="km">&gt; 8,000 km</text>
+
+    <rect x="164" y="0" width="152" height="72" rx="10" fill="#fed7aa" stroke="#ea580c" stroke-width="1.2"/>
+    <text x="240" y="32" class="lbl" fill="#9a3412">Cool</text>
+    <text x="240" y="54" class="km">4,000–8,000 km</text>
+
+    <rect x="328" y="0" width="152" height="72" rx="10" fill="#fdba74" stroke="#dc2626" stroke-width="1.2"/>
+    <text x="404" y="32" class="lbl" fill="#7c2d12">Warm</text>
+    <text x="404" y="54" class="km">1,500–4,000 km</text>
+
+    <rect x="492" y="0" width="152" height="72" rx="10" fill="#f87171" stroke="#b91c1c" stroke-width="1.4"/>
+    <text x="568" y="32" class="lbl" fill="#ffffff">Hot</text>
+    <text x="568" y="54" class="km" style="fill:#fee2e2">400–1,500 km</text>
+
+    <rect x="656" y="0" width="152" height="72" rx="10" fill="#991b1b" stroke="#7f1d1d" stroke-width="1.6"/>
+    <text x="732" y="32" class="lbl" fill="#ffffff">Mystery Capital</text>
+    <text x="732" y="54" class="km" style="fill:#fecaca">0 km (Answer)</text>
+  </g>
+
+  <!-- Triangulation footer -->
+  <g transform="translate(36, 194)">
+    <rect width="808" height="58" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+    <text x="20" y="25" class="sub" style="fill:#16181d;font-weight:700">Triangulation rule of thumb:</text>
+    <text x="20" y="45" class="sub">Start with three widely spaced anchors (e.g., Cairo, Tokyo, Lima), then pivot immediately into the warmest continent's capital cluster.</text>
+  </g>
+</svg>

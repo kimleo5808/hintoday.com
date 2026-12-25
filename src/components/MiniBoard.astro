@@ -1,0 +1,171 @@
+---
+// Dynamic SVG crossword grid for NYT Mini Crossword (supports 5x5 and Saturday 7x7).
+// Renders crisp ink-on-paper geometry with zero external assets.
+// When `solved={false}`, white squares stay blank and highlight interactively when
+// a reader opens a clue in MiniWorkbench.
+import type { MiniPuzzle } from '../lib/mini-crossword';
+
+export interface Props {
+  puzzle: MiniPuzzle;
+  solved?: boolean;
+  id?: string;
+  caption?: string;
+}
+
+const { puzzle, solved = false, id, caption } = Astro.props;
+const cellSize = puzzle.width >= 7 ? 46 : 62;
+const pad = 2;
+const boardW = puzzle.width * cellSize;
+const boardH = puzzle.height * cellSize;
+const viewW = boardW + pad * 2;
+const viewH = boardH + pad * 2;
+const numFont = puzzle.width >= 7 ? 10 : 12;
+const letterFont = puzzle.width >= 7 ? 21 : 29;
+---
+
+<figure class="mini-board-wrap" id={id}>
+  <svg
+    class:list={['mini-board', { solved }]}
+    viewBox={`0 0 ${viewW} ${viewH}`}
+    width={viewW}
+    height={viewH}
+    role="img"
+    aria-label={
+      solved
+        ? `Solved ${puzzle.width} by ${puzzle.height} NYT Mini Crossword grid for ${puzzle.date}`
+        : `Blank ${puzzle.width} by ${puzzle.height} NYT Mini Crossword grid for ${puzzle.date}`
+    }
+  >
+    <g transform={`translate(${pad}, ${pad})`}>
+      {
+        puzzle.cells.map((cell, idx) => {
+          const col = idx % puzzle.width;
+          const row = Math.floor(idx / puzzle.width);
+          const x = col * cellSize;
+          const y = row * cellSize;
+          return (
+            <g class={cell.block ? 'mc-cell is-block' : 'mc-cell is-letter'} data-cell={idx}>
+              <rect x={x} y={y} width={cellSize} height={cellSize} />
+              {!cell.block && cell.label && (
+                <text
+                  class="mc-num"
+                  x={x + (puzzle.width >= 7 ? 4 : 6)}
+                  y={y + (puzzle.width >= 7 ? 12 : 15)}
+                  font-size={numFont}
+                >
+                  {cell.label}
+                </text>
+              )}
+              {!cell.block && solved && cell.answer && (
+                <text
+                  class="mc-letter"
+                  x={x + cellSize / 2}
+                  y={y + cellSize * 0.72}
+                  font-size={letterFont}
+                >
+                  {cell.answer}
+                </text>
+              )}
+            </g>
+          );
+        })
+      }
+      <rect class="mc-frame" x="0" y="0" width={boardW} height={boardH} />
+    </g>
+  </svg>
+  {caption && <figcaption class="mini-board-cap">{caption}</figcaption>}
+</figure>
+
+<style>
+  .mini-board-wrap {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .mini-board {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 6px;
+    background: #ffffff;
+  }
+  .mc-cell.is-letter rect {
+    fill: #ffffff;
+    stroke: #242833;
+    stroke-width: 1.6;
+    transition: fill 0.14s ease;
+  }
+  .mc-cell.is-block rect {
+    fill: #181a20;
+    stroke: #181a20;
+    stroke-width: 1.6;
+  }
+  .mc-cell.is-active rect {
+    fill: #dcebff;
+  }
+  .mc-cell.is-solved-highlight rect {
+    fill: #dcf5e6;
+  }
+  .mc-frame {
+    fill: none;
+    stroke: #181a20;
+    stroke-width: 3;
+    pointer-events: none;
+  }
+  .mc-num {
+    font-family: var(--font);
+    font-weight: 700;
+    fill: #4b5263;
+    user-select: none;
+  }
+  .mc-letter {
+    font-family: var(--font);
+    font-weight: 800;
+    fill: #16181d;
+    text-anchor: middle;
+    user-select: none;
+  }
+  .mini-board.solved .mc-letter {
+    fill: #0c7a3b;
+  }
+  .mini-board-cap {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .mini-board {
+      background: #14171f;
+    }
+    .mc-cell.is-letter rect {
+      fill: #1c202c;
+      stroke: #464d61;
+    }
+    .mc-cell.is-block rect {
+      fill: #07080c;
+      stroke: #07080c;
+    }
+    .mc-cell.is-active rect {
+      fill: #19385d;
+    }
+    .mc-cell.is-solved-highlight rect {
+      fill: #133824;
+    }
+    .mc-frame {
+      stroke: #606982;
+    }
+    .mc-num {
+      fill: #9aa3b8;
+    }
+    .mc-letter {
+      fill: #eef0f6;
+    }
+    .mini-board.solved .mc-letter {
+      fill: #4ce08a;
+    }
+  }
+</style>

@@ -1,0 +1,339 @@
+---
+// Yesterday's NYT Spelling Bee Answers — /spelling-bee-yesterday/
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BeeHive from '../components/BeeHive.astro';
+import BeeAnswers from '../components/BeeAnswers.astro';
+import FigBeeRanks from '../components/FigBeeRanks.astro';
+import AdSlot from '../components/AdSlot.astro';
+import {
+  getYesterday,
+  getToday,
+  allPuzzles,
+  formatLongDate,
+  pangrams,
+  ranks,
+  geniusPoints,
+  hiveLetters,
+} from '../lib/spelling-bee';
+
+const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 8);
+const path = '/spelling-bee-yesterday/';
+const site = 'https://hintoday.com';
+const pageUrl = `${site}${path}`;
+
+const shortDate = (iso: string) =>
+  new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(
+    new Date(`${iso}T00:00:00Z`),
+  );
+
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const sDate = puzzle ? shortDate(puzzle.date) : '';
+const hive = puzzle ? hiveLetters(puzzle) : null;
+const pans = puzzle ? pangrams(puzzle) : [];
+const genius = puzzle ? geniusPoints(puzzle) : 0;
+
+const title = puzzle
+  ? `Yesterday's Spelling Bee Answers (${sDate}) – Full List`
+  : `Yesterday's Spelling Bee Answers – Pangram & Word List`;
+const description = puzzle
+  ? `Yesterday's NYT Spelling Bee answers for ${sDate}: ${puzzle.totalWords} words (${puzzle.totalPoints} points), pangram${pans.length === 1 ? '' : 's'} ${pans.map((p) => p.word.toUpperCase()).join(', ')}, and plain-English definitions.`
+  : `Yesterday's NYT Spelling Bee answers, pangram, total points, and full word list with definitions.`;
+
+const faq = [
+  {
+    q: 'What were yesterday\'s NYT Spelling Bee answers?',
+    a: puzzle
+      ? `Yesterday's NYT Spelling Bee (${longDate}) had ${puzzle.totalWords} accepted words worth ${puzzle.totalPoints} points in total, built around the center letter ${hive?.centre} with outer letters ${hive?.outer.join(', ')}. Every word and definition is listed above.`
+      : 'Yesterday\'s full Spelling Bee word list and pangram appear at the top of this page.',
+  },
+  {
+    q: 'What was yesterday\'s Spelling Bee pangram?',
+    a: pans.length
+      ? `Yesterday's Spelling Bee pangram${pans.length > 1 ? 's were' : ' was'} ${pans.map((p) => p.word.toUpperCase()).join(', ')} — using all seven letters from the hive for a +7 bonus.`
+      : 'Yesterday\'s hive is shown at the top of this page.',
+  },
+  {
+    q: 'How many points did Genius take on yesterday\'s Spelling Bee?',
+    a: puzzle
+      ? `Genius always equals 70% of the day's total score, so yesterday's hive required ${genius} points out of ${puzzle.totalPoints} for Genius and the full ${puzzle.totalPoints} for Queen Bee.`
+      : 'Genius is 70% of the daily total score.',
+  },
+  {
+    q: 'Where are today\'s Spelling Bee answers?',
+    a: `Today's active hive (${formatLongDate(today.date)}) is live on our Spelling Bee answers today page with the spoiler-free hint grid and two-letter list first.`,
+  },
+  {
+    q: 'Can I look up older Spelling Bee hives and pangrams?',
+    a: `Yes. Our Spelling Bee archive tracks ${allPuzzles().length} recorded daily hives by month, listing every center letter, word count, point total, and pangram.`,
+  },
+];
+
+const articleLd = puzzle && {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Yesterday's Spelling Bee Answers – ${longDate}`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: pageUrl,
+  publisher: { '@type': 'Organization', name: 'HinToday', url: `${site}/` },
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Spelling Bee Answers Today', item: `${site}/spelling-bee-answers-today/` },
+    { '@type': 'ListItem', position: 3, name: 'Yesterday', item: pageUrl },
+  ],
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="yesterday's spelling bee answers, spelling bee yesterday, nyt spelling bee yesterday pangram, previous spelling bee answers"
+>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span>
+    <a href="/spelling-bee-answers-today/">Spelling Bee</a> <span>›</span>
+    <span class="here">Yesterday</span>
+  </nav>
+
+  <article>
+    <header class="masthead">
+      <div class="mh-top">
+        <h1>Yesterday's Spelling Bee Answers</h1>
+        {
+          puzzle && (
+            <p class="mh-pill">
+              <span>{longDate}</span>
+              <span>·</span>
+              <span>{puzzle.totalWords} words</span>
+              <span>·</span>
+              <span>{puzzle.totalPoints} pts</span>
+            </p>
+          )
+        }
+      </div>
+      <p class="mh-lead">
+        {
+          puzzle ? (
+            <>
+              Every accepted word, pangram, and definition from yesterday's NYT Spelling Bee ({sDate}).
+              Working on today's hive? <a href="/spelling-bee-answers-today/">Get today's Spelling Bee answers</a>{' '}
+              or check our <a href="/spelling-bee/archive/">Spelling Bee archive</a>.
+            </>
+          ) : (
+            <>
+              Yesterday's hive is unavailable. <a href="/spelling-bee-answers-today/">See today's Spelling Bee answers</a>.
+            </>
+          )
+        }
+      </p>
+    </header>
+
+    {
+      puzzle && hive && (
+        <section class="desk" aria-label="Yesterday's Spelling Bee hive and full word list">
+          <div class="hive-col">
+            <div class="hive-card">
+              <BeeHive centre={hive.centre} outer={hive.outer} size={220} animate={false} />
+              <dl class="hive-stats">
+                <div><dt>Words</dt><dd>{puzzle.totalWords}</dd></div>
+                <div><dt>Genius</dt><dd>{genius} pts</dd></div>
+                <div><dt>Queen Bee</dt><dd>{puzzle.totalPoints} pts</dd></div>
+                <div><dt>Pangrams</dt><dd>{puzzle.pangramCount}</dd></div>
+              </dl>
+              <div class="quick-links">
+                <a class="qlink" href="/spelling-bee-answers-today/">Today's Spelling Bee</a>
+                <a class="qlink" href="/spelling-bee/archive/">Archive ({allPuzzles().length} days)</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="list-col">
+            <div class="answers-shell">
+              <BeeAnswers puzzle={puzzle} />
+            </div>
+          </div>
+        </section>
+      )
+    }
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>Yesterday's Spelling Bee recap &amp; Queen Bee tips</span></div>
+
+    <div class="guide-stack">
+      {
+        puzzle && hive && (
+          <section class="guide">
+            <h2>Recap of Yesterday's Spelling Bee Hive</h2>
+            <p>
+              Yesterday's NYT Spelling Bee answers for {longDate} centered on the mandatory letter{' '}
+              <strong>{hive.centre}</strong> surrounded by <strong>{hive.outer.join(', ')}</strong>.
+              Across {puzzle.totalWords} valid answers totaling {puzzle.totalPoints} points, players
+              needed {genius} points to hit Genius and found {puzzle.pangramCount} pangram
+              {puzzle.pangramCount === 1 ? '' : 's'} ({pans.map((p) => p.word.toUpperCase()).join(', ')})
+              using all seven letters.
+            </p>
+            <p>
+              Because the NYT Spelling Bee curates its word list manually under editor Sam Ezersky —
+              excluding obscure archaisms while keeping vivid everyday vocabulary — checking yesterday's
+              missed words with their plain-English definitions is the single best way to recognize
+              recurring Bee staples when similar letter sets return weeks later.
+            </p>
+          </section>
+        )
+      }
+
+      <section class="guide">
+        <h2>Turning Yesterday's Missed Words Into Future Queen Bees</h2>
+        <p>
+          Even experienced players who reach Genius daily often stop two or three words short of
+          Queen Bee. Reviewing yesterday's Spelling Bee answers reveals the three recurring word
+          families that hide in plain sight:
+        </p>
+        {puzzle && <FigBeeRanks ranks={ranks(puzzle)} />}
+        <ul class="guide-list">
+          <li>
+            <strong>Compound words built from two 4-letter roots.</strong> Whenever two short valid
+            words sit in your found list, test gluing them together — Bee puzzles love clean
+            compounds that jump 8 to 10 points in a single guess.
+          </li>
+          <li>
+            <strong>Repeated-letter patterns.</strong> Because you can reuse every letter as many
+            times as needed, words with double vowels or mirrored consonants often hold the last 5%
+            of Queen Bee points.
+          </li>
+          <li>
+            <strong>Inflected stems (<code>-ED</code>, <code>-ING</code>, <code>-ER</code>).</strong>{' '}
+            Remember that the letter <code>S</code> never appears in a Spelling Bee hive, so checking
+            past-tense and gerund variations on every verb you found is where extra points pile up.
+          </li>
+        </ul>
+      </section>
+
+      <section class="guide">
+        <h2>Recent Spelling Bee Hives</h2>
+        <p>
+          Compare yesterday's hive against the past week below, or open the{' '}
+          <a href="/spelling-bee/archive/">full Spelling Bee archive</a> for every recorded puzzle:
+        </p>
+        <ul class="recent-list">
+          {
+            recent.map((r, i) => (
+              <li>
+                <span class="rec-date">
+                  {i === 0 ? (
+                    <a href="/spelling-bee-answers-today/">{formatLongDate(r.date)} (Today)</a>
+                  ) : (
+                    formatLongDate(r.date)
+                  )}
+                </span>
+                <span class="rec-meta">
+                  [{r.centerLetter.toUpperCase()}] {r.outerLetters.join('').toUpperCase()} · {r.totalWords} words · {r.totalPoints} pts
+                </span>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section class="guide">
+        <h2>A 3-Minute Queen Bee Review Routine</h2>
+        <p>
+          Rather than scrolling past the full word list once you spot the one word you missed, spend
+          three minutes grouping yesterday's unfound words by pattern. Nearly every player has a
+          specific blind spot — some overlook four-letter words starting with vowels, while others
+          miss long Latinate nouns ending in <code>-TION</code> or <code>-ITY</code>.
+        </p>
+        <p>
+          Check the definition column next to any unfamiliar 5- or 6-letter word above. Words like
+          botanical terms, architectural details, and musical directions reappear across different
+          letter combinations throughout the year. Adding just two of those recurring terms per week
+          compounds rapidly and pushes your daily rank from Solid or Amazing into consistent Genius
+          finishes without needing external hints.
+        </p>
+      </section>
+
+      <section class="guide faq">
+        <h2>Yesterday's Spelling Bee FAQ</h2>
+        <div class="faq-list">
+          {
+            faq.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <div class="faq-body">{f.a}</div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .masthead { margin: 0.7rem 0 0.9rem; padding-bottom: 0.85rem; border-bottom: 2px solid var(--fg); }
+    .mh-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
+    .masthead h1 { margin: 0; font-size: clamp(1.65rem, 3.6vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; }
+    .mh-pill { margin: 0; display: inline-flex; gap: 0.45rem; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); padding: 0.28rem 0.72rem; border-radius: 980px; }
+    .mh-lead { margin: 0.45rem 0 0; font-size: 0.98rem; color: var(--muted); max-width: 68ch; }
+
+    .desk { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 1.25rem; align-items: start; margin: 1rem 0 1.4rem; }
+    .hive-col { position: sticky; top: 78px; }
+    .hive-card { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 16px; padding: 1.1rem; display: flex; flex-direction: column; align-items: center; gap: 0.9rem; }
+    .hive-stats { width: 100%; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem; }
+    .hive-stats > div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 0.55rem 0.7rem; text-align: center; }
+    .hive-stats dt { font-size: 0.7rem; font-weight: 700; color: var(--muted); }
+    .hive-stats dd { margin: 0.1rem 0 0; font-weight: 800; font-size: 1rem; }
+
+    .quick-links { width: 100%; display: grid; gap: 0.5rem; }
+    .qlink { text-align: center; font-weight: 700; font-size: 0.88rem; padding: 0.55rem 0.9rem; border-radius: 980px; border: 1px solid var(--line); background: var(--card); color: var(--brand); }
+    .qlink:hover { text-decoration: none; border-color: var(--brand); }
+
+    .answers-shell { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 0.2rem 1.2rem 1.2rem; }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.5rem 0 1.7rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
+    .guide-stack { max-width: 780px; }
+    .guide { margin: 0 0 2.2rem; }
+    .guide h2 { margin: 0 0 0.7rem; font-size: clamp(1.3rem, 2.8vw, 1.62rem); }
+    .guide p { margin: 0 0 0.9rem; line-height: 1.7; }
+    .guide code { font-family: var(--font-mono); font-size: 0.88em; background: var(--bg-soft); border: 1px solid var(--line); padding: 0.08rem 0.35rem; border-radius: 4px; }
+    .guide-list { padding-left: 1.25rem; }
+    .guide-list li { margin: 0.5rem 0; line-height: 1.65; }
+    .recent-list { list-style: none; margin: 0.9rem 0 0; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; }
+    .recent-list li { display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; padding: 0.7rem 1rem; font-size: 0.92rem; }
+    .recent-list li + li { border-top: 1px solid var(--line); }
+    .rec-date { font-weight: 700; }
+    .rec-meta { font-family: var(--font-mono); font-size: 0.82rem; color: var(--muted); }
+    .faq-list { display: grid; gap: 0.65rem; }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 0.95rem 1.1rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.1rem 1rem; color: var(--muted); line-height: 1.65; }
+
+    @media (max-width: 860px) { .desk { grid-template-columns: 1fr; } .hive-col { position: static; } }
+  </style>
+</BaseLayout>

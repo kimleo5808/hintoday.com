@@ -1,0 +1,453 @@
+---
+// Yesterday's NYT Mini Crossword Answers — /nyt-mini-crossword-yesterday/
+// Shows yesterday's full solved grid & all Across/Down answers above the fold,
+// with 1,000+ words of recap, strategy, and FAQ below the divider.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import MiniWorkbench from '../components/MiniWorkbench.astro';
+import AdSlot from '../components/AdSlot.astro';
+import {
+  getYesterday,
+  getToday,
+  allPuzzles,
+  formatLongDate,
+  shortDateLabel,
+  totalClues,
+  isSaturdayGrid,
+  longestAnswer,
+  difficulty,
+} from '../lib/mini-crossword';
+
+const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 8);
+const path = '/nyt-mini-crossword-yesterday/';
+const site = 'https://hintoday.com';
+const pageUrl = `${site}${path}`;
+
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const shortDate = puzzle ? shortDateLabel(puzzle.date) : '';
+const clueCount = puzzle ? totalClues(puzzle) : 0;
+const longest = puzzle ? longestAnswer(puzzle) : null;
+const diff = puzzle ? difficulty(puzzle) : null;
+const authors = puzzle?.constructors.length ? puzzle.constructors.join(' & ') : 'the NYT Games desk';
+
+const title = puzzle
+  ? `Yesterday's NYT Mini Crossword Answers (${shortDate}) – Solved Grid`
+  : `Yesterday's NYT Mini Crossword Answers – Solved Grid & Clues`;
+const description = puzzle
+  ? `Yesterday's NYT Mini Crossword answers for ${shortDate}: complete solved ${puzzle.width}x${puzzle.height} grid and all ${clueCount} Across and Down clues.`
+  : `Yesterday's NYT Mini Crossword answers, solved grid, and full Across and Down clue breakdown.`;
+
+const faq = [
+  {
+    q: 'What were yesterday\'s NYT Mini Crossword answers?',
+    a: puzzle
+      ? `Yesterday's NYT Mini Crossword answers for ${longDate} covered ${clueCount} entries (${puzzle.across.length} Across and ${puzzle.down.length} Down) on a ${puzzle.width}×${puzzle.height} grid constructed by ${authors}. Every clue and the full solved board are open at the top of this page.`
+      : 'Yesterday\'s full solved grid and clue list appear at the top of this page once a previous day is archived.',
+  },
+  {
+    q: 'Can I still play yesterday\'s NYT Mini Crossword?',
+    a: 'Once the next day\'s NYT Mini drops at 10:00 PM Eastern Time (6:00 PM ET on Friday for Saturday\'s grid), yesterday\'s puzzle moves into the official NYT Games archive, which requires a Games subscription to play interactively. Reading yesterday\'s NYT Mini Crossword answers here on HinToday stays free.',
+  },
+  {
+    q: 'Where are today\'s NYT Mini Crossword answers?',
+    a: `Today's active puzzle (${formatLongDate(today.date)}) is live on our NYT Mini Crossword answers today page, with spoiler-free letter hints before each reveal.`,
+  },
+  {
+    q: 'Why does yesterday\'s Mini sometimes show a 7×7 grid?',
+    a: 'Every Saturday, the New York Times expands the Mini from its weekday 5×5 layout to a larger 7×7 grid with 14–16 clues. When Sunday rolls in, yesterday\'s NYT Mini Crossword answers naturally reflect that Saturday 7×7 edition.',
+  },
+  {
+    q: 'How can reviewing yesterday\'s Mini make me faster today?',
+    a: 'Crossword editors reuse short glue words (3- and 4-letter entries heavy on vowels and common consonants) and recurring clue structures like abbreviations and question-mark puns. Skimming yesterday\'s solved grid for unfamiliar short answers pays off immediately in future puzzles.',
+  },
+];
+
+const articleLd = puzzle && {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Yesterday's NYT Mini Crossword Answers – ${longDate}`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: pageUrl,
+  publisher: { '@type': 'Organization', name: 'HinToday', url: `${site}/` },
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'NYT Mini Crossword Answers', item: `${site}/nyt-mini-crossword-answers/` },
+    { '@type': 'ListItem', position: 3, name: 'Yesterday', item: pageUrl },
+  ],
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="yesterday's nyt mini crossword answers, nyt mini crossword yesterday, previous nyt mini answers, nyt mini answers yesterday"
+>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span>
+    <a href="/nyt-mini-crossword-answers/">NYT Mini Crossword</a> <span>›</span>
+    <span class="here">Yesterday</span>
+  </nav>
+
+  <article>
+    <header class="mini-masthead">
+      <div class="mh-top">
+        <h1>Yesterday's NYT Mini Crossword Answers</h1>
+        {
+          puzzle && (
+            <p class="mh-pill">
+              <span>{longDate}</span>
+              <span aria-hidden="true">·</span>
+              <span>{puzzle.width}×{puzzle.height}</span>
+              <span aria-hidden="true">·</span>
+              <span>{clueCount} clues</span>
+            </p>
+          )
+        }
+      </div>
+      <p class="mh-lead">
+        {
+          puzzle ? (
+            <>
+              Full solved grid and every Across and Down clue for yesterday's NYT Mini Crossword (
+              {shortDate}). Looking for today's active puzzle instead?{' '}
+              <a href="/nyt-mini-crossword-answers/">Go to today's NYT Mini Crossword answers</a>.
+            </>
+          ) : (
+            <>
+              Yesterday's puzzle is not archived yet.{' '}
+              <a href="/nyt-mini-crossword-answers/">See today's NYT Mini Crossword answers</a>.
+            </>
+          )
+        }
+      </p>
+    </header>
+
+    {puzzle && <MiniWorkbench puzzle={puzzle} answerOpen={true} />}
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>Yesterday's recap &amp; NYT Mini guide</span></div>
+
+    <div class="guide-stack">
+      {
+        puzzle && (
+          <section class="guide">
+            <h2>Recap of Yesterday's {puzzle.width}×{puzzle.height} Mini Grid</h2>
+            <p>
+              Yesterday's NYT Mini Crossword answers for {longDate} came from constructor{' '}
+              {authors} under editor {puzzle.editor ?? 'Joel Fagliano'}. The{' '}
+              {puzzle.width}×{puzzle.height} board featured {puzzle.whiteCells} letter squares,{' '}
+              {puzzle.blockCells} black squares, and {clueCount} total clues — rated{' '}
+              <strong>
+                {diff?.score}/10 ({diff?.label})
+              </strong>{' '}
+              on HinToday's difficulty scale.
+            </p>
+            <p>
+              The longest entry on yesterday's grid was <strong>{longest?.answer}</strong> (
+              {longest?.length} letters at {longest?.label}-{longest?.direction}), clued as &ldquo;
+              {longest?.clue}&rdquo;.{' '}
+              {isSaturdayGrid(puzzle)
+                ? 'Because this was an expanded Saturday grid, the central crossing words carried more intersections than a standard weekday 5×5 puzzle.'
+                : 'On compact 5×5 weekday boards like this one, a single central row often touches every Down answer, making it the main bridge between the top and bottom halves.'}
+            </p>
+          </section>
+        )
+      }
+
+      <section class="guide">
+        <h2>Why Yesterday's NYT Mini Disappears Earlier Than You Expect</h2>
+        <p>
+          One of the biggest reasons players search for yesterday's NYT Mini Crossword answers is
+          the early evening rollover. The New York Times publishes each new weekday Mini at{' '}
+          <strong>10:00 PM Eastern Time</strong> the previous night (and Saturday's 7×7 grid at{' '}
+          <strong>6:00 PM ET</strong> on Friday). If you open the app late at night expecting to
+          finish the day's board, the puzzle has already rotated forward.
+        </p>
+        <p>
+          On HinToday, the moment a new puzzle takes over the main{' '}
+          <a href="/nyt-mini-crossword-answers/">NYT Mini Crossword answers</a> page, the previous
+          board automatically shifts here with all answers open so you can settle any unfinished clue
+          immediately without running into a paywall or spoiler-click barrier.
+        </p>
+        <figure class="svg-fig">
+          <img
+            src="/diagrams/mini-crossword-schedule.svg"
+            alt="NYT Mini Crossword weekly reset schedule showing 10 PM ET weekday releases and 6 PM ET Friday release for Saturday's 7 by 7 board"
+            width="880"
+            height="300"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>
+            Understanding the 10 PM ET (and 6 PM ET Friday) release window explains why a puzzle can
+            switch to tomorrow's date before midnight in your time zone.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="guide">
+        <h2>How to Turn Yesterday's Solved Grid Into Faster Future Solves</h2>
+        <p>
+          Regular solvers treat yesterday's NYT Mini Crossword answers as a two-minute vocabulary
+          drill. Because compact 5×5 grids place heavy constraints on which English words can stack
+          side by side, NYT constructors lean on a recognizable pool of crisp 3- to 5-letter words
+          packed with common letters (<code>A</code>, <code>E</code>, <code>O</code>, <code>R</code>,{' '}
+          <code>S</code>, <code>T</code>, <code>L</code>, <code>N</code>).
+        </p>
+        <ul class="guide-list">
+          <li>
+            <strong>Note every 3-letter entry you hesitated on.</strong> Short abbreviations, river
+            names, and slang words repeat far more often than seven-letter words.
+          </li>
+          <li>
+            <strong>Compare the clue wording to the answer's grammar.</strong> Check how plural cues,
+            abbreviations, and question-mark puns signaled the exact answer form on yesterday's board.
+          </li>
+          <li>
+            <strong>Study the tightest crossing cluster.</strong> Look at which Down answers ran
+            through the longest Across entry — training your eye to pivot to crossings is what cuts
+            solve times below 60 seconds.
+          </li>
+        </ul>
+      </section>
+
+      <section class="guide">
+        <h2>More Daily NYT &amp; Word Puzzle Answers on HinToday</h2>
+        <p>
+          Finished checking yesterday's Mini? Jump straight to today's active board on our{' '}
+          <a href="/nyt-mini-crossword-answers/">NYT Mini Crossword answers today</a> page, or keep
+          your daily streak going across our other spoiler-free NYT Games guides:{' '}
+          <a href="/wordle-answer-today/">Wordle</a>,{' '}
+          <a href="/connections-answer-today/">Connections</a>,{' '}
+          <a href="/strands-answers-today/">Strands</a>,{' '}
+          <a href="/spelling-bee-answers-today/">Spelling Bee</a>,{' '}
+          <a href="/letter-boxed-answers/">Letter Boxed</a>, and{' '}
+          <a href="/nyt-pips-hints/">NYT Pips</a>.
+        </p>
+        {
+          recent.length > 0 && (
+            <ul class="recent-list">
+              {recent.map((r, i) => (
+                <li>
+                  <span class="rec-date">
+                    {i === 0 ? (
+                      <a href="/nyt-mini-crossword-answers/">{formatLongDate(r.date)} (Today)</a>
+                    ) : (
+                      formatLongDate(r.date)
+                    )}
+                  </span>
+                  <span class="rec-meta">
+                    {r.width}×{r.height} · {totalClues(r)} clues ·{' '}
+                    {r.constructors.join(' & ') || 'NYT Games'}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </section>
+
+      <section class="guide faq">
+        <h2>Yesterday's NYT Mini Crossword FAQ</h2>
+        <div class="faq-list">
+          {
+            faq.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <div class="faq-body">{f.a}</div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .mini-masthead {
+      margin: 0.7rem 0 0.85rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 2px solid var(--fg);
+    }
+    .mh-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+    .mini-masthead h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 3.6vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+    .mh-pill {
+      margin: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      padding: 0.28rem 0.72rem;
+      border-radius: 980px;
+    }
+    .mh-lead {
+      margin: 0.45rem 0 0;
+      font-size: 0.98rem;
+      color: var(--muted);
+      max-width: 68ch;
+      line-height: 1.5;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 2.6rem 0 1.8rem;
+      color: var(--muted);
+    }
+    .divider::before,
+    .divider::after {
+      content: '';
+      height: 1px;
+      flex: 1;
+      background: var(--line);
+    }
+    .divider span {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .guide-stack {
+      max-width: 780px;
+    }
+    .guide {
+      margin: 0 0 2.3rem;
+    }
+    .guide h2 {
+      margin: 0 0 0.7rem;
+      font-size: clamp(1.32rem, 2.8vw, 1.65rem);
+    }
+    .guide p {
+      margin: 0 0 0.9rem;
+      line-height: 1.7;
+    }
+    .guide code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      padding: 0.08rem 0.35rem;
+      border-radius: 4px;
+    }
+    .guide-list {
+      padding-left: 1.25rem;
+    }
+    .guide-list li {
+      margin: 0.5rem 0;
+      line-height: 1.65;
+    }
+    .svg-fig {
+      margin: 1.3rem 0 1.4rem;
+    }
+    .svg-fig img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+    }
+    .svg-fig figcaption {
+      margin-top: 0.55rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .recent-list {
+      list-style: none;
+      margin: 1rem 0 0;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--card);
+      overflow: hidden;
+    }
+    .recent-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      padding: 0.7rem 1rem;
+      font-size: 0.92rem;
+    }
+    .recent-list li + li {
+      border-top: 1px solid var(--line);
+    }
+    .rec-date {
+      font-weight: 700;
+    }
+    .rec-meta {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .faq-list {
+      display: grid;
+      gap: 0.65rem;
+    }
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .faq-item summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 0.95rem 1.1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: '＋';
+      color: var(--muted);
+    }
+    .faq-item[open] summary::after {
+      content: '－';
+    }
+    .faq-body {
+      padding: 0 1.1rem 1rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+  </style>
+</BaseLayout>

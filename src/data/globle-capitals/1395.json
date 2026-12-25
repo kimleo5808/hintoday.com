@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1395,
+  "date": "2026-12-24",
+  "answer": "Yaren",
+  "answerAscii": "Yaren",
+  "country": "Nauru",
+  "iso2": "nr",
+  "flag": "🇳🇷",
+  "continent": "Oceania",
+  "region": "Micronesia",
+  "lat": -0.5477,
+  "lng": 166.9209,
+  "population": null,
+  "hemisphere": "Southern / Eastern",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "country": "Nauru",
+    "firstLetter": "Y",
+    "letters": 5,
+    "hemisphere": "Southern / Eastern"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Tarawa",
+      "country": "Kiribati",
+      "iso2": "ki",
+      "flag": "🇰🇮",
+      "distanceKm": 710,
+      "directionFromNeighbor": "W"
+    },
+    {
+      "city": "Majuro",
+      "country": "Marshall Islands",
+      "iso2": "mh",
+      "flag": "🇲🇭",
+      "distanceKm": 983,
+      "directionFromNeighbor": "SW"
+    },
+    {
+      "city": "Honiara",
+      "country": "Solomon Islands",
+      "iso2": "sb",
+      "flag": "🇸🇧",
+      "distanceKm": 1253,
+      "directionFromNeighbor": "NE"
+    },
+    {
+      "city": "Palikir",
+      "country": "Federated States of Micronesia",
+      "iso2": "fm",
+      "flag": "🇫🇲",
+      "distanceKm": 1276,
+      "directionFromNeighbor": "SE"
+    },
+    {
+      "city": "Funafuti",
+      "country": "Tuvalu",
+      "iso2": "tv",
+      "flag": "🇹🇻",
+      "distanceKm": 1623,
+      "directionFromNeighbor": "NW"
+    },
+    {
+      "city": "Port-Vila",
+      "country": "Vanuatu",
+      "iso2": "vu",
+      "flag": "🇻🇺",
+      "distanceKm": 1917,
+      "directionFromNeighbor": "N"
+    }
+  ],
+  "updatedAt": "2026-12-25T02:41:51.332Z"
+}

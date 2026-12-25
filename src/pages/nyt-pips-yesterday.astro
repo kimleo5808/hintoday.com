@@ -1,0 +1,338 @@
+---
+// Yesterday's NYT Pips Answers — /nyt-pips-yesterday/
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PipsBoard from '../components/PipsBoard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getYesterday, getToday, allPuzzles, formatLongDate, LEVELS, LEVEL_LABEL } from '../lib/pips';
+
+const puzzle = getYesterday();
+const today = getToday();
+const recent = allPuzzles().slice(0, 8);
+const path = '/nyt-pips-yesterday/';
+const site = 'https://hintoday.com';
+const pageUrl = `${site}${path}`;
+
+const shortDate = (iso: string) =>
+  new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(
+    new Date(`${iso}T00:00:00Z`),
+  );
+
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const sDate = puzzle ? shortDate(puzzle.date) : '';
+
+const title = puzzle
+  ? `Yesterday's NYT Pips Answers (${sDate}) – Solved Boards`
+  : `Yesterday's NYT Pips Answers – Solved Domino Boards`;
+const description = puzzle
+  ? `Yesterday's NYT Pips answers for ${sDate}: all three solved domino boards (Easy, Medium, and Hard) drawn out with every pip placement.`
+  : `Yesterday's NYT Pips answers and solved Easy, Medium, and Hard domino boards.`;
+
+const faq = [
+  {
+    q: 'What were yesterday\'s NYT Pips answers?',
+    a: puzzle
+      ? `Yesterday's NYT Pips (${longDate}, puzzle #${puzzle.puzzleNumber}) included three separate domino boards: Easy (${puzzle.levels.easy.dominoes.length} dominoes), Medium (${puzzle.levels.medium.dominoes.length} dominoes), and Hard (${puzzle.levels.hard.dominoes.length} dominoes). All three solved grids are drawn above.`
+      : 'All three solved domino boards for yesterday\'s NYT Pips appear at the top of this page.',
+  },
+  {
+    q: 'Can a Pips board have more than one valid domino arrangement?',
+    a: 'Yes. We render the official solution published by the NYT Games editors, but some boards admit an alternate placement where symmetric dominoes swap positions while still satisfying every region sum, equality, and inequality constraint.',
+  },
+  {
+    q: 'Where are today\'s NYT Pips hints and answers?',
+    a: `Today's three boards (${formatLongDate(today.date)}) are live on our NYT Pips hints page with spoiler-free opening moves before each solved grid.`,
+  },
+  {
+    q: 'What time does NYT Pips reset?',
+    a: 'NYT Pips publishes three fresh boards every day at midnight Eastern Time.',
+  },
+  {
+    q: 'How can I browse older NYT Pips puzzles?',
+    a: `Visit our NYT Pips archive (${allPuzzles().length} recorded days) to inspect past Easy, Medium, and Hard board sizes and domino counts by month.`,
+  },
+];
+
+const articleLd = puzzle && {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Yesterday's NYT Pips Answers – ${longDate}`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: pageUrl,
+  publisher: { '@type': 'Organization', name: 'HinToday', url: `${site}/` },
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'NYT Pips Hints', item: `${site}/nyt-pips-hints/` },
+    { '@type': 'ListItem', position: 3, name: 'Yesterday', item: pageUrl },
+  ],
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="yesterday's nyt pips answers, nyt pips yesterday, pips yesterday solution, nyt pips hard yesterday"
+>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span>
+    <a href="/nyt-pips-hints/">NYT Pips</a> <span>›</span>
+    <span class="here">Yesterday</span>
+  </nav>
+
+  <article>
+    <header class="masthead">
+      <div class="mh-top">
+        <h1>Yesterday's NYT Pips Answers</h1>
+        {
+          puzzle && (
+            <p class="mh-pill">
+              <span>{longDate}</span>
+              <span>·</span>
+              <span>#{puzzle.puzzleNumber}</span>
+              <span>·</span>
+              <span>3 solved boards</span>
+            </p>
+          )
+        }
+      </div>
+      <p class="mh-lead">
+        {
+          puzzle ? (
+            <>
+              Every domino placed for yesterday's Easy, Medium, and Hard NYT Pips boards ({sDate}).
+              Playing today's boards? <a href="/nyt-pips-hints/">Get today's NYT Pips hints</a> or view the{' '}
+              <a href="/pips/archive/">NYT Pips archive</a>.
+            </>
+          ) : (
+            <>
+              Yesterday's Pips boards are unavailable. <a href="/nyt-pips-hints/">Go to today's NYT Pips hints</a>.
+            </>
+          )
+        }
+      </p>
+    </header>
+
+    {
+      puzzle && (
+        <section class="boards-grid" aria-label="Yesterday's solved Pips boards">
+          {LEVELS.map((lvl) => {
+            const level = puzzle.levels[lvl];
+            return (
+              <div class="bcard">
+                <div class="bhead">
+                  <h2>{LEVEL_LABEL[lvl]}</h2>
+                  <span>
+                    {level.dominoes.length} dominoes · {level.cellCount} squares
+                  </span>
+                </div>
+                <div class="bwrap">
+                  <PipsBoard level={level} solved={true} size={lvl === 'hard' ? 340 : 280} />
+                </div>
+              </div>
+            );
+          })}
+        </section>
+      )
+    }
+
+    <div class="quick-links">
+      <a class="qlink" href="/nyt-pips-hints/">Today's NYT Pips hints ({shortDate(today.date)})</a>
+      <a class="qlink" href="/pips/archive/">Browse NYT Pips archive ({allPuzzles().length} days)</a>
+    </div>
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>Yesterday's Pips breakdown &amp; logic guide</span></div>
+
+    <div class="guide-stack">
+      {
+        puzzle && (
+          <section class="guide">
+            <h2>Breakdown of Yesterday's Three Pips Boards</h2>
+            <p>
+              Yesterday's NYT Pips answers for {longDate} (edited by{' '}
+              {puzzle.editor ?? 'the NYT Games team'}) scaled cleanly across three difficulty tiers:
+              Easy required {puzzle.levels.easy.dominoes.length} dominoes across{' '}
+              {puzzle.levels.easy.cellCount} cells, Medium expanded to{' '}
+              {puzzle.levels.medium.dominoes.length} dominoes ({puzzle.levels.medium.cellCount} cells),
+              and Hard challenged players with {puzzle.levels.hard.dominoes.length} dominoes across{' '}
+              {puzzle.levels.hard.cellCount} squares.
+            </p>
+            <p>
+              Because a Pips solution is purely geometric — pairing pip values with region rules like
+              exact sums, equals (<code>=</code>), unequal (<code>≠</code>), greater-than (<code>&gt;</code>),
+              and less-than (<code>&lt;</code>) — drawing all three finished boards lets you compare
+              your domino layout square by square instead of decoding unreadable text coordinates.
+            </p>
+          </section>
+        )
+      }
+
+      <section class="guide">
+        <h2>Why Hard Pips Boards Trip Up Even Experienced Solvers</h2>
+        <p>
+          Looking back at yesterday's NYT Pips answers reveals the exact deduction traps that separate
+          a two-minute Medium solve from a ten-minute Hard stalemate:
+        </p>
+        <ul class="guide-list">
+          <li>
+            <strong>Dead-end single squares (forced overhangs).</strong> Whenever a corner square only
+            touches one neighbor, a domino <em>must</em> bridge those two squares regardless of its
+            numbers. Spotting forced geometry before touching arithmetic eliminates half the search
+            tree.
+          </li>
+          <li>
+            <strong>Extreme pip budgets (0s and 6s).</strong> Count how many <code>6</code> pips and{' '}
+            <code>0</code> pips exist in the entire domino tray. High-sum regions (like 11 or 12 across
+            two squares) and strict <code>&lt;1</code> regions can only absorb those scarce tiles.
+          </li>
+          <li>
+            <strong>Unconstrained ("empty") regions are still filled.</strong> Regions without a rule
+            badge are never left blank — they act as flexible overflow slots for leftover halves of
+            dominoes anchored into stricter neighboring regions.
+          </li>
+        </ul>
+      </section>
+
+      <section class="guide">
+        <h2>Recent NYT Pips Editions</h2>
+        <p>
+          Track how Hard domino counts swing across the week below, or open the{' '}
+          <a href="/pips/archive/">complete NYT Pips archive</a> for every recorded edition:
+        </p>
+        <ul class="recent-list">
+          {
+            recent.map((r, i) => (
+              <li>
+                <span class="rec-date">
+                  {i === 0 ? (
+                    <a href="/nyt-pips-hints/">{formatLongDate(r.date)} (Today)</a>
+                  ) : (
+                    formatLongDate(r.date)
+                  )}
+                </span>
+                <span class="rec-meta">
+                  Easy {r.levels.easy.dominoes.length}d · Med {r.levels.medium.dominoes.length}d · Hard{' '}
+                  {r.levels.hard.dominoes.length}d
+                </span>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section class="guide">
+        <h2>Quick Reference: All Five NYT Pips Region Rules</h2>
+        <p>
+          Every colored zone on an Easy, Medium, or Hard board enforces one strict mathematical rule
+          across its covered domino halves. Keep this lookup table handy when verifying why a
+          placement worked on yesterday's solved grids:
+        </p>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Rule Name</th>
+                <th>How to Deduce It Fast</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>4</code>, <code>12</code></td><td>Exact Sum</td><td>Check extreme totals first (like 0, 1, 11, or 12 across two cells) — they force specific tiles.</td></tr>
+              <tr><td><code>=</code></td><td>All Equal</td><td>Count how many copies of each pip exist in your tray; only frequent pips can fill 3+ cell zones.</td></tr>
+              <tr><td><code>≠</code></td><td>All Different</td><td>Never place a double (such as 3-3 or 5-5) completely inside an unequal region.</td></tr>
+              <tr><td><code>&gt;5</code></td><td>Greater Than</td><td>Strict floor: the total must beat the target by at least 1, pulling 5s and 6s out of your tray.</td></tr>
+              <tr><td><code>&lt;2</code></td><td>Less Than</td><td>Strict ceiling: forces blanks (0s) and 1s immediately, locking adjacent domino halves.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          A reliable sanity check whenever a Hard board stalls is counting total pips. Add up every
+          pip printed on the remaining dominoes in your tray and compare that total against the
+          minimum and maximum sums your remaining regions allow. That simple parity and sum budget
+          catches impossible branches three moves before you hit a dead end.
+        </p>
+      </section>
+
+      <section class="guide faq">
+        <h2>Yesterday's NYT Pips FAQ</h2>
+        <div class="faq-list">
+          {
+            faq.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <div class="faq-body">{f.a}</div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .masthead { margin: 0.7rem 0 0.9rem; padding-bottom: 0.85rem; border-bottom: 2px solid var(--fg); }
+    .mh-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
+    .masthead h1 { margin: 0; font-size: clamp(1.65rem, 3.6vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; }
+    .mh-pill { margin: 0; display: inline-flex; gap: 0.45rem; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); padding: 0.28rem 0.72rem; border-radius: 980px; }
+    .mh-lead { margin: 0.45rem 0 0; font-size: 0.98rem; color: var(--muted); max-width: 68ch; }
+
+    .boards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin: 1rem 0 1rem; }
+    .bcard { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 16px; padding: 1rem; display: flex; flex-direction: column; gap: 0.8rem; }
+    .bhead { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; }
+    .bhead h2 { margin: 0; font-size: 1.08rem; }
+    .bhead span { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
+    .bwrap { display: flex; justify-content: center; overflow-x: auto; }
+
+    .quick-links { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 0 0 1.2rem; }
+    .qlink { font-weight: 700; font-size: 0.9rem; padding: 0.6rem 1rem; border-radius: 980px; border: 1px solid var(--line); background: var(--card); color: var(--brand); }
+    .qlink:hover { text-decoration: none; border-color: var(--brand); background: var(--bg-soft); }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.5rem 0 1.7rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
+    .guide-stack { max-width: 780px; }
+    .guide { margin: 0 0 2.2rem; }
+    .guide h2 { margin: 0 0 0.7rem; font-size: clamp(1.3rem, 2.8vw, 1.62rem); }
+    .guide p { margin: 0 0 0.9rem; line-height: 1.7; }
+    .guide code { font-family: var(--font-mono); font-size: 0.88em; background: var(--bg-soft); border: 1px solid var(--line); padding: 0.08rem 0.35rem; border-radius: 4px; }
+    .tbl-wrap { overflow-x: auto; margin: 1rem 0 1.1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 480px; }
+    th, td { text-align: left; padding: 0.65rem 0.85rem; border-bottom: 1px solid var(--line); }
+    th { background: var(--bg-soft); font-size: 0.78rem; color: var(--muted); font-weight: 700; }
+    tr:last-child td { border-bottom: 0; }
+    .guide-list { padding-left: 1.25rem; }
+    .guide-list li { margin: 0.5rem 0; line-height: 1.65; }
+    .recent-list { list-style: none; margin: 0.9rem 0 0; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; }
+    .recent-list li { display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; padding: 0.7rem 1rem; font-size: 0.92rem; }
+    .recent-list li + li { border-top: 1px solid var(--line); }
+    .rec-date { font-weight: 700; }
+    .rec-meta { font-family: var(--font-mono); font-size: 0.82rem; color: var(--muted); }
+    .faq-list { display: grid; gap: 0.65rem; }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 0.95rem 1.1rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.1rem 1rem; color: var(--muted); line-height: 1.65; }
+  </style>
+</BaseLayout>

@@ -1,0 +1,299 @@
+---
+// Yesterday's Globle Capitals Answer — /globle-capitals-yesterday/
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getYesterday, getToday, formatLongDate, shortDateLabel } from '../lib/globle-capitals';
+
+const puzzle = getYesterday();
+const today = getToday();
+const path = '/globle-capitals-yesterday/';
+const site = 'https://hintoday.com';
+const pageUrl = `${site}${path}`;
+
+const longDate = puzzle ? formatLongDate(puzzle.date) : '';
+const sDate = puzzle ? shortDateLabel(puzzle.date) : '';
+
+const title = puzzle
+  ? `Yesterday's Globle Capitals Answer (${sDate}) – City & Country`
+  : `Yesterday's Globle Capitals Answer – Past Mystery Capital`;
+const description = puzzle
+  ? `Yesterday's Globle Capitals answer for ${sDate} was ${puzzle.answer}, the capital of ${puzzle.country} (${puzzle.region}), plus its nearest neighboring capitals.`
+  : `Yesterday's Globle Capitals answer, host country, continent, and nearest neighboring capitals — updated daily on HinToday.`;
+
+const faq = [
+  {
+    q: 'What was yesterday\'s Globle Capitals answer?',
+    a: puzzle
+      ? `Yesterday's Globle Capitals answer for ${longDate} was ${puzzle.answer}, the capital city of ${puzzle.country} in ${puzzle.region}.`
+      : 'Once the next daily capital goes live, the previous day\'s confirmed city automatically appears here.',
+  },
+  {
+    q: 'Where is today\'s Globle Capitals answer?',
+    a: `Today's mystery capital (${formatLongDate(today.date)}) is live on our Globle Capitals answer today page with four progressive spoiler-free hints before the reveal.`,
+  },
+  {
+    q: 'How do I get better at Globle: Capitals?',
+    a: 'Start every puzzle with three widely spaced anchor capitals across different continents, then pay close attention to kilometer readouts rather than just color shading — especially when island capitals are in play.',
+  },
+];
+
+const articleLd = puzzle && {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: `Yesterday's Globle Capitals Answer – ${longDate}`,
+  datePublished: `${puzzle.date}T00:00:00Z`,
+  dateModified: puzzle.updatedAt,
+  description,
+  mainEntityOfPage: pageUrl,
+  publisher: { '@type': 'Organization', name: 'HinToday', url: `${site}/` },
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Globle Capitals Answer Today', item: `${site}/globle-capitals-answer-today/` },
+    { '@type': 'ListItem', position: 3, name: 'Yesterday', item: pageUrl },
+  ],
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="yesterday's globle capitals answer, globle capitals yesterday, previous globle capitals city"
+>
+  {articleLd && <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleLd)} />}
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span>
+    <a href="/globle-capitals-answer-today/">Globle Capitals</a> <span>›</span>
+    <span class="here">Yesterday</span>
+  </nav>
+
+  <article>
+    <header class="masthead">
+      <div class="mh-top">
+        <h1>Yesterday's Globle Capitals Answer</h1>
+        {puzzle && <p class="mh-pill">{longDate}</p>}
+      </div>
+      <p class="mh-lead">
+        {
+          puzzle ? (
+            <>
+              Confirmed mystery capital and closest neighbors for yesterday's Globle: Capitals ({sDate}).
+              Playing today's round? <a href="/globle-capitals-answer-today/">Go to today's Globle Capitals answer</a>.
+            </>
+          ) : (
+            <>
+              Yesterday's capital rolls in automatically on the next daily update. In the meantime,
+              check <a href="/globle-capitals-answer-today/">today's Globle Capitals answer</a> or{' '}
+              <a href="/globle-answer-today/">today's classic Globle answer</a>.
+            </>
+          )
+        }
+      </p>
+    </header>
+
+    {
+      puzzle && (
+        <section class="ycard" aria-label="Yesterday's mystery capital">
+          <div class="y-main">
+            <span class="y-kicker">Confirmed answer · {longDate}</span>
+            <p class="y-city">
+              {puzzle.answer} <span>{puzzle.flag}</span>
+            </p>
+            <p class="y-sub">
+              Capital of <strong>{puzzle.country}</strong> · {puzzle.region} ({puzzle.continent}) ·{' '}
+              {puzzle.hemisphere}
+            </p>
+          </div>
+          <div class="y-near">
+            <h2>Closest neighboring capitals</h2>
+            <ul>
+              {puzzle.nearestCapitals.map((c) => (
+                <li>
+                  <span>{c.flag} <strong>{c.city}</strong> ({c.country})</span>
+                  <code>{c.distanceKm.toLocaleString()} km</code>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )
+    }
+
+    <div class="quick-links">
+      <a class="qlink" href="/globle-capitals-answer-today/">Today's Globle Capitals ({shortDateLabel(today.date)})</a>
+      <a class="qlink" href="/globle-answer-today/">Today's Classic Globle</a>
+      <a class="qlink" href="/worldle-answer-today/">Today's Worldle</a>
+    </div>
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>Globle: Capitals guide &amp; geography tips</span></div>
+
+    <div class="guide-stack">
+      <section class="guide">
+        <h2>Why Reviewing Yesterday's Globle Capitals Builds World Geography Speed</h2>
+        <p>
+          Globle: Capitals rotates through 196 primary sovereign capitals, and players rarely struggle
+          with famous megacities like Paris, Tokyo, or Cairo. The rounds that break streaks are
+          almost always smaller Pacific island capitals, landlocked Central Asian capitals, or
+          countries whose political capital is much smaller than their commercial hub.
+        </p>
+        <p>
+          Checking yesterday's Globle Capitals answer alongside its six nearest neighboring capitals
+          locks the city onto a mental regional cluster — making it far easier to triangulate the
+          next time Globle lands in the same part of the map.
+        </p>
+        <figure class="svg-fig">
+          <img
+            src="/diagrams/globle-capitals-heat.svg"
+            alt="Globle Capitals distance heat scale showing Cold, Cool, Warm, Hot, and 0 km Mystery Capital rings"
+            width="880"
+            height="280"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>
+            Distance rings help you pivot from continental anchors directly into the warmest capital
+            cluster in just a few guesses.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="guide">
+        <h2>Ten Hard-to-Remember World Capitals Worth Learning</h2>
+        <p>
+          Most daily streaks survive Europe and North America comfortably, only to stall when the
+          mystery pin lands on a small sovereign state or a planned administrative capital. Reviewing
+          this compact reference list alongside yesterday's result prepares you for the toughest
+          pockets of the 196-city map:
+        </p>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Capital City</th>
+                <th>Country</th>
+                <th>Region</th>
+                <th>Memory Anchor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Yaren</strong></td><td>Nauru</td><td>Micronesia</td><td>De facto capital district on the world's smallest island republic</td></tr>
+              <tr><td><strong>Ngerulmud</strong></td><td>Palau</td><td>Micronesia</td><td>Replaced Koror in 2006; least populous national capital</td></tr>
+              <tr><td><strong>Funafuti</strong></td><td>Tuvalu</td><td>Polynesia</td><td>Narrow coral atoll midway between Hawaii and Australia</td></tr>
+              <tr><td><strong>Tarawa</strong></td><td>Kiribati</td><td>Micronesia</td><td>Straddles the central Pacific near the equator</td></tr>
+              <tr><td><strong>Gitega</strong></td><td>Burundi</td><td>East Africa</td><td>Replaced Bujumbura as political capital in 2019</td></tr>
+              <tr><td><strong>Dodoma</strong></td><td>Tanzania</td><td>East Africa</td><td>Inland seat of government instead of coastal Dar es Salaam</td></tr>
+              <tr><td><strong>Yamoussoukro</strong></td><td>Côte d'Ivoire</td><td>West Africa</td><td>Official capital north of economic hub Abidjan</td></tr>
+              <tr><td><strong>Belmopan</strong></td><td>Belize</td><td>Central America</td><td>Built inland after Hurricane Hattie struck Belize City</td></tr>
+              <tr><td><strong>Thimphu</strong></td><td>Bhutan</td><td>South Asia</td><td>High Himalayan valley capital with no traffic lights</td></tr>
+              <tr><td><strong>Vaduz</strong></td><td>Liechtenstein</td><td>Central Europe</td><td>Rhine valley principality wedged between Switzerland and Austria</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Notice how many of these cities sit inland from a much larger coastal port. Whenever a
+          major port city lights up red at a tiny distance under 300 kilometers, ask yourself whether
+          the country moved its administrative seat away from the coast — that single check saves
+          multiple guesses across Africa, Central America, and Southeast Asia.
+        </p>
+      </section>
+
+      <section class="guide">
+        <h2>Classic Country Mode vs. Capital City Mode</h2>
+        <p>
+          Players migrating from classic <a href="/globle-answer-today/">Globle</a> often wonder why
+          their usual opening strategy feels different in capital mode. In country mode, huge nations
+          like Russia, Brazil, China, and Canada span thousands of kilometers of border, so touching a
+          neighbor immediately drops the distance to zero. In capital mode, every guess measures
+          strictly from city center to city center — meaning Moscow and Beijing sit nearly 5,800 km
+          apart even though their countries share a border.
+        </p>
+        <p>
+          Because of that point-to-point rule, medium-sized central capitals make much stronger
+          opening probes than giant countries. Starting with one hub in Europe (Vienna or Rome), one
+          in Asia (Bangkok or New Delhi), one in Africa (Nairobi or Abuja), and one in the Americas
+          (Panama City) divides the map cleanly into tight quadrants within four turns.
+        </p>
+        <p>
+          Want more daily geography practice? Try our spoiler-free hints for{' '}
+          <a href="/globle-answer-today/">Globle</a>, <a href="/worldle-answer-today/">Worldle</a>,{' '}
+          <a href="/flagle-answer-today/">Flagle</a>, and <a href="/tradle-answer-today/">Tradle</a>,
+          or switch to word puzzles like <a href="/nyt-mini-crossword-answers/">NYT Mini Crossword</a>.
+        </p>
+      </section>
+
+      <section class="guide faq">
+        <h2>Yesterday's Globle Capitals FAQ</h2>
+        <div class="faq-list">
+          {
+            faq.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <div class="faq-body">{f.a}</div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .masthead { margin: 0.7rem 0 0.9rem; padding-bottom: 0.85rem; border-bottom: 2px solid var(--fg); }
+    .mh-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
+    .masthead h1 { margin: 0; font-size: clamp(1.65rem, 3.6vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; }
+    .mh-pill { margin: 0; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); padding: 0.28rem 0.72rem; border-radius: 980px; }
+    .mh-lead { margin: 0.45rem 0 0; font-size: 0.98rem; color: var(--muted); max-width: 68ch; }
+
+    .ycard { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 16px; padding: 1.2rem; margin: 1rem 0 1rem; }
+    .y-kicker { font-size: 0.76rem; font-weight: 700; color: var(--reveal); }
+    .y-city { margin: 0.3rem 0 0.35rem; font-size: clamp(2rem, 5vw, 2.7rem); font-weight: 800; }
+    .y-sub { margin: 0; color: var(--muted); }
+    .y-near h2 { margin: 0 0 0.6rem; font-size: 1rem; }
+    .y-near ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+    .y-near li { display: flex; justify-content: space-between; gap: 0.5rem; padding: 0.48rem 0.7rem; border-radius: 9px; background: var(--card); border: 1px solid var(--line); font-size: 0.86rem; }
+    .y-near code { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
+
+    .quick-links { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 0 0 1.2rem; }
+    .qlink { font-weight: 700; font-size: 0.9rem; padding: 0.58rem 1rem; border-radius: 980px; border: 1px solid var(--line); background: var(--card); color: var(--brand); }
+    .qlink:hover { text-decoration: none; border-color: var(--brand); background: var(--bg-soft); }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.5rem 0 1.7rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
+    .guide-stack { max-width: 780px; }
+    .guide { margin: 0 0 2.2rem; }
+    .guide h2 { margin: 0 0 0.7rem; font-size: clamp(1.3rem, 2.8vw, 1.62rem); }
+    .guide p { margin: 0 0 0.9rem; line-height: 1.7; }
+    .svg-fig { margin: 1.3rem 0 1.4rem; }
+    .svg-fig img { display: block; width: 100%; height: auto; border-radius: 14px; }
+    .svg-fig figcaption { margin-top: 0.55rem; font-size: 0.86rem; color: var(--muted); }
+    .tbl-wrap { overflow-x: auto; margin: 1rem 0 1.1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 500px; }
+    th, td { text-align: left; padding: 0.65rem 0.85rem; border-bottom: 1px solid var(--line); }
+    th { background: var(--bg-soft); font-size: 0.78rem; color: var(--muted); font-weight: 700; }
+    tr:last-child td { border-bottom: 0; }
+    .faq-list { display: grid; gap: 0.65rem; }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 0.95rem 1.1rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.1rem 1rem; color: var(--muted); line-height: 1.65; }
+
+    @media (max-width: 760px) { .ycard { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>

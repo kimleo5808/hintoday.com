@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Four-Step Speed-Solving Loop for the NYT Mini Crossword</title>
+  <desc id="d3">A four-stage horizontal workflow showing how fast solvers tackle the Mini Crossword: scan fill-in-the-blanks first, clear 3-letter anchors, pivot to Down crossings, and verify final squares.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .title { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #16181d; }
+      .sub { font: 500 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #5c6375; }
+      .step-h { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #16181d; }
+      .step-p { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #5c6375; }
+      .num { font: 800 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #ffffff; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect width="880" height="260" rx="18" class="bg"/>
+  <rect x="1" y="1" width="878" height="258" rx="17" fill="none" stroke="#e4e8f0" stroke-width="2"/>
+
+  <text x="36" y="40" class="title">Sub-60-Second Mini Solving Loop</text>
+  <text x="36" y="62" class="sub">Work in four fast passes instead of forcing 1-Across when it stalls.</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(36, 88)">
+    <rect width="186" height="138" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="13" fill="#1476cf"/>
+    <text x="26" y="33" class="num">1</text>
+    <text x="16" y="64" class="step-h">Fill-in-the-blanks</text>
+    <text x="16" y="86" class="step-p">Scan for “___” clues first.</text>
+    <text x="16" y="104" class="step-p">They have the narrowest</text>
+    <text x="16" y="122" class="step-p">answers and instant hits.</text>
+  </g>
+
+  <path d="M228 157 L246 157" stroke="#b6c0d4" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="244,151 254,157 244,163" fill="#b6c0d4"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(256, 88)">
+    <rect width="186" height="138" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="13" fill="#1476cf"/>
+    <text x="26" y="33" class="num">2</text>
+    <text x="16" y="64" class="step-h">3-letter anchors</text>
+    <text x="16" y="86" class="step-p">Lock short entries and</text>
+    <text x="16" y="104" class="step-p">common plural endings</text>
+    <text x="16" y="122" class="step-p">(S / ED / ER) to seed rows.</text>
+  </g>
+
+  <path d="M448 157 L466 157" stroke="#b6c0d4" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="464,151 474,157 464,163" fill="#b6c0d4"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(476, 88)">
+    <rect width="186" height="138" rx="12" fill="#f6f8fc" stroke="#e2e6f0" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="13" fill="#12a150"/>
+    <text x="26" y="33" class="num">3</text>
+    <text x="16" y="64" class="step-h">Pivot to Down</text>
+    <text x="16" y="86" class="step-p">Switch direction the second</text>
+    <text x="16" y="104" class="step-p">an Across clue hesitates.</text>
+    <text x="16" y="122" class="step-p">Crossings unlock long words.</text>
+  </g>
+
+  <path d="M668 157 L686 157" stroke="#b6c0d4" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="684,151 694,157 684,163" fill="#b6c0d4"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(696, 88)">
+    <rect width="148" height="138" rx="12" fill="#edf9f2" stroke="#b9e6cc" stroke-width="1.5"/>
+    <circle cx="26" cy="28" r="13" fill="#12a150"/>
+    <text x="26" y="33" class="num">4</text>
+    <text x="16" y="64" class="step-h">Verify finish</text>
+    <text x="16" y="86" class="step-p">Check every Down</text>
+    <text x="16" y="104" class="step-p">word for typos in</text>
+    <text x="16" y="122" class="step-p">final 5 seconds.</text>
+  </g>
+</svg>

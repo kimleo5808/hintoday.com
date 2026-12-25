@@ -1,0 +1,273 @@
+---
+// NYT Spelling Bee Archive — /spelling-bee/archive/
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FigBeeScoring from '../../components/FigBeeScoring.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { allPuzzles, getCurrentNumber, pangrams, formatLongDate, type SpellingBeePuzzle } from '../../lib/spelling-bee';
+
+const puzzles = allPuzzles();
+const currentN = getCurrentNumber();
+const path = '/spelling-bee/archive/';
+const site = 'https://hintoday.com';
+const pageUrl = `${site}${path}`;
+
+const avgWords = Math.round(puzzles.reduce((s, p) => s + p.totalWords, 0) / Math.max(1, puzzles.length));
+const avgPts = Math.round(puzzles.reduce((s, p) => s + p.totalPoints, 0) / Math.max(1, puzzles.length));
+const maxWordsPuzzle = puzzles.reduce((best, p) => (p.totalWords > best.totalWords ? p : best), puzzles[0]);
+const minWordsPuzzle = puzzles.reduce((best, p) => (p.totalWords < best.totalWords ? p : best), puzzles[0]);
+
+// Group by YYYY-MM
+const monthsMap = new Map<string, SpellingBeePuzzle[]>();
+for (const p of puzzles) {
+  const ym = p.date.slice(0, 7);
+  const list = monthsMap.get(ym) ?? [];
+  list.push(p);
+  monthsMap.set(ym, list);
+}
+const months = [...monthsMap.entries()].map(([ym, items]) => ({
+  ym,
+  label: new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
+    new Date(`${ym}-01T00:00:00Z`),
+  ),
+  items,
+}));
+
+const title = `NYT Spelling Bee Archive – Past Hives, Pangrams & Word Counts`;
+const description = `Browse ${puzzles.length} past NYT Spelling Bee puzzles by month: center letters, word counts, Queen Bee points, and confirmed pangrams — updated daily on HinToday.`;
+
+const faq = [
+  {
+    q: 'What does the HinToday Spelling Bee archive include?',
+    a: `Our Spelling Bee archive currently tracks ${puzzles.length} daily NYT hives grouped by month, showing each puzzle's date, center letter, outer letters, total accepted words, Queen Bee points, and confirmed pangrams (today's puzzle stays spoiler-safe).`,
+  },
+  {
+    q: 'Why does the Spelling Bee archive start in late 2026 rather than 2018?',
+    a: 'Unlike Wordle or Connections, the New York Times only exposes roughly two weeks of recent Spelling Bee data publicly, so HinToday builds the archive forward every single day from launch with zero missing entries.',
+  },
+  {
+    q: 'How many words are in a typical NYT Spelling Bee puzzle?',
+    a: `Across the ${puzzles.length} hives in our archive, the average NYT Spelling Bee has ${avgWords} accepted words worth ${avgPts} points — ranging from tight ${minWordsPuzzle.totalWords}-word puzzles up to sprawling ${maxWordsPuzzle.totalWords}-word boards.`,
+  },
+  {
+    q: 'Where can I see today\'s or yesterday\'s full word list with definitions?',
+    a: 'Use our Spelling Bee answers today page for today\'s spoiler-free hint grid and full word list, or open yesterday\'s Spelling Bee answers page for yesterday\'s complete definitions.',
+  },
+];
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Spelling Bee Answers Today', item: `${site}/spelling-bee-answers-today/` },
+    { '@type': 'ListItem', position: 3, name: 'Archive', item: pageUrl },
+  ],
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="spelling bee archive, past spelling bee answers, nyt spelling bee pangram history, previous spelling bee hives"
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span>
+    <a href="/spelling-bee-answers-today/">Spelling Bee</a> <span>›</span>
+    <span class="here">Archive</span>
+  </nav>
+
+  <article>
+    <header class="masthead">
+      <div class="mh-top">
+        <h1>NYT Spelling Bee Archive</h1>
+        <p class="mh-pill">{puzzles.length} hives · updated daily</p>
+      </div>
+      <p class="mh-lead">
+        Every past NYT Spelling Bee hive, word count, point total, and pangram grouped by month.
+        Looking for today's spoiler-free hint grid? <a href="/spelling-bee-answers-today/">Go to today's Spelling Bee</a>{' '}
+        or <a href="/spelling-bee-yesterday/">yesterday's full list</a>.
+      </p>
+    </header>
+
+    <dl class="stats-bar" aria-label="Archive statistics">
+      <div><dt>Recorded hives</dt><dd>{puzzles.length}</dd></div>
+      <div><dt>Average words</dt><dd>{avgWords} / day</dd></div>
+      <div><dt>Average Queen Bee</dt><dd>{avgPts} pts</dd></div>
+      <div><dt>Biggest hive</dt><dd>{maxWordsPuzzle.totalWords} words</dd></div>
+    </dl>
+
+    <section class="archive-months" aria-label="Spelling Bee puzzles by month">
+      {
+        months.map((m, idx) => (
+          <details class="month-box" open={idx === 0}>
+            <summary>
+              <span class="m-name">{m.label}</span>
+              <span class="m-count">{m.items.length} puzzles</span>
+            </summary>
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Hive</th>
+                    <th>Words / Pts</th>
+                    <th>Pangram(s)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {m.items.map((p) => {
+                    const isToday = p.puzzleNumber === currentN;
+                    const isYday = p.puzzleNumber === currentN - 1;
+                    const pans = pangrams(p).map((a) => a.word.toUpperCase());
+                    return (
+                      <tr>
+                        <td class="c-date">
+                          {isToday ? (
+                            <a href="/spelling-bee-answers-today/">{p.date} (Today)</a>
+                          ) : isYday ? (
+                            <a href="/spelling-bee-yesterday/">{p.date} (Yesterday)</a>
+                          ) : (
+                            p.date
+                          )}
+                        </td>
+                        <td class="c-hive">
+                          <span class="center-dot">{p.centerLetter.toUpperCase()}</span>
+                          <span class="outer-lets">{p.outerLetters.join('').toUpperCase()}</span>
+                        </td>
+                        <td class="c-num">{p.totalWords}w · {p.totalPoints}p</td>
+                        <td class="c-ans">
+                          {isToday ? <a href="/spelling-bee-answers-today/">Spoiler hidden →</a> : pans.join(', ')}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        ))
+      }
+    </section>
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>Spelling Bee archive patterns &amp; guide</span></div>
+
+    <div class="guide-stack">
+      <section class="guide">
+        <h2>What {puzzles.length} Days of Spelling Bee Data Reveal</h2>
+        <p>
+          Tracking the NYT Spelling Bee archive over {puzzles.length} consecutive editions highlights
+          how dramatically a seven-letter hive can swing in size. Across our recorded puzzles, daily
+          hives average <strong>{avgWords} accepted words</strong> and <strong>{avgPts} points</strong>,
+          stretching from tight {minWordsPuzzle.totalWords}-word boards ({formatLongDate(minWordsPuzzle.date)})
+          all the way up to massive {maxWordsPuzzle.totalWords}-word marathons ({formatLongDate(maxWordsPuzzle.date)}).
+        </p>
+        <p>
+          Two structural factors drive that swing: vowel density and whether high-utility suffixes
+          like <code>-ING</code>, <code>-ED</code>, <code>-ER</code>, or <code>-ABLE</code> can be
+          formed using the center letter. When a consonant like <code>N</code>, <code>T</code>, or{' '}
+          <code>E</code> occupies the center hex, the word count routinely climbs above 50; when a
+          rarer letter sits in the middle, Queen Bee becomes a brisk sprint.
+        </p>
+        <FigBeeScoring />
+      </section>
+
+      <section class="guide">
+        <h2>How to Use the Spelling Bee Archive to Improve Your Pangram Speed</h2>
+        <p>
+          Every Spelling Bee puzzle guarantees at least one pangram — a word that touches all seven
+          letters in the hive for a +7 point bonus. Scanning the pangram column across several months
+          in the archive trains you to recognize common seven-letter building blocks immediately:
+        </p>
+        <ul class="guide-list">
+          <li>
+            <strong>Spot prefix/suffix pairs first.</strong> Combinations like <code>UN-</code>,{' '}
+            <code>RE-</code>, <code>-TION</code>, <code>-MENT</code>, and <code>-ABLE</code> consume
+            three or four distinct letters at once, leaving only a short root to assemble.
+          </li>
+          <li>
+            <strong>Watch for perfect pangrams.</strong> Seven-letter words with zero repeated
+            letters are prized by Bee fans and show up periodically across the archive.
+          </li>
+          <li>
+            <strong>Study past hives before tackling today's board.</strong> Ready for a fresh solve?
+            Head to <a href="/spelling-bee-answers-today/">today's Spelling Bee answers</a> for the
+            spoiler-free hint grid, or explore our <a href="/strands/archive/">Strands archive</a> and{' '}
+            <a href="/letter-boxed/archive/">Letter Boxed archive</a>.
+          </li>
+        </ul>
+      </section>
+
+      <section class="guide faq">
+        <h2>Spelling Bee Archive FAQ</h2>
+        <div class="faq-list">
+          {
+            faq.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <div class="faq-body">{f.a}</div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .masthead { margin: 0.7rem 0 0.9rem; padding-bottom: 0.85rem; border-bottom: 2px solid var(--fg); }
+    .mh-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
+    .masthead h1 { margin: 0; font-size: clamp(1.65rem, 3.6vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; }
+    .mh-pill { margin: 0; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); padding: 0.28rem 0.72rem; border-radius: 980px; }
+    .mh-lead { margin: 0.45rem 0 0; font-size: 0.98rem; color: var(--muted); max-width: 68ch; }
+
+    .stats-bar { margin: 0.9rem 0 1.2rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.65rem; }
+    .stats-bar > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0.7rem 0.9rem; }
+    .stats-bar dt { font-size: 0.72rem; font-weight: 700; color: var(--muted); }
+    .stats-bar dd { margin: 0.15rem 0 0; font-size: 1.05rem; font-weight: 800; }
+
+    .archive-months { display: grid; gap: 0.85rem; margin-bottom: 1.4rem; }
+    .month-box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+    .month-box > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.1rem; background: var(--bg-soft); font-weight: 700; }
+    .month-box > summary::-webkit-details-marker { display: none; }
+    .m-count { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+    .tbl-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 540px; }
+    th, td { text-align: left; padding: 0.65rem 1rem; border-top: 1px solid var(--line); }
+    th { font-size: 0.76rem; color: var(--muted); font-weight: 700; background: var(--card); }
+    .c-date, .c-num { font-family: var(--font-mono); font-size: 0.84rem; white-space: nowrap; }
+    .center-dot { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 6px; background: #f59e0b; color: #16181d; font-family: var(--font-mono); font-weight: 800; font-size: 0.82rem; margin-right: 0.35rem; }
+    .outer-lets { font-family: var(--font-mono); font-weight: 700; letter-spacing: 0.1em; color: var(--muted); }
+    .c-ans { font-family: var(--font-mono); font-weight: 700; font-size: 0.86rem; }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.5rem 0 1.7rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
+    .guide-stack { max-width: 780px; }
+    .guide { margin: 0 0 2.2rem; }
+    .guide h2 { margin: 0 0 0.7rem; font-size: clamp(1.3rem, 2.8vw, 1.62rem); }
+    .guide p { margin: 0 0 0.9rem; line-height: 1.7; }
+    .guide code { font-family: var(--font-mono); font-size: 0.88em; background: var(--bg-soft); border: 1px solid var(--line); padding: 0.08rem 0.35rem; border-radius: 4px; }
+    .guide-list { padding-left: 1.25rem; }
+    .guide-list li { margin: 0.5rem 0; line-height: 1.65; }
+    .faq-list { display: grid; gap: 0.65rem; }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 0.95rem 1.1rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.1rem 1rem; color: var(--muted); line-height: 1.65; }
+
+    @media (max-width: 720px) { .stats-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</BaseLayout>

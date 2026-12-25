@@ -1,0 +1,555 @@
+{
+  "game": "mini-crossword",
+  "puzzleNumber": 4504,
+  "nytId": 24661,
+  "date": "2026-12-19",
+  "constructors": [
+    "Christina Iverson"
+  ],
+  "editor": "Joel Fagliano",
+  "width": 7,
+  "height": 7,
+  "whiteCells": 39,
+  "blockCells": 10,
+  "cells": [
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "1",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": "2",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "3",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": "4",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": "5",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": "6",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": "7",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": "8",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": "9",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": "10",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "11",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "C",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "H",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": "12",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "H",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": "13",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "P",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    }
+  ],
+  "across": [
+    {
+      "label": "1",
+      "direction": "Across",
+      "clue": "Explosive stuff in \"Coyote vs. Acme\"",
+      "answer": "TNT",
+      "length": 3,
+      "firstLetter": "T",
+      "pattern": "T _ T",
+      "clueType": "Straight",
+      "cells": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Across",
+      "clue": "Fuzzy, ugly-cute toy in a 2025 craze",
+      "answer": "LABUBU",
+      "length": 6,
+      "firstLetter": "L",
+      "pattern": "L _ _ _ _ U",
+      "clueType": "Straight",
+      "cells": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Across",
+      "clue": "Opposite of completely",
+      "answer": "NOTABIT",
+      "length": 7,
+      "firstLetter": "N",
+      "pattern": "N _ _ _ _ _ T",
+      "clueType": "Straight",
+      "cells": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "label": "8",
+      "direction": "Across",
+      "clue": "Grain in a granola bar",
+      "answer": "OAT",
+      "length": 3,
+      "firstLetter": "O",
+      "pattern": "O _ T",
+      "clueType": "Straight",
+      "cells": [
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "label": "9",
+      "direction": "Across",
+      "clue": "Period of history",
+      "answer": "ERA",
+      "length": 3,
+      "firstLetter": "E",
+      "pattern": "E _ A",
+      "clueType": "Straight",
+      "cells": [
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "label": "10",
+      "direction": "Across",
+      "clue": "Open, as a backyard gate",
+      "answer": "UNLATCH",
+      "length": 7,
+      "firstLetter": "U",
+      "pattern": "U _ _ _ _ _ H",
+      "clueType": "Straight",
+      "cells": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "label": "12",
+      "direction": "Across",
+      "clue": "Squishy fidget toy in a 2026 craze",
+      "answer": "NEEDOH",
+      "length": 6,
+      "firstLetter": "N",
+      "pattern": "N _ _ _ _ H",
+      "clueType": "Straight",
+      "cells": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "label": "13",
+      "direction": "Across",
+      "clue": "Bit of rain",
+      "answer": "DROP",
+      "length": 4,
+      "firstLetter": "D",
+      "pattern": "D _ _ P",
+      "clueType": "Straight",
+      "cells": [
+        43,
+        44,
+        45,
+        46
+      ]
+    }
+  ],
+  "down": [
+    {
+      "label": "1",
+      "direction": "Down",
+      "clue": "Playground informant",
+      "answer": "TATTLER",
+      "length": 7,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ _ _ R",
+      "clueType": "Straight",
+      "cells": [
+        2,
+        9,
+        16,
+        23,
+        30,
+        37,
+        44
+      ]
+    },
+    {
+      "label": "2",
+      "direction": "Down",
+      "clue": "Org. for the Timberwolves and Grizzlies",
+      "answer": "NBA",
+      "length": 3,
+      "firstLetter": "N",
+      "pattern": "N _ A",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        10,
+        17
+      ]
+    },
+    {
+      "label": "3",
+      "direction": "Down",
+      "clue": "Kind of shirt that's a simple sewing project",
+      "answer": "TUBETOP",
+      "length": 7,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ _ _ P",
+      "clueType": "Straight",
+      "cells": [
+        4,
+        11,
+        18,
+        25,
+        32,
+        39,
+        46
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Down",
+      "clue": "Gave temporarily",
+      "answer": "LOANED",
+      "length": 6,
+      "firstLetter": "L",
+      "pattern": "L _ _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        8,
+        15,
+        22,
+        29,
+        36,
+        43
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Down",
+      "clue": "Tree sometimes confused with an aspen",
+      "answer": "BIRCH",
+      "length": 5,
+      "firstLetter": "B",
+      "pattern": "B _ _ _ H",
+      "clueType": "Straight",
+      "cells": [
+        12,
+        19,
+        26,
+        33,
+        40
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Down",
+      "clue": "Salt Lake City's state",
+      "answer": "UTAH",
+      "length": 4,
+      "firstLetter": "U",
+      "pattern": "U _ _ H",
+      "clueType": "Straight",
+      "cells": [
+        13,
+        20,
+        27,
+        34
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Down",
+      "clue": "Person, place or thing",
+      "answer": "NOUN",
+      "length": 4,
+      "firstLetter": "N",
+      "pattern": "N _ _ N",
+      "clueType": "Straight",
+      "cells": [
+        14,
+        21,
+        28,
+        35
+      ]
+    },
+    {
+      "label": "11",
+      "direction": "Down",
+      "clue": "Commotion",
+      "answer": "ADO",
+      "length": 3,
+      "firstLetter": "A",
+      "pattern": "A _ O",
+      "clueType": "Straight",
+      "cells": [
+        31,
+        38,
+        45
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-25T02:29:00.320Z"
+}

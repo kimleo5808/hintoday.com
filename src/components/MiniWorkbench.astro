@@ -1,0 +1,445 @@
+---
+// Above-the-fold NYT Mini Crossword Workbench.
+// Left rail: blank grid SVG (highlights cells when you open any clue) + one-tap full solved grid drawer.
+// Right rail: Across & Down clues with two-step spoiler-free reveal (letter pattern -> exact answer).
+// Works with zero JavaScript via native <details>; lightweight script adds board-cell highlighting & copy.
+import type { MiniPuzzle, MiniClue } from '../lib/mini-crossword';
+import MiniBoard from './MiniBoard.astro';
+import Icon from './Icon.astro';
+
+export interface Props {
+  puzzle: MiniPuzzle;
+  /** Open answers & full grid immediately on yesterday's page. */
+  answerOpen?: boolean;
+}
+
+const { puzzle, answerOpen = false } = Astro.props;
+
+function clueId(c: MiniClue) {
+  return `${c.label}${c.direction[0]}`;
+}
+---
+
+<section class="mini-desk" id="workbench" aria-label="NYT Mini Crossword clues and grid">
+  <div class="desk-grid">
+    <!-- Left Column: Visual Grid Anchor -->
+    <div class="desk-board-col">
+      <div class="board-stage">
+        <div class="board-head">
+          <span class="board-title">{puzzle.width} × {puzzle.height} grid</span>
+          <span class="board-meta" id="mini-active-label">Select any clue to highlight</span>
+        </div>
+
+        <MiniBoard puzzle={puzzle} solved={answerOpen} id="mini-live-board" />
+
+        {
+          !answerOpen ? (
+            <details class="full-grid-reveal" id="full-grid">
+              <summary>
+                <Icon name="unlock" size={18} />
+                <span>Reveal full {puzzle.width}×{puzzle.height} solved grid</span>
+              </summary>
+              <div class="full-grid-body">
+                <MiniBoard
+                  puzzle={puzzle}
+                  solved={true}
+                  caption={`Complete NYT Mini Crossword grid for ${puzzle.date}`}
+                />
+              </div>
+            </details>
+          ) : (
+            <p class="solved-note">Complete solved grid shown for yesterday's puzzle.</p>
+          )
+        }
+      </div>
+    </div>
+
+    <!-- Right Column: Spoiler-Free Across & Down Clues -->
+    <div class="desk-clues-col" id="clues">
+      <div class="clue-group">
+        <div class="group-bar">
+          <h2>Across</h2>
+          <span class="group-count">{puzzle.across.length} clues</span>
+        </div>
+        <ol class="clue-list">
+          {
+            puzzle.across.map((c) => (
+              <li>
+                <details
+                  class="clue-row"
+                  data-cells={c.cells.join(',')}
+                  data-label={`${c.label}-Across`}
+                  open={answerOpen}
+                >
+                  <summary>
+                    <span class="c-num">{clueId(c)}</span>
+                    <span class="c-text">{c.clue}</span>
+                    <span class="c-len">({c.length})</span>
+                  </summary>
+                  <div class="c-body">
+                    <p class="c-hint-line">
+                      <strong>Hint:</strong> {c.length} letters, starts with <strong>{c.firstLetter}</strong>
+                      {' '}· pattern <code class="c-pattern">{c.pattern}</code>
+                      {c.clueType !== 'Straight' && <span class="c-type">· {c.clueType}</span>}
+                    </p>
+                    <details class="c-ans-box" open={answerOpen}>
+                      <summary>Reveal answer</summary>
+                      <div class="c-ans-inner">
+                        <span class="c-word">{c.answer}</span>
+                        <button type="button" class="c-copy" data-copy={c.answer}>Copy</button>
+                      </div>
+                    </details>
+                  </div>
+                </details>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+
+      <div class="clue-group">
+        <div class="group-bar">
+          <h2>Down</h2>
+          <span class="group-count">{puzzle.down.length} clues</span>
+        </div>
+        <ol class="clue-list">
+          {
+            puzzle.down.map((c) => (
+              <li>
+                <details
+                  class="clue-row"
+                  data-cells={c.cells.join(',')}
+                  data-label={`${c.label}-Down`}
+                  open={answerOpen}
+                >
+                  <summary>
+                    <span class="c-num">{clueId(c)}</span>
+                    <span class="c-text">{c.clue}</span>
+                    <span class="c-len">({c.length})</span>
+                  </summary>
+                  <div class="c-body">
+                    <p class="c-hint-line">
+                      <strong>Hint:</strong> {c.length} letters, starts with <strong>{c.firstLetter}</strong>
+                      {' '}· pattern <code class="c-pattern">{c.pattern}</code>
+                      {c.clueType !== 'Straight' && <span class="c-type">· {c.clueType}</span>}
+                    </p>
+                    <details class="c-ans-box" open={answerOpen}>
+                      <summary>Reveal answer</summary>
+                      <div class="c-ans-inner">
+                        <span class="c-word">{c.answer}</span>
+                        <button type="button" class="c-copy" data-copy={c.answer}>Copy</button>
+                      </div>
+                    </details>
+                  </div>
+                </details>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Progressive enhancement: highlight corresponding cells on the SVG grid when a clue opens,
+  // and enable one-click copy on revealed answers. Everything still works without JS.
+  const board = document.getElementById('mini-live-board');
+  const statusEl = document.getElementById('mini-active-label');
+  const rows = document.querySelectorAll<HTMLDetailsElement>('.clue-row');
+
+  function highlightCells(cellStr: string, label: string) {
+    if (!board) return;
+    board.querySelectorAll('.mc-cell.is-active').forEach((el) => el.classList.remove('is-active'));
+    if (!cellStr) {
+      if (statusEl) statusEl.textContent = 'Select any clue to highlight';
+      return;
+    }
+    for (const idx of cellStr.split(',')) {
+      const target = board.querySelector(`.mc-cell[data-cell="${idx}"]`);
+      if (target) target.classList.add('is-active');
+    }
+    if (statusEl) statusEl.textContent = `Highlighting ${label}`;
+  }
+
+  rows.forEach((row) => {
+    row.addEventListener('toggle', () => {
+      if (row.open) {
+        highlightCells(row.dataset.cells ?? '', row.dataset.label ?? '');
+      }
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('.c-copy').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const val = btn.dataset.copy ?? '';
+      try {
+        await navigator.clipboard.writeText(val);
+        const orig = btn.textContent;
+        btn.textContent = 'Copied';
+        setTimeout(() => {
+          btn.textContent = orig;
+        }, 1200);
+      } catch {
+        /* ignore clipboard restrictions */
+      }
+    });
+  });
+</script>
+
+<style>
+  .mini-desk {
+    margin: 0.9rem 0 1.4rem;
+  }
+  .desk-grid {
+    display: grid;
+    grid-template-columns: 336px minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  /* ── Left: Board Stage ── */
+  .desk-board-col {
+    position: sticky;
+    top: 78px;
+  }
+  .board-stage {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 1rem;
+  }
+  .board-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+  .board-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--fg);
+  }
+  .board-meta {
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+  .solved-note {
+    margin: 0.75rem 0 0;
+    font-size: 0.84rem;
+    color: var(--reveal);
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .full-grid-reveal {
+    margin-top: 0.9rem;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--reveal) 40%, var(--line));
+    background: var(--card);
+  }
+  .full-grid-reveal > summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.78rem 1rem;
+    font-weight: 700;
+    font-size: 0.92rem;
+    background: var(--reveal);
+    color: var(--reveal-ink);
+  }
+  .full-grid-reveal > summary::-webkit-details-marker {
+    display: none;
+  }
+  .full-grid-body {
+    padding: 0.9rem;
+    border-top: 1px solid var(--line);
+  }
+
+  /* ── Right: Across / Down Clues ── */
+  .desk-clues-col {
+    display: grid;
+    gap: 1.1rem;
+  }
+  .clue-group {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .group-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.72rem 1rem;
+    background: var(--bg-soft);
+    border-bottom: 1px solid var(--line);
+  }
+  .group-bar h2 {
+    margin: 0;
+    font-size: 1.02rem;
+    letter-spacing: -0.01em;
+  }
+  .group-count {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+
+  .clue-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .clue-list li + li {
+    border-top: 1px solid var(--line);
+  }
+
+  .clue-row > summary {
+    cursor: pointer;
+    list-style: none;
+    display: grid;
+    grid-template-columns: 3.1rem minmax(0, 1fr) auto auto;
+    align-items: baseline;
+    gap: 0.55rem;
+    padding: 0.76rem 1rem;
+    font-size: 0.96rem;
+    line-height: 1.45;
+  }
+  .clue-row > summary::-webkit-details-marker {
+    display: none;
+  }
+  .clue-row > summary:hover {
+    background: var(--bg-soft);
+  }
+  .clue-row[open] > summary {
+    background: var(--brand-soft);
+  }
+  .clue-row > summary::after {
+    content: '＋';
+    font-weight: 700;
+    color: var(--muted);
+    padding-left: 0.2rem;
+  }
+  .clue-row[open] > summary::after {
+    content: '－';
+    color: var(--brand);
+  }
+
+  .c-num {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.84rem;
+    color: var(--brand);
+  }
+  .c-text {
+    font-weight: 600;
+    color: var(--fg);
+    overflow-wrap: anywhere;
+  }
+  .c-len {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
+  .c-body {
+    padding: 0.75rem 1rem 0.9rem 4.65rem;
+    background: var(--card);
+    border-top: 1px dashed var(--line);
+  }
+  .c-hint-line {
+    margin: 0 0 0.6rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .c-hint-line strong {
+    color: var(--fg);
+  }
+  .c-pattern {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 0.12rem 0.42rem;
+    border-radius: 5px;
+    letter-spacing: 0.06em;
+  }
+  .c-type {
+    color: var(--muted);
+  }
+
+  .c-ans-box {
+    display: inline-block;
+    max-width: 100%;
+  }
+  .c-ans-box > summary {
+    cursor: pointer;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.36rem 0.85rem;
+    border-radius: 980px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    background: var(--reveal-soft);
+    color: var(--reveal);
+    border: 1px solid color-mix(in srgb, var(--reveal) 35%, transparent);
+  }
+  .c-ans-box > summary::-webkit-details-marker {
+    display: none;
+  }
+  .c-ans-box[open] > summary {
+    margin-bottom: 0.55rem;
+  }
+  .c-ans-inner {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+  }
+  .c-word {
+    font-family: var(--font-mono);
+    font-size: 1.28rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--fg);
+  }
+  .c-copy {
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.24rem 0.65rem;
+    border-radius: 980px;
+    border: 1px solid var(--line);
+    background: var(--bg-soft);
+    color: var(--fg);
+    cursor: pointer;
+  }
+  .c-copy:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+  }
+
+  @media (max-width: 840px) {
+    .desk-grid {
+      grid-template-columns: 1fr;
+    }
+    .desk-board-col {
+      position: static;
+      order: 2;
+    }
+    .desk-clues-col {
+      order: 1;
+    }
+    .c-body {
+      padding-left: 1rem;
+    }
+  }
+</style>

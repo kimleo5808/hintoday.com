@@ -1,0 +1,269 @@
+---
+// NYT Strands Archive — /strands/archive/
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FigStrandsRules from '../../components/FigStrandsRules.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { allPuzzles, getCurrentNumber, type StrandsPuzzle } from '../../lib/strands';
+
+const puzzles = allPuzzles();
+const currentN = getCurrentNumber();
+const path = '/strands/archive/';
+const site = 'https://hintoday.com';
+const pageUrl = `${site}${path}`;
+
+const avgTheme = (puzzles.reduce((s, p) => s + p.themeWords.length, 0) / Math.max(1, puzzles.length)).toFixed(1);
+const avgSpanLen = (puzzles.reduce((s, p) => s + p.spangram.length, 0) / Math.max(1, puzzles.length)).toFixed(1);
+const longestSpan = puzzles.reduce((best, p) => (p.spangram.length > best.spangram.length ? p : best), puzzles[0]);
+
+const monthsMap = new Map<string, StrandsPuzzle[]>();
+for (const p of puzzles) {
+  const ym = p.date.slice(0, 7);
+  const list = monthsMap.get(ym) ?? [];
+  list.push(p);
+  monthsMap.set(ym, list);
+}
+const months = [...monthsMap.entries()].map(([ym, items]) => ({
+  ym,
+  label: new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
+    new Date(`${ym}-01T00:00:00Z`),
+  ),
+  items,
+}));
+
+const title = `NYT Strands Archive – Past Themes, Spangrams & Answers`;
+const description = `Complete NYT Strands archive covering ${puzzles.length} daily puzzles: look up any past theme clue, yellow spangram, and theme words grouped by month.`;
+
+const faq = [
+  {
+    q: 'What is listed in the HinToday Strands archive?',
+    a: `Our NYT Strands archive records ${puzzles.length} past editions grouped by month, showing each puzzle's number, date, official theme clue, yellow spangram, and full theme word list (with today's puzzle kept spoiler-free).`,
+  },
+  {
+    q: 'How many theme words are usually in a Strands puzzle?',
+    a: `Across the ${puzzles.length} puzzles in our archive, an average Strands board contains ${avgTheme} blue theme words plus 1 yellow spangram (averaging ${avgSpanLen} letters long) to fill all 48 squares.`,
+  },
+  {
+    q: 'Where can I see the drawn board for today or yesterday?',
+    a: 'Open our Strands answers today page for today\'s spoiler-free clues and drawn solution board, or visit yesterday\'s Strands answers page for yesterday\'s full solved 8×6 grid.',
+  },
+  {
+    q: 'Does the New York Times have an official Strands archive?',
+    a: 'The official NYT Games app only surfaces the active daily Strands board, which is why HinToday maintains this month-by-month reference archive so you can revisit any missed theme or settle a friendly debate.',
+  },
+];
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Strands Answers Today', item: `${site}/strands-answers-today/` },
+    { '@type': 'ListItem', position: 3, name: 'Archive', item: pageUrl },
+  ],
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="strands archive, past nyt strands answers, strands spangram list, previous strands themes"
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span>
+    <a href="/strands-answers-today/">Strands</a> <span>›</span>
+    <span class="here">Archive</span>
+  </nav>
+
+  <article>
+    <header class="masthead">
+      <div class="mh-top">
+        <h1>NYT Strands Archive</h1>
+        <p class="mh-pill">{puzzles.length} puzzles · updated daily</p>
+      </div>
+      <p class="mh-lead">
+        Look up past NYT Strands themes, yellow spangrams, and theme words grouped by month.
+        Solving today's grid? <a href="/strands-answers-today/">Go to today's Strands answers</a> or{' '}
+        <a href="/strands-yesterday/">yesterday's solved board</a>.
+      </p>
+    </header>
+
+    <dl class="stats-bar" aria-label="Strands archive stats">
+      <div><dt>Recorded puzzles</dt><dd>{puzzles.length}</dd></div>
+      <div><dt>Avg. theme words</dt><dd>{avgTheme} + spangram</dd></div>
+      <div><dt>Avg. spangram</dt><dd>{avgSpanLen} letters</dd></div>
+      <div><dt>Longest spangram</dt><dd>{longestSpan.spangram.length} letters</dd></div>
+    </dl>
+
+    <section class="archive-months" aria-label="Strands puzzles by month">
+      {
+        months.map((m, idx) => (
+          <details class="month-box" open={idx === 0}>
+            <summary>
+              <span class="m-name">{m.label}</span>
+              <span class="m-count">{m.items.length} puzzles</span>
+            </summary>
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Date / #</th>
+                    <th>Theme Clue</th>
+                    <th>Spangram</th>
+                    <th>Theme Words</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {m.items.map((p) => {
+                    const isToday = p.puzzleNumber === currentN;
+                    const isYday = p.puzzleNumber === currentN - 1;
+                    return (
+                      <tr>
+                        <td class="c-date">
+                          {isToday ? (
+                            <a href="/strands-answers-today/">{p.date} (#{p.puzzleNumber})</a>
+                          ) : isYday ? (
+                            <a href="/strands-yesterday/">{p.date} (#{p.puzzleNumber})</a>
+                          ) : (
+                            `${p.date} (#${p.puzzleNumber})`
+                          )}
+                        </td>
+                        <td class="c-clue">&ldquo;{p.clue}&rdquo;</td>
+                        <td class="c-span">
+                          {isToday ? <a href="/strands-answers-today/">Spoiler hidden →</a> : p.spangram}
+                        </td>
+                        <td class="c-words">
+                          {isToday ? `${p.themeWords.length} theme words` : p.themeWords.join(', ')}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        ))
+      }
+    </section>
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>NYT Strands archive patterns &amp; guide</span></div>
+
+    <div class="guide-stack">
+      <section class="guide">
+        <h2>Patterns Across {puzzles.length} NYT Strands Puzzles</h2>
+        <p>
+          Reviewing {puzzles.length} consecutive NYT Strands boards shows how remarkably disciplined
+          the 8×6 grid math is. Every puzzle packs exactly 48 letters into an average of{' '}
+          <strong>{avgTheme} theme words</strong> plus one edge-to-edge yellow spangram averaging{' '}
+          <strong>{avgSpanLen} letters</strong> — reaching up to {longestSpan.spangram.length} letters
+          on ambitious compound themes.
+        </p>
+        <p>
+          Because shorter theme words (4–5 letters) require more separate entries to cover 48 cells
+          while long 8- and 9-letter entries swallow huge blocks of the board, checking how many theme
+          words exist immediately tells you whether to hunt long multi-syllable words or compact nouns.
+        </p>
+        <FigStrandsRules />
+      </section>
+
+      <section class="guide">
+        <h2>Reading NYT Strands Theme Clues Like an Editor</h2>
+        <p>
+          Browse two or three months of the Strands archive above and you will notice three distinct
+          clue styles used by the NYT Games editors:
+        </p>
+        <ul class="guide-list">
+          <li>
+            <strong>Literal categories</strong> where the spangram names the exact group and every
+            blue word is a direct member.
+          </li>
+          <li>
+            <strong>Wordplay or double-meaning clues</strong> where every theme word can precede or
+            follow a hidden anchor word revealed by the spangram.
+          </li>
+          <li>
+            <strong>Visual or cultural sets</strong> tied to seasons, idioms, or iconic phrases where
+            spotting one unmistakable proper noun unlocks the whole theme immediately.
+          </li>
+        </ul>
+        <p>
+          Ready to apply those habits on a live board? Jump to{' '}
+          <a href="/strands-answers-today/">today's Strands answers</a> or explore our archives for{' '}
+          <a href="/spelling-bee/archive/">Spelling Bee</a>,{' '}
+          <a href="/letter-boxed/archive/">Letter Boxed</a>, and{' '}
+          <a href="/pips/archive/">NYT Pips</a>.
+        </p>
+      </section>
+
+      <section class="guide faq">
+        <h2>NYT Strands Archive FAQ</h2>
+        <div class="faq-list">
+          {
+            faq.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <div class="faq-body">{f.a}</div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .masthead { margin: 0.7rem 0 0.9rem; padding-bottom: 0.85rem; border-bottom: 2px solid var(--fg); }
+    .mh-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
+    .masthead h1 { margin: 0; font-size: clamp(1.65rem, 3.6vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; }
+    .mh-pill { margin: 0; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); padding: 0.28rem 0.72rem; border-radius: 980px; }
+    .mh-lead { margin: 0.45rem 0 0; font-size: 0.98rem; color: var(--muted); max-width: 68ch; }
+
+    .stats-bar { margin: 0.9rem 0 1.2rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.65rem; }
+    .stats-bar > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0.7rem 0.9rem; }
+    .stats-bar dt { font-size: 0.72rem; font-weight: 700; color: var(--muted); }
+    .stats-bar dd { margin: 0.15rem 0 0; font-size: 1.05rem; font-weight: 800; }
+
+    .archive-months { display: grid; gap: 0.85rem; margin-bottom: 1.4rem; }
+    .month-box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+    .month-box > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.1rem; background: var(--bg-soft); font-weight: 700; }
+    .month-box > summary::-webkit-details-marker { display: none; }
+    .m-count { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+    .tbl-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 620px; }
+    th, td { text-align: left; padding: 0.65rem 0.95rem; border-top: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 0.76rem; color: var(--muted); font-weight: 700; }
+    .c-date { font-family: var(--font-mono); font-size: 0.82rem; white-space: nowrap; }
+    .c-clue { font-weight: 600; }
+    .c-span { font-family: var(--font-mono); font-weight: 800; color: #b45309; white-space: nowrap; }
+    .c-words { font-size: 0.84rem; color: var(--muted); }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.5rem 0 1.7rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
+    .guide-stack { max-width: 780px; }
+    .guide { margin: 0 0 2.2rem; }
+    .guide h2 { margin: 0 0 0.7rem; font-size: clamp(1.3rem, 2.8vw, 1.62rem); }
+    .guide p { margin: 0 0 0.9rem; line-height: 1.7; }
+    .guide-list { padding-left: 1.25rem; }
+    .guide-list li { margin: 0.5rem 0; line-height: 1.65; }
+    .faq-list { display: grid; gap: 0.65rem; }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 0.95rem 1.1rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.1rem 1rem; color: var(--muted); line-height: 1.65; }
+
+    @media (max-width: 720px) { .stats-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</BaseLayout>

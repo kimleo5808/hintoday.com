@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-labelledby="t1 d1">
+  <title id="t1">How Across and Down Crossings Unlock Stuck NYT Mini Clues</title>
+  <desc id="d1">A 5 by 5 Mini Crossword grid showing how solving two short Down clues fills crossing letters into a harder Across word.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f6f8fc; stroke: #e2e6f0; stroke-width: 1.5; }
+      .cell { fill: #ffffff; stroke: #181a20; stroke-width: 2; }
+      .cell-block { fill: #181a20; stroke: #181a20; stroke-width: 2; }
+      .cell-across { fill: #e6f0ff; stroke: #1476cf; stroke-width: 2.2; }
+      .cell-cross { fill: #dff5e8; stroke: #12a150; stroke-width: 2.5; }
+      .num { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #4a5162; }
+      .let { font: 800 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #181a20; text-anchor: middle; }
+      .let-hint { font: 800 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #12a150; text-anchor: middle; }
+      .let-muted { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9aa3b5; text-anchor: middle; }
+      .h { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #16181d; }
+      .sub { font: 500 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #5c6375; }
+      .tag { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="880" height="420" rx="18" class="bg"/>
+  <rect x="1" y="1" width="878" height="418" rx="17" fill="none" stroke="#e4e8f0" stroke-width="2"/>
+
+  <!-- Left: 5x5 Crossword Grid -->
+  <g transform="translate(42, 46)">
+    <text x="0" y="-16" class="h">5 × 5 Mini Grid Anatomy</text>
+    <!-- Row 0: [Block, P, S, S, T] -->
+    <rect x="0"   y="0" width="62" height="62" class="cell-block"/>
+    <rect x="62"  y="0" width="62" height="62" class="cell"/>
+    <rect x="124" y="0" width="62" height="62" class="cell"/>
+    <rect x="186" y="0" width="62" height="62" class="cell"/>
+    <rect x="248" y="0" width="62" height="62" class="cell"/>
+    <text x="68" y="15" class="num">1</text><text x="93" y="44" class="let">P</text>
+    <text x="130" y="15" class="num">2</text><text x="155" y="44" class="let">S</text>
+    <text x="192" y="15" class="num">3</text><text x="217" y="44" class="let">S</text>
+    <text x="254" y="15" class="num">4</text><text x="279" y="44" class="let">T</text>
+
+    <!-- Row 1: [J, A, M, E, S] (Highlighted Across Row with Green Crossings) -->
+    <rect x="0"   y="62" width="62" height="62" class="cell-across"/>
+    <rect x="62"  y="62" width="62" height="62" class="cell-cross"/>
+    <rect x="124" y="62" width="62" height="62" class="cell-across"/>
+    <rect x="186" y="62" width="62" height="62" class="cell-cross"/>
+    <rect x="248" y="62" width="62" height="62" class="cell-across"/>
+    <text x="6"   y="77" class="num">5</text><text x="31"  y="106" class="let-muted">?</text>
+    <text x="93"  y="106" class="let-hint">A</text>
+    <text x="155" y="106" class="let-muted">?</text>
+    <text x="217" y="106" class="let-hint">E</text>
+    <text x="279" y="106" class="let-muted">?</text>
+
+    <!-- Row 2 -->
+    <rect x="0"   y="124" width="62" height="62" class="cell"/>
+    <rect x="62"  y="124" width="62" height="62" class="cell"/>
+    <rect x="124" y="124" width="62" height="62" class="cell"/>
+    <rect x="186" y="124" width="62" height="62" class="cell"/>
+    <rect x="248" y="124" width="62" height="62" class="cell"/>
+    <text x="6"   y="139" class="num">6</text>
+    <text x="93"  y="168" class="let">R</text>
+    <text x="217" y="168" class="let">A</text>
+
+    <!-- Row 3 -->
+    <rect x="0"   y="186" width="62" height="62" class="cell"/>
+    <rect x="62"  y="186" width="62" height="62" class="cell"/>
+    <rect x="124" y="186" width="62" height="62" class="cell"/>
+    <rect x="186" y="186" width="62" height="62" class="cell"/>
+    <rect x="248" y="186" width="62" height="62" class="cell"/>
+    <text x="6"   y="201" class="num">7</text>
+    <text x="93"  y="230" class="let">K</text>
+    <text x="217" y="230" class="let">T</text>
+
+    <!-- Row 4 -->
+    <rect x="0"   y="248" width="62" height="62" class="cell"/>
+    <rect x="62"  y="248" width="62" height="62" class="cell"/>
+    <rect x="124" y="248" width="62" height="62" class="cell"/>
+    <rect x="186" y="248" width="62" height="62" class="cell"/>
+    <rect x="248" y="248" width="62" height="62" class="cell-block"/>
+    <text x="6"   y="263" class="num">8</text>
+
+    <!-- Subtle vertical guide brackets on 1-Down and 3-Down -->
+    <rect x="62"  y="0" width="62" height="248" fill="none" stroke="#12a150" stroke-width="2" stroke-dasharray="5 4" rx="2"/>
+    <rect x="186" y="0" width="62" height="248" fill="none" stroke="#12a150" stroke-width="2" stroke-dasharray="5 4" rx="2"/>
+
+    <!-- Outer crisp border -->
+    <rect x="0" y="0" width="310" height="310" fill="none" stroke="#181a20" stroke-width="3"/>
+
+    <!-- Legend below grid -->
+    <g transform="translate(0, 328)">
+      <rect x="0" y="0" width="14" height="14" rx="3" class="cell-across"/>
+      <text x="20" y="12" class="sub">Stuck Across entry</text>
+      <rect x="155" y="0" width="14" height="14" rx="3" class="cell-cross"/>
+      <text x="175" y="12" class="sub">Verified crossings</text>
+    </g>
+  </g>
+
+  <!-- Connector Arrow -->
+  <path d="M368 139 L404 139" stroke="#1476cf" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="404,133 416,139 404,145" fill="#1476cf"/>
+
+  <!-- Right: Explanation Cards (Clean Editorial Panels) -->
+  <g transform="translate(430, 46)">
+    <text x="0" y="-16" class="h">How Crossing Letters Break a Deadlock</text>
+
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="408" height="92" rx="12" class="panel"/>
+    <rect x="0" y="0" width="5" height="92" rx="2.5" fill="#1476cf"/>
+    <text x="20" y="28" class="tag" fill="#1476cf">Stuck Clue · 5-Across (5 letters)</text>
+    <text x="20" y="52" class="sub">Instead of revealing the full answer immediately, lock</text>
+    <text x="20" y="72" class="sub">your target row and look at its perpendicular Down clues.</text>
+
+    <!-- Card 2 -->
+    <rect x="0" y="108" width="408" height="96" rx="12" class="panel"/>
+    <rect x="0" y="108" width="5" height="96" rx="2.5" fill="#12a150"/>
+    <text x="20" y="136" class="tag" fill="#12a150">Crossing Anchors · 1-Down &amp; 3-Down</text>
+    <text x="20" y="160" class="sub">Solving easier 4-letter Down clues drops confirmed</text>
+    <text x="20" y="180" class="sub">letters directly into slots 2 (A) and 4 (E) of 5-Across.</text>
+
+    <!-- Card 3 -->
+    <rect x="0" y="220" width="408" height="90" rx="12" fill="#edf9f2" stroke="#b9e6cc" stroke-width="1.5"/>
+    <text x="20" y="248" class="tag" fill="#0d7a3c">Result · Pattern Revealed Without Spoilers</text>
+    <g transform="translate(20, 262)">
+      <rect x="0"   y="0" width="32" height="32" rx="6" fill="#ffffff" stroke="#b9e6cc"/>
+      <text x="16"  y="21" class="mono" text-anchor="middle" fill="#7c8599">_</text>
+      <rect x="40"  y="0" width="32" height="32" rx="6" fill="#12a150"/>
+      <text x="56"  y="21" class="mono" text-anchor="middle" fill="#ffffff">A</text>
+      <rect x="80"  y="0" width="32" height="32" rx="6" fill="#ffffff" stroke="#b9e6cc"/>
+      <text x="96"  y="21" class="mono" text-anchor="middle" fill="#7c8599">_</text>
+      <rect x="120" y="0" width="32" height="32" rx="6" fill="#12a150"/>
+      <text x="136" y="21" class="mono" text-anchor="middle" fill="#ffffff">E</text>
+      <rect x="160" y="0" width="32" height="32" rx="6" fill="#ffffff" stroke="#b9e6cc"/>
+      <text x="176" y="21" class="mono" text-anchor="middle" fill="#7c8599">_</text>
+      <text x="208" y="21" class="sub">Two crossings narrow</text>
+    </g>
+    <text x="228" y="300" class="sub">thousands of words to a handful.</text>
+  </g>
+</svg>

@@ -1,0 +1,255 @@
+---
+// NYT Letter Boxed Archive — /letter-boxed/archive/
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FigPar from '../../components/FigPar.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { allPuzzles, getCurrentNumber, type LetterBoxedPuzzle } from '../../lib/letter-boxed';
+
+const puzzles = allPuzzles();
+const currentN = getCurrentNumber();
+const path = '/letter-boxed/archive/';
+const site = 'https://hintoday.com';
+const pageUrl = `${site}${path}`;
+
+const twoWordCount = puzzles.filter((p) => p.ourSolution.length === 2).length;
+const twoWordPct = Math.round((twoWordCount / Math.max(1, puzzles.length)) * 100);
+const avgPar = (
+  puzzles.reduce((s, p) => s + (p.par ?? 5), 0) / Math.max(1, puzzles.length)
+).toFixed(1);
+const avgDict = Math.round(
+  puzzles.reduce((s, p) => s + p.dictionaryCount, 0) / Math.max(1, puzzles.length),
+);
+
+const monthsMap = new Map<string, LetterBoxedPuzzle[]>();
+for (const p of puzzles) {
+  const ym = p.date.slice(0, 7);
+  const list = monthsMap.get(ym) ?? [];
+  list.push(p);
+  monthsMap.set(ym, list);
+}
+const months = [...monthsMap.entries()].map(([ym, items]) => ({
+  ym,
+  label: new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
+    new Date(`${ym}-01T00:00:00Z`),
+  ),
+  items,
+}));
+
+const title = `NYT Letter Boxed Archive – Past Solutions, Sides & Par`;
+const description = `Browse ${puzzles.length} past NYT Letter Boxed answers grouped by month: every 12-letter square, official NYT solution, par target, and dictionary size.`;
+
+const faq = [
+  {
+    q: 'What is included in the NYT Letter Boxed archive?',
+    a: `Our Letter Boxed archive logs ${puzzles.length} daily NYT puzzles grouped by month, showing each day's four three-letter sides, official par, and the official NYT editor solution (today's board stays spoiler-safe).`,
+  },
+  {
+    q: 'How often does the official NYT Letter Boxed solution take only 2 words?',
+    a: `Across our ${puzzles.length} recorded puzzles, ${twoWordPct}% (${twoWordCount} out of ${puzzles.length}) of official NYT solutions clear all twelve letters in just two linked words, even though the official par averages ${avgPar} words.`,
+  },
+  {
+    q: 'Where can I check today\'s or yesterday\'s Letter Boxed board?',
+    a: 'Open our Letter Boxed answers today page for today\'s progressive hints and solution, or visit yesterday\'s Letter Boxed answers page for yesterday\'s traced square.',
+  },
+  {
+    q: 'Why do different players get different winning answers for the same Letter Boxed?',
+    a: `With an average of ${avgDict.toLocaleString()} accepted dictionary words per board, dozens of valid chains can clear all 12 letters. The archive publishes the single official solution chosen by the New York Times Games editors.`,
+  },
+];
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Letter Boxed Answers', item: `${site}/letter-boxed-answers/` },
+    { '@type': 'ListItem', position: 3, name: 'Archive', item: pageUrl },
+  ],
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={path}
+  keywords="letter boxed archive, past letter boxed solutions, nyt letter boxed answers history, previous letter boxed"
+>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a> <span>›</span>
+    <a href="/letter-boxed-answers/">Letter Boxed</a> <span>›</span>
+    <span class="here">Archive</span>
+  </nav>
+
+  <article>
+    <header class="masthead">
+      <div class="mh-top">
+        <h1>NYT Letter Boxed Archive</h1>
+        <p class="mh-pill">{puzzles.length} puzzles · updated daily</p>
+      </div>
+      <p class="mh-lead">
+        Every past NYT Letter Boxed perimeter, par target, and official solution organized by month.
+        Need today's hints? <a href="/letter-boxed-answers/">See today's Letter Boxed answers</a> or{' '}
+        <a href="/letter-boxed-yesterday/">yesterday's traced box</a>.
+      </p>
+    </header>
+
+    <dl class="stats-bar" aria-label="Letter Boxed archive stats">
+      <div><dt>Recorded puzzles</dt><dd>{puzzles.length}</dd></div>
+      <div><dt>2-word NYT solves</dt><dd>{twoWordPct}%</dd></div>
+      <div><dt>Average par</dt><dd>{avgPar} words</dd></div>
+      <div><dt>Avg. word pool</dt><dd>{avgDict.toLocaleString()}</dd></div>
+    </dl>
+
+    <section class="archive-months" aria-label="Letter Boxed puzzles by month">
+      {
+        months.map((m, idx) => (
+          <details class="month-box" open={idx === 0}>
+            <summary>
+              <span class="m-name">{m.label}</span>
+              <span class="m-count">{m.items.length} puzzles</span>
+            </summary>
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>12-Letter Sides</th>
+                    <th>Par</th>
+                    <th>Official NYT Solution</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {m.items.map((p) => {
+                    const isToday = p.puzzleNumber === currentN;
+                    const isYday = p.puzzleNumber === currentN - 1;
+                    return (
+                      <tr>
+                        <td class="c-date">
+                          {isToday ? (
+                            <a href="/letter-boxed-answers/">{p.date} (Today)</a>
+                          ) : isYday ? (
+                            <a href="/letter-boxed-yesterday/">{p.date} (Yesterday)</a>
+                          ) : (
+                            p.date
+                          )}
+                        </td>
+                        <td class="c-sides">{p.sides.join(' · ')}</td>
+                        <td class="c-par">{p.par ?? '—'}</td>
+                        <td class="c-sol">
+                          {isToday ? (
+                            <a href="/letter-boxed-answers/">Spoiler hidden →</a>
+                          ) : (
+                            p.ourSolution.join(' → ')
+                          )}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        ))
+      }
+    </section>
+
+    <AdSlot label="top" />
+
+    <div class="divider" role="presentation"><span>Letter Boxed archive insights &amp; par guide</span></div>
+
+    <div class="guide-stack">
+      <section class="guide">
+        <h2>Why Nearly Every Official NYT Solution Beats Par by 3 Words</h2>
+        <p>
+          Across {puzzles.length} daily boards in the HinToday Letter Boxed archive, the New York
+          Times sets an average par of <strong>{avgPar} words</strong> — yet the editors' own
+          published answer solves the square in just <strong>two words {twoWordPct}% of the time</strong>.
+          That gap exists by design: par marks a comfortable win for casual solvers, while the
+          two-word solution acts as the unofficial gold medal for daily regulars.
+        </p>
+        <p>
+          Each daily square accepts an average of <strong>{avgDict.toLocaleString()} valid English words</strong>.
+          Studying the official two-word chains in this archive shows a reliable blueprint: the first
+          word stretches 7 to 10 letters to absorb the rarest consonants, handing a common hinge letter
+          to a clean second word that sweeps up the remaining edges.
+        </p>
+        <FigPar par={Math.round(Number(avgPar))} official={2} />
+      </section>
+
+      <section class="guide">
+        <h2>Practising With Past Letter Boxed Squares</h2>
+        <p>
+          Because Letter Boxed only depends on four groups of three letters, you can replay any old
+          row from this archive on scratch paper — cover the solution column, copy the 12-letter
+          sides onto a drawn square, and see if you can beat par before checking the NYT's chain.
+          Want more daily word archives? Check our <a href="/spelling-bee/archive/">Spelling Bee archive</a>,{' '}
+          <a href="/strands/archive/">Strands archive</a>, and <a href="/pips/archive/">NYT Pips archive</a>.
+        </p>
+      </section>
+
+      <section class="guide faq">
+        <h2>Letter Boxed Archive FAQ</h2>
+        <div class="faq-list">
+          {
+            faq.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <div class="faq-body">{f.a}</div>
+              </details>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <style>
+    .masthead { margin: 0.7rem 0 0.9rem; padding-bottom: 0.85rem; border-bottom: 2px solid var(--fg); }
+    .mh-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
+    .masthead h1 { margin: 0; font-size: clamp(1.65rem, 3.6vw, 2.3rem); font-weight: 800; letter-spacing: -0.025em; }
+    .mh-pill { margin: 0; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600; color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line); padding: 0.28rem 0.72rem; border-radius: 980px; }
+    .mh-lead { margin: 0.45rem 0 0; font-size: 0.98rem; color: var(--muted); max-width: 68ch; }
+
+    .stats-bar { margin: 0.9rem 0 1.2rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.65rem; }
+    .stats-bar > div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 0.7rem 0.9rem; }
+    .stats-bar dt { font-size: 0.72rem; font-weight: 700; color: var(--muted); }
+    .stats-bar dd { margin: 0.15rem 0 0; font-size: 1.05rem; font-weight: 800; }
+
+    .archive-months { display: grid; gap: 0.85rem; margin-bottom: 1.4rem; }
+    .month-box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+    .month-box > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; padding: 0.85rem 1.1rem; background: var(--bg-soft); font-weight: 700; }
+    .month-box > summary::-webkit-details-marker { display: none; }
+    .m-count { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+    .tbl-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 560px; }
+    th, td { text-align: left; padding: 0.65rem 0.95rem; border-top: 1px solid var(--line); }
+    th { font-size: 0.76rem; color: var(--muted); font-weight: 700; }
+    .c-date, .c-sides, .c-par { font-family: var(--font-mono); font-size: 0.84rem; white-space: nowrap; }
+    .c-sol { font-family: var(--font-mono); font-weight: 700; font-size: 0.86rem; }
+
+    .divider { display: flex; align-items: center; gap: 1rem; margin: 2.5rem 0 1.7rem; color: var(--muted); }
+    .divider::before, .divider::after { content: ''; height: 1px; flex: 1; background: var(--line); }
+    .divider span { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; }
+    .guide-stack { max-width: 780px; }
+    .guide { margin: 0 0 2.2rem; }
+    .guide h2 { margin: 0 0 0.7rem; font-size: clamp(1.3rem, 2.8vw, 1.62rem); }
+    .guide p { margin: 0 0 0.9rem; line-height: 1.7; }
+    .faq-list { display: grid; gap: 0.65rem; }
+    .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .faq-item summary { cursor: pointer; list-style: none; padding: 0.95rem 1.1rem; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '＋'; color: var(--muted); }
+    .faq-item[open] summary::after { content: '－'; }
+    .faq-body { padding: 0 1.1rem 1rem; color: var(--muted); line-height: 1.65; }
+
+    @media (max-width: 720px) { .stats-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</BaseLayout>
