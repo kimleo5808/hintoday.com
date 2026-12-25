@@ -143,19 +143,33 @@ async function main() {
   const todayN = numberForDate(today);
   console.log(`Today = ${today} → Globle #${todayN} (internal), generating ${back} back + ${days} forward`);
 
+  let todayReady = false;
   for (let i = -back; i < days; i++) {
     const n = todayN + i;
     const date = dateForNumber(n);
     try {
       await generate(n, date, bundle, facts, nameToIso, answerable);
+      if (i === 0) todayReady = true;
     } catch (err) {
-      if (i === 0) throw err; // today is fatal
+      if (i === 0) {
+        // Globle rotates after UTC midnight (and returns HTTP 404 until the
+        // day's puzzle opens). If yesterday is already on disk, keep _today
+        // pointing at it and let the later 08:10 UTC run advance to today.
+        const isNotYetAvailable = /HTTP 404/.test(err.message);
+        if (isNotYetAvailable && existsSync(path.join(DATA_DIR, `${todayN - 1}.json`))) {
+          console.warn(`  #${n} (${date}): not published yet (404) — keeping _today at #${todayN - 1} until next run`);
+          break;
+        }
+        throw err; // genuine failure for today
+      }
       console.warn(`  #${n} (${date}): ${err.message} (non-fatal)`);
     }
   }
 
-  await writeFile(path.join(DATA_DIR, '_today.json'), JSON.stringify({ current: todayN }) + '\n', 'utf8');
-  console.log(`_today.json → { current: ${todayN} }`);
+  if (todayReady) {
+    await writeFile(path.join(DATA_DIR, '_today.json'), JSON.stringify({ current: todayN }) + '\n', 'utf8');
+    console.log(`_today.json → { current: ${todayN} }`);
+  }
 }
 
 main().catch((err) => { console.error(`FATAL: ${err.message}`); process.exit(1); });

@@ -32,19 +32,39 @@ jobs:
           node-version: 20
 
       - name: Fetch today's puzzle data
-        # Also pre-fetch a few days ahead as a buffer against API hiccups.
+        id: fetch
+        # Run every game independently so one broken upstream never blocks the
+        # other 10 games from committing & deploying. Each script also passes
+        # --back 3 (no-op when files already exist) to self-heal short outages.
         run: |
-          node scripts/fetch-daily.mjs --days 3
-          node scripts/fetch-tradle.mjs --days 3
-          node scripts/fetch-globle.mjs --days 3
-          node scripts/fetch-worldle.mjs --days 3
-          node scripts/fetch-flagle.mjs --days 3
-          node scripts/fetch-wordle.mjs --days 3
-          node scripts/fetch-connections.mjs --days 1
-          node scripts/fetch-strands.mjs --days 3
-          node scripts/fetch-letter-boxed.mjs --days 3
-          node scripts/fetch-pips.mjs --days 3
-          node scripts/fetch-spelling-bee.mjs
+          set +e
+          FAILED=()
+          run_fetch() {
+            echo "=== Running: $* ==="
+            if ! "$@"; then
+              echo "::error::Fetch failed: $*"
+              FAILED+=("$*")
+            fi
+          }
+
+          run_fetch node scripts/fetch-daily.mjs --days 3 --back 3
+          run_fetch node scripts/fetch-tradle.mjs --days 3 --back 3
+          run_fetch node scripts/fetch-globle.mjs --days 1
+          run_fetch node scripts/fetch-worldle.mjs --days 3 --back 3
+          run_fetch node scripts/fetch-flagle.mjs --days 3 --back 3
+          run_fetch node scripts/fetch-wordle.mjs --days 3 --back 3
+          run_fetch node scripts/fetch-connections.mjs --days 1 --back 3
+          run_fetch node scripts/fetch-strands.mjs --days 3 --back 3
+          run_fetch node scripts/fetch-letter-boxed.mjs --days 3 --back 3
+          run_fetch node scripts/fetch-pips.mjs --days 3 --back 3
+          run_fetch node scripts/fetch-spelling-bee.mjs
+
+          if [ ${#FAILED[@]} -gt 0 ]; then
+            echo "failed_count=${#FAILED[@]}" >> "$GITHUB_OUTPUT"
+            printf "failed_list=%s\n" "$(IFS='; '; echo "${FAILED[*]}")" >> "$GITHUB_OUTPUT"
+          else
+            echo "failed_count=0" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Commit & push if changed
         run: |
@@ -60,6 +80,14 @@ jobs:
             git push
             echo "Pushed — Cloudflare Pages will redeploy automatically."
           fi
+
+      - name: Fail job if any game fetch failed
+        # Runs AFTER commit & push so healthy games still go live, while GitHub
+        # still emails the repo owner about any broken source.
+        if: steps.fetch.outputs.failed_count != '0'
+        run: |
+          echo "::error::${{ steps.fetch.outputs.failed_count }} fetch script(s) failed: ${{ steps.fetch.outputs.failed_list }}"
+          exit 1
 
       # Failure alerting: GitHub emails the repo owner when a scheduled workflow
       # fails (zero-config). For push/Telegram alerts, add a step here guarded by

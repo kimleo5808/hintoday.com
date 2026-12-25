@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1561,
+  "date": "2026-12-27",
+  "answer": "donation",
+  "lemma": "donation",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A voluntary gift or contribution for a specific cause.",
+    "letters": 8,
+    "firstLetter": "D",
+    "nudge": "The act of giving or bestowing; a grant."
+  },
+  "stats": {
+    "letters": 8,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-25T01:35:48.277Z"
+}

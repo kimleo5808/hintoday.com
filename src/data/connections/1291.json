@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1291,
+  "nytId": 1421,
+  "date": "2026-12-23",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "PIECE OF MUSIC",
+      "words": [
+        "CUT",
+        "SONG",
+        "TRACK",
+        "NUMBER"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "ASIAN CURRENCIES",
+      "words": [
+        "WON",
+        "YUAN",
+        "YEN",
+        "DONG"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+      "words": [
+        "HAN",
+        "JACK",
+        "RICK",
+        "INDIANA"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTS OF CITRUS FRUITS",
+      "words": [
+        "TANG",
+        "GRAPE",
+        "CLEMENT",
+        "ORANG"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-25T01:35:23.701Z"
+}

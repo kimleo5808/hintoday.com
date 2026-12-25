@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1293,
+  "nytId": 1404,
+  "date": "2026-12-25",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FAMOUSLY UNIQUE THINGS",
+      "words": [
+        "❄️",
+        "FINGERPRINT",
+        "ZEBRA STRIPES",
+        "DNA"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "FEEL A STRONG DESIRE (FOR)",
+      "words": [
+        "🌲",
+        "LONG",
+        "YEARN",
+        "ACHE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WORDS IN VERB TENSE NAMES",
+      "words": [
+        "🎁",
+        "PERFECT",
+        "FUTURE",
+        "PAST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "FIRST WORDS IN U.S. STATE CAPITAL NAMES",
+      "words": [
+        "🎅🏻",
+        "LITTLE",
+        "SAINT",
+        "BATON"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-25T01:35:25.497Z"
+}

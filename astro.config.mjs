@@ -23,7 +23,7 @@ for (const g of GAMES) {
 
 /** @param {string} url */
 function keepInSitemap(url) {
-  const m = new URL(url).pathname.match(/^\/([a-z]+)\/(\d+)\/?$/);
+  const m = new URL(url).pathname.match(/^\/([a-z-]+)\/(\d+)\/?$/);
   if (!m) return true; // not a per-puzzle page (money / hub / archive index / legal)
   const g = m[1];
   const n = Number(m[2]);

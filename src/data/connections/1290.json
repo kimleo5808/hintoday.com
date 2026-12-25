@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1290,
+  "nytId": 1423,
+  "date": "2026-12-22",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "DEAL WITH",
+      "words": [
+        "FIELD",
+        "HANDLE",
+        "ADDRESS",
+        "TACKLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "BOXING PUNCHES",
+      "words": [
+        "CROSS",
+        "HOOK",
+        "JAB",
+        "UPPERCUT"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "INTERFACE CONTROLS",
+      "words": [
+        "BUTTON",
+        "KNOB",
+        "SWITCH",
+        "SLIDER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___SHOT",
+      "words": [
+        "HOT",
+        "MOON",
+        "SNAP",
+        "RIM"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2026-12-25T01:35:21.893Z"
+}

@@ -42,7 +42,7 @@ const barGames = barCategory ? gamesInCategory(barCategory) : [];
 const site = Astro.site ?? new URL('https://hintoday.com');
 const canonical = new URL(canonicalPath, site).href;
 const ogImageUrl = new URL(ogImage, site).href;
-const year = 2026;
+const year = new Date().getUTCFullYear();
 
 // Cloudflare Web Analytics: paste your beacon token here (CF dashboard →
 // Web Analytics → your site → JS snippet → the "token" value). Left blank =

@@ -6,8 +6,9 @@
 //   anti-spoiler masking and graceful degradation. NO LLM, NO API key.
 // - Writes src/data/contexto/{N}.json and updates _today.json.
 //
-// Usage:  node scripts/fetch-daily.mjs [--days N] [--force]
+// Usage:  node scripts/fetch-daily.mjs [--days N] [--back N] [--force]
 //   --days N  also pre-fetch the next N-1 days (answers are available in advance). Default 1.
+//   --back N  also backfill up to N past days if any files are missing. Default 0.
 //   --force   regenerate even if a data file already exists (default: keep existing/seed files).
 //
 // Exit code 1 = today's answer could not be obtained (fires the Action failure alert).
@@ -34,6 +35,8 @@ const args = process.argv.slice(2);
 const force = args.includes('--force');
 const daysIdx = args.indexOf('--days');
 const days = daysIdx >= 0 ? Math.max(1, parseInt(args[daysIdx + 1] ?? '1', 10)) : 1;
+const backIdx = args.indexOf('--back');
+const back = backIdx >= 0 ? Math.max(0, parseInt(args[backIdx + 1] ?? '0', 10)) : 0;
 
 // ── date/number helpers ─────────────────────────────────────────────────────
 function utcDateString(d) {
@@ -192,16 +195,17 @@ async function generate(n) {
 async function main() {
   const today = todayUtc();
   const todayN = numberForDate(today);
-  console.log(`Today = ${utcDateString(today)} → Contexto #${todayN} (generating ${days} day[s])`);
+  console.log(`Today = ${utcDateString(today)} → Contexto #${todayN} (generating ${back} back + ${days} forward)`);
 
-  // Today's answer is fatal-if-missing; future days are best-effort (pre-fetch).
-  for (let i = 0; i < days; i++) {
+  // Today's answer is fatal-if-missing; past backfill and future prefetch are best-effort.
+  for (let i = -back; i < days; i++) {
     const n = todayN + i;
+    if (n < 1) continue;
     try {
       await generate(n);
     } catch (err) {
       if (i === 0) throw err; // no data for TODAY → fail the job
-      console.warn(`  #${n}: prefetch failed (non-fatal): ${err.message}`);
+      console.warn(`  #${n}: ${i < 0 ? 'backfill' : 'prefetch'} failed (non-fatal): ${err.message}`);
     }
   }
 
