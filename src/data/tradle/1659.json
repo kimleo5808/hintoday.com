@@ -1,0 +1,108 @@
+{
+  "game": "tradle",
+  "puzzleNumber": 1659,
+  "date": "2026-12-27",
+  "answer": "Zimbabwe",
+  "answerIso2": "zw",
+  "flag": "🇿🇼",
+  "hints": {
+    "continent": "Africa",
+    "region": "Eastern Africa",
+    "firstLetter": "Z",
+    "capital": "Harare",
+    "topExport": "Gold"
+  },
+  "exports": [
+    {
+      "name": "Gold",
+      "section": 14,
+      "share": 31.4
+    },
+    {
+      "name": "Raw Tobacco",
+      "section": 4,
+      "share": 17.1
+    },
+    {
+      "name": "Nickel Mattes",
+      "section": 15,
+      "share": 12.3
+    },
+    {
+      "name": "Other Mineral",
+      "section": 5,
+      "share": 7.6
+    },
+    {
+      "name": "Ferroalloys",
+      "section": 15,
+      "share": 5.6
+    },
+    {
+      "name": "Chromium Ore",
+      "section": 5,
+      "share": 4.8
+    },
+    {
+      "name": "Diamonds",
+      "section": 14,
+      "share": 4.2
+    },
+    {
+      "name": "Other Ores",
+      "section": 5,
+      "share": 3.1
+    },
+    {
+      "name": "Coke",
+      "section": 5,
+      "share": 2.1
+    },
+    {
+      "name": "Other Hides and Skins",
+      "section": 8,
+      "share": 1.2
+    }
+  ],
+  "othersShare": 10.6,
+  "tradePartners": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "share": 34
+    },
+    {
+      "name": "China",
+      "iso2": "cn",
+      "flag": "🇨🇳",
+      "share": 26.6
+    },
+    {
+      "name": "South Africa",
+      "iso2": "za",
+      "flag": "🇿🇦",
+      "share": 17.3
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "mz",
+      "flag": "🇲🇿",
+      "share": 3.1
+    },
+    {
+      "name": "Zambia",
+      "iso2": "zm",
+      "flag": "🇿🇲",
+      "share": 2.1
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "id",
+      "flag": "🇮🇩",
+      "share": 1.6
+    }
+  ],
+  "dataYear": 2024,
+  "updatedAt": "2026-12-25T01:41:46.729Z"
+}

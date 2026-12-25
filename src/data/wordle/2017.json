@@ -1,0 +1,26 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2017,
+  "date": "2026-12-27",
+  "answer": "guilt",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Responsibility for wrongdoing.",
+    "nudge": "The state of having been found guilty or admitted ___ in legal proceedings.",
+    "letters": 5,
+    "firstLetter": "G",
+    "vowels": 2,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Responsibility for wrongdoing.",
+    "example": "He didn't want to do it, but his wife guilted him into it.",
+    "phonetic": "/ɡɪlt/"
+  },
+  "relatedWords": [
+    "remorse"
+  ],
+  "updatedAt": "2026-12-25T01:41:48.267Z"
+}
