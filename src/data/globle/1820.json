@@ -1,0 +1,68 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1820,
+  "date": "2026-12-25",
+  "answer": "Qatar",
+  "answerIso2": "qa",
+  "flag": "🇶🇦",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "firstLetter": "Q",
+    "capital": "Doha"
+  },
+  "countryFile": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "capital": "Doha",
+    "population": 2781677,
+    "area": 11586,
+    "languages": [
+      "Arabic"
+    ],
+    "currencies": [
+      "Qatari riyal"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "Saudi Arabia",
+      "iso2": "sa",
+      "flag": "🇸🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "am",
+      "flag": "🇦🇲"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "az",
+      "flag": "🇦🇿"
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "ge",
+      "flag": "🇬🇪"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶"
+    }
+  ],
+  "updatedAt": "2026-12-25T11:15:57.306Z"
+}

@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1396,
+  "date": "2026-12-25",
+  "answer": "Khartoum",
+  "answerAscii": "Khartoum",
+  "country": "Sudan",
+  "iso2": "sd",
+  "flag": "🇸🇩",
+  "continent": "Africa",
+  "region": "Northern Africa",
+  "lat": 15.6031,
+  "lng": 32.5265,
+  "population": 6017000,
+  "hemisphere": "Northern / Eastern",
+  "hints": {
+    "continent": "Africa",
+    "region": "Northern Africa",
+    "country": "Sudan",
+    "firstLetter": "K",
+    "letters": 8,
+    "hemisphere": "Northern / Eastern"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Asmara",
+      "country": "Eritrea",
+      "iso2": "er",
+      "flag": "🇪🇷",
+      "distanceKm": 685,
+      "directionFromNeighbor": "W"
+    },
+    {
+      "city": "Addis Ababa",
+      "country": "Ethiopia",
+      "iso2": "et",
+      "flag": "🇪🇹",
+      "distanceKm": 995,
+      "directionFromNeighbor": "NW"
+    },
+    {
+      "city": "Juba",
+      "country": "South Sudan",
+      "iso2": "ss",
+      "flag": "🇸🇸",
+      "distanceKm": 1200,
+      "directionFromNeighbor": "N"
+    },
+    {
+      "city": "Djibouti",
+      "country": "Djibouti",
+      "iso2": "dj",
+      "flag": "🇩🇯",
+      "distanceKm": 1231,
+      "directionFromNeighbor": "W"
+    },
+    {
+      "city": "Sanaa",
+      "country": "Yemen",
+      "iso2": "ye",
+      "flag": "🇾🇪",
+      "distanceKm": 1251,
+      "directionFromNeighbor": "W"
+    },
+    {
+      "city": "Cairo",
+      "country": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬",
+      "distanceKm": 1611,
+      "directionFromNeighbor": "S"
+    }
+  ],
+  "updatedAt": "2026-12-25T11:15:58.841Z"
+}

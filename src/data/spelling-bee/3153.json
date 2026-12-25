@@ -1,0 +1,366 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3153,
+  "date": "2026-12-25",
+  "displayWeekday": "Friday",
+  "nytId": 28090,
+  "editor": "Sam Ezersky",
+  "centerLetter": "l",
+  "outerLetters": [
+    "a",
+    "c",
+    "r",
+    "t",
+    "u",
+    "y"
+  ],
+  "validLetters": [
+    "l",
+    "a",
+    "c",
+    "r",
+    "t",
+    "u",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "accrual",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An increase; something that accumulates, especially an amount of money that periodically accumulates for a specific…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "actual",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An actual, real one; notably:",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "actually",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(modal) In act or in fact; really; in truth; positively.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "allay",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Alleviation; abatement; check.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ally",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person, group, or state (etc) which is associated with another for a common cause; one united to another by treaty…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "altar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A table or similar flat-topped structure used for religious rites.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aural",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of or pertaining to the ear.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "aurally",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "call",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A telephone conversation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "calla",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A marsh plant native to cooler areas throughout the northern hemisphere, Calla palustris, having pale green flowers…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carryall",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large bag; a holdall",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "catcall",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A shout or whistle expressing dislike, especially from a crowd or audience; a jeer, a boo.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "caul",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A style of close-fitting circular cap worn by women in the sixteenth century and later, often made of linen.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "clay",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mineral substance made up of small crystals of silica and alumina, that is ductile when moist; the material of…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A selection.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cult",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A group or sect of people with a deviant religious, philosophical or cultural identity, often existing on the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cultural",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Pertaining to culture.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "culturally",
+      "points": 17,
+      "pangram": true,
+      "perfect": false,
+      "definition": "In a cultural way.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "curl",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A piece or lock of curling hair; a ringlet.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "curly",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person or animal with curly hair.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "curtly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lacy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Made of lace or decorated with it.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "luau",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An elaborate Hawaiian feast featuring traditional foods and entertainment.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lulu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rally",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rattly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rural",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rurally",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tactual",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "talc",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tally",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tartly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tautly",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "truly",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ultra",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 37,
+  "totalPoints": 169,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-25T11:16:05.514Z"
+}
