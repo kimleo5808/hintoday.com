@@ -19,7 +19,7 @@ for (const p of puzzles) {
   else groups.push({ key, items: [p] });
 }
 
-const path = '/flagle/archive';
+const path = '/flagle/archive/';
 const title = 'Flagle Answer Archive — Every Past Flag | HinToday';
 const description = 'The full Flagle answer archive: every past country by date with its flag and colours, grouped by month — free and updated daily.';
 
@@ -43,7 +43,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <h1 class="hero-title">Flagle Answer Archive</h1>
     <p class="hero-sub">{total} {total === 1 ? 'flag' : 'flags'} · updated daily. Every past Flagle answer with its flag and colours — free.</p>
     <div class="hero-cta">
-      <a class="btn-primary" href="/flagle-answer-today"><Icon name="unlock" size={18} /> Today's answer →</a>
+      <a class="btn-primary" href="/flagle-answer-today/"><Icon name="unlock" size={18} /> Today's answer →</a>
       <a class="btn-hero-ghost" href="/flagle/">How to play</a>
     </div>
   </header>
@@ -55,7 +55,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
           const isToday = p.puzzleNumber === newest.puzzleNumber;
           return (
             <li>
-              <a class="acard card" href={isToday ? '/flagle-answer-today' : `/flagle/${p.puzzleNumber}`}>
+              <a class="acard card" href={isToday ? '/flagle-answer-today/' : `/flagle/${p.puzzleNumber}/`}>
                 <div class="acard-top">
                   {p.flagSvg ? <img class="aflag" src={p.flagSvg} width="40" height="30" alt={`Flag of ${p.answer}`} loading="lazy" decoding="async" /> : <span class="aflag-emoji">{p.flag}</span>}
                   <span class="acard-h">{p.answer}</span>
@@ -80,7 +80,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <h2>Every Past Flagle Flag in One Place</h2>
     <p>This is the complete <strong>Flagle answer archive</strong>. Every day a new flag goes live, its answer, colours, and country file are added here so nothing is ever lost — a free, browsable record of every country Flagle has asked for.</p>
     <h3>How to use the archive</h3>
-    <p>Flags are grouped by month, newest first. Click any card to open its full page. New to the game? Start with our <a href="/flagle/">how-to-play guide</a>; for the latest, jump to <a href="/flagle-answer-today">today's Flagle answer</a>.</p>
+    <p>Flags are grouped by month, newest first. Click any card to open its full page. New to the game? Start with our <a href="/flagle/">how-to-play guide</a>; for the latest, jump to <a href="/flagle-answer-today/">today's Flagle answer</a>.</p>
   </section>
 
   <section class="faq" aria-label="FAQ">

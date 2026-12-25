@@ -11,7 +11,7 @@ import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, purpleG
 const puzzle = getYesterday();
 const today = getToday();
 const recent = allPuzzles().slice(0, 8);
-const path = '/connections-yesterday';
+const path = '/connections-yesterday/';
 const longDate = puzzle ? formatLongDate(puzzle.date) : '';
 const diff = puzzle ? difficulty(puzzle) : null;
 const purple = puzzle ? purpleGroup(puzzle) : undefined;
@@ -43,8 +43,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <h1 class="hero-title">Yesterday's Connections Answers</h1>
       <p class="hero-sub">{puzzle ? `All four groups for #${puzzle.puzzleNumber} (${longDate}), plus the purple breakdown.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
       <div class="hero-cta">
-        <a class="btn-primary" href={puzzle ? '#answer' : '/connections-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the groups' : "Today's answer →"}</a>
-        <a class="btn-hero-ghost" href="/connections/archive">Archive</a>
+        <a class="btn-primary" href={puzzle ? '#answer' : '/connections-answer-today/'}><Icon name="unlock" size={18} /> {puzzle ? 'See the groups' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/connections/archive/">Archive</a>
       </div>
     </header>
 
@@ -74,26 +74,26 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
         <AdSlot label="top" />
 
-        <a class="info-card card today-cta" href="/connections-answer-today"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Connections groups, hints, and a live countdown →</p></a>
+        <a class="info-card card today-cta" href="/connections-answer-today/"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Connections groups, hints, and a live countdown →</p></a>
 
         <section class="recent" aria-label="Recent Connections answers">
           <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Connections answers</h3></div>
           <ul class="pgrid">
-            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><ConnectionsCard puzzle={p} href={isToday ? '/connections-answer-today' : `/connections/${p.puzzleNumber}`} isToday={isToday} /></li>); })}
+            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><ConnectionsCard puzzle={p} href={isToday ? '/connections-answer-today/' : `/connections/${p.puzzleNumber}/`} isToday={isToday} /></li>); })}
           </ul>
-          <div class="recent-more"><a class="btn-viewall" href="/connections/archive">View all Connections answers →</a></div>
+          <div class="recent-more"><a class="btn-viewall" href="/connections/archive/">View all Connections answers →</a></div>
         </section>
 
         <section class="guide faq" aria-label="FAQ"><h2>Yesterday's Connections FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>
 
         <nav class="more" aria-label="More Connections"><ul>
-          <li><a href="/connections-answer-today">Today's Connections answers &amp; hints</a></li>
-          <li><a href="/connections/archive">Browse the full archive</a></li>
+          <li><a href="/connections-answer-today/">Today's Connections answers &amp; hints</a></li>
+          <li><a href="/connections/archive/">Browse the full archive</a></li>
           <li><a href="/connections/">What is Connections &amp; how to play</a></li>
         </ul></nav>
       </>
     ) : (
-      <p class="lead"><a href="/connections-answer-today">Today's Connections answer</a> · <a href="/connections/archive">Archive</a></p>
+      <p class="lead"><a href="/connections-answer-today/">Today's Connections answer</a> · <a href="/connections/archive/">Archive</a></p>
     )}
   </article>
 

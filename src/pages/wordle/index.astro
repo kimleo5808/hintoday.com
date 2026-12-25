@@ -37,17 +37,17 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <h1 class="hero-title">How to Play Wordle <span class="np">— Full Guide</span></h1>
     <p class="hero-sub">Everything about Wordle in one place: the rules, how to read the letter feedback, the best starting words and hard-mode strategy — plus where to grab today's answer.</p>
     <div class="hero-cta">
-      <a class="btn-primary" href="/wordle-answer-today"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
-      <a class="btn-hero-ghost" href="/wordle/archive">Archive</a>
+      <a class="btn-primary" href="/wordle-answer-today/"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
+      <a class="btn-hero-ghost" href="/wordle/archive/">Archive</a>
     </div>
   </header>
 
   <section class="cd-wrap" aria-label="Next puzzle"><h2>Next Wordle Countdown</h2><Countdown game="Wordle" nextN={today.puzzleNumber + 1} /></section>
 
   <section class="recent" aria-label="Recent answers">
-    <div class="recent-head"><h2>Recent Wordle Answers</h2><a class="recent-link" href="/wordle/archive">Full archive →</a></div>
+    <div class="recent-head"><h2>Recent Wordle Answers</h2><a class="recent-link" href="/wordle/archive/">Full archive →</a></div>
     <ul class="pgrid">
-      {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.hints.firstLetter} eyebrow={`Wordle #${p.puzzleNumber}`} title={p.answer.toUpperCase()} sub={[p.hints.partOfSpeech, p.hints.vowels === 1 ? '1 vowel' : `${p.hints.vowels} vowels`].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`} isToday={isToday} accent="#16a34a" /></li>); })}
+      {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.hints.firstLetter} eyebrow={`Wordle #${p.puzzleNumber}`} title={p.answer.toUpperCase()} sub={[p.hints.partOfSpeech, p.hints.vowels === 1 ? '1 vowel' : `${p.hints.vowels} vowels`].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/wordle-answer-today/' : `/wordle/${p.puzzleNumber}/`} isToday={isToday} accent="#16a34a" /></li>); })}
     </ul>
   </section>
 
@@ -55,7 +55,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
   <section aria-label="What is Wordle">
     <h2>What Is Wordle?</h2>
-    <p>Wordle is the daily game that started the whole "-dle" wave: six tries to find a five-letter word, with every guess grading each letter as placed, misplaced, or absent. Created by Josh Wardle in 2021 and bought by The New York Times in 2022, it serves one puzzle a day — the same word for every player on Earth — which is exactly what makes streaks, sharing, and the morning-coffee ritual work. Despite the near-identical name, Wordle (words) is not <a href="/worldle-answer-today">Worldle</a> (country outlines).</p>
+    <p>Wordle is the daily game that started the whole "-dle" wave: six tries to find a five-letter word, with every guess grading each letter as placed, misplaced, or absent. Created by Josh Wardle in 2021 and bought by The New York Times in 2022, it serves one puzzle a day — the same word for every player on Earth — which is exactly what makes streaks, sharing, and the morning-coffee ritual work. Despite the near-identical name, Wordle (words) is not <a href="/worldle-answer-today/">Worldle</a> (country outlines).</p>
   </section>
 
   <section aria-label="How to play">
@@ -70,12 +70,12 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
   <section aria-label="Strategy">
     <h2>Wordle Strategy &amp; Hard Mode</h2>
-    <p>The two habits that raise a win rate: pairing your opener with a second word of ten fresh letters (SLATE then CORNY), and respecting repeated letters — roughly one answer in six doubles a letter, and it's the most common streak-killer. Hard mode forces every revealed hint to be reused, which bans the "burn a guess" trick; it's the purist's setting and noticeably harder on double-letter days. Our <a href="/wordle-answer-today">daily page</a> scores each answer's difficulty so you can see exactly which trap the day set.</p>
+    <p>The two habits that raise a win rate: pairing your opener with a second word of ten fresh letters (SLATE then CORNY), and respecting repeated letters — roughly one answer in six doubles a letter, and it's the most common streak-killer. Hard mode forces every revealed hint to be reused, which bans the "burn a guess" trick; it's the purist's setting and noticeably harder on double-letter days. Our <a href="/wordle-answer-today/">daily page</a> scores each answer's difficulty so you can see exactly which trap the day set.</p>
   </section>
 
   <section aria-label="Why our pages are different">
     <h2>More Than Just the Answer</h2>
-    <p>Plenty of sites print the day's word. Behind every answer, we add what it actually means — definition, pronunciation, and usage — plus a transparent 1–10 difficulty score computed from letter rarity, repeats, and vowel scarcity. Each day becomes a tiny vocabulary lesson, and the <a href="/wordle/archive">archive back to #0</a> doubles as a record of the game's hardest days.</p>
+    <p>Plenty of sites print the day's word. Behind every answer, we add what it actually means — definition, pronunciation, and usage — plus a transparent 1–10 difficulty score computed from letter rarity, repeats, and vowel scarcity. Each day becomes a tiny vocabulary lesson, and the <a href="/wordle/archive/">archive back to #0</a> doubles as a record of the game's hardest days.</p>
   </section>
 
   <section class="faq" aria-label="FAQ">
@@ -84,10 +84,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   </section>
 
   <nav class="more" aria-label="More Wordle"><ul>
-    <li><a href="/wordle-answer-today">Today's Wordle answer &amp; hints</a></li>
-    <li><a href="/wordle/archive">Browse the full archive (back to #0)</a></li>
-    <li><a href="/wordle-yesterday">Yesterday's Wordle answer</a></li>
-    <li><a href="/contexto-answer-today">Today's Contexto answer</a></li>
+    <li><a href="/wordle-answer-today/">Today's Wordle answer &amp; hints</a></li>
+    <li><a href="/wordle/archive/">Browse the full archive (back to #0)</a></li>
+    <li><a href="/wordle-yesterday/">Yesterday's Wordle answer</a></li>
+    <li><a href="/contexto-answer-today/">Today's Contexto answer</a></li>
   </ul></nav>
 
   <style>

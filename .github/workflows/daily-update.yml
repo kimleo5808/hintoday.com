@@ -67,19 +67,30 @@ jobs:
           fi
 
       - name: Commit & push if changed
+        id: commit
         run: |
           git config user.name "hintoday-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/contexto src/data/tradle src/data/globle src/data/worldle src/data/flagle src/data/wordle src/data/connections src/data/spelling-bee src/data/strands src/data/letter-boxed src/data/pips public/flags
           if git diff --cached --quiet; then
             echo "No data changes — nothing to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           else
             # NOTE: do NOT add "[skip ci]" — Cloudflare Pages parses the commit
             # message and would skip the deploy, leaving the live site stale.
             git commit -m "chore(data): daily puzzle data update"
             git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
             echo "Pushed — Cloudflare Pages will redeploy automatically."
           fi
+
+      - name: Notify Bing via IndexNow
+        # Wait briefly for Cloudflare Pages to finish building the new commit so
+        # Bingbot fetches today's fresh HTML rather than the previous build.
+        if: steps.commit.outputs.pushed == 'true'
+        run: |
+          sleep 90
+          node scripts/ping-indexnow.mjs
 
       - name: Fail job if any game fetch failed
         # Runs AFTER commit & push so healthy games still go live, while GitHub

@@ -12,7 +12,7 @@ const blogLd = {
   '@context': 'https://schema.org',
   '@type': 'Blog',
   name: 'HinToday Blog',
-  url: `${site}/blog`,
+  url: `${site}/blog/`,
   description,
   blogPost: list.map((p) => ({
     '@type': 'BlogPosting',
@@ -26,12 +26,12 @@ const breadcrumbLd = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
-    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/blog` },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/blog/` },
   ],
 };
 ---
 
-<BaseLayout {title} {description} canonicalPath="/blog" keywords="puzzle blog, daily puzzle tips, how to make puzzles, word game guides">
+<BaseLayout {title} {description} canonicalPath="/blog/" keywords="puzzle blog, daily puzzle tips, how to make puzzles, word game guides">
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(blogLd)} />
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
 

@@ -11,7 +11,7 @@ import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, display
 const puzzle = getYesterday();
 const today = getToday();
 const recent = allPuzzles().slice(0, 8);
-const path = '/wordle-yesterday';
+const path = '/wordle-yesterday/';
 const longDate = puzzle ? formatLongDate(puzzle.date) : '';
 const diff = puzzle ? difficulty(puzzle) : null;
 const word = puzzle ? displayWord(puzzle) : '';
@@ -43,8 +43,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <h1 class="hero-title">Yesterday's Wordle Answer</h1>
       <p class="hero-sub">{puzzle ? `The word for ${longDate}, plus what it means and how hard it really was.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
       <div class="hero-cta">
-        <a class="btn-primary" href={puzzle ? '#answer' : '/wordle-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the word' : "Today's answer →"}</a>
-        <a class="btn-hero-ghost" href="/wordle/archive">Archive</a>
+        <a class="btn-primary" href={puzzle ? '#answer' : '/wordle-answer-today/'}><Icon name="unlock" size={18} /> {puzzle ? 'See the word' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/wordle/archive/">Archive</a>
       </div>
     </header>
 
@@ -80,26 +80,26 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
         <AdSlot label="top" />
 
-        <a class="info-card card today-cta" href="/wordle-answer-today"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Wordle hints, letter-by-letter reveal, and a live countdown →</p></a>
+        <a class="info-card card today-cta" href="/wordle-answer-today/"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Wordle hints, letter-by-letter reveal, and a live countdown →</p></a>
 
         <section class="recent" aria-label="Recent Wordle answers">
           <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Wordle answers</h3></div>
           <ul class="pgrid">
-            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.hints.firstLetter} eyebrow={`Wordle #${p.puzzleNumber}`} title={p.answer.toUpperCase()} sub={[p.hints.partOfSpeech, p.hints.vowels === 1 ? '1 vowel' : `${p.hints.vowels} vowels`].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`} isToday={isToday} accent="#16a34a" /></li>); })}
+            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.hints.firstLetter} eyebrow={`Wordle #${p.puzzleNumber}`} title={p.answer.toUpperCase()} sub={[p.hints.partOfSpeech, p.hints.vowels === 1 ? '1 vowel' : `${p.hints.vowels} vowels`].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/wordle-answer-today/' : `/wordle/${p.puzzleNumber}/`} isToday={isToday} accent="#16a34a" /></li>); })}
           </ul>
-          <div class="recent-more"><a class="btn-viewall" href="/wordle/archive">View all Wordle answers →</a></div>
+          <div class="recent-more"><a class="btn-viewall" href="/wordle/archive/">View all Wordle answers →</a></div>
         </section>
 
         <section class="guide faq" aria-label="FAQ"><h2>Yesterday's Wordle FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>
 
         <nav class="more" aria-label="More Wordle"><ul>
-          <li><a href="/wordle-answer-today">Today's Wordle answer &amp; hints</a></li>
-          <li><a href="/wordle/archive">Browse the full archive (back to #0)</a></li>
+          <li><a href="/wordle-answer-today/">Today's Wordle answer &amp; hints</a></li>
+          <li><a href="/wordle/archive/">Browse the full archive (back to #0)</a></li>
           <li><a href="/wordle/">What is Wordle &amp; how to play</a></li>
         </ul></nav>
       </>
     ) : (
-      <p class="lead"><a href="/wordle-answer-today">Today's Wordle answer</a> · <a href="/wordle/archive">Archive</a></p>
+      <p class="lead"><a href="/wordle-answer-today/">Today's Wordle answer</a> · <a href="/wordle/archive/">Archive</a></p>
     )}
   </article>
 

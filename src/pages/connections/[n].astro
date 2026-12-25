@@ -22,7 +22,7 @@ const diff = difficulty(puzzle);
 const purple = purpleGroup(puzzle);
 const n = puzzle.puzzleNumber;
 
-const p2 = `/connections/${n}`;
+const p2 = `/connections/${n}/`;
 const title = `Connections Answers #${n} — ${longDate} | HinToday`;
 const description = `NYT Connections answers for #${n} (${longDate}): all four colour-coded groups${isToday ? '' : purple ? `, including the purple group "${purple.title}"` : ''}, and how to play.`;
 
@@ -33,7 +33,7 @@ const faq = [
 const site = 'https://hintoday.com';
 const articleLd = { '@context': 'https://schema.org', '@type': 'Article', headline: `Connections Answers #${n} — ${longDate}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(p2, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
-const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Connections', item: `${site}/connections/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/connections/archive` }, { '@type': 'ListItem', position: 4, name: `#${n}`, item: `${site}${p2}` } ] };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Connections', item: `${site}/connections/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/connections/archive/` }, { '@type': 'ListItem', position: 4, name: `#${n}`, item: `${site}${p2}` } ] };
 ---
 
 <BaseLayout title={title} description={description} canonicalPath={p2} noindex={noindex}>
@@ -41,7 +41,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
 
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/connections/">Connections</a> <span>›</span> <a href="/connections/archive">Archive</a> <span>›</span> <span class="here">#{n}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/connections/">Connections</a> <span>›</span> <a href="/connections/archive/">Archive</a> <span>›</span> <span class="here">#{n}</span></nav>
 
   <article>
     <header class="hero">
@@ -50,7 +50,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <p class="hero-sub">{longDate} — all four groups and the purple breakdown.{isToday && <> This is today's puzzle, so it stays hidden until you reveal it.</>}</p>
       <div class="hero-cta">
         <a class="btn-primary" href="#answer"><Icon name="unlock" size={18} /> See the groups</a>
-        <a class="btn-hero-ghost" href="/connections/archive">Archive</a>
+        <a class="btn-hero-ghost" href="/connections/archive/">Archive</a>
       </div>
     </header>
 
@@ -77,9 +77,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     )}
 
     <nav class="pager" aria-label="Adjacent puzzles">
-      {prev ? <a class="pager-btn" href={`/connections/${prev.puzzleNumber}`}>← #{prev.puzzleNumber}</a> : <span />}
-      <a class="pager-mid" href="/connections/archive">All answers</a>
-      {next ? <a class="pager-btn" href={`/connections/${next.puzzleNumber}`}>#{next.puzzleNumber} →</a> : <span />}
+      {prev ? <a class="pager-btn" href={`/connections/${prev.puzzleNumber}/`}>← #{prev.puzzleNumber}</a> : <span />}
+      <a class="pager-mid" href="/connections/archive/">All answers</a>
+      {next ? <a class="pager-btn" href={`/connections/${next.puzzleNumber}/`}>#{next.puzzleNumber} →</a> : <span />}
     </nav>
 
     <AdSlot label="top" />
@@ -87,7 +87,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <div class="divider" role="presentation"><span>Connections guide</span></div>
     <section class="guide" aria-label="How to play">
       <h2>How Connections Works</h2>
-      <p>Connections gives you sixteen words to sort into four hidden groups of four, with only four mistakes allowed. Groups run yellow (easiest) to purple (trickiest, often wordplay). New to it? Our <a href="/connections/">how-to-play guide</a> covers the full strategy, or grab <a href="/connections-answer-today">today's Connections answers</a>.</p>
+      <p>Connections gives you sixteen words to sort into four hidden groups of four, with only four mistakes allowed. Groups run yellow (easiest) to purple (trickiest, often wordplay). New to it? Our <a href="/connections/">how-to-play guide</a> covers the full strategy, or grab <a href="/connections-answer-today/">today's Connections answers</a>.</p>
     </section>
 
     <section class="guide faq" aria-label="FAQ"><h2>FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>

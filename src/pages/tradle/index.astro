@@ -38,8 +38,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <h1 class="hero-title">How to Play Tradle <span class="np">— Full Guide</span></h1>
     <p class="hero-sub">Everything about Tradle in one place: what it is, how to read the export treemap, the distance-and-direction feedback, and a solving strategy — plus where to grab today's answer.</p>
     <div class="hero-cta">
-      <a class="btn-primary" href="/tradle-answer-today"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
-      <a class="btn-hero-ghost" href="/tradle/archive">Archive</a>
+      <a class="btn-primary" href="/tradle-answer-today/"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
+      <a class="btn-hero-ghost" href="/tradle/archive/">Archive</a>
     </div>
   </header>
 
@@ -49,11 +49,11 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   </section>
 
   <section class="recent" aria-label="Recent answers">
-    <div class="sec-head"><h2>Recent Tradle Answers</h2><a class="sec-link" href="/tradle/archive">Full archive →</a></div>
+    <div class="sec-head"><h2>Recent Tradle Answers</h2><a class="sec-link" href="/tradle/archive/">Full archive →</a></div>
     <ul class="pgrid">
       {recent.map((p) => {
         const isToday = p.puzzleNumber === today.puzzleNumber;
-        return (<li><PuzzleCard flag={p.flag} eyebrow={`Tradle #${p.puzzleNumber}`} title={p.answer} sub={[p.hints.region, p.hints.topExport].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} isToday={isToday} /></li>);
+        return (<li><PuzzleCard flag={p.flag} eyebrow={`Tradle #${p.puzzleNumber}`} title={p.answer} sub={[p.hints.region, p.hints.topExport].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/tradle-answer-today/' : `/tradle/${p.puzzleNumber}/`} isToday={isToday} /></li>);
       })}
     </ul>
   </section>
@@ -91,9 +91,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   </section>
 
   <nav class="more" aria-label="More Tradle"><ul>
-    <li><a href="/tradle-answer-today">Today's Tradle answer &amp; hints</a></li>
-    <li><a href="/tradle/archive">Browse the full archive</a></li>
-    <li><a href="/tradle-yesterday">Yesterday's Tradle answer</a></li>
+    <li><a href="/tradle-answer-today/">Today's Tradle answer &amp; hints</a></li>
+    <li><a href="/tradle/archive/">Browse the full archive</a></li>
+    <li><a href="/tradle-yesterday/">Yesterday's Tradle answer</a></li>
   </ul></nav>
 
   <style>

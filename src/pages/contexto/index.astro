@@ -44,8 +44,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       words, a solving strategy — and where to grab today's hints and answer.
     </p>
     <div class="hero-cta">
-      <a class="btn-primary" href="/contexto-answer-today"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
-      <a class="btn-hero-ghost" href="/contexto/archive">Archive</a>
+      <a class="btn-primary" href="/contexto-answer-today/"><Icon name="unlock" size={18} /> Today's answer &amp; hints</a>
+      <a class="btn-hero-ghost" href="/contexto/archive/">Archive</a>
     </div>
   </PageHero>
 
@@ -58,14 +58,14 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   <section class="recent" aria-label="Recent answers">
     <div class="sec-head">
       <h2>Recent Contexto Answers</h2>
-      <a class="sec-link" href="/contexto/archive">Full archive →</a>
+      <a class="sec-link" href="/contexto/archive/">Full archive →</a>
     </div>
     <ul class="rgrid">
       {recent.slice(0, 6).map((p) => {
         const isToday = p.puzzleNumber === today.puzzleNumber;
         return (
           <li>
-            <a class="rcard card" href={isToday ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>
+            <a class="rcard card" href={isToday ? '/contexto-answer-today/' : `/contexto/${p.puzzleNumber}/`}>
               <div class="rcard-top">
                 <span class="rnum">{p.puzzleNumber}</span>
                 <span class="rname">Contexto #{p.puzzleNumber}</span>
@@ -237,7 +237,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       random puzzles back to back. The game is offered in several languages too, including Spanish and
       Portuguese, each with its own daily word. Our hints and answers here focus on the English puzzle,
       the one most players are searching for — and every past answer stays in our
-      {' '}<a href="/contexto/archive">archive</a> so you can practise any day you like.
+      {' '}<a href="/contexto/archive/">archive</a> so you can practise any day you like.
     </p>
   </section>
 
@@ -270,9 +270,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   <nav class="more" aria-label="More Contexto">
     <h2>Keep Playing</h2>
     <ul>
-      <li><a href="/contexto-answer-today">Today's Contexto answer &amp; hints</a></li>
-      <li><a href="/contexto-yesterday">Yesterday's Contexto answer</a></li>
-      <li><a href="/contexto/archive">Full Contexto answer archive</a></li>
+      <li><a href="/contexto-answer-today/">Today's Contexto answer &amp; hints</a></li>
+      <li><a href="/contexto-yesterday/">Yesterday's Contexto answer</a></li>
+      <li><a href="/contexto/archive/">Full Contexto answer archive</a></li>
     </ul>
   </nav>
 

@@ -11,7 +11,7 @@ import { getYesterday, getToday, allPuzzles, formatLongDate, formatShortDate, di
 const puzzle = getYesterday();
 const today = getToday();
 const recent = allPuzzles().slice(0, 12);
-const path = '/contexto-yesterday';
+const path = '/contexto-yesterday/';
 const longDate = puzzle ? formatLongDate(puzzle.date) : '';
 const diff = puzzle ? difficulty(puzzle) : null;
 const related = puzzle?.relatedWords ?? [];
@@ -49,8 +49,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       {puzzle && <p class="hero-date">{longDate}</p>}
       <p class="hero-sub">{puzzle ? `The answer and hints for Contexto #${yN}, plus how hard it was and the words that ranked closest.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
       <div class="hero-cta">
-        <a class="btn-primary" href={puzzle ? '#answer' : '/contexto-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the answer' : "Today's answer →"}</a>
-        <a class="btn-hero-ghost" href="/contexto/archive">Archive</a>
+        <a class="btn-primary" href={puzzle ? '#answer' : '/contexto-answer-today/'}><Icon name="unlock" size={18} /> {puzzle ? 'See the answer' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/contexto/archive/">Archive</a>
       </div>
     </header>
 
@@ -76,7 +76,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
             <p class="info-p">#{yN} rated <strong>{diff.label.toLowerCase()}</strong> — based on length, part of speech, and how many close meaning-neighbours it had.</p>
             <FigDifficulty score={diff.score} label={diff.label} />
           </div>
-          <a class="info-card card" href="/contexto-answer-today">
+          <a class="info-card card" href="/contexto-answer-today/">
             <h3><Icon name="unlock" size={17} /> Today's puzzle</h3>
             <p class="info-p">Ready for a fresh one? See today's Contexto answer, hints, difficulty, and a live countdown →</p>
           </a>
@@ -85,10 +85,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
         <div class="inforow">
           <div class="info-card card">
             <h3><Icon name="book" size={17} /> Recent answers</h3>
-            <ul class="rgrid">{recent.slice(0, 8).map((p) => (<li><a class="rchip" href={p.puzzleNumber === today.puzzleNumber ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>#{p.puzzleNumber}</a></li>))}</ul>
-            <a class="info-link" href="/contexto/archive">Full archive →</a>
+            <ul class="rgrid">{recent.slice(0, 8).map((p) => (<li><a class="rchip" href={p.puzzleNumber === today.puzzleNumber ? '/contexto-answer-today/' : `/contexto/${p.puzzleNumber}/`}>#{p.puzzleNumber}</a></li>))}</ul>
+            <a class="info-link" href="/contexto/archive/">Full archive →</a>
           </div>
-          <a class="info-card card" href={`/contexto/${yN}`}>
+          <a class="info-card card" href={`/contexto/${yN}/`}>
             <h3><Icon name="clock" size={17} /> Puzzle #{yN} page</h3>
             <p class="info-p">See the dedicated archive page for #{yN} with its own hints and details →</p>
           </a>
@@ -168,13 +168,13 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
         </section>
 
         <nav class="more" aria-label="More Contexto"><ul>
-          <li><a href="/contexto-answer-today">Today's Contexto answer &amp; hints</a></li>
-          <li><a href="/contexto/archive">Browse the full archive</a></li>
+          <li><a href="/contexto-answer-today/">Today's Contexto answer &amp; hints</a></li>
+          <li><a href="/contexto/archive/">Browse the full archive</a></li>
           <li><a href="/contexto/">What is Contexto &amp; how to play</a></li>
         </ul></nav>
       </>
     ) : (
-      <p class="lead"><a href="/contexto-answer-today">Today's Contexto answer</a> · <a href="/contexto/archive">Archive</a></p>
+      <p class="lead"><a href="/contexto-answer-today/">Today's Contexto answer</a> · <a href="/contexto/archive/">Archive</a></p>
     )}
   </article>
 

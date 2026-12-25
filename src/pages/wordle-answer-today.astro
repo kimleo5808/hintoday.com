@@ -23,7 +23,7 @@ const word = displayWord(puzzle);
 const wf = puzzle.wordFile;
 const { hints } = puzzle;
 
-const path = '/wordle-answer-today';
+const path = '/wordle-answer-today/';
 const title = `Wordle Answer Today #${n} – Hints & Solution | HinToday`;
 const description = `Today's Wordle answer and hints for ${longDate} (puzzle #${n}): spoiler-safe clues, a letter-by-letter reveal, what the word means, and how hard it really is.`;
 
@@ -64,7 +64,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       </div>
     </header>
 
-    <p class="authority">Wordle is the five-letter <strong>word</strong> game — if you're after the country-outline game, that's <a href="/worldle-answer-today">Worldle (with an L)</a>.</p>
+    <p class="authority">Wordle is the five-letter <strong>word</strong> game — if you're after the country-outline game, that's <a href="/worldle-answer-today/">Worldle (with an L)</a>.</p>
 
     <div class="facts" aria-label="Spoiler-free facts">
       <div class="fact"><span class="fact-k">Category</span><span class="fact-v fact-cap">{hints.partOfSpeech ?? '—'}</span></div>
@@ -127,7 +127,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <AdSlot label="top" />
 
     {yesterday && (
-      <a class="yday-card card" href="/wordle-yesterday">
+      <a class="yday-card card" href="/wordle-yesterday/">
         <span class="yc-flag">{yesterday.hints.firstLetter}</span>
         <div class="yc-body">
           <span class="yc-kicker">Yesterday · Wordle #{yesterday.puzzleNumber}</span>
@@ -142,10 +142,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Wordle answers</h3></div>
       <ul class="pgrid">
         {recent.map((p, i) => (
-          <li><PuzzleCard flag={p.hints.firstLetter} eyebrow={`Wordle #${p.puzzleNumber}`} title={p.answer.toUpperCase()} sub={[p.hints.partOfSpeech, p.hints.vowels === 1 ? '1 vowel' : `${p.hints.vowels} vowels`].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`} isToday={i === 0} accent="#16a34a" /></li>
+          <li><PuzzleCard flag={p.hints.firstLetter} eyebrow={`Wordle #${p.puzzleNumber}`} title={p.answer.toUpperCase()} sub={[p.hints.partOfSpeech, p.hints.vowels === 1 ? '1 vowel' : `${p.hints.vowels} vowels`].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/wordle-answer-today/' : `/wordle/${p.puzzleNumber}/`} isToday={i === 0} accent="#16a34a" /></li>
         ))}
       </ul>
-      <div class="recent-more"><a class="btn-viewall" href="/wordle/archive">View all Wordle answers →</a></div>
+      <div class="recent-more"><a class="btn-viewall" href="/wordle/archive/">View all Wordle answers →</a></div>
     </section>
 
     <section class="cd-wrap" aria-label="Next puzzle">
@@ -183,7 +183,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
         <li><strong>Reusing eliminated letters.</strong> Before each guess, scan your grays — replaying a dead letter wastes a sixth of the game.</li>
         <li><strong>Forgetting British spellings and words.</strong> The NYT list happily plays LORRY, FAVOR-style variants, and other words one side of the Atlantic finds odd.</li>
         <li><strong>Chasing greens too early.</strong> Guesses two and three are for information, not victory. Locking one green while learning nothing else is a slow way to lose.</li>
-        <li><strong>Mixing it up with Worldle.</strong> Five-letter words live here; country outlines live on our <a href="/worldle-answer-today">Worldle page</a>.</li>
+        <li><strong>Mixing it up with Worldle.</strong> Five-letter words live here; country outlines live on our <a href="/worldle-answer-today/">Worldle page</a>.</li>
       </ul>
     </section>
 
@@ -201,13 +201,13 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <nav class="more" aria-label="More Wordle">
       <ul>
-        {yesterday && <li><a href="/wordle-yesterday">Yesterday's Wordle answer</a></li>}
-        <li><a href="/wordle/archive">Browse every past Wordle answer (back to #0)</a></li>
+        {yesterday && <li><a href="/wordle-yesterday/">Yesterday's Wordle answer</a></li>}
+        <li><a href="/wordle/archive/">Browse every past Wordle answer (back to #0)</a></li>
         <li><a href="/wordle/">What is Wordle &amp; how to play</a></li>
-        <li><a href="/contexto-answer-today">Today's Contexto answer</a></li>
-        <li><a href="/worldle-answer-today">Today's Worldle answer (the country game)</a></li>
-        <li><a href="/spelling-bee-answers-today">Today's Spelling Bee answers</a></li>
-        <li><a href="/strands-answers-today">Today's Strands answers</a></li>
+        <li><a href="/contexto-answer-today/">Today's Contexto answer</a></li>
+        <li><a href="/worldle-answer-today/">Today's Worldle answer (the country game)</a></li>
+        <li><a href="/spelling-bee-answers-today/">Today's Spelling Bee answers</a></li>
+        <li><a href="/strands-answers-today/">Today's Strands answers</a></li>
       </ul>
     </nav>
   </article>

@@ -87,7 +87,7 @@ export const posts: Post[] = [
   },
 ];
 
-export const postHref = (slug: string) => `/blog/${slug}`;
+export const postHref = (slug: string) => `/blog/${slug}/`;
 export const coverSvg = (slug: string) => `/blog/${slug}/cover.svg`;
 export const coverPng = (slug: string) => `/blog/${slug}/cover.png`;
 

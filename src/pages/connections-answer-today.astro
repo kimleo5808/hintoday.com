@@ -22,7 +22,7 @@ const n = puzzle.puzzleNumber;
 const purple = purpleGroup(puzzle);
 const trickLabel = puzzle.purpleTrick ?? 'Lateral thinking';
 
-const path = '/connections-answer-today';
+const path = '/connections-answer-today/';
 const title = `Connections Hints Today – Answers & Groups #${n} | HinToday`;
 const description = `Today's NYT Connections hints and answers for #${n} (${longDate}): spoiler-safe group hints, the four colour-coded groups, the tricky purple group explained, and how to play.`;
 
@@ -105,7 +105,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <AdSlot label="top" />
 
     {yesterday && (
-      <a class="yday-card card" href="/connections-yesterday">
+      <a class="yday-card card" href="/connections-yesterday/">
         <span class="yc-badge">#{yesterday.puzzleNumber}</span>
         <div class="yc-body">
           <span class="yc-kicker">Yesterday · Connections</span>
@@ -119,9 +119,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <section class="recent" aria-label="Recent Connections answers">
       <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Connections answers</h3></div>
       <ul class="pgrid">
-        {recent.map((p, i) => (<li><ConnectionsCard puzzle={p} href={i === 0 ? '/connections-answer-today' : `/connections/${p.puzzleNumber}`} isToday={i === 0} /></li>))}
+        {recent.map((p, i) => (<li><ConnectionsCard puzzle={p} href={i === 0 ? '/connections-answer-today/' : `/connections/${p.puzzleNumber}/`} isToday={i === 0} /></li>))}
       </ul>
-      <div class="recent-more"><a class="btn-viewall" href="/connections/archive">View all Connections answers →</a></div>
+      <div class="recent-more"><a class="btn-viewall" href="/connections/archive/">View all Connections answers →</a></div>
     </section>
 
     <section class="cd-wrap" aria-label="Next puzzle">
@@ -184,13 +184,13 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <nav class="more" aria-label="More Connections">
       <ul>
-        {yesterday && <li><a href="/connections-yesterday">Yesterday's Connections answers</a></li>}
-        <li><a href="/connections/archive">Browse the full Connections archive</a></li>
+        {yesterday && <li><a href="/connections-yesterday/">Yesterday's Connections answers</a></li>}
+        <li><a href="/connections/archive/">Browse the full Connections archive</a></li>
         <li><a href="/connections/">What is Connections &amp; how to play</a></li>
-        <li><a href="/wordle-answer-today">Today's Wordle answer</a></li>
-        <li><a href="/letter-boxed-answers">Today's Letter Boxed answer</a></li>
-        <li><a href="/spelling-bee-answers-today">Today's Spelling Bee answers</a></li>
-        <li><a href="/strands-answers-today">Today's Strands answers</a></li>
+        <li><a href="/wordle-answer-today/">Today's Wordle answer</a></li>
+        <li><a href="/letter-boxed-answers/">Today's Letter Boxed answer</a></li>
+        <li><a href="/spelling-bee-answers-today/">Today's Spelling Bee answers</a></li>
+        <li><a href="/strands-answers-today/">Today's Strands answers</a></li>
       </ul>
     </nav>
   </article>

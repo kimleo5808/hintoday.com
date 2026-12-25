@@ -12,7 +12,7 @@ import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, regionL
 const puzzle = getYesterday();
 const today = getToday();
 const recent = allPuzzles().slice(0, 8);
-const path = '/tradle-yesterday';
+const path = '/tradle-yesterday/';
 const longDate = puzzle ? formatLongDate(puzzle.date) : '';
 const diff = puzzle ? difficulty(puzzle) : null;
 const yN = puzzle?.puzzleNumber;
@@ -45,8 +45,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <h1 class="hero-title">Yesterday's Tradle Answer{puzzle && <> <span class="np">#{yN}</span></>}</h1>
       <p class="hero-sub">{puzzle ? `The country and export breakdown for Tradle #${yN}, plus how hard it was.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
       <div class="hero-cta">
-        <a class="btn-primary" href={puzzle ? '#answer' : '/tradle-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the country' : "Today's answer →"}</a>
-        <a class="btn-hero-ghost" href="/tradle/archive">Archive</a>
+        <a class="btn-primary" href={puzzle ? '#answer' : '/tradle-answer-today/'}><Icon name="unlock" size={18} /> {puzzle ? 'See the country' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/tradle/archive/">Archive</a>
       </div>
     </header>
 
@@ -73,7 +73,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
         <AdSlot label="top" />
 
-        <a class="info-card card today-cta" href="/tradle-answer-today">
+        <a class="info-card card today-cta" href="/tradle-answer-today/">
           <h3><Icon name="unlock" size={17} /> Today's puzzle</h3>
           <p class="info-p">Ready for a fresh one? See today's Tradle country, hints, export breakdown, and a live countdown →</p>
         </a>
@@ -83,10 +83,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
           <ul class="pgrid">
             {recent.map((p) => {
               const isToday = p.puzzleNumber === today.puzzleNumber;
-              return (<li><PuzzleCard flag={p.flag} eyebrow={`Tradle #${p.puzzleNumber}`} title={p.answer} sub={[p.hints.region, p.hints.topExport].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/tradle-answer-today' : `/tradle/${p.puzzleNumber}`} isToday={isToday} /></li>);
+              return (<li><PuzzleCard flag={p.flag} eyebrow={`Tradle #${p.puzzleNumber}`} title={p.answer} sub={[p.hints.region, p.hints.topExport].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/tradle-answer-today/' : `/tradle/${p.puzzleNumber}/`} isToday={isToday} /></li>);
             })}
           </ul>
-          <div class="recent-more"><a class="btn-viewall" href="/tradle/archive">View all Tradle answers →</a></div>
+          <div class="recent-more"><a class="btn-viewall" href="/tradle/archive/">View all Tradle answers →</a></div>
         </section>
 
         <div class="divider" role="presentation"><span>Tradle guide</span></div>
@@ -109,13 +109,13 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
         </section>
 
         <nav class="more" aria-label="More Tradle"><ul>
-          <li><a href="/tradle-answer-today">Today's Tradle answer &amp; hints</a></li>
-          <li><a href="/tradle/archive">Browse the full archive</a></li>
+          <li><a href="/tradle-answer-today/">Today's Tradle answer &amp; hints</a></li>
+          <li><a href="/tradle/archive/">Browse the full archive</a></li>
           <li><a href="/tradle/">What is Tradle &amp; how to play</a></li>
         </ul></nav>
       </>
     ) : (
-      <p class="lead"><a href="/tradle-answer-today">Today's Tradle answer</a> · <a href="/tradle/archive">Archive</a></p>
+      <p class="lead"><a href="/tradle-answer-today/">Today's Tradle answer</a> · <a href="/tradle/archive/">Archive</a></p>
     )}
   </article>
 

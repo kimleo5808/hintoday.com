@@ -29,7 +29,7 @@ const isIsland = puzzle.neighbours.length === 0;
 const flagCaption = `${country}'s national flag${colourText ? ` — ${colourText.toLowerCase()}` : ''}.`;
 const shapeCaption = `${country}'s real outline, in ${regionLabel(puzzle)}${isIsland ? ' — an island with no land borders' : ''}.`;
 
-const path = '/flagle-answer-today';
+const path = '/flagle-answer-today/';
 const title = `Flagle Answer Today – Hints & Flag (${longDate}) | HinToday`;
 const description = `Today's Flagle answer and flag for ${longDate}: spoiler-safe hints, the real country flag, its colours, look-alike flags, a full country file, and how to play.`;
 
@@ -69,7 +69,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       </div>
     </header>
 
-    <p class="authority">Flagle is the game where you name a country from its <strong>flag</strong>, revealed six tiles at a time — not <a href="/worldle-answer-today">Worldle</a> (country outlines) or <a href="/wordle-answer-today">Wordle</a> (five-letter words). This page tracks the original Flagle at flagle.io.</p>
+    <p class="authority">Flagle is the game where you name a country from its <strong>flag</strong>, revealed six tiles at a time — not <a href="/worldle-answer-today/">Worldle</a> (country outlines) or <a href="/wordle-answer-today/">Wordle</a> (five-letter words). This page tracks the original Flagle at flagle.io.</p>
 
     <div class="facts" aria-label="Spoiler-free facts">
       <div class="fact"><span class="fact-k">Continent</span><span class="fact-v">{puzzle.hints.continent ?? '—'}</span></div>
@@ -144,7 +144,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     </section>
 
     {yesterday && (
-      <a class="yday-card card" href="/flagle-yesterday">
+      <a class="yday-card card" href="/flagle-yesterday/">
         <span class="yc-flag">{yesterday.flag}</span>
         <div class="yc-body">
           <span class="yc-kicker">Yesterday · Flagle</span>
@@ -159,10 +159,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Flagle answers</h3></div>
       <ul class="pgrid">
         {recent.map((p, i) => (
-          <li><PuzzleCard flag={p.flag} eyebrow="Flagle" title={p.answer} sub={[p.hints.region, p.colourText].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/flagle-answer-today' : `/flagle/${p.puzzleNumber}`} isToday={i === 0} accent="#dc2626" /></li>
+          <li><PuzzleCard flag={p.flag} eyebrow="Flagle" title={p.answer} sub={[p.hints.region, p.colourText].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/flagle-answer-today/' : `/flagle/${p.puzzleNumber}/`} isToday={i === 0} accent="#dc2626" /></li>
         ))}
       </ul>
-      <div class="recent-more"><a class="btn-viewall" href="/flagle/archive">View all Flagle answers →</a></div>
+      <div class="recent-more"><a class="btn-viewall" href="/flagle/archive/">View all Flagle answers →</a></div>
     </section>
 
     <section class="cd-wrap" aria-label="Next puzzle">
@@ -225,10 +225,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <nav class="more" aria-label="More Flagle">
       <ul>
-        {yesterday && <li><a href="/flagle-yesterday">Yesterday's Flagle answer</a></li>}
-        <li><a href="/flagle/archive">Browse the full Flagle answer archive</a></li>
+        {yesterday && <li><a href="/flagle-yesterday/">Yesterday's Flagle answer</a></li>}
+        <li><a href="/flagle/archive/">Browse the full Flagle answer archive</a></li>
         <li><a href="/flagle/">What is Flagle &amp; how to play</a></li>
-        <li><a href="/worldle-answer-today">Today's Worldle answer</a></li>
+        <li><a href="/worldle-answer-today/">Today's Worldle answer</a></li>
       </ul>
     </nav>
   </article>

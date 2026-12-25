@@ -19,7 +19,7 @@ for (const p of puzzles) {
   else groups.push({ key, items: [p] });
 }
 
-const path = '/worldle/archive';
+const path = '/worldle/archive/';
 const title = 'Worldle Answer Archive — Every Past Country | HinToday';
 const description = 'The full Worldle answer archive: every past country by date with its capital, grouped by month — free, unlike the official paywalled archive.';
 
@@ -43,7 +43,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <h1 class="hero-title">Worldle Answer Archive</h1>
     <p class="hero-sub">{total} {total === 1 ? 'country' : 'countries'} · updated daily. Every past Worldle answer with its capital — free, unlike the official paywalled archive.</p>
     <div class="hero-cta">
-      <a class="btn-primary" href="/worldle-answer-today"><Icon name="unlock" size={18} /> Today's answer →</a>
+      <a class="btn-primary" href="/worldle-answer-today/"><Icon name="unlock" size={18} /> Today's answer →</a>
       <a class="btn-hero-ghost" href="/worldle/">How to play</a>
     </div>
   </header>
@@ -55,7 +55,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
           const isToday = p.puzzleNumber === newest.puzzleNumber;
           return (
             <li>
-              <a class="acard card" href={isToday ? '/worldle-answer-today' : `/worldle/${p.puzzleNumber}`}>
+              <a class="acard card" href={isToday ? '/worldle-answer-today/' : `/worldle/${p.puzzleNumber}/`}>
                 <div class="acard-top">
                   <span class="aflag">{p.flag}</span>
                   <span class="acard-h">{p.answer}</span>
@@ -80,7 +80,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <h2>Every Past Worldle Country in One Place</h2>
     <p>This is the complete <strong>Worldle answer archive</strong>. Every day a new country goes live, its answer, outline, and country file are added here so nothing is ever lost. The official game locks past answers behind a paid tier — ours is free and keeps every country's real silhouette.</p>
     <h3>How to use the archive</h3>
-    <p>Countries are grouped by month, newest first. Click any card to open its full page. New to the game? Start with our <a href="/worldle/">how-to-play guide</a>; for the latest, jump to <a href="/worldle-answer-today">today's Worldle answer</a>.</p>
+    <p>Countries are grouped by month, newest first. Click any card to open its full page. New to the game? Start with our <a href="/worldle/">how-to-play guide</a>; for the latest, jump to <a href="/worldle-answer-today/">today's Worldle answer</a>.</p>
   </section>
 
   <section class="faq" aria-label="FAQ">

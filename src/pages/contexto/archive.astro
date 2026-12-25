@@ -23,7 +23,7 @@ for (const p of puzzles) {
   else groups.push({ key, items: [p] });
 }
 
-const path = '/contexto/archive';
+const path = '/contexto/archive/';
 const title = 'Contexto Answer Archive — Every Past Answer | HinToday';
 const description = 'The full Contexto answer archive: every past puzzle by date, grouped by month. Look up any previous Contexto answer, hints, and difficulty.';
 
@@ -52,7 +52,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       hints, difficulty, and answer.
     </p>
     <div class="hero-cta">
-      <a class="btn-primary" href="/contexto-answer-today"><Icon name="unlock" size={18} /> Today's answer →</a>
+      <a class="btn-primary" href="/contexto-answer-today/"><Icon name="unlock" size={18} /> Today's answer →</a>
       <a class="btn-hero-ghost" href="/contexto/">How to play</a>
     </div>
   </PageHero>
@@ -68,7 +68,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
             const isToday = p.puzzleNumber === newest.puzzleNumber;
             return (
               <li>
-                <a class="acard card" href={isToday ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>
+                <a class="acard card" href={isToday ? '/contexto-answer-today/' : `/contexto/${p.puzzleNumber}/`}>
                   <div class="acard-top">
                     <span class="anum">{p.puzzleNumber}</span>
                     <span class="acard-h">Contexto #{p.puzzleNumber}</span>
@@ -119,7 +119,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       Answers are grouped by month, newest first, so you can scan to the period you need. Click any
       puzzle number to open its full page. If you're new to the game, start with our
       {' '}<a href="/contexto/">how-to-play guide</a>; if you just want the latest, jump to
-      {' '}<a href="/contexto-answer-today">today's Contexto answer</a>.
+      {' '}<a href="/contexto-answer-today/">today's Contexto answer</a>.
     </p>
   </section>
 

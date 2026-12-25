@@ -25,7 +25,7 @@ const related = puzzle.relatedWords ?? [];
 const n = puzzle.puzzleNumber;
 const posWord = puzzle.hints.partOfSpeech ?? 'word';
 
-const path = `/contexto/${n}`;
+const path = `/contexto/${n}/`;
 const title = `Contexto #${n} Answer & Hints (${longDate}) | HinToday`;
 const description = `Answer, hints, difficulty, and closest words for Contexto puzzle #${n} from ${longDate}.`;
 const why = `The answer to Contexto #${n} is a ${puzzle.hints.letters}-letter ${posWord} starting with ${puzzle.hints.firstLetter}. Contexto ranks guesses by meaning, so words${related.length ? ` like ${related.slice(0, 3).join(', ')}` : ' in the same theme'} scored near the top on this day.`;
@@ -38,7 +38,7 @@ const faq = [
 const site = 'https://hintoday.com';
 const articleLd = { '@context': 'https://schema.org', '@type': 'Article', headline: `Contexto #${n} Answer & Hints (${longDate})`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
-const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Contexto', item: `${site}/contexto/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/contexto/archive` }, { '@type': 'ListItem', position: 4, name: `#${n}`, item: `${site}${path}` } ] };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Contexto', item: `${site}/contexto/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/contexto/archive/` }, { '@type': 'ListItem', position: 4, name: `#${n}`, item: `${site}${path}` } ] };
 ---
 
 <BaseLayout title={title} description={description} canonicalPath={path} noindex={noindex}>
@@ -46,7 +46,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
 
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/contexto/">Contexto</a> <span>›</span> <a href="/contexto/archive">Archive</a> <span>›</span> <span class="here">#{n}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/contexto/">Contexto</a> <span>›</span> <a href="/contexto/archive/">Archive</a> <span>›</span> <span class="here">#{n}</span></nav>
 
   <article>
     <header class="hero">
@@ -56,7 +56,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <p class="hero-sub">Hints, difficulty, and the answer for Contexto puzzle #{n}.{isToday && <> This is today's puzzle, so the answer stays hidden until you reveal it.</>}</p>
       <div class="hero-cta">
         <a class="btn-primary" href="#answer"><Icon name="unlock" size={18} /> See the answer</a>
-        <a class="btn-hero-ghost" href="/contexto/archive">Archive</a>
+        <a class="btn-hero-ghost" href="/contexto/archive/">Archive</a>
       </div>
     </header>
 
@@ -87,9 +87,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     </div>
 
     <nav class="pager" aria-label="Adjacent puzzles">
-      {prev ? <a class="pager-btn" href={`/contexto/${prev.puzzleNumber}`}>← #{prev.puzzleNumber}</a> : <span />}
-      <a class="pager-mid" href="/contexto/archive">All puzzles</a>
-      {next ? <a class="pager-btn" href={`/contexto/${next.puzzleNumber}`}>#{next.puzzleNumber} →</a> : <span />}
+      {prev ? <a class="pager-btn" href={`/contexto/${prev.puzzleNumber}/`}>← #{prev.puzzleNumber}</a> : <span />}
+      <a class="pager-mid" href="/contexto/archive/">All puzzles</a>
+      {next ? <a class="pager-btn" href={`/contexto/${next.puzzleNumber}/`}>#{next.puzzleNumber} →</a> : <span />}
     </nav>
 
     <AdSlot label="top" />
@@ -113,8 +113,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <section class="guide" aria-label="Where this fits">
       <h2>Where Contexto #{n} Fits In</h2>
-      <p>Puzzle #{n} ran on {longDate}. Because Contexto numbers its puzzles in an unbroken sequence, you can use the arrows above to step to the day before or after, or jump to any date from the <a href="/contexto/archive">full archive</a>. Replaying old puzzles like this one — cover the answer, work the hint ladder, compare your guesses to the closest words — is one of the best ways to get faster.</p>
-      <p>New to the game? Our <a href="/contexto/">how-to-play guide</a> walks through the ranking colours and a full strategy, or jump to <a href="/contexto-answer-today">today's Contexto answer</a>.</p>
+      <p>Puzzle #{n} ran on {longDate}. Because Contexto numbers its puzzles in an unbroken sequence, you can use the arrows above to step to the day before or after, or jump to any date from the <a href="/contexto/archive/">full archive</a>. Replaying old puzzles like this one — cover the answer, work the hint ladder, compare your guesses to the closest words — is one of the best ways to get faster.</p>
+      <p>New to the game? Our <a href="/contexto/">how-to-play guide</a> walks through the ranking colours and a full strategy, or jump to <a href="/contexto-answer-today/">today's Contexto answer</a>.</p>
     </section>
 
     <section class="guide faq" aria-label="FAQ">

@@ -21,7 +21,7 @@ for (const p of puzzles) {
   else groups.push({ key, items: [p] });
 }
 
-const path = '/wordle/archive';
+const path = '/wordle/archive/';
 const title = 'Wordle Answer Archive — Every Past Answer Since #0 | HinToday';
 const description = `The full Wordle answer archive: all ${total} past answers back to #0 ("CIGAR", June 19, 2021), grouped by month — each with hints, meaning, and difficulty.`;
 
@@ -46,7 +46,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <h1 class="hero-title">Wordle Answer Archive</h1>
     <p class="hero-sub">{total} answers · updated daily. Every Wordle ever, back to "CIGAR" on launch day — each with hints, meaning, and a difficulty score.</p>
     <div class="hero-cta">
-      <a class="btn-primary" href="/wordle-answer-today"><Icon name="unlock" size={18} /> Today's answer →</a>
+      <a class="btn-primary" href="/wordle-answer-today/"><Icon name="unlock" size={18} /> Today's answer →</a>
       <a class="btn-hero-ghost" href="/wordle/">How to play</a>
     </div>
   </header>
@@ -61,7 +61,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
               const isToday = p.puzzleNumber === newest.puzzleNumber;
               return (
                 <li>
-                  <a class="acard card" href={isToday ? '/wordle-answer-today' : `/wordle/${p.puzzleNumber}`}>
+                  <a class="acard card" href={isToday ? '/wordle-answer-today/' : `/wordle/${p.puzzleNumber}/`}>
                     <div class="acard-top">
                       <span class="aletter">{p.hints.firstLetter}</span>
                       <span class="acard-h">{p.answer.toUpperCase()}</span>
@@ -85,9 +85,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
   <section aria-label="About the archive">
     <h2>Every Wordle Answer Since Launch Day</h2>
-    <p>This is the complete <strong>Wordle answer archive</strong> — all {total} words, from today's puzzle back to <a href="/wordle/0">#0, "CIGAR"</a>, on June 19, 2021. Every entry opens a full page with spoiler-safe hints, the word's meaning, and our difficulty score, so the archive doubles as a record of <em>why</em> each day felt easy or brutal.</p>
+    <p>This is the complete <strong>Wordle answer archive</strong> — all {total} words, from today's puzzle back to <a href="/wordle/0/">#0, "CIGAR"</a>, on June 19, 2021. Every entry opens a full page with spoiler-safe hints, the word's meaning, and our difficulty score, so the archive doubles as a record of <em>why</em> each day felt easy or brutal.</p>
     <h3>How to use the archive</h3>
-    <p>Answers are grouped by month, newest first; tap <strong>Show More</strong> under a month to unfold it. Looking for a specific puzzle? Find-in-page a number ("#1500") or a word. New to the game? Start with our <a href="/wordle/">how-to-play guide</a>, or jump to <a href="/wordle-answer-today">today's Wordle answer</a>.</p>
+    <p>Answers are grouped by month, newest first; tap <strong>Show More</strong> under a month to unfold it. Looking for a specific puzzle? Find-in-page a number ("#1500") or a word. New to the game? Start with our <a href="/wordle/">how-to-play guide</a>, or jump to <a href="/wordle-answer-today/">today's Wordle answer</a>.</p>
   </section>
 
   <section class="faq" aria-label="FAQ">

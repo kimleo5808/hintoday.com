@@ -24,7 +24,7 @@ const diff = difficulty(puzzle);
 const n = puzzle.puzzleNumber;
 const topPartner = puzzle.tradePartners[0];
 
-const path = `/tradle/${n}`;
+const path = `/tradle/${n}/`;
 const title = `Tradle #${n} Answer — ${puzzle.answer} (${longDate}) | HinToday`;
 const description = `Answer, hints, and export breakdown for Tradle #${n} from ${longDate}: the country is ${isToday ? 'revealed above' : puzzle.answer}.`;
 const why = `Tradle #${n}'s treemap is led by ${puzzle.exports[0]?.name} (${puzzle.exports[0]?.share}%). That profile places it in ${regionLabel(puzzle)}${topPartner ? `, with ${topPartner.name} as its biggest buyer` : ''} — pointing to ${puzzle.answer}.`;
@@ -37,7 +37,7 @@ const faq = [
 const site = 'https://hintoday.com';
 const articleLd = { '@context': 'https://schema.org', '@type': 'Article', headline: `Tradle #${n} Answer — ${puzzle.answer} (${longDate})`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
-const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Tradle', item: `${site}/tradle/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/tradle/archive` }, { '@type': 'ListItem', position: 4, name: `#${n}`, item: `${site}${path}` } ] };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Tradle', item: `${site}/tradle/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/tradle/archive/` }, { '@type': 'ListItem', position: 4, name: `#${n}`, item: `${site}${path}` } ] };
 ---
 
 <BaseLayout title={title} description={description} canonicalPath={path} noindex={noindex}>
@@ -45,7 +45,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
 
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/tradle/">Tradle</a> <span>›</span> <a href="/tradle/archive">Archive</a> <span>›</span> <span class="here">#{n}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/tradle/">Tradle</a> <span>›</span> <a href="/tradle/archive/">Archive</a> <span>›</span> <span class="here">#{n}</span></nav>
 
   <article>
     <header class="hero">
@@ -54,7 +54,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <p class="hero-sub">Hints, difficulty, and the country for Tradle #{n}.{isToday && <> This is today's puzzle, so the answer stays hidden until you reveal it.</>}</p>
       <div class="hero-cta">
         <a class="btn-primary" href="#answer"><Icon name="unlock" size={18} /> See the country</a>
-        <a class="btn-hero-ghost" href="/tradle/archive">Archive</a>
+        <a class="btn-hero-ghost" href="/tradle/archive/">Archive</a>
       </div>
     </header>
 
@@ -79,9 +79,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     </section>
 
     <nav class="pager" aria-label="Adjacent puzzles">
-      {prev ? <a class="pager-btn" href={`/tradle/${prev.puzzleNumber}`}>← #{prev.puzzleNumber}</a> : <span />}
-      <a class="pager-mid" href="/tradle/archive">All puzzles</a>
-      {next ? <a class="pager-btn" href={`/tradle/${next.puzzleNumber}`}>#{next.puzzleNumber} →</a> : <span />}
+      {prev ? <a class="pager-btn" href={`/tradle/${prev.puzzleNumber}/`}>← #{prev.puzzleNumber}</a> : <span />}
+      <a class="pager-mid" href="/tradle/archive/">All puzzles</a>
+      {next ? <a class="pager-btn" href={`/tradle/${next.puzzleNumber}/`}>#{next.puzzleNumber} →</a> : <span />}
     </nav>
 
     <AdSlot label="top" />
@@ -105,7 +105,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <section class="guide" aria-label="Where this fits">
       <h2>Where Tradle #{n} Fits In</h2>
-      <p>Puzzle #{n} ran on {longDate}. Use the arrows above to step to the day before or after, or jump to any date from the <a href="/tradle/archive">full archive</a>. New to the game? Our <a href="/tradle/">how-to-play guide</a> walks through export treemaps and strategy, or grab <a href="/tradle-answer-today">today's Tradle answer</a>.</p>
+      <p>Puzzle #{n} ran on {longDate}. Use the arrows above to step to the day before or after, or jump to any date from the <a href="/tradle/archive/">full archive</a>. New to the game? Our <a href="/tradle/">how-to-play guide</a> walks through export treemaps and strategy, or grab <a href="/tradle-answer-today/">today's Tradle answer</a>.</p>
     </section>
 
     <section class="guide faq" aria-label="FAQ">

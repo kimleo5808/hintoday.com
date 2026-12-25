@@ -24,7 +24,7 @@ const next = getPuzzle(puzzle.puzzleNumber + 1);
 const diff = difficulty(puzzle);
 const n = puzzle.puzzleNumber;
 
-const path = `/globle/${n}`;
+const path = `/globle/${n}/`;
 const title = `Globle Answer for ${longDate} — ${puzzle.answer} | HinToday`;
 const description = `Globle answer, hints, and country file for ${longDate}: the country is ${isToday ? 'revealed above' : puzzle.answer}, in ${regionLabel(puzzle)}.`;
 
@@ -35,7 +35,7 @@ const faq = [
 const site = 'https://hintoday.com';
 const articleLd = { '@context': 'https://schema.org', '@type': 'Article', headline: `Globle Answer for ${longDate} — ${puzzle.answer}`, datePublished: `${puzzle.date}T00:00:00Z`, dateModified: puzzle.updatedAt, description, mainEntityOfPage: new URL(path, site).href, publisher: { '@type': 'Organization', name: 'HinToday' } };
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
-const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Globle', item: `${site}/globle/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/globle/archive` }, { '@type': 'ListItem', position: 4, name: longDate, item: `${site}${path}` } ] };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: 'Globle', item: `${site}/globle/` }, { '@type': 'ListItem', position: 3, name: 'Archive', item: `${site}/globle/archive/` }, { '@type': 'ListItem', position: 4, name: longDate, item: `${site}${path}` } ] };
 ---
 
 <BaseLayout title={title} description={description} canonicalPath={path} noindex={noindex}>
@@ -43,7 +43,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(faqLd)} />
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
 
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/globle/">Globle</a> <span>›</span> <a href="/globle/archive">Archive</a> <span>›</span> <span class="here">{longDate}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/globle/">Globle</a> <span>›</span> <a href="/globle/archive/">Archive</a> <span>›</span> <span class="here">{longDate}</span></nav>
 
   <article>
     <header class="hero">
@@ -52,7 +52,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <p class="hero-sub">Hints, difficulty, country file, and the country for this Globle.{isToday && <> This is today's puzzle, so the answer stays hidden until you reveal it.</>}</p>
       <div class="hero-cta">
         <a class="btn-primary" href="#answer"><Icon name="unlock" size={18} /> See the country</a>
-        <a class="btn-hero-ghost" href="/globle/archive">Archive</a>
+        <a class="btn-hero-ghost" href="/globle/archive/">Archive</a>
       </div>
     </header>
 
@@ -75,9 +75,9 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     </section>
 
     <nav class="pager" aria-label="Adjacent puzzles">
-      {prev ? <a class="pager-btn" href={`/globle/${prev.puzzleNumber}`}>← {prev.answer}</a> : <span />}
-      <a class="pager-mid" href="/globle/archive">All answers</a>
-      {next ? <a class="pager-btn" href={`/globle/${next.puzzleNumber}`}>{next.answer} →</a> : <span />}
+      {prev ? <a class="pager-btn" href={`/globle/${prev.puzzleNumber}/`}>← {prev.answer}</a> : <span />}
+      <a class="pager-mid" href="/globle/archive/">All answers</a>
+      {next ? <a class="pager-btn" href={`/globle/${next.puzzleNumber}/`}>{next.answer} →</a> : <span />}
     </nav>
 
     <AdSlot label="top" />
@@ -85,7 +85,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <div class="divider" role="presentation"><span>Globle guide</span></div>
     <section class="guide" aria-label="How warmth works">
       <h2>How Globle's Warmth Works</h2>
-      <p>Globle scores every guess by geographic distance to the answer, shading it from cold blue to hot red. Land neighbours glow hottest, so on this puzzle you'd close in by chasing the warmth toward {puzzle.answer}'s region. New to the game? Our <a href="/globle/">how-to-play guide</a> covers the full strategy, or grab <a href="/globle-answer-today">today's Globle answer</a>.</p>
+      <p>Globle scores every guess by geographic distance to the answer, shading it from cold blue to hot red. Land neighbours glow hottest, so on this puzzle you'd close in by chasing the warmth toward {puzzle.answer}'s region. New to the game? Our <a href="/globle/">how-to-play guide</a> covers the full strategy, or grab <a href="/globle-answer-today/">today's Globle answer</a>.</p>
     </section>
 
     <section class="guide faq" aria-label="FAQ"><h2>FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>

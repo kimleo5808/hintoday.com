@@ -34,5 +34,5 @@ function keepInSitemap(url) {
 export default defineConfig({
   site: 'https://hintoday.com',
   integrations: [sitemap({ filter: keepInSitemap })],
-  trailingSlash: 'ignore',
+  trailingSlash: 'always',
 });

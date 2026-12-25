@@ -23,7 +23,7 @@ const diff = difficulty(puzzle);
 const n = puzzle.puzzleNumber;
 const posWord = partOfSpeech ?? 'word';
 
-const path = '/contexto-answer-today';
+const path = '/contexto-answer-today/';
 const title = `Contexto Answer Today (${longDate}) – Hints & Puzzle #${n} | HinToday`;
 const description = `Today's Contexto answer, hints, and closest words for ${longDate} (puzzle #${n}). Progressive Contexto hints, difficulty, yesterday's answer, and a daily-updated archive.`;
 
@@ -112,7 +112,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <!-- ══ Yesterday + Recent ═══ -->
     <div class="inforow">
       {yesterday && (
-        <a class="info-card card yday" href="/contexto-yesterday">
+        <a class="info-card card yday" href="/contexto-yesterday/">
           <h3><Icon name="clock" size={17} /> Yesterday</h3>
           <p class="info-p">Contexto #{yesterday.puzzleNumber} — {formatLongDate(yesterday.date)}. See its answer &amp; hints →</p>
         </a>
@@ -121,10 +121,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
         <h3><Icon name="book" size={17} /> Recent answers</h3>
         <ul class="rgrid">
           {recent.slice(0, 8).map((p, i) => (
-            <li><a class="rchip" href={i === 0 ? '/contexto-answer-today' : `/contexto/${p.puzzleNumber}`}>#{p.puzzleNumber}</a></li>
+            <li><a class="rchip" href={i === 0 ? '/contexto-answer-today/' : `/contexto/${p.puzzleNumber}/`}>#{p.puzzleNumber}</a></li>
           ))}
         </ul>
-        <a class="info-link" href="/contexto/archive">Full archive →</a>
+        <a class="info-link" href="/contexto/archive/">Full archive →</a>
       </div>
     </div>
 
@@ -223,8 +223,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <nav class="more" aria-label="More Contexto">
       <ul>
-        {yesterday && <li><a href="/contexto-yesterday">Yesterday's Contexto answer (#{yesterday.puzzleNumber})</a></li>}
-        <li><a href="/contexto/archive">Browse the full Contexto answer archive</a></li>
+        {yesterday && <li><a href="/contexto-yesterday/">Yesterday's Contexto answer (#{yesterday.puzzleNumber})</a></li>}
+        <li><a href="/contexto/archive/">Browse the full Contexto answer archive</a></li>
         <li><a href="/contexto/">What is Contexto &amp; how to play</a></li>
       </ul>
     </nav>

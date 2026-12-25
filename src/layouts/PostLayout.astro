@@ -20,7 +20,7 @@ export interface Props {
 
 const { slug, metaTitle, description, keywords, dek, toc, faq = [] } = Astro.props;
 const post = getPost(slug);
-const path = `/blog/${slug}`;
+const path = `/blog/${slug}/`;
 const site = 'https://hintoday.com';
 const url = `${site}${path}`;
 
@@ -32,7 +32,7 @@ const articleLd = {
   image: [`${site}${coverPng(slug)}`],
   datePublished: `${post.published}T08:00:00Z`,
   dateModified: `${post.updated}T08:00:00Z`,
-  author: { '@type': 'Organization', name: 'HinToday Team', url: `${site}/about` },
+  author: { '@type': 'Organization', name: 'HinToday Team', url: `${site}/about/` },
   publisher: {
     '@type': 'Organization',
     name: 'HinToday',
@@ -55,7 +55,7 @@ const breadcrumbLd = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
-    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/blog` },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/blog/` },
     { '@type': 'ListItem', position: 3, name: post.title, item: url },
   ],
 };
@@ -80,7 +80,7 @@ const related = postsNewestFirst().filter((p) => p.slug !== slug).slice(0, 3);
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(breadcrumbLd)} />
 
   <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="/">Home</a> <span>›</span> <a href="/blog">Blog</a> <span>›</span>
+    <a href="/">Home</a> <span>›</span> <a href="/blog/">Blog</a> <span>›</span>
     <span class="here">{post.tag}</span>
   </nav>
 
@@ -150,7 +150,7 @@ const related = postsNewestFirst().filter((p) => p.slug !== slug).slice(0, 3);
           <p class="author-name">Written by the HinToday Team</p>
           <p class="author-bio">
             We publish spoiler-safe hints and answers for 11 daily puzzles, from Wordle and
-            Connections to Worldle and Flagle, updated every day. <a href="/about">More about us</a>.
+            Connections to Worldle and Flagle, updated every day. <a href="/about/">More about us</a>.
           </p>
         </div>
       </aside>

@@ -40,7 +40,8 @@ const currentGame = findGameByPath(canonicalPath);
 const barCategory = currentGame?.category ?? gameCategories[0];
 const barGames = barCategory ? gamesInCategory(barCategory) : [];
 const site = Astro.site ?? new URL('https://hintoday.com');
-const canonical = new URL(canonicalPath, site).href;
+const normalizedPath = canonicalPath.endsWith('/') ? canonicalPath : `${canonicalPath}/`;
+const canonical = new URL(normalizedPath, site).href;
 const ogImageUrl = new URL(ogImage, site).href;
 const year = new Date().getUTCFullYear();
 
@@ -149,7 +150,7 @@ const gaId = 'G-KHSYWLH397';
               <a class="drop-all" href="/">Every game we answer &rarr;</a>
             </div>
           </details>
-          <a href="/about">About</a>
+          <a href="/about/">About</a>
         </nav>
       </div>
     </header>
@@ -186,11 +187,11 @@ const gaId = 'G-KHSYWLH397';
     <footer class="site-footer">
       <div class="container">
         <nav aria-label="Footer">
-          <a href="/about">About</a>
-          <a href="/blog">Blog</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/terms">Terms</a>
-          <a href="/contact">Contact</a>
+          <a href="/about/">About</a>
+          <a href="/blog/">Blog</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/contact/">Contact</a>
         </nav>
         <p class="muted">
           &copy; {year} HinToday. Daily puzzle answers &amp; hints. Not affiliated with any game

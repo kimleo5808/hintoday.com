@@ -22,7 +22,7 @@ const diff = difficulty(puzzle);
 const country = puzzle.answer;
 const nb = puzzle.neighbours;
 
-const path = '/globle-answer-today';
+const path = '/globle-answer-today/';
 const title = `Globle Answer Today – Hints & Country (${longDate}) | HinToday`;
 const description = `Today's Globle answer and country for ${longDate}: spoiler-safe hints, a full country file, the neighbours that land warmest, past answers, and a reset countdown.`;
 
@@ -101,7 +101,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <AdSlot label="top" />
 
     {yesterday && (
-      <a class="yday-card card" href="/globle-yesterday">
+      <a class="yday-card card" href="/globle-yesterday/">
         <span class="yc-flag">{yesterday.flag}</span>
         <div class="yc-body">
           <span class="yc-kicker">Yesterday · Globle</span>
@@ -116,10 +116,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Globle answers</h3></div>
       <ul class="pgrid">
         {recent.map((p, i) => (
-          <li><PuzzleCard flag={p.flag} eyebrow="Globle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/globle-answer-today' : `/globle/${p.puzzleNumber}`} isToday={i === 0} accent="#c2410c" /></li>
+          <li><PuzzleCard flag={p.flag} eyebrow="Globle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/globle-answer-today/' : `/globle/${p.puzzleNumber}/`} isToday={i === 0} accent="#c2410c" /></li>
         ))}
       </ul>
-      <div class="recent-more"><a class="btn-viewall" href="/globle/archive">View all Globle answers →</a></div>
+      <div class="recent-more"><a class="btn-viewall" href="/globle/archive/">View all Globle answers →</a></div>
     </section>
 
     <section class="cd-wrap" aria-label="Next puzzle">
@@ -184,10 +184,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <nav class="more" aria-label="More Globle">
       <ul>
-        {yesterday && <li><a href="/globle-yesterday">Yesterday's Globle answer</a></li>}
-        <li><a href="/globle/archive">Browse the full Globle answer archive</a></li>
+        {yesterday && <li><a href="/globle-yesterday/">Yesterday's Globle answer</a></li>}
+        <li><a href="/globle/archive/">Browse the full Globle answer archive</a></li>
         <li><a href="/globle/">What is Globle &amp; how to play</a></li>
-        <li><a href="/tradle-answer-today">Today's Tradle answer</a></li>
+        <li><a href="/tradle-answer-today/">Today's Tradle answer</a></li>
       </ul>
     </nav>
   </article>

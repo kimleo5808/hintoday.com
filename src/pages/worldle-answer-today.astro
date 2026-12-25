@@ -23,7 +23,7 @@ const country = puzzle.answer;
 const isIsland = puzzle.neighbours.length === 0;
 const shapeCaption = `${country}'s real outline, in ${regionLabel(puzzle)}${isIsland ? ' — an island with no land borders' : ''}.`;
 
-const path = '/worldle-answer-today';
+const path = '/worldle-answer-today/';
 const title = `Worldle Answer Today – Hints & Country (${longDate}) | HinToday`;
 const description = `Today's Worldle answer and country for ${longDate}: spoiler-safe hints, the real country outline, a full country file, neighbours, and how to play.`;
 
@@ -63,7 +63,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       </div>
     </header>
 
-    <p class="authority">Worldle (with an <strong>L</strong>) is the game where you guess a country from its <strong>outline</strong> — looking for the five-letter word game? That's <a href="/wordle-answer-today">Wordle, over here</a>.</p>
+    <p class="authority">Worldle (with an <strong>L</strong>) is the game where you guess a country from its <strong>outline</strong> — looking for the five-letter word game? That's <a href="/wordle-answer-today/">Wordle, over here</a>.</p>
 
     <div class="facts" aria-label="Spoiler-free facts">
       <div class="fact"><span class="fact-k">Continent</span><span class="fact-v">{puzzle.hints.continent ?? '—'}</span></div>
@@ -110,7 +110,7 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     <AdSlot label="top" />
 
     {yesterday && (
-      <a class="yday-card card" href="/worldle-yesterday">
+      <a class="yday-card card" href="/worldle-yesterday/">
         <span class="yc-flag">{yesterday.flag}</span>
         <div class="yc-body">
           <span class="yc-kicker">Yesterday · Worldle</span>
@@ -125,10 +125,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Worldle answers</h3></div>
       <ul class="pgrid">
         {recent.map((p, i) => (
-          <li><PuzzleCard flag={p.flag} eyebrow="Worldle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/worldle-answer-today' : `/worldle/${p.puzzleNumber}`} isToday={i === 0} accent="#7c3aed" /></li>
+          <li><PuzzleCard flag={p.flag} eyebrow="Worldle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={i === 0 ? '/worldle-answer-today/' : `/worldle/${p.puzzleNumber}/`} isToday={i === 0} accent="#7c3aed" /></li>
         ))}
       </ul>
-      <div class="recent-more"><a class="btn-viewall" href="/worldle/archive">View all Worldle answers →</a></div>
+      <div class="recent-more"><a class="btn-viewall" href="/worldle/archive/">View all Worldle answers →</a></div>
     </section>
 
     <section class="cd-wrap" aria-label="Next puzzle">
@@ -191,10 +191,10 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
     <nav class="more" aria-label="More Worldle">
       <ul>
-        {yesterday && <li><a href="/worldle-yesterday">Yesterday's Worldle answer</a></li>}
-        <li><a href="/worldle/archive">Browse the full Worldle answer archive</a></li>
+        {yesterday && <li><a href="/worldle-yesterday/">Yesterday's Worldle answer</a></li>}
+        <li><a href="/worldle/archive/">Browse the full Worldle answer archive</a></li>
         <li><a href="/worldle/">What is Worldle &amp; how to play</a></li>
-        <li><a href="/globle-answer-today">Today's Globle answer</a></li>
+        <li><a href="/globle-answer-today/">Today's Globle answer</a></li>
       </ul>
     </nav>
   </article>

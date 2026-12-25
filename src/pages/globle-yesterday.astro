@@ -13,7 +13,7 @@ import { getYesterday, getToday, allPuzzles, formatLongDate, difficulty, regionL
 const puzzle = getYesterday();
 const today = getToday();
 const recent = allPuzzles().slice(0, 8);
-const path = '/globle-yesterday';
+const path = '/globle-yesterday/';
 const longDate = puzzle ? formatLongDate(puzzle.date) : '';
 const diff = puzzle ? difficulty(puzzle) : null;
 
@@ -44,8 +44,8 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
       <h1 class="hero-title">Yesterday's Globle Answer</h1>
       <p class="hero-sub">{puzzle ? `The country and country file for ${longDate}, plus the neighbours that ran warmest.` : "Yesterday's puzzle isn't available yet — see today's answer or the archive."}</p>
       <div class="hero-cta">
-        <a class="btn-primary" href={puzzle ? '#answer' : '/globle-answer-today'}><Icon name="unlock" size={18} /> {puzzle ? 'See the country' : "Today's answer →"}</a>
-        <a class="btn-hero-ghost" href="/globle/archive">Archive</a>
+        <a class="btn-primary" href={puzzle ? '#answer' : '/globle-answer-today/'}><Icon name="unlock" size={18} /> {puzzle ? 'See the country' : "Today's answer →"}</a>
+        <a class="btn-hero-ghost" href="/globle/archive/">Archive</a>
       </div>
     </header>
 
@@ -71,14 +71,14 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
 
         <AdSlot label="top" />
 
-        <a class="info-card card today-cta" href="/globle-answer-today"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Globle country, hints, country file, and a live countdown →</p></a>
+        <a class="info-card card today-cta" href="/globle-answer-today/"><h3><Icon name="unlock" size={17} /> Today's puzzle</h3><p class="info-p">Ready for a fresh one? See today's Globle country, hints, country file, and a live countdown →</p></a>
 
         <section class="recent" aria-label="Recent Globle answers">
           <div class="recent-head"><h3><Icon name="book" size={17} /> Recent Globle answers</h3></div>
           <ul class="pgrid">
-            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.flag} eyebrow="Globle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/globle-answer-today' : `/globle/${p.puzzleNumber}`} isToday={isToday} accent="#c2410c" /></li>); })}
+            {recent.map((p) => { const isToday = p.puzzleNumber === today.puzzleNumber; return (<li><PuzzleCard flag={p.flag} eyebrow="Globle" title={p.answer} sub={[p.hints.region, p.hints.capital].filter(Boolean).join(' · ')} date={p.date} href={isToday ? '/globle-answer-today/' : `/globle/${p.puzzleNumber}/`} isToday={isToday} accent="#c2410c" /></li>); })}
           </ul>
-          <div class="recent-more"><a class="btn-viewall" href="/globle/archive">View all Globle answers →</a></div>
+          <div class="recent-more"><a class="btn-viewall" href="/globle/archive/">View all Globle answers →</a></div>
         </section>
 
         <div class="divider" role="presentation"><span>Globle guide</span></div>
@@ -90,13 +90,13 @@ const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
         <section class="guide faq" aria-label="FAQ"><h2>Yesterday's Globle FAQ</h2><div class="faq-list">{faq.map((f) => (<details class="faq-item"><summary>{f.q}</summary><div class="faq-body">{f.a}</div></details>))}</div></section>
 
         <nav class="more" aria-label="More Globle"><ul>
-          <li><a href="/globle-answer-today">Today's Globle answer &amp; hints</a></li>
-          <li><a href="/globle/archive">Browse the full archive</a></li>
+          <li><a href="/globle-answer-today/">Today's Globle answer &amp; hints</a></li>
+          <li><a href="/globle/archive/">Browse the full archive</a></li>
           <li><a href="/globle/">What is Globle &amp; how to play</a></li>
         </ul></nav>
       </>
     ) : (
-      <p class="lead"><a href="/globle-answer-today">Today's Globle answer</a> · <a href="/globle/archive">Archive</a></p>
+      <p class="lead"><a href="/globle-answer-today/">Today's Globle answer</a> · <a href="/globle/archive/">Archive</a></p>
     )}
   </article>
 
