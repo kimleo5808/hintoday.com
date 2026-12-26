@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1294,
+  "nytId": 1417,
+  "date": "2026-12-26",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "NEGATIVE PREFIXES",
+      "words": [
+        "NON",
+        "DIS",
+        "UN",
+        "ANTI"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "MOVE UP AND DOWN",
+      "words": [
+        "BOB",
+        "NOD",
+        "BOP",
+        "BOUNCE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF JEANS",
+      "words": [
+        "MOM",
+        "BLUE",
+        "SKINNY",
+        "BOYFRIEND"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "UNIT OF A POTATO-BASED SNACK",
+      "words": [
+        "FRY",
+        "TOT",
+        "SKIN",
+        "CHIP"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-26T10:45:54.449Z"
+}

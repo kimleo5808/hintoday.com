@@ -1,0 +1,483 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3154,
+  "date": "2026-12-26",
+  "displayWeekday": "Saturday",
+  "nytId": 27274,
+  "editor": "Sam Ezersky",
+  "centerLetter": "a",
+  "outerLetters": [
+    "b",
+    "d",
+    "g",
+    "i",
+    "n",
+    "y"
+  ],
+  "validLetters": [
+    "a",
+    "b",
+    "d",
+    "g",
+    "i",
+    "n",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "abiding",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To endure without yielding; to withstand; await defiantly; to encounter; to persevere.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "adding",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To join or unite (e.g. one thing to another, or as several particulars) so as to increase the number, augment the…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "again",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Another time; once more.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "aging",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To cause to grow old; to impart the characteristics of age to.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "aiding",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To provide support to; to further the progress of; to help; to assist.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "angina",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An inflammatory infection of the throat, particularly quinsy.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "baaing",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make the characteristic cry of a sheep.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "baba",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A kind of sponge cake soaked in rum-flavoured syrup.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "baby",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A very young human, particularly from birth to a couple of years old or until walking is fully mastered.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "babying",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To coddle; to pamper somebody like an infant.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "badging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To mark or distinguish with a badge.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To put into a bag.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "baggy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of clothing, very loose-fitting, so as to hang away from the body.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "banana",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An elongated curved tropical fruit that grows in bunches and has a creamy flesh and a smooth skin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "band",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A strip of material used for strengthening or coupling.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bandaging",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To apply a bandage to something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bandana",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large kerchief, usually colourful and used either as headgear or as a handkerchief, neckerchief, bikini, or sweatband.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bandanna",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A large kerchief, usually colourful and used either as headgear or as a handkerchief, neckerchief, bikini, or sweatband.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "banding",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To fasten with a band.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bandy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To give and receive reciprocally; to exchange.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bandying",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "bang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "banging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "banning",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "banyan",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "baying",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dabbing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "daddy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dandy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dyad",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gabbing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Idle chatter.",
+      "partOfSpeech": "noun",
+      "definitionBase": "gab"
+    },
+    {
+      "word": "gabby",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gadding",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gaga",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To experience the vomiting reflex.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gain",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act of gaining; acquisition.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gaining",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To acquire possession of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "gang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go; walk; proceed.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ganging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To go; walk; proceed.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "naan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A type of round, flat bread baked in a tandoor popular in South and Central Asian cuisine.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nabbing",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To seize, arrest or take into custody (a criminal or fugitive).",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "nada",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Nothing.",
+      "partOfSpeech": "pronoun",
+      "definitionBase": null
+    },
+    {
+      "word": "nagging",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To continuously remind or complain to (someone) in an annoying way, often about insignificant or unnecessary matters.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "naggy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "naiad",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A female deity (nymph) associated with water, especially a spring, stream, or other fresh water.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nana",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A banana",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nanny",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A child's nurse.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "nannying",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "yang",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 50,
+  "totalPoints": 257,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-26T10:46:12.864Z"
+}

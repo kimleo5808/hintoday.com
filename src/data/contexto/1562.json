@@ -1,0 +1,25 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1562,
+  "date": "2026-12-28",
+  "answer": "calf",
+  "lemma": "calf",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A young cow or bull.",
+    "letters": 4,
+    "firstLetter": "C",
+    "nudge": "Leather made of the skin of the ___; especially, a fine, light-coloured leather used in bookbinding."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "bullet",
+    "cowlet",
+    "cowling",
+    "moggy"
+  ],
+  "updatedAt": "2026-12-26T10:45:52.508Z"
+}

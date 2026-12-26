@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2018,
+  "date": "2026-12-28",
+  "answer": "sleet",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Pellets of ice made of mostly frozen raindrops or refrozen melted snowflakes.",
+    "nudge": "A mixture of rain and snow.",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Pellets of ice made of mostly frozen raindrops or refrozen melted snowflakes.",
+    "example": "I won't bother going out until it's stopped sleeting.",
+    "phonetic": "/sliːt/"
+  },
+  "relatedWords": [
+    "glaze",
+    "slush"
+  ],
+  "updatedAt": "2026-12-26T10:45:54.290Z"
+}

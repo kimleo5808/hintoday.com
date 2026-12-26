@@ -1,0 +1,88 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1821,
+  "date": "2026-12-26",
+  "answer": "Romania",
+  "answerIso2": "ro",
+  "flag": "🇷🇴",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "firstLetter": "R",
+    "capital": "Bucharest"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Southeast Europe",
+    "capital": "Bucharest",
+    "population": 19466145,
+    "area": 238391,
+    "languages": [
+      "Romanian"
+    ],
+    "currencies": [
+      "Romanian leu"
+    ],
+    "neighbourCount": 5
+  },
+  "neighbours": [
+    {
+      "name": "Bulgaria",
+      "iso2": "bg",
+      "flag": "🇧🇬"
+    },
+    {
+      "name": "Hungary",
+      "iso2": "hu",
+      "flag": "🇭🇺"
+    },
+    {
+      "name": "Moldova",
+      "iso2": "md",
+      "flag": "🇲🇩"
+    },
+    {
+      "name": "Serbia",
+      "iso2": "rs",
+      "flag": "🇷🇸"
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "ua",
+      "flag": "🇺🇦"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Albania",
+      "iso2": "al",
+      "flag": "🇦🇱"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "ba",
+      "flag": "🇧🇦"
+    },
+    {
+      "name": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷"
+    },
+    {
+      "name": "Kosovo",
+      "iso2": "xk",
+      "flag": "🇽🇰"
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "mk",
+      "flag": "🇲🇰"
+    },
+    {
+      "name": "Montenegro",
+      "iso2": "me",
+      "flag": "🇲🇪"
+    }
+  ],
+  "updatedAt": "2026-12-26T10:45:53.563Z"
+}

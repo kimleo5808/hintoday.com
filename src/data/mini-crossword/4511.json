@@ -1,0 +1,589 @@
+{
+  "game": "mini-crossword",
+  "puzzleNumber": 4511,
+  "nytId": 24847,
+  "date": "2026-12-26",
+  "constructors": [
+    "Joel Fagliano"
+  ],
+  "editor": null,
+  "width": 7,
+  "height": 7,
+  "whiteCells": 41,
+  "blockCells": 8,
+  "cells": [
+    {
+      "block": false,
+      "answer": "L",
+      "label": "1",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": "2",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "3",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "4",
+      "type": 2
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": "5",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "C",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": "6",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "7",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "8",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 2
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 2
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": "9",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": "10",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "G",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "V",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": "11",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": "12",
+      "type": 2
+    },
+    {
+      "block": false,
+      "answer": "P",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "P",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 2
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": "13",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "V",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": "14",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "F",
+      "label": "15",
+      "type": 2
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "16",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 2
+    }
+  ],
+  "across": [
+    {
+      "label": "1",
+      "direction": "Across",
+      "clue": "\"Naughty\" or \"Nice\"",
+      "answer": "LIST",
+      "length": 4,
+      "firstLetter": "L",
+      "pattern": "L _ _ T",
+      "clueType": "Spoken phrase",
+      "cells": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Across",
+      "clue": "Groups of eight, like Santa's reindeer",
+      "answer": "OCTADS",
+      "length": 6,
+      "firstLetter": "O",
+      "pattern": "O _ _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "label": "8",
+      "direction": "Across",
+      "clue": "What Santa's cheeks do in the wintertime",
+      "answer": "TURNRED",
+      "length": 7,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "label": "10",
+      "direction": "Across",
+      "clue": "\"___ it my best shot!\"",
+      "answer": "IGAVE",
+      "length": 5,
+      "firstLetter": "I",
+      "pattern": "I _ _ _ E",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "label": "11",
+      "direction": "Across",
+      "clue": "Unwrap eagerly, as a Christmas present",
+      "answer": "RIPOPEN",
+      "length": 7,
+      "firstLetter": "R",
+      "pattern": "R _ _ _ _ _ N",
+      "clueType": "Straight",
+      "cells": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "label": "13",
+      "direction": "Across",
+      "clue": "Christmas ___",
+      "answer": "EVE",
+      "length": 3,
+      "firstLetter": "E",
+      "pattern": "E _ E",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "label": "14",
+      "direction": "Across",
+      "clue": "Sounds of verbal hesitation",
+      "answer": "ERS",
+      "length": 3,
+      "firstLetter": "E",
+      "pattern": "E _ S",
+      "clueType": "Straight",
+      "cells": [
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "label": "15",
+      "direction": "Across",
+      "clue": "U.S. central bank, with \"the\"",
+      "answer": "FED",
+      "length": 3,
+      "firstLetter": "F",
+      "pattern": "F _ D",
+      "clueType": "Straight",
+      "cells": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "label": "16",
+      "direction": "Across",
+      "clue": "\"Do you ___ what I ___?\" (repeated question in a popular Christmas song)",
+      "answer": "SEE",
+      "length": 3,
+      "firstLetter": "S",
+      "pattern": "S _ E",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        46,
+        47,
+        48
+      ]
+    }
+  ],
+  "down": [
+    {
+      "label": "1",
+      "direction": "Down",
+      "clue": "Place to park",
+      "answer": "LOT",
+      "length": 3,
+      "firstLetter": "L",
+      "pattern": "L _ T",
+      "clueType": "Straight",
+      "cells": [
+        0,
+        7,
+        14
+      ]
+    },
+    {
+      "label": "2",
+      "direction": "Down",
+      "clue": "Hospital area, for short",
+      "answer": "ICU",
+      "length": 3,
+      "firstLetter": "I",
+      "pattern": "I _ U",
+      "clueType": "Abbreviation",
+      "cells": [
+        1,
+        8,
+        15
+      ]
+    },
+    {
+      "label": "3",
+      "direction": "Down",
+      "clue": "Like candy canes",
+      "answer": "STRIPED",
+      "length": 7,
+      "firstLetter": "S",
+      "pattern": "S _ _ _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        2,
+        9,
+        16,
+        23,
+        30,
+        37,
+        44
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Down",
+      "clue": "Expressive dance from Argentina",
+      "answer": "TANGO",
+      "length": 5,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ O",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        10,
+        17,
+        24,
+        31
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Down",
+      "clue": "Window coverings",
+      "answer": "DRAPES",
+      "length": 6,
+      "firstLetter": "D",
+      "pattern": "D _ _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        11,
+        18,
+        25,
+        32,
+        39,
+        46
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Down",
+      "clue": "Dangerous, as a thunderstorm",
+      "answer": "SEVERE",
+      "length": 6,
+      "firstLetter": "S",
+      "pattern": "S _ _ _ _ E",
+      "clueType": "Straight",
+      "cells": [
+        12,
+        19,
+        26,
+        33,
+        40,
+        47
+      ]
+    },
+    {
+      "label": "9",
+      "direction": "Down",
+      "clue": "Opposite of airy, for a cake",
+      "answer": "DENSE",
+      "length": 5,
+      "firstLetter": "D",
+      "pattern": "D _ _ _ E",
+      "clueType": "Straight",
+      "cells": [
+        20,
+        27,
+        34,
+        41,
+        48
+      ]
+    },
+    {
+      "label": "11",
+      "direction": "Down",
+      "clue": "Football official",
+      "answer": "REF",
+      "length": 3,
+      "firstLetter": "R",
+      "pattern": "R _ F",
+      "clueType": "Straight",
+      "cells": [
+        28,
+        35,
+        42
+      ]
+    },
+    {
+      "label": "12",
+      "direction": "Down",
+      "clue": "\"To All the Boys ___ Loved Before\" (2018 rom-com)",
+      "answer": "IVE",
+      "length": 3,
+      "firstLetter": "I",
+      "pattern": "I _ E",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        29,
+        36,
+        43
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-26T10:45:55.525Z"
+}

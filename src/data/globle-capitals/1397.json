@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1397,
+  "date": "2026-12-26",
+  "answer": "Ljubljana",
+  "answerAscii": "Ljubljana",
+  "country": "Slovenia",
+  "iso2": "si",
+  "flag": "🇸🇮",
+  "continent": "Europe",
+  "region": "Central Europe",
+  "lat": 46.05,
+  "lng": 14.5167,
+  "population": 286745,
+  "hemisphere": "Northern / Eastern",
+  "hints": {
+    "continent": "Europe",
+    "region": "Central Europe",
+    "country": "Slovenia",
+    "firstLetter": "L",
+    "letters": 9,
+    "hemisphere": "Northern / Eastern"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Zagreb",
+      "country": "Croatia",
+      "iso2": "hr",
+      "flag": "🇭🇷",
+      "distanceKm": 116,
+      "directionFromNeighbor": "W"
+    },
+    {
+      "city": "Vienna",
+      "country": "Austria",
+      "iso2": "at",
+      "flag": "🇦🇹",
+      "distanceKm": 278,
+      "directionFromNeighbor": "SW"
+    },
+    {
+      "city": "San Marino",
+      "country": "San Marino",
+      "iso2": "sm",
+      "flag": "🇸🇲",
+      "distanceKm": 286,
+      "directionFromNeighbor": "NE"
+    },
+    {
+      "city": "Bratislava",
+      "country": "Slovakia",
+      "iso2": "sk",
+      "flag": "🇸🇰",
+      "distanceKm": 305,
+      "directionFromNeighbor": "SW"
+    },
+    {
+      "city": "Budapest",
+      "country": "Hungary",
+      "iso2": "hu",
+      "flag": "🇭🇺",
+      "distanceKm": 380,
+      "directionFromNeighbor": "SW"
+    },
+    {
+      "city": "Sarajevo",
+      "country": "Bosnia and Herzegovina",
+      "iso2": "ba",
+      "flag": "🇧🇦",
+      "distanceKm": 392,
+      "directionFromNeighbor": "NW"
+    }
+  ],
+  "updatedAt": "2026-12-26T10:45:56.750Z"
+}
