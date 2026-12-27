@@ -1,0 +1,483 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3155,
+  "date": "2026-12-27",
+  "displayWeekday": "Sunday",
+  "nytId": 27458,
+  "editor": "Sam Ezersky",
+  "centerLetter": "u",
+  "outerLetters": [
+    "a",
+    "d",
+    "e",
+    "l",
+    "t",
+    "v"
+  ],
+  "validLetters": [
+    "u",
+    "a",
+    "d",
+    "e",
+    "l",
+    "t",
+    "v"
+  ],
+  "answers": [
+    {
+      "word": "adulate",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To flatter effusively.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "adulated",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To flatter effusively.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "adult",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A fully grown human or animal.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "allude",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To refer to something indirectly or by suggestion.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "alluded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To refer to something indirectly or by suggestion.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "delude",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To deceive into believing something which is false; to lead into error; to dupe.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "deluded",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To deceive into believing something which is false; to lead into error; to dupe.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "devalue",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To lower or remove the value of something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "devalued",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To lower or remove the value of something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dual",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of an item that is one of a pair, the other item in the pair.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dude",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A man, generally a younger man.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "duel",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Arranged, regular combat between two private persons, often over a matter of honor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dueled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To engage in a battle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "duet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A musical composition in two parts, each performed by a single voice (singer, instrument or univoce ensemble).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "duetted",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To render dull; to remove or blunt an edge or something that was sharp.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dulled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To render dull; to remove or blunt an edge or something that was sharp.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "duvet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A thick, padded quilt used instead of blankets.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "elude",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To evade, or escape from someone or something, especially by using cunning or skill",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "eluded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "etude",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "evaluate",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "evaluated",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laud",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lauded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "luau",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lull",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lulled",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lulu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lute",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "luteal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "taut",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tulle",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tutee",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A student of a tutor.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tutted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make a tut tut sound of disapproval.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "tutu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A ballet skirt made of layered stiff but light netting.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ululate",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To howl loudly or prolongedly in lamentation or joy",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "ululated",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To howl loudly or prolongedly in lamentation or joy",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "uvea",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The middle of the three concentric layers that make up the eye; it is pigmented and vascular, and comprises the…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "uvula",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The fleshy appendage that hangs from the back of the palate, that closes the nasopharynx during swallowing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "uvulae",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The fleshy appendage that hangs from the back of the palate, that closes the nasopharynx during swallowing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "valuate",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To estimate the value of something; to appraise or to make a valuation.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "valuated",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "To estimate the value of something; to appraise or to make a valuation.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "value",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The quality (positive or negative) that renders something desirable or valuable.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "valued",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To estimate the value of; judge the worth of something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "vault",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An arched masonry structure supporting and forming a ceiling, whether freestanding or forming part of a larger building.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "vaulted",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "To build as, or cover with a vault.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "vulva",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The external female sexual organs, collectively.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "vulvae",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "vulval",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 50,
+  "totalPoints": 267,
+  "pangramCount": 3,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-12-27T10:53:41.406Z"
+}

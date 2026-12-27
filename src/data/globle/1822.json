@@ -1,0 +1,83 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1822,
+  "date": "2026-12-27",
+  "answer": "Benin",
+  "answerIso2": "bj",
+  "flag": "🇧🇯",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "firstLetter": "B",
+    "capital": "Porto-Novo"
+  },
+  "countryFile": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "capital": "Porto-Novo",
+    "population": 11485048,
+    "area": 112622,
+    "languages": [
+      "French"
+    ],
+    "currencies": [
+      "West African CFA franc"
+    ],
+    "neighbourCount": 4
+  },
+  "neighbours": [
+    {
+      "name": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫"
+    },
+    {
+      "name": "Niger",
+      "iso2": "ne",
+      "flag": "🇳🇪"
+    },
+    {
+      "name": "Nigeria",
+      "iso2": "ng",
+      "flag": "🇳🇬"
+    },
+    {
+      "name": "Togo",
+      "iso2": "tg",
+      "flag": "🇹🇬"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮"
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "cv",
+      "flag": "🇨🇻"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "gn",
+      "flag": "🇬🇳"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "gm",
+      "flag": "🇬🇲"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "gw",
+      "flag": "🇬🇼"
+    }
+  ],
+  "updatedAt": "2026-12-27T10:53:25.809Z"
+}

@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1563,
+  "date": "2026-12-29",
+  "answer": "cape",
+  "lemma": "cape",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A piece or point of land, extending beyond the adjacent coast into a sea or lake; a promontory; a headland.",
+    "letters": 4,
+    "firstLetter": "C",
+    "nudge": "A sleeveless garment or part of a garment, hanging from the neck over the back, arms, and shoulders."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "noun"
+  },
+  "relatedWords": [
+    "chersonese",
+    "peninsula",
+    "point"
+  ],
+  "updatedAt": "2026-12-27T10:53:24.318Z"
+}

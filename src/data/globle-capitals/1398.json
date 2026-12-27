@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1398,
+  "date": "2026-12-27",
+  "answer": "Luxembourg",
+  "answerAscii": "Luxembourg",
+  "country": "Luxembourg",
+  "iso2": "lu",
+  "flag": "🇱🇺",
+  "continent": "Europe",
+  "region": "Western Europe",
+  "lat": 49.6106,
+  "lng": 6.1328,
+  "population": 128512,
+  "hemisphere": "Northern / Eastern",
+  "hints": {
+    "continent": "Europe",
+    "region": "Western Europe",
+    "country": "Luxembourg",
+    "firstLetter": "L",
+    "letters": 10,
+    "hemisphere": "Northern / Eastern"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Brussels",
+      "country": "Belgium",
+      "iso2": "be",
+      "flag": "🇧🇪",
+      "distanceKm": 187,
+      "directionFromNeighbor": "SE"
+    },
+    {
+      "city": "Paris",
+      "country": "France",
+      "iso2": "fr",
+      "flag": "🇫🇷",
+      "distanceKm": 287,
+      "directionFromNeighbor": "E"
+    },
+    {
+      "city": "Bern",
+      "country": "Switzerland",
+      "iso2": "ch",
+      "flag": "🇨🇭",
+      "distanceKm": 312,
+      "directionFromNeighbor": "N"
+    },
+    {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "iso2": "nl",
+      "flag": "🇳🇱",
+      "distanceKm": 319,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "Vaduz",
+      "country": "Liechtenstein",
+      "iso2": "li",
+      "flag": "🇱🇮",
+      "distanceKm": 372,
+      "directionFromNeighbor": "NW"
+    },
+    {
+      "city": "London",
+      "country": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧",
+      "distanceKm": 490,
+      "directionFromNeighbor": "SE"
+    }
+  ],
+  "updatedAt": "2026-12-27T10:53:29.153Z"
+}

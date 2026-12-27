@@ -1,0 +1,29 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2019,
+  "date": "2026-12-29",
+  "answer": "imply",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "(of a proposition) to have as a necessary consequence",
+    "nudge": "(of a person) to suggest by logical inference",
+    "letters": 5,
+    "firstLetter": "I",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "verb",
+    "definition": "(of a proposition) to have as a necessary consequence",
+    "example": "The proposition that \"all dogs are mammals\" implies that my dog is a mammal",
+    "phonetic": "/ɪmˈplaɪ/"
+  },
+  "relatedWords": [
+    "entail",
+    "allude",
+    "hint",
+    "insinuate"
+  ],
+  "updatedAt": "2026-12-27T10:53:26.884Z"
+}

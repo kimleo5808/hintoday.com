@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1295,
+  "nytId": 1419,
+  "date": "2026-12-27",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TOUGH SITUATION",
+      "words": [
+        "JAM",
+        "SCRAPE",
+        "FIX",
+        "PICKLE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "SEEN AROUND A FIREPLACE",
+      "words": [
+        "LOG",
+        "SCREEN",
+        "GRATE",
+        "POKER"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "THINGS A DJ MIGHT DO",
+      "words": [
+        "SCRATCH",
+        "SAMPLE",
+        "MIX",
+        "LOOP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ENDING IN BINDING MATERIALS",
+      "words": [
+        "HAYWIRE",
+        "RECORD",
+        "EUROPE",
+        "AMICABLE"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-27T10:53:27.008Z"
+}
