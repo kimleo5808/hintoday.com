@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1564,
+  "date": "2026-12-30",
+  "answer": "hedge",
+  "lemma": "hedge",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A thicket of bushes or other shrubbery, especially one planted as a fence between two portions of land, or to separate the parts of a garden.",
+    "letters": 5,
+    "firstLetter": "H",
+    "nudge": "A barrier (often consisting of a line of persons or objects) to protect someone or something from harm."
+  },
+  "stats": {
+    "letters": 5,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-28T12:43:14.782Z"
+}

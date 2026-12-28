@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1399,
+  "date": "2026-12-28",
+  "answer": "Valletta",
+  "answerAscii": "Valletta",
+  "country": "Malta",
+  "iso2": "mt",
+  "flag": "🇲🇹",
+  "continent": "Europe",
+  "region": "Southern Europe",
+  "lat": 35.8978,
+  "lng": 14.5125,
+  "population": 6444,
+  "hemisphere": "Northern / Eastern",
+  "hints": {
+    "continent": "Europe",
+    "region": "Southern Europe",
+    "country": "Malta",
+    "firstLetter": "V",
+    "letters": 8,
+    "hemisphere": "Northern / Eastern"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Tripoli",
+      "country": "Libya",
+      "iso2": "ly",
+      "flag": "🇱🇾",
+      "distanceKm": 357,
+      "directionFromNeighbor": "N"
+    },
+    {
+      "city": "Tunis",
+      "country": "Tunisia",
+      "iso2": "tn",
+      "flag": "🇹🇳",
+      "distanceKm": 401,
+      "directionFromNeighbor": "E"
+    },
+    {
+      "city": "Rome",
+      "country": "Italy",
+      "iso2": "it",
+      "flag": "🇮🇹",
+      "distanceKm": 689,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "Vatican City",
+      "country": "Vatican",
+      "iso2": "va",
+      "flag": "🇻🇦",
+      "distanceKm": 691,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "Tirana",
+      "country": "Albania",
+      "iso2": "al",
+      "flag": "🇦🇱",
+      "distanceKm": 760,
+      "directionFromNeighbor": "SW"
+    },
+    {
+      "city": "Podgorica",
+      "country": "Montenegro",
+      "iso2": "me",
+      "flag": "🇲🇪",
+      "distanceKm": 835,
+      "directionFromNeighbor": "SW"
+    }
+  ],
+  "updatedAt": "2026-12-28T12:43:19.776Z"
+}

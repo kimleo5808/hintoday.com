@@ -1,0 +1,285 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3156,
+  "date": "2026-12-28",
+  "displayWeekday": "Monday",
+  "nytId": 28075,
+  "editor": "Sam Ezersky",
+  "centerLetter": "o",
+  "outerLetters": [
+    "f",
+    "h",
+    "l",
+    "m",
+    "t",
+    "u"
+  ],
+  "validLetters": [
+    "o",
+    "f",
+    "h",
+    "l",
+    "m",
+    "t",
+    "u"
+  ],
+  "answers": [
+    {
+      "word": "flout",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The act by which something is flouted; violation of a law.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "fool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person with poor judgment or little intelligence.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "foot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A biological structure found in many animals that is used for locomotion and that is frequently a separate organ at…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "foul",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Covered with, or containing unclean matter; dirty.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "holt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small piece of woodland or a woody hill; a copse.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hoof",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The tip of a toe of an ungulate such as a horse, ox or deer, strengthened by a thick keratin covering.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hoot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A derisive cry or shout.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hotfoot",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The prank of secretly inserting a match between the sole and upper of a victim's shoe and then lighting it.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loft",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(except in derivatives) air, the air; the sky, the heavens.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To act lazily or indolently while reclining; to lean; to lie at ease.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "loom",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A utensil; tool; a weapon; (usually in compound) an article in general.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "loot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A kind of scoop or ladle, chiefly used to remove the scum from brine-pans in saltworks.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lotto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A game of chance similar to bingo",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lout",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A troublemaker, often violent; a rude violent person; a yob.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A female companion of a gangster, especially a former or current prostitute.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "molt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The process of shedding or losing a covering of fur, feathers or skin etc.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A moot court.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "moth",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A usually nocturnal insect of the order Lepidoptera, distinguished from butterflies by feather-like antennae.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "motto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sentence, phrase, or word, forming part of an heraldic achievement.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mouth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The opening of a creature through which food is ingested.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mouthful",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "thou",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tofu",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toll",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tool",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toot",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tooth",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tout",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 28,
+  "totalPoints": 68,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-28T12:43:23.212Z"
+}

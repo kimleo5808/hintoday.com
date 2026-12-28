@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2020,
+  "date": "2026-12-30",
+  "answer": "timid",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Lacking in courage or confidence.",
+    "letters": 5,
+    "firstLetter": "T",
+    "vowels": 2,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Lacking in courage or confidence.",
+    "example": "John's a very timid person. I'll doubt he'll be brave enough to face his brother.",
+    "phonetic": "/ˈtɪmɪd/"
+  },
+  "relatedWords": [
+    "fearful",
+    "shy",
+    "timorous"
+  ],
+  "updatedAt": "2026-12-28T12:43:17.201Z"
+}

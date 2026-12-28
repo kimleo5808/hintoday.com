@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1296,
+  "nytId": 1432,
+  "date": "2026-12-28",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "SMALL BIT OF LIQUID",
+      "words": [
+        "BEAD",
+        "DROP",
+        "TEAR",
+        "GLOBULE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS SUSPENDED OVERHEAD",
+      "words": [
+        "MOBILE",
+        "PIÑATA",
+        "CHANDELIER",
+        "MISTLETOE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "STRUCTURAL SUPPORTS",
+      "words": [
+        "STUD",
+        "BRACE",
+        "STRUT",
+        "POST"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "EMBROIDERY SUPPLIES",
+      "words": [
+        "HOOP",
+        "FLOSS",
+        "NEEDLE",
+        "FABRIC"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-28T12:43:17.363Z"
+}
