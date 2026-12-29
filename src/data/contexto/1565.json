@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1565,
+  "date": "2026-12-31",
+  "answer": "countdown",
+  "lemma": "countdown",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A count backward in fixed units to the time of some event, especially the launch of a space vehicle.",
+    "letters": 9,
+    "firstLetter": "C",
+    "nudge": "The acts of preparation carried out during this period."
+  },
+  "stats": {
+    "letters": 9,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2026-12-29T11:54:40.845Z"
+}

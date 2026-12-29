@@ -1,0 +1,609 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3157,
+  "date": "2026-12-29",
+  "displayWeekday": "Tuesday",
+  "nytId": 23184,
+  "editor": "Sam Ezersky",
+  "centerLetter": "d",
+  "outerLetters": [
+    "b",
+    "e",
+    "g",
+    "i",
+    "o",
+    "t"
+  ],
+  "validLetters": [
+    "d",
+    "b",
+    "e",
+    "g",
+    "i",
+    "o",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "bedded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Senses relating to a bed as a place for resting or sleeping.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "begged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To request the help of someone, often in the form of money.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "betide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To happen unto; to befall.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "betided",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To happen unto; to befall.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bide",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bear; to endure; to tolerate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bided",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To bear; to endure; to tolerate.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bidet",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A low-mounted plumbing fixture or type of sink intended for washing the external genitalia and the anus.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bigoted",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "Having the characteristics of a bigot; strongly prejudiced; forming opinions without just cause",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "bobbed",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move gently and vertically, in either a single motion or repeatedly up and down, at or near the surface of a body…",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bode",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An omen; a foreshadowing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "boded",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To indicate by signs, as future events; to be an omen of; to portend or foretell.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "bodied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(in combination) Having a specified form of body.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "bogged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(now often with \"down\") To sink or submerge someone or something into bogland.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "booed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To shout extended boos derisively.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "boogied",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To dance a boogie.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "booted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To kick.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "debit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "In bookkeeping, an entry in the left hand column of an account.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "debited",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make an entry on the debit side of an account.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "debt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "deed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An action or act; something that is done.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "deeded",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "died",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diet",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dieted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "digit",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "diode",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ditto",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dodge",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dodged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dodo",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "doge",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dogged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A mammal, Canis familiaris or Canis lupus familiaris, that has been domesticated for thousands of years, of highly…",
+      "partOfSpeech": "noun",
+      "definitionBase": "dog"
+    },
+    {
+      "word": "doggie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "doggo",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "dogie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "doobie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A marijuana cigarette.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "dote",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A darling, a cutie.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "doted",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually with on) To be weakly or foolishly fond of somebody.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "dotted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ebbed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To flow back or recede",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "eddied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To form an eddy; to move in, or as if in, an eddy; to move in a circle.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "edge",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The boundary line of a surface.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "edged",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To move an object slowly and carefully in a particular direction.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "edit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A change to the text of a document.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "edited",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To change a text, or a document.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "egged",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To throw eggs at.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "geode",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A nodule of stone having a cavity lined with mineral or crystal matter on the inside wall.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "geoid",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(geodesy) The shape that the surface of the oceans of the Earth would take under the influence of the Earth's…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "gibed",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "gigged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "good",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "goodie",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "idiot",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iodide",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "teed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tidbit",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tide",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tided",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tidied",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tied",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "toed",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "togged",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Dressed; clothed.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "tooted",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stand out, or be prominent.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "toted",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To carry or bear.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 64,
+  "totalPoints": 294,
+  "pangramCount": 1,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-12-29T11:55:07.421Z"
+}

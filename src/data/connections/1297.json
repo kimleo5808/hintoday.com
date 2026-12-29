@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1297,
+  "nytId": 1422,
+  "date": "2026-12-29",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FRUITS",
+      "words": [
+        "CHERRY",
+        "PLUM",
+        "GRAPE",
+        "ORANGE"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "THINGS PASSED DOWN THROUGH GENERATIONS",
+      "words": [
+        "HEIRLOOM",
+        "TRADITION",
+        "GENE",
+        "SURNAME"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+      "words": [
+        "GRAVITY",
+        "ROMA",
+        "BIRDMAN",
+        "PARASITE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH COMPLAINING WORDS",
+      "words": [
+        "CARPET",
+        "OBJECTIVITY",
+        "BEEFSTEAK",
+        "MOANA"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-29T11:54:42.992Z"
+}

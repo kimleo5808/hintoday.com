@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2021,
+  "date": "2026-12-31",
+  "answer": "shiny",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "Anything ___; a trinket.",
+    "nudge": "Contraction of disparaging term \"___ arses\", originating during World War Two, to describe a desk worker.https//books.google.co.uk/books?id=mAdUqLrKw4YC&pg=PA1717",
+    "letters": 5,
+    "firstLetter": "S",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "Anything shiny; a trinket.",
+    "phonetic": "/ˈʃaɪni/"
+  },
+  "updatedAt": "2026-12-29T11:54:42.831Z"
+}

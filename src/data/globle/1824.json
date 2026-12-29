@@ -1,0 +1,54 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1824,
+  "date": "2026-12-29",
+  "answer": "Kiribati",
+  "answerIso2": "ki",
+  "flag": "🇰🇮",
+  "hints": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "firstLetter": "K",
+    "capital": "South Tarawa"
+  },
+  "countryFile": {
+    "continent": "Oceania",
+    "region": "Micronesia",
+    "capital": "South Tarawa",
+    "population": 115847,
+    "area": 811,
+    "languages": [
+      "English",
+      "Gilbertese"
+    ],
+    "currencies": [
+      "Australian dollar",
+      "Kiribati dollar"
+    ],
+    "neighbourCount": 0
+  },
+  "neighbours": [],
+  "nearby": [
+    {
+      "name": "Micronesia",
+      "iso2": "fm",
+      "flag": "🇫🇲"
+    },
+    {
+      "name": "Marshall Islands",
+      "iso2": "mh",
+      "flag": "🇲🇭"
+    },
+    {
+      "name": "Nauru",
+      "iso2": "nr",
+      "flag": "🇳🇷"
+    },
+    {
+      "name": "Palau",
+      "iso2": "pw",
+      "flag": "🇵🇼"
+    }
+  ],
+  "updatedAt": "2026-12-29T11:54:41.858Z"
+}

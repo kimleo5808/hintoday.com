@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1400,
+  "date": "2026-12-29",
+  "answer": "Montevideo",
+  "answerAscii": "Montevideo",
+  "country": "Uruguay",
+  "iso2": "uy",
+  "flag": "🇺🇾",
+  "continent": "South America",
+  "region": "South America",
+  "lat": -34.8667,
+  "lng": -56.1667,
+  "population": 1319108,
+  "hemisphere": "Southern / Western",
+  "hints": {
+    "continent": "South America",
+    "region": "South America",
+    "country": "Uruguay",
+    "firstLetter": "M",
+    "letters": 10,
+    "hemisphere": "Southern / Western"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "iso2": "ar",
+      "flag": "🇦🇷",
+      "distanceKm": 205,
+      "directionFromNeighbor": "E"
+    },
+    {
+      "city": "Asunción",
+      "country": "Paraguay",
+      "iso2": "py",
+      "flag": "🇵🇾",
+      "distanceKm": 1073,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "Santiago",
+      "country": "Chile",
+      "iso2": "cl",
+      "flag": "🇨🇱",
+      "distanceKm": 1342,
+      "directionFromNeighbor": "E"
+    },
+    {
+      "city": "Brasília",
+      "country": "Brazil",
+      "iso2": "br",
+      "flag": "🇧🇷",
+      "distanceKm": 2276,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "La Paz",
+      "country": "Bolivia",
+      "iso2": "bo",
+      "flag": "🇧🇴",
+      "distanceKm": 2365,
+      "directionFromNeighbor": "SE"
+    },
+    {
+      "city": "Lima",
+      "country": "Peru",
+      "iso2": "pe",
+      "flag": "🇵🇪",
+      "distanceKm": 3296,
+      "directionFromNeighbor": "SE"
+    }
+  ],
+  "updatedAt": "2026-12-29T11:54:45.214Z"
+}
