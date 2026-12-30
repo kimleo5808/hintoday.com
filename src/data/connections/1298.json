@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1298,
+  "nytId": 1430,
+  "date": "2026-12-30",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "WITHOUT",
+      "words": [
+        "OUT OF",
+        "MINUS",
+        "SANS",
+        "LACKING"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "VERY FAST",
+      "words": [
+        "SUPERSONIC",
+        "LIGHTNING",
+        "FURIOUS",
+        "METEORIC"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "ISLE OF ___",
+      "words": [
+        "MAN",
+        "DOGS",
+        "WIGHT",
+        "SKYE"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+      "words": [
+        "YOU",
+        "DOUGH",
+        "TIGRIS",
+        "PHILLY"
+      ]
+    }
+  ],
+  "purpleTrick": "Homophone",
+  "updatedAt": "2026-12-30T11:28:28.648Z"
+}

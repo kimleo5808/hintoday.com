@@ -1,0 +1,564 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3158,
+  "date": "2026-12-30",
+  "displayWeekday": "Wednesday",
+  "nytId": 28171,
+  "editor": "Sam Ezersky",
+  "centerLetter": "r",
+  "outerLetters": [
+    "a",
+    "c",
+    "i",
+    "p",
+    "t",
+    "y"
+  ],
+  "validLetters": [
+    "r",
+    "a",
+    "c",
+    "i",
+    "p",
+    "t",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "airy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Consisting of air.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "apart",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(Used after a noun or in the predicate) Exceptional, distinct.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "apiary",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A place where bees and their hives are kept.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "apparat",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The Soviet machinery of state bureaucratic administration, or a similar communistic structure.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arctic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A warm waterproof overshoe.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "aria",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A musical piece written typically for a solo voice with orchestral accompaniment in an opera or cantata.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "array",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Clothing and ornamentation.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "arty",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Pretending to artistic worth; high-flown.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "atria",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A central room or space in ancient Roman homes, open to the sky in the middle; a similar space in other buildings.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attar",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An essential oil extracted from flowers.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "attract",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To pull toward without touching.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "capri",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "carat",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A unit of weight for precious stones and pearls, equivalent to 200 milligrams.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of various freshwater fish of the family Cyprinidae, especially the common carp, Cyprinus carpio.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carpi",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The group of bones that make up the wrist.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "carry",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A manner of transporting or lifting something; the grip or position in which something is carried.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A small, open, wheeled vehicle, drawn or pushed by a person or animal, more often used for transporting goods than…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cataract",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A waterspout",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "circa",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Approximately, about, around (typically in relation to time)",
+      "partOfSpeech": "preposition",
+      "definitionBase": null
+    },
+    {
+      "word": "cirri",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tendril.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "citric",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "crap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "crappy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "critic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "crypt",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cryptic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pair",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "papyri",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "parity",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "parry",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "part",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "partita",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "party",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "piracy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "piratic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "prat",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pray",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "priapic",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "pricy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "racy",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "raita",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rapacity",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rapt",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "rarity",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ratatat",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A swiftly repeated knocking sound.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "rattrap",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A device (trap) used to catch rats.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ratty",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Similar to a rat; ratlike.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "tapir",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tarp",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A tarpaulin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "tarry",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tart",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tartar",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tiara",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tract",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "trait",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "trap",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "tray",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "trip",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "trippy",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 59,
+  "totalPoints": 267,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2026-12-30T11:28:46.730Z"
+}

@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1401,
+  "date": "2026-12-30",
+  "answer": "Riyadh",
+  "answerAscii": "Riyadh",
+  "country": "Saudi Arabia",
+  "iso2": "sa",
+  "flag": "🇸🇦",
+  "continent": "Asia",
+  "region": "Western Asia",
+  "lat": 24.65,
+  "lng": 46.71,
+  "population": 6889000,
+  "hemisphere": "Northern / Eastern",
+  "hints": {
+    "continent": "Asia",
+    "region": "Western Asia",
+    "country": "Saudi Arabia",
+    "firstLetter": "R",
+    "letters": 6,
+    "hemisphere": "Northern / Eastern"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Manama",
+      "country": "Bahrain",
+      "iso2": "bh",
+      "flag": "🇧🇭",
+      "distanceKm": 426,
+      "directionFromNeighbor": "SW"
+    },
+    {
+      "city": "Doha",
+      "country": "Qatar",
+      "iso2": "qa",
+      "flag": "🇶🇦",
+      "distanceKm": 491,
+      "directionFromNeighbor": "W"
+    },
+    {
+      "city": "Kuwait City",
+      "country": "Kuwait",
+      "iso2": "kw",
+      "flag": "🇰🇼",
+      "distanceKm": 540,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "iso2": "ae",
+      "flag": "🇦🇪",
+      "distanceKm": 778,
+      "directionFromNeighbor": "W"
+    },
+    {
+      "city": "Baghdad",
+      "country": "Iraq",
+      "iso2": "iq",
+      "flag": "🇮🇶",
+      "distanceKm": 993,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "Sanaa",
+      "country": "Yemen",
+      "iso2": "ye",
+      "flag": "🇾🇪",
+      "distanceKm": 1067,
+      "directionFromNeighbor": "N"
+    }
+  ],
+  "updatedAt": "2026-12-30T11:28:31.020Z"
+}

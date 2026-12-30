@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1566,
+  "date": "2027-01-01",
+  "answer": "hope",
+  "lemma": "hope",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To want something to happen, with a sense of expectation that it might.",
+    "letters": 4,
+    "firstLetter": "H",
+    "nudge": "To be optimistic; be full of ___; have ___."
+  },
+  "stats": {
+    "letters": 4,
+    "partOfSpeech": "verb"
+  },
+  "updatedAt": "2026-12-30T11:28:26.985Z"
+}

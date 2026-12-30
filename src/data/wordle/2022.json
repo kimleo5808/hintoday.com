@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2022,
+  "date": "2027-01-01",
+  "answer": "lyric",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(also in plural) The words of a song or other vocal music. The singular form often refers to a part of the words, whereas the plural form can refer to all of the words.",
+    "nudge": "Of, or relating to a type of poetry (such as a sonnet or ode) that expresses subjective thoughts and feelings, often in a songlike style",
+    "letters": 5,
+    "firstLetter": "L",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A lyric poem.",
+    "example": "The lyric in line 3 doesn't rhyme.",
+    "phonetic": "/ˈlɪɹ.ɪk/"
+  },
+  "updatedAt": "2026-12-30T11:28:28.510Z"
+}
