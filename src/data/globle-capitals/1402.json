@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1402,
+  "date": "2026-12-31",
+  "answer": "Georgetown",
+  "answerAscii": "Georgetown",
+  "country": "Guyana",
+  "iso2": "gy",
+  "flag": "🇬🇾",
+  "continent": "South America",
+  "region": "South America",
+  "lat": 6.7833,
+  "lng": -58.1667,
+  "population": 200500,
+  "hemisphere": "Northern / Western",
+  "hints": {
+    "continent": "South America",
+    "region": "South America",
+    "country": "Guyana",
+    "firstLetter": "G",
+    "letters": 10,
+    "hemisphere": "Northern / Western"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Paramaribo",
+      "country": "Suriname",
+      "iso2": "sr",
+      "flag": "🇸🇷",
+      "distanceKm": 347,
+      "directionFromNeighbor": "W"
+    },
+    {
+      "city": "Port of Spain",
+      "country": "Trinidad and Tobago",
+      "iso2": "tt",
+      "flag": "🇹🇹",
+      "distanceKm": 567,
+      "directionFromNeighbor": "SE"
+    },
+    {
+      "city": "Saint George’s",
+      "country": "Grenada",
+      "iso2": "gd",
+      "flag": "🇬🇩",
+      "distanceKm": 704,
+      "directionFromNeighbor": "SE"
+    },
+    {
+      "city": "Bridgetown",
+      "country": "Barbados",
+      "iso2": "bb",
+      "flag": "🇧🇧",
+      "distanceKm": 720,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "Kingstown",
+      "country": "Saint Vincent and the Grenadines",
+      "iso2": "vc",
+      "flag": "🇻🇨",
+      "distanceKm": 785,
+      "directionFromNeighbor": "SE"
+    },
+    {
+      "city": "Castries",
+      "country": "Saint Lucia",
+      "iso2": "lc",
+      "flag": "🇱🇨",
+      "distanceKm": 861,
+      "directionFromNeighbor": "S"
+    }
+  ],
+  "updatedAt": "2026-12-31T11:49:27.243Z"
+}

@@ -1,0 +1,79 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1826,
+  "date": "2026-12-31",
+  "answer": "Finland",
+  "answerIso2": "fi",
+  "flag": "🇫🇮",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "F",
+    "capital": "Helsinki"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Helsinki",
+    "population": 5515525,
+    "area": 338424,
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 3
+  },
+  "neighbours": [
+    {
+      "name": "Norway",
+      "iso2": "no",
+      "flag": "🇳🇴"
+    },
+    {
+      "name": "Sweden",
+      "iso2": "se",
+      "flag": "🇸🇪"
+    },
+    {
+      "name": "Russia",
+      "iso2": "ru",
+      "flag": "🇷🇺"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    },
+    {
+      "name": "Ireland",
+      "iso2": "ie",
+      "flag": "🇮🇪"
+    },
+    {
+      "name": "Iceland",
+      "iso2": "is",
+      "flag": "🇮🇸"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    }
+  ],
+  "updatedAt": "2026-12-31T11:49:23.149Z"
+}

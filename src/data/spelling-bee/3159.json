@@ -1,0 +1,456 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3159,
+  "date": "2026-12-31",
+  "displayWeekday": "Thursday",
+  "nytId": 27992,
+  "editor": "Sam Ezersky",
+  "centerLetter": "a",
+  "outerLetters": [
+    "h",
+    "l",
+    "m",
+    "n",
+    "u",
+    "y"
+  ],
+  "validLetters": [
+    "a",
+    "h",
+    "l",
+    "m",
+    "n",
+    "u",
+    "y"
+  ],
+  "answers": [
+    {
+      "word": "allay",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Alleviation; abatement; check.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ally",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A person, group, or state (etc) which is associated with another for a common cause; one united to another by treaty…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "alum",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An astringent salt, usually occurring in the form of pale crystals, much used in the dyeing and tanning trade and in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "alumna",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A female pupil or student (especially of a university or college).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "amyl",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Pentyl",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "anal",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Any of the anal scales of a reptile.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "anally",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "annal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The record of a single event or item.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "annual",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An annual publication; a book, periodical, journal, report, comic book, yearbook, etc., which is published serially…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "annually",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Once every year without fail, yearly",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "annul",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To formally revoke the validity of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "halal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To make halal.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "hall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A corridor; a hallway.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hammy",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Resembling or characteristic of ham.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "haul",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of hauling or pulling, particularly with force; a (violent) pull or tug.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "hula",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A form of chant and dance, which was developed in the Hawaiian Islands by the Polynesians who originally settled there.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "human",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A human being, whether man, woman or child.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "humanly",
+      "points": 14,
+      "pangram": true,
+      "perfect": true,
+      "definition": "In a human manner.",
+      "partOfSpeech": "adverb",
+      "definitionBase": null
+    },
+    {
+      "word": "hymnal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A collection of hymns; a hymn book.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "lama",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A master of Tibetan Buddhism.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "layman",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "llama",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "luau",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "luna",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lunula",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mama",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mamma",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mammal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "manly",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "manna",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "manual",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "manually",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "many",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "maul",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mullah",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "myna",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "mynah",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "naan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nana",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "nanny",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "ulna",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unhuman",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Not resembling or having the qualities of a human being.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "unhumanly",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "unman",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To castrate; to remove the manhood of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "unmanly",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of a person) Showing characteristics that are not manly, such as being immature, effeminate or cowardly, which…",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "yuan",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The basic unit of money in China.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 47,
+  "totalPoints": 198,
+  "pangramCount": 2,
+  "perfectPangramCount": 1,
+  "updatedAt": "2026-12-31T11:49:39.111Z"
+}

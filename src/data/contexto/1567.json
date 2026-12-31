@@ -1,0 +1,24 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1567,
+  "date": "2027-01-02",
+  "answer": "defeat",
+  "lemma": "defeat",
+  "hints": {
+    "partOfSpeech": "verb",
+    "theme": "To overcome in battle or contest.",
+    "letters": 6,
+    "firstLetter": "D",
+    "nudge": "To reduce, to nothing, the strength of."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "verb"
+  },
+  "relatedWords": [
+    "beat",
+    "overcome",
+    "vanquish"
+  ],
+  "updatedAt": "2026-12-31T11:49:22.381Z"
+}

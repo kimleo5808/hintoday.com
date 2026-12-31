@@ -1,0 +1,321 @@
+{
+  "game": "mini-crossword",
+  "puzzleNumber": 4516,
+  "nytId": 24850,
+  "date": "2026-12-31",
+  "constructors": [
+    "Christina Iverson"
+  ],
+  "editor": "Joel Fagliano",
+  "width": 5,
+  "height": 5,
+  "whiteCells": 21,
+  "blockCells": 4,
+  "cells": [
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "1",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "2",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "3",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "4",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "C",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": "5",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "P",
+      "label": "6",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "7",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": "8",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "O",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    }
+  ],
+  "across": [
+    {
+      "label": "1",
+      "direction": "Across",
+      "clue": "Earned a dog treat, perhaps",
+      "answer": "SAT",
+      "length": 3,
+      "firstLetter": "S",
+      "pattern": "S _ T",
+      "clueType": "Straight",
+      "cells": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Across",
+      "clue": "Wash vigorously",
+      "answer": "SCRUB",
+      "length": 5,
+      "firstLetter": "S",
+      "pattern": "S _ _ _ B",
+      "clueType": "Straight",
+      "cells": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Across",
+      "clue": "___ Smith, only National Book Award winner in the Rock and Roll Hall of Fame",
+      "answer": "PATTI",
+      "length": 5,
+      "firstLetter": "P",
+      "pattern": "P _ _ _ I",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Across",
+      "clue": "Approximately",
+      "answer": "ABOUT",
+      "length": 5,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ T",
+      "clueType": "Straight",
+      "cells": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "label": "8",
+      "direction": "Across",
+      "clue": "Sailor's \"Help!\"",
+      "answer": "SOS",
+      "length": 3,
+      "firstLetter": "S",
+      "pattern": "S _ S",
+      "clueType": "Straight",
+      "cells": [
+        21,
+        22,
+        23
+      ]
+    }
+  ],
+  "down": [
+    {
+      "label": "1",
+      "direction": "Down",
+      "clue": "Picket line crossers",
+      "answer": "SCABS",
+      "length": 5,
+      "firstLetter": "S",
+      "pattern": "S _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        1,
+        6,
+        11,
+        16,
+        21
+      ]
+    },
+    {
+      "label": "2",
+      "direction": "Down",
+      "clue": "\"Star Wars\" booper and beeper, familiarly",
+      "answer": "ARTOO",
+      "length": 5,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ O",
+      "clueType": "Straight",
+      "cells": [
+        2,
+        7,
+        12,
+        17,
+        22
+      ]
+    },
+    {
+      "label": "3",
+      "direction": "Down",
+      "clue": "Poofy skirts in a dress-up box",
+      "answer": "TUTUS",
+      "length": 5,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        8,
+        13,
+        18,
+        23
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Down",
+      "clue": "Spot for a relaxing weekend",
+      "answer": "SPA",
+      "length": 3,
+      "firstLetter": "S",
+      "pattern": "S _ A",
+      "clueType": "Straight",
+      "cells": [
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Down",
+      "clue": "Tiny amount",
+      "answer": "BIT",
+      "length": 3,
+      "firstLetter": "B",
+      "pattern": "B _ T",
+      "clueType": "Straight",
+      "cells": [
+        9,
+        14,
+        19
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31T11:49:25.792Z"
+}

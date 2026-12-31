@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1299,
+  "nytId": 1406,
+  "date": "2026-12-31",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "TORUS-SHAPED FOOD",
+      "words": [
+        "CHEERIO",
+        "ONION RING",
+        "DONUT",
+        "BAGEL"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "HIT SONGS FROM 2003",
+      "words": [
+        "HEY YA",
+        "GET BUSY",
+        "MILKSHAKE",
+        "CRAZY IN LOVE"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "KINDS OF BLUE",
+      "words": [
+        "MIDNIGHT",
+        "ROYAL",
+        "POWDER",
+        "ROBIN'S EGG"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "STARTING WITH DANCE EVENTS",
+      "words": [
+        "BALL DROP",
+        "RAVE REVIEW",
+        "HOP TO IT",
+        "DISCO FRIES"
+      ]
+    }
+  ],
+  "purpleTrick": null,
+  "updatedAt": "2026-12-31T11:49:24.592Z"
+}

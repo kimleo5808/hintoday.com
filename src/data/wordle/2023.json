@@ -1,0 +1,22 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2023,
+  "date": "2027-01-02",
+  "answer": "corps",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "A battlefield formation composed of two or more divisions.",
+    "nudge": "An organized group of people united by a common purpose.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "A battlefield formation composed of two or more divisions.",
+    "example": "White House press corps"
+  },
+  "updatedAt": "2026-12-31T11:49:24.456Z"
+}
