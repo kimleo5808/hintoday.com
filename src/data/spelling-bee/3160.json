@@ -1,0 +1,177 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3160,
+  "date": "2027-01-01",
+  "displayWeekday": "Friday",
+  "nytId": 28059,
+  "editor": "Sam Ezersky",
+  "centerLetter": "x",
+  "outerLetters": [
+    "c",
+    "e",
+    "i",
+    "l",
+    "p",
+    "t"
+  ],
+  "validLetters": [
+    "x",
+    "c",
+    "e",
+    "i",
+    "l",
+    "p",
+    "t"
+  ],
+  "answers": [
+    {
+      "word": "excel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To surpass someone or something; to be better or do better than someone or something.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "except",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To exclude; to specify as being an exception.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "excite",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To stir the emotions of.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "exec",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Executive, executive officer",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "exile",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "The state of being banished from one's home or country.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "exit",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An act of going out or going away, or leaving; a departure.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "expect",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To predict or believe that something will happen",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "expel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "To eject or erupt.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "expellee",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "explicit",
+      "points": 15,
+      "pangram": true,
+      "perfect": false,
+      "definition": "Very specific, clear, or detailed.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "pixel",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "One of the tiny dots that make up the representation of an image in a computer's memory.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "pixie",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(fantasy literature, fairy tales) A playful sprite or elflike or fairy-like creature.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "teletext",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A text-based information retrieval system using television sets with a suitable decoder; developed by the BBC.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "telex",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A communications system consisting of a network of teletypewriters.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "text",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A writing consisting of multiple glyphs, characters, symbols or sentences.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "textile",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(usually in the plural) Any material made of interlacing fibres, including carpeting and geotextiles.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 16,
+  "totalPoints": 89,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2027-01-01T12:01:35.935Z"
+}

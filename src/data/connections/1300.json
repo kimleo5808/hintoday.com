@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1300,
+  "nytId": 1410,
+  "date": "2027-01-01",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "INVIGORATING ADJECTIVES",
+      "words": [
+        "FRESH",
+        "CLEAN",
+        "BRIGHT",
+        "CRISP"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "PARTS OF A MAP",
+      "words": [
+        "LEGEND",
+        "SCALE",
+        "COMPASS",
+        "INSET"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "BUTTONS ON A STOPWATCH",
+      "words": [
+        "START",
+        "RESET",
+        "STOP",
+        "LAP"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "ANAGRAMS",
+      "words": [
+        "SLATE",
+        "TALES",
+        "STEAL",
+        "LEAST"
+      ]
+    }
+  ],
+  "purpleTrick": "Anagram",
+  "updatedAt": "2027-01-01T12:01:32.413Z"
+}

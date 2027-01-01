@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1403,
+  "date": "2027-01-01",
+  "answer": "Niamey",
+  "answerAscii": "Niamey",
+  "country": "Niger",
+  "iso2": "ne",
+  "flag": "🇳🇪",
+  "continent": "Africa",
+  "region": "Western Africa",
+  "lat": 13.5086,
+  "lng": 2.1111,
+  "population": 1026848,
+  "hemisphere": "Northern / Eastern",
+  "hints": {
+    "continent": "Africa",
+    "region": "Western Africa",
+    "country": "Niger",
+    "firstLetter": "N",
+    "letters": 6,
+    "hemisphere": "Northern / Eastern"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Ouagadougou",
+      "country": "Burkina Faso",
+      "iso2": "bf",
+      "flag": "🇧🇫",
+      "distanceKm": 414,
+      "directionFromNeighbor": "E"
+    },
+    {
+      "city": "Abuja",
+      "country": "Nigeria",
+      "iso2": "ng",
+      "flag": "🇳🇬",
+      "distanceKm": 768,
+      "directionFromNeighbor": "NW"
+    },
+    {
+      "city": "Porto-Novo",
+      "country": "Benin",
+      "iso2": "bj",
+      "flag": "🇧🇯",
+      "distanceKm": 783,
+      "directionFromNeighbor": "N"
+    },
+    {
+      "city": "Lomé",
+      "country": "Togo",
+      "iso2": "tg",
+      "flag": "🇹🇬",
+      "distanceKm": 826,
+      "directionFromNeighbor": "N"
+    },
+    {
+      "city": "Accra",
+      "country": "Ghana",
+      "iso2": "gh",
+      "flag": "🇬🇭",
+      "distanceKm": 914,
+      "directionFromNeighbor": "N"
+    },
+    {
+      "city": "Yamoussoukro",
+      "country": "Ivory Coast",
+      "iso2": "ci",
+      "flag": "🇨🇮",
+      "distanceKm": 1098,
+      "directionFromNeighbor": "NE"
+    }
+  ],
+  "updatedAt": "2027-01-01T12:01:35.403Z"
+}

@@ -1,0 +1,23 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2024,
+  "date": "2027-01-03",
+  "answer": "bushy",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "adjective",
+    "theme": "Like a bush in having many widely spread branches.",
+    "nudge": "Growing thickly.",
+    "letters": 5,
+    "firstLetter": "B",
+    "vowels": 1,
+    "hasRepeat": false
+  },
+  "wordFile": {
+    "partOfSpeech": "adjective",
+    "definition": "Like a bush in having many widely spread branches.",
+    "example": "the bushy tail of a squirrel",
+    "phonetic": "/ˈbʊʃi/"
+  },
+  "updatedAt": "2027-01-01T12:01:32.218Z"
+}

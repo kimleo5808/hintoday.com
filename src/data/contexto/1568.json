@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1568,
+  "date": "2027-01-03",
+  "answer": "border",
+  "lemma": "border",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "The outer edge of something.",
+    "letters": 6,
+    "firstLetter": "B",
+    "nudge": "A decorative strip around the edge of something."
+  },
+  "stats": {
+    "letters": 6,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2027-01-01T12:01:29.937Z"
+}
