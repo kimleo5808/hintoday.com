@@ -1,0 +1,69 @@
+{
+  "game": "globle",
+  "puzzleNumber": 1828,
+  "date": "2027-01-02",
+  "answer": "Ireland",
+  "answerIso2": "ie",
+  "flag": "🇮🇪",
+  "hints": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "firstLetter": "I",
+    "capital": "Dublin"
+  },
+  "countryFile": {
+    "continent": "Europe",
+    "region": "Northern Europe",
+    "capital": "Dublin",
+    "population": 4867309,
+    "area": 70273,
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "currencies": [
+      "Euro"
+    ],
+    "neighbourCount": 1
+  },
+  "neighbours": [
+    {
+      "name": "United Kingdom",
+      "iso2": "gb",
+      "flag": "🇬🇧"
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Denmark",
+      "iso2": "dk",
+      "flag": "🇩🇰"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "ee",
+      "flag": "🇪🇪"
+    },
+    {
+      "name": "Finland",
+      "iso2": "fi",
+      "flag": "🇫🇮"
+    },
+    {
+      "name": "Iceland",
+      "iso2": "is",
+      "flag": "🇮🇸"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "lt",
+      "flag": "🇱🇹"
+    },
+    {
+      "name": "Latvia",
+      "iso2": "lv",
+      "flag": "🇱🇻"
+    }
+  ],
+  "updatedAt": "2027-01-02T11:00:12.061Z"
+}

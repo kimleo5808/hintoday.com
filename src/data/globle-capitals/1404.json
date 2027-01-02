@@ -1,0 +1,75 @@
+{
+  "game": "globle-capitals",
+  "puzzleNumber": 1404,
+  "date": "2027-01-02",
+  "answer": "Nicosia",
+  "answerAscii": "Nicosia",
+  "country": "Cyprus",
+  "iso2": "cy",
+  "flag": "🇨🇾",
+  "continent": "Asia",
+  "region": "Southern Europe",
+  "lat": 35.1725,
+  "lng": 33.365,
+  "population": 330000,
+  "hemisphere": "Northern / Eastern",
+  "hints": {
+    "continent": "Asia",
+    "region": "Southern Europe",
+    "country": "Cyprus",
+    "firstLetter": "N",
+    "letters": 7,
+    "hemisphere": "Northern / Eastern"
+  },
+  "nearestCapitals": [
+    {
+      "city": "Beirut",
+      "country": "Lebanon",
+      "iso2": "lb",
+      "flag": "🇱🇧",
+      "distanceKm": 243,
+      "directionFromNeighbor": "NW"
+    },
+    {
+      "city": "Damascus",
+      "country": "Syria",
+      "iso2": "sy",
+      "flag": "🇸🇾",
+      "distanceKm": 326,
+      "directionFromNeighbor": "NW"
+    },
+    {
+      "city": "Jerusalem",
+      "country": "Israel",
+      "iso2": "il",
+      "flag": "🇮🇱",
+      "distanceKm": 414,
+      "directionFromNeighbor": "NW"
+    },
+    {
+      "city": "Amman",
+      "country": "Jordan",
+      "iso2": "jo",
+      "flag": "🇯🇴",
+      "distanceKm": 430,
+      "directionFromNeighbor": "NW"
+    },
+    {
+      "city": "Ankara",
+      "country": "Turkey",
+      "iso2": "tr",
+      "flag": "🇹🇷",
+      "distanceKm": 531,
+      "directionFromNeighbor": "S"
+    },
+    {
+      "city": "Cairo",
+      "country": "Egypt",
+      "iso2": "eg",
+      "flag": "🇪🇬",
+      "distanceKm": 604,
+      "directionFromNeighbor": "N"
+    }
+  ],
+  "updatedAt": "2027-01-02T11:00:15.803Z"
+}

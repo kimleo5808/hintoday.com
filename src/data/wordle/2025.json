@@ -1,0 +1,27 @@
+{
+  "game": "wordle",
+  "puzzleNumber": 2025,
+  "date": "2027-01-04",
+  "answer": "chaff",
+  "editor": "Tracy Bennett",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(uncountable) The inedible parts of a grain-producing plant.",
+    "nudge": "(uncountable) Straw or hay cut up fine for the food of cattle.",
+    "letters": 5,
+    "firstLetter": "C",
+    "vowels": 1,
+    "hasRepeat": true
+  },
+  "wordFile": {
+    "partOfSpeech": "noun",
+    "definition": "(uncountable) The inedible parts of a grain-producing plant.",
+    "example": "To separate out the chaff, early cultures tossed baskets of grain into the air and let the wind blow away the lighter chaff.",
+    "phonetic": "/t͡ʃæf/"
+  },
+  "relatedWords": [
+    "window",
+    "quiz"
+  ],
+  "updatedAt": "2027-01-02T11:00:13.423Z"
+}

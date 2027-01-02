@@ -1,0 +1,55 @@
+{
+  "game": "connections",
+  "puzzleNumber": 1301,
+  "nytId": 1427,
+  "date": "2027-01-02",
+  "editor": "Wyna Liu",
+  "groups": [
+    {
+      "level": 0,
+      "colour": "yellow",
+      "title": "FLUB",
+      "words": [
+        "BUMBLE",
+        "BOBBLE",
+        "BLOW",
+        "MUFF"
+      ]
+    },
+    {
+      "level": 1,
+      "colour": "green",
+      "title": "KINDS OF JARS",
+      "words": [
+        "COOKIE",
+        "TIP",
+        "MASON",
+        "SWEAR"
+      ]
+    },
+    {
+      "level": 2,
+      "colour": "blue",
+      "title": "WOODWORKING TRADES",
+      "words": [
+        "COOPER",
+        "CARPENTER",
+        "LUTHIER",
+        "JOINER"
+      ]
+    },
+    {
+      "level": 3,
+      "colour": "purple",
+      "title": "___MOON GETAWAYS",
+      "words": [
+        "BUDDY",
+        "MINI",
+        "HONEY",
+        "BABY"
+      ]
+    }
+  ],
+  "purpleTrick": "Fill-in-the-blank",
+  "updatedAt": "2027-01-02T11:00:13.586Z"
+}

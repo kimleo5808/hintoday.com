@@ -1,0 +1,19 @@
+{
+  "game": "contexto",
+  "puzzleNumber": 1569,
+  "date": "2027-01-04",
+  "answer": "profession",
+  "lemma": "profession",
+  "hints": {
+    "partOfSpeech": "noun",
+    "theme": "(religion) A declaration of faith. A promise or vow made on entering a religious order.",
+    "letters": 10,
+    "firstLetter": "P",
+    "nudge": "A declaration of faith. The declaration of belief in the principles of a religion; hence, one's faith or religion."
+  },
+  "stats": {
+    "letters": 10,
+    "partOfSpeech": "noun"
+  },
+  "updatedAt": "2027-01-02T11:00:11.128Z"
+}

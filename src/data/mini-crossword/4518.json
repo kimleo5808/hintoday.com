@@ -1,0 +1,521 @@
+{
+  "game": "mini-crossword",
+  "puzzleNumber": 4518,
+  "nytId": 24891,
+  "date": "2027-01-02",
+  "constructors": [
+    "Joel Fagliano"
+  ],
+  "editor": null,
+  "width": 7,
+  "height": 7,
+  "whiteCells": 37,
+  "blockCells": 12,
+  "cells": [
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "1",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "2",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "G",
+      "label": "3",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "F",
+      "label": "4",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": "5",
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": "6",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "N",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": "7",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "A",
+      "label": "8",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "T",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "C",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": "9",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "B",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "I",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "S",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": "10",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "U",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "L",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "D",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    },
+    {
+      "block": false,
+      "answer": "M",
+      "label": "11",
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "E",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": false,
+      "answer": "R",
+      "label": null,
+      "type": 1
+    },
+    {
+      "block": true
+    },
+    {
+      "block": true
+    }
+  ],
+  "across": [
+    {
+      "label": "1",
+      "direction": "Across",
+      "clue": "\"@\" in a post",
+      "answer": "TAG",
+      "length": 3,
+      "firstLetter": "T",
+      "pattern": "T _ G",
+      "clueType": "Straight",
+      "cells": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Across",
+      "clue": "Geological fracture",
+      "answer": "FAULT",
+      "length": 5,
+      "firstLetter": "F",
+      "pattern": "F _ _ _ T",
+      "clueType": "Straight",
+      "cells": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Across",
+      "clue": "Classic brand for a cut",
+      "answer": "BANDAID",
+      "length": 7,
+      "firstLetter": "B",
+      "pattern": "B _ _ _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "label": "8",
+      "direction": "Across",
+      "clue": "Piece of clothing, or a piece in The New York Times",
+      "answer": "ARTICLE",
+      "length": 7,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ _ _ E",
+      "clueType": "Straight",
+      "cells": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "label": "9",
+      "direction": "Across",
+      "clue": "M.L.B. home run contests",
+      "answer": "DERBIES",
+      "length": 7,
+      "firstLetter": "D",
+      "pattern": "D _ _ _ _ _ S",
+      "clueType": "Straight",
+      "cells": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "label": "10",
+      "direction": "Across",
+      "clue": "Was king",
+      "answer": "RULED",
+      "length": 5,
+      "firstLetter": "R",
+      "pattern": "R _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "label": "11",
+      "direction": "Across",
+      "clue": "French for \"sea\"",
+      "answer": "MER",
+      "length": 3,
+      "firstLetter": "M",
+      "pattern": "M _ R",
+      "clueType": "Straight",
+      "cells": [
+        44,
+        45,
+        46
+      ]
+    }
+  ],
+  "down": [
+    {
+      "label": "1",
+      "direction": "Down",
+      "clue": "Something a little kid might throw",
+      "answer": "TANTRUM",
+      "length": 7,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ _ _ M",
+      "clueType": "Straight",
+      "cells": [
+        2,
+        9,
+        16,
+        23,
+        30,
+        37,
+        44
+      ]
+    },
+    {
+      "label": "2",
+      "direction": "Down",
+      "clue": "Loud enough to hear",
+      "answer": "AUDIBLE",
+      "length": 7,
+      "firstLetter": "A",
+      "pattern": "A _ _ _ _ _ E",
+      "clueType": "Straight",
+      "cells": [
+        3,
+        10,
+        17,
+        24,
+        31,
+        38,
+        45
+      ]
+    },
+    {
+      "label": "3",
+      "direction": "Down",
+      "clue": "National park in Montana",
+      "answer": "GLACIER",
+      "length": 7,
+      "firstLetter": "G",
+      "pattern": "G _ _ _ _ _ R",
+      "clueType": "Straight",
+      "cells": [
+        4,
+        11,
+        18,
+        25,
+        32,
+        39,
+        46
+      ]
+    },
+    {
+      "label": "4",
+      "direction": "Down",
+      "clue": "Suffix with sea, meaning \"explorer\"",
+      "answer": "FARER",
+      "length": 5,
+      "firstLetter": "F",
+      "pattern": "F _ _ _ R",
+      "clueType": "Straight",
+      "cells": [
+        8,
+        15,
+        22,
+        29,
+        36
+      ]
+    },
+    {
+      "label": "5",
+      "direction": "Down",
+      "clue": "Like some roofs",
+      "answer": "TILED",
+      "length": 5,
+      "firstLetter": "T",
+      "pattern": "T _ _ _ D",
+      "clueType": "Straight",
+      "cells": [
+        12,
+        19,
+        26,
+        33,
+        40
+      ]
+    },
+    {
+      "label": "6",
+      "direction": "Down",
+      "clue": "Word with mouth or breath",
+      "answer": "BAD",
+      "length": 3,
+      "firstLetter": "B",
+      "pattern": "B _ D",
+      "clueType": "Straight",
+      "cells": [
+        14,
+        21,
+        28
+      ]
+    },
+    {
+      "label": "7",
+      "direction": "Down",
+      "clue": "___ Moines, Iowa",
+      "answer": "DES",
+      "length": 3,
+      "firstLetter": "D",
+      "pattern": "D _ S",
+      "clueType": "Fill-in-the-blank",
+      "cells": [
+        20,
+        27,
+        34
+      ]
+    }
+  ],
+  "updatedAt": "2027-01-02T11:00:14.864Z"
+}

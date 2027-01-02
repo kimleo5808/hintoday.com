@@ -1,0 +1,510 @@
+{
+  "game": "spelling-bee",
+  "puzzleNumber": 3161,
+  "date": "2027-01-02",
+  "displayWeekday": "Saturday",
+  "nytId": 28210,
+  "editor": "Sam Ezersky",
+  "centerLetter": "l",
+  "outerLetters": [
+    "a",
+    "b",
+    "c",
+    "i",
+    "k",
+    "m"
+  ],
+  "validLetters": [
+    "l",
+    "a",
+    "b",
+    "c",
+    "i",
+    "k",
+    "m"
+  ],
+  "answers": [
+    {
+      "word": "acclaim",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(archaic, transitive) To shout; to call out.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "alack",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "An expression of sorrow or mourning.",
+      "partOfSpeech": "interjection",
+      "definitionBase": null
+    },
+    {
+      "word": "alibi",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(law) The plea or mode of defense under which a person on trial for a crime proves or attempts to prove being in…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "alkali",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(chemistry) One of a class of caustic bases, such as soda, soda ash, caustic soda, potash, ammonia, and lithia…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bacilli",
+      "points": 7,
+      "pangram": false,
+      "perfect": false,
+      "definition": "plural of bacillus",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(countable, uncountable) Security, usually a sum of money, exchanged for the release of an arrested person as a…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "balalaika",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A plucked stringed instrument with a triangular body, short neck and three strings, of Russian origin.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "balk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(agriculture) An uncultivated ridge formed in the open field system, caused by the action of ploughing.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "ball",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(countable, uncountable) A solid or hollow sphere, or roughly spherical mass.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "balm",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(countable, uncountable) Any of various aromatic resins exuded from certain plants, especially trees of the genus…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "biblical",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Of or relating to the Bible.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "bilabial",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(phonetics) Articulated with both lips.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "bilk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(cribbage) The spoiling of someone's score in the crib.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "bill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A written list or inventory. (Now obsolete except in specific senses or set phrases; bill of lading, bill of goods…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blab",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(ambitransitive) To tell tales; to gossip without reserve or discretion.",
+      "partOfSpeech": "verb",
+      "definitionBase": null
+    },
+    {
+      "word": "black",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(of an object) Absorbing all light and reflecting none; dark and hueless.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "blackball",
+      "points": 9,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(countable) A rejection; a vote against admitting someone.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blackmail",
+      "points": 16,
+      "pangram": true,
+      "perfect": false,
+      "definition": "(uncountable) The extortion of money or favors by threats of public accusation, critique, or exposure.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "blam",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A sudden, explosive sound, such as is made by a gunshot.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cabal",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(derogatory) A putative, secret organization of individuals gathered for a political purpose.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "cabala",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "call",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "calla",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "callback",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "calm",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "cilia",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clack",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "claim",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "clam",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "click",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "climb",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "iliac",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "kickball",
+      "points": 8,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "kill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "labia",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "labial",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lack",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laic",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "laical",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lama",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lamb",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lick",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lilac",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "lima",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": null,
+      "partOfSpeech": null,
+      "definitionBase": null
+    },
+    {
+      "word": "limb",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A major appendage of human or animal, used for locomotion (such as an arm, leg or wing).",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "limbic",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(neuroanatomy) Relating to the limbic system.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "llama",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A South American mammal of the camel family, Lama glama, used as a domestic beast of burden and a source of wool and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mail",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(now regional) A bag or wallet.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "malic",
+      "points": 5,
+      "pangram": false,
+      "perfect": false,
+      "definition": "Pertaining to apples.",
+      "partOfSpeech": "adjective",
+      "definitionBase": null
+    },
+    {
+      "word": "mall",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(chiefly Canada, US, Australia, New Zealand) A pedestrianised street, especially a shopping precinct.",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mammal",
+      "points": 6,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A vertebrate animal of the class Mammalia, characterized by being warm-blooded, having fur or hair and producing…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "milk",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "(uncountable) A white liquid produced by the mammary glands of female mammals to nourish their young. From certain…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    },
+    {
+      "word": "mill",
+      "points": 1,
+      "pangram": false,
+      "perfect": false,
+      "definition": "A grinding apparatus for substances such as grains, seeds, etc. (Some are small and simple, and some are large and…",
+      "partOfSpeech": "noun",
+      "definitionBase": null
+    }
+  ],
+  "totalWords": 53,
+  "totalPoints": 214,
+  "pangramCount": 1,
+  "perfectPangramCount": 0,
+  "updatedAt": "2027-01-02T11:00:27.485Z"
+}
